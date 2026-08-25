@@ -1,0 +1,1430 @@
+{
+ "id": "parte1-c02-melpomene",
+ "units": {
+  "parte1-c02-melpomene.u001": {
+   "en": "MELPOMENE",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Melpomene, Muse of tragedy, heads the chapter of intervals, harshnesses, and lawsuits: the Fourth is tried in a Harmonic Tribunal, and dissonance is named the soul of harmony. The Ausonian epithet fits the tragic Muse to the durezze of the art."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u002": {
+   "en": "Chapter Two",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u003": {
+   "en": "Since in the present chapter we must treat of matters of the greatest importance for composing in music, which of their own nature are mixed and confused, we have thought to separate them and give the explanation of each of them to our well-beloved students.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u004": {
+   "en": "Article I",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u005": {
+   "en": "What tone is in general",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u006": {
+   "en": "To avoid the equivocations that might arise we say that the word tone has several meanings. The first of which is the tone, or musical step. The second is called tone, or mode. The third refers to the voice. The fourth is the thunder that comes after the lightning-flash.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "The four senses of tuono opened here govern the whole treatise: (1) the whole-tone interval; (2) the church tone or mode (never 'key' unless the context is unambiguously tonal); (3) timbre or quality of a voice or instrument; (4) thunder — a joke Veracini cannot resist. Gloss '(mode)' at the second sense; thereafter context decides."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u007": {
+   "en": "For the present we speak of the tone, or step, and of the semitone.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u008": {
+   "en": "First. The tone, or step, is a distance found between one sound and another, measuring five fifths or nine commas. The said step cannot be divided into a perfect half, because it is composed of two semitones, one of which is called major, the other minor.[^1]",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "The working arithmetic of meantone-era theory, already sketched in Chapter I Article V: the tone of five fifths (or nine commas) splits into a major semitone of three fifths and a minor of two, and therefore has no perfect half. This inequality is live on the monochord (Article VIII) and in the doctrine of accidentals."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u009": {
+   "en": "A. The major semitone consists of three fifths.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u010": {
+   "en": "B. The minor semitone consists of two fifths.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u011": {
+   "en": "C. Example of the tones and semitones that an octave carries with it.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u012": {
+   "en": "N.B. The said example may be transposed into all the tones.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u013": {
+   "en": "Thus far of the tone, or step, and of the semitone.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u014": {
+   "en": "2do. The tone, or mode, belongs to the twelve musical tones. Of this we shall speak in Chapter VIII.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u015": {
+   "en": "3zo. The tone that refers to the voice is nothing other than the expression of the particular quality of the same, as when one says, what a fine tone of voice!, a voice high of tone, a clear tone of voice, sonorous, hoarse, of the throat, of the nose, etc.; or, speaking of an instrument, one says a bad tone, a sonorous tone, nasal, good, little, much, sweet, harshish. Many times instead of tone one says sound. But speaking of instruments one cannot use the word voice, because every voice is a sound but every sound is not a voice.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u016": {
+   "en": "4to. The thunder that is formed from the antiperistasis[^2] of the clouds is explained by Aristotle and Pliny the Elder when they reason of meteors. Such music affrights the listeners, particularly when, after the lightning and the thunder, there follows madama la saetta. We pray God that He keep, deliver, and free us from it.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "madama la saetta (lowercase) personifies the thunderbolt as a lady who arrives after flash and peal; keep the Italian mock-title. The devout closing formula is sincere even amid the joke."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u017": {
+   "en": "Article II",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u018": {
+   "en": "Of the consonances and dissonances",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u019": {
+   "en": "The consonances and the dissonances are daughters of the musical intervals. The said intervals are those distances that are found between tones and semitones in the ordinary scale of the notes, and they are of two sorts, namely of step and of leap.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u020": {
+   "en": "D. Example of the intervals of step.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u021": {
+   "en": "E. Example of the intervals of leap.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u022": {
+   "en": "When any of the above-said intervals beat together at a distance of grave and acute, they form the consonances and the dissonances: the former delight because their sound reaches our ears sweetly and gently; the latter of themselves offend because they strike it harshly.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u023": {
+   "en": "It is true that, employing them according to the method already agreed upon by the excellent composers, they content the hearing equally with the consonances and render compositions elegant. So that the consonances and the dissonances alike may be called the soul of harmony.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Anima dell'armonia: Veracini's epithet for dissonance as well as consonance — the licensed harshness that gives harmony life. Period armonia is concerted euphony of parts sounding together, not a theory of chord progressions."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u024": {
+   "en": "The use of the dissonances serves to temper the excessive sweetness of continued consonances. With the consonances and dissonances is formed counterpoint, and with counterpoint regulated by the order that conducts the modulation along the true and right road are formed all musical compositions.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Modulazione here is the period sense: the orderly conduct of the melody through the degrees of the chosen tone, not modern key-change. The 'true and right road' anticipates the buon ordine of Chapter IV."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u025": {
+   "en": "The names of the consonances and dissonances are the following: 1. unison, 2. second, 3. third, 4. fourth, 5. fifth, 6. sixth, 7. seventh, 8. octave, 9. ninth.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u026": {
+   "en": "The following little table, drawn in the likeness of the astronomical ephemerides, indicates which are the doublings and the triplings of the seven degrees that form the musical consonances and dissonances.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u027": {
+   "en": "Their increase does not change the species or the substance of their tones, but rather their transposition renders their sound graver or more acute, diversifying it notably by its alteration from its principal institution.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u028": {
+   "en": "Let not the addition of degrees that reaches no. 41 be judged superfluous, if first the judge does not understand that this is owing to the extension of the sounds contained in the instruments presently employed in musical concerts; for if in the future others should be invented that could express all the sounds that the pen of music shuts up within itself, it would be permitted to the sound of all their strings to rise to the arch-supraheaven, most acute, of the surface, and they would still have room to descend to the arch-subinferno, most profound, of the musical center.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "The piled arci- coinages (arcisopraincielo, arcisottoinferno) mock the vertical appetite of modern instruments by mapping the gamut onto a comic cosmos: an arch-heaven of the highest register and an arch-hell of the lowest."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u029": {
+   "en": "Beneath the above-noted little table are placed the characters of the seven planets[^3] compared by Ptolemy of Alexandria to the seven strings of music, to commemorate an author worthy and in many sciences a master.[^4]",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u030": {
+   "en": "Article III",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u031": {
+   "en": "Of the use of the consonances and of the dissonances",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u032": {
+   "en": "The use of the consonances and dissonances is a tree of so many and so many branches that it might be likened to the Giant Briareus,[^5] of whom it is said that he had fifty heads and a hundred arms and that, sounding fifty instruments at a stroke, he composed by himself an entire orchestra. Mirabile monstrum. And although it is no easy undertaking to set in the clear the intrigues of so many branches as the use of the consonances and of the dissonances carries with it, we have nonetheless applied ourselves (for the relief of our student friends) to describe and demonstrate all that belongs to them, even unto their forbidden motions.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Mirabile monstrum ('a wondrous monster'): Briareus, the hundred-armed giant, is ornamental erudition for the ramifying uses of interval — a one-giant orchestra. Zanotelli's footnote gives the Homeric fable."
+    },
+    {
+     "type": "linguistic",
+     "text": "Latin kept: 'a wondrous monster.'"
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u033": {
+   "en": "Treatise on the unison",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u034": {
+   "en": "Unity is a principle of good, multitude of evil. Unity is not a number but the principle of the same. For a thing to be whole and entire it must have beginning, middle, and end. Unity is a mere principle and has neither middle nor end, and therefore it is not a number: for this reason unity is called the Begetter: From one to one no proportion is given. The unison is neither consonance nor dissonance but only a doubled degree. The execution of such a doubling cannot be called harmony, but rather noise. Such noise resembles rather the beating of the drum, the discharge [shot] of muskets, of mortars, of cannon, etc., and is rather din than sound.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Pythagorean monad doctrine applied to the unison: the One is not a number but the Begetter (Genitrice) of number; from one to one there is no proportion. The unison is therefore center, not harmony — doubling without interval, hence noise."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u035": {
+   "en": "The unison is the center, the octave the musical circumference. Done to the purpose it is excellent for its effect, because it helps to make understood what is sung and played; and that this is true, very great quantities of unisons are heard in modern music, without any scandal, nay with the highest pleasure of the listeners and with little labor of the composers.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u036": {
+   "en": "F. The unison in a metrically accented position in well-regulated compositions is not praiseworthy, unless it were done to sustain the engagement of a syncopated subject upon the same degree.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u037": {
+   "en": "Treatise on the second",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u038": {
+   "en": "G. The second is a dissonance. It is given: 1. major, 2. minor, and 3. augmented.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u039": {
+   "en": "H. The first manner of proceeding with the second is when the bass prepares itself with the suspension to receive the note above it. Such a dissonance makes so good an effect that it may be called the wedding garment of the second. When the second is minor it may come forward to compete in sweetness with all the consonances whatsoever.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u040": {
+   "en": "I. When the upper part binds and the bass goes to meet it under the suspension (forming the second), it is of dangerous effect.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u041": {
+   "en": "K. When the second is passed on the second and on the fourth beat without any preparation, it is not considered a dissonance, but a manner of singing, the use of dissonances in such form being permitted by the hearing and by the good rules of counterpoint.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u042": {
+   "en": "L. The augmented second may be employed on the first beat without any preparation, considering it as a changing note. See Changing notes (note cambiate) in Article XIV of Chapter III.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Note cambiate: licensed dissonant figuration, broader than the modern cambiata. Superflua is rendered 'augmented' throughout (period 'superfluous' is quaint)."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u043": {
+   "en": "Divers other manners of employing the second with other accompaniments are described",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u044": {
+   "en": "One makes: foundation, major second and fourth; major second and augmented fourth; major second and fifth; major second, fourth and major sixth; major second, fourth and minor sixth; major second, fourth and major seventh; major second, fourth and minor seventh, etc.[^6]",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u045": {
+   "en": "The minor second may be treated more or less with the same accompaniments as the major second.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u046": {
+   "en": "One makes: augmented second, augmented fourth and sixth; augmented second, augmented fourth and sixth",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u047": {
+   "en": "augmented, etc.[^7]",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u048": {
+   "en": "The forbidden motions of the second are read in the Treatise on the ninth.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u049": {
+   "en": "Particular forbidden motion:",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u050": {
+   "en": "Treatise on the third",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u051": {
+   "en": "The third is a consonance (it is said) imperfect, by reason of being subject to mutation. She is nevertheless most rich in harmony.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u052": {
+   "en": "It is given: 1. major, 2. minor, and 3. diminished, or diminute.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u053": {
+   "en": "Its best effect is received by placing it at the surface.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "'At the surface' (in superficie): in the uppermost part. The same vocabulary returns when the Fourth is tried: the 'surface fourth' is the interval heard on top, distinct from a fourth among the inner parts."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u054": {
+   "en": "It may be replicated as many times as the composer pleases, and it is a very great help for composing in ideal music speedily and with a pleasing effect, because it makes the listeners' ears splash with delight.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Musica ideale is composition formed in the mind before the page; sguazzare ('to splash, to wallow') keeps the physical joke — thirds make the ears wallow."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u055": {
+   "en": "Description of the divers manners of employing the third",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u056": {
+   "en": "One makes: foundation and major third; major third and fourth; major third and augmented fourth; major third and fifth; major third, fifth and major sixth; major third, fifth and minor sixth; major third and minor sixth; major third and augmented sixth; major third, fifth and minor seventh; major third, fifth and major seventh; major third, fifth and octave; major third, fifth and diminished octave; major third, fifth and augmented octave; major third",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u057": {
+   "en": "Used obviously in various harmonic contexts.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u058": {
+   "en": "and major ninth; major third and minor ninth; major third, fifth, seventh and ninth; major third, sixth and ninth, etc.[^8]",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u059": {
+   "en": "The minor third receives, near enough, the same accompaniments as the major third.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u060": {
+   "en": "One makes foundation and diminished third. This species of third, if indeed it is employed in compositions, makes a better effect on the second and on the fourth beat than on the first and the third; and because its sound strikes the hearing harshly, it is necessary not to multiply it.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u061": {
+   "en": "It is true that it may be employed in some recitative (by reason of giving a dolorous expression) with happy success, particularly if the poetic words should say torment, languishing, dying, for grief, for love, for sweetness.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u062": {
+   "en": "O. The false relations of the third that may embitter the harmony are seen in these examples. In slow time one may venture some of them, but one must not multiply them.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Cattive relazioni: period English 'false relations' (cross-relations), never 'bad relations'. Bigogna in the Italian is a slip for bisogna."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u063": {
+   "en": "P. Forbidden motions of the third that must be avoided in compositions for two parts are called suspicions of two octaves. In cadence no account is taken of them, inasmuch as doing otherwise one would not compose with naturalness but by way of tediums and improper subterfuges that are true enemies of good musical taste.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u064": {
+   "en": "N.B. In the cadences of instrumental music one may take liberties with divers bizzarreries in which the suspicions of two octaves are combined, without danger that Momus[^9] should take offence.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u065": {
+   "en": "Treatise on the fourth",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u066": {
+   "en": "Q. The fourth is given: 1. plain, 2. diminished, and 3. augmented, and it may be called the musical amphibian [amphibian], since by some it is judged a dissonance and by others it is reputed a consonance, and moreover a perfect consonance.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Semplice = the unaltered ('plain') interval. The fourth's amphibian status — consonant for some (Boethius), dissonant in common practice — is the chapter's comic lawsuit, not a modern textbook footnote."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u067": {
+   "en": "She therefore (from what one hears said) moves upon the earth, wallows in the water, flies in the air, and it may even be that (after the fashion of the salamander) she lives in the musical fire. The controversy that turns upon her status is still in litigation. To dispute concerning the consonant and the dissonant of the fourth would be a waste of time. We would rather examine the two titles of her process and show the use of it.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u068": {
+   "en": "The first title would have the fourth in the number of the dissonances, and this is the more common opinion but not universal, because it is contested. And since the hearing does not permit one to employ it without a prior preparation and then to resolve it after the usage of the other dissonances, the contest does not make law, but rather usage and effect declare it a dissonance, saving the small exceptions, which we shall note for the consolation of the protectors of her consonance. Boethius calls the fourth lesser but a consonance.[^10]",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u069": {
+   "en": "R. The common use of employing the fourth is to prepare it in the beat (as they say) in the air upon the consonance, and holding the note still bound on the downbeat to the ground, it becomes a fourth by the mutation the bass makes of one note, which then in the second beat of which note the fourth, moving, resolves into a consonance. See the example.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "In aria / in terra: the old physical tactus — the hand rises ('in the air', weak beat) and falls ('to the ground', downbeat). The fourth is prepared on the upbeat as a consonance, then becomes dissonant when the bass moves on the downbeat, and resolves on the next weak beat."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u070": {
+   "en": "S. Another manner of making use of the fourth is to strike on the first beat upon the bound note of the bass; the bass moves in the second beat and the fourth without moving remains resolved by the said bass. See the most easy example.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u071": {
+   "en": "The preparations of the plain fourth are specified",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u072": {
+   "en": "The plain fourth may be prepared upon the major or minor third, upon the plain or diminished fifth, upon the major sixth or upon the minor or upon the augmented sixth, upon the major seventh or upon the minor or upon the diminished, upon the octave, etc.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u073": {
+   "en": "The resolutions of the plain fourth are specified",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u074": {
+   "en": "The plain fourth may be resolved upon the major third or upon the minor, upon the augmented fourth, upon the plain fifth or upon the diminished, upon the major sixth or upon the minor or upon the augmented, upon the major seventh or upon the minor or upon the diminished, upon the octave, etc.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u075": {
+   "en": "Of all the preparations and resolutions of the fourth that we have specified we indicated here above two examples only, R. S.; let it therefore be the students' care to find the remainder, forming the examples thereof and transposing them into any other tone besides that which we have indicated.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u076": {
+   "en": "Divers manners of employing the plain fourth joined to the consonances and to the dissonances[^11]",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u077": {
+   "en": "One makes: foundation and fourth; major second and fourth; minor second and fourth; major second, fourth and fifth; minor second, fourth and fifth; second; fourth and major sixth; minor second, fourth and major sixth; major second, fourth and major seventh; minor second, fourth and minor seventh; major third and fourth; minor third and fourth; fourth and plain fifth; fourth and diminished fifth; plain fourth, major sixth and octave; plain fourth, minor sixth and octave; plain fourth and augmented sixth; fourth, fifth and major ninth; fourth, fifth and minor ninth; fourth, seventh and ninth.[^12]",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u078": {
+   "en": "Besides the aforesaid manners of making use of the fourth, let others (there being any) be observed in the Treatise on the second in Article III of the present Chapter.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u079": {
+   "en": "As to the manners of employing the diminished fourth and the augmented fourth we refer ourselves (more or less) to the same method that we have given of the use of the plain fourth, nor do we go on to elucidate one by one the movements of these accidental parts, because we should show too low an estimation of our students. We only remind whoever of them this famous saying: «Usus te plura docebit».[^13]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "'Use will teach you more things' — a didactic tag (cf. the proverbial usus magister est optimus) left in Latin; Zanotelli translates it."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u080": {
+   "en": "T. In the augmented fourth there is given a case which, making it without any preparation, as much alone as accompanied with the minor third and the sixth, makes a most excellent effect, and there is no reply nor contradiction; but it is not therefore received as a consonance. It is commonly called the tritone because it is composed of three tones.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u081": {
+   "en": "The second title declares in what manner the fourth may be called a consonance.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u082": {
+   "en": "Thus far we have spoken of the fourth treating her as a dissonance. From here forward we wish to examine the second title of her process, which proposes that she be not only a consonance, but moreover a perfect consonance. Concerning which article there are those who say it, those who assert it, and those who deny it. And because it seems to us most difficult that she should of herself sustain the engagement of the character assigned her by the protectors of her concord, we have undertaken to advocate her cause at our own expense, transferring her into the Harmonic Tribunal and in it to set forth her problematic emblems in the presence of the most famous judges, unprejudiced and lovers of the truth, to receive their judgment from them and not to take it upon ourselves to decide an article already for several centuries disputed and remaining ever undecided.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The Harmonic Tribunal (Tribunale Armonico) is Melpomene's comic lawsuit: the Fourth is tried for centuries as dissonance versus perfect consonance. The tragic Muse heads the chapter of durezze and litigation; Veracini will advocate, then let the practitioners give sentence."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u083": {
+   "en": "Therefore, to serve Signora Quarta well, we have not neglected to inform the Magistracy of the Musical Philosophizers of this importunate division concerning the concord and the discord of Her Ladyship, and we have already set forth in what manners she must be treated considering her a dissonance according to the opinion of the good authors. Now continuing with the sentence of the same we set forth that every time and when the fourth rises and falls by step, both on the second and on the fourth beat, that is, in the air, she may be considered (by whoever should have such a genius) a consonance, because, although she is not prepared, she does not offend the hearing and makes precisely the same effect that a hand suspended in the air to strike and never delivering the blow would make. See of this at lett[er] K in the Treatise on the second.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Signora Quarta is the interval personified as a lady at law; keep the Italian title. In the air (in aria) is the upbeat of the old physical tactus, already used of her preparation in this chapter; letter K of the Treatise on the second had licensed an unprepared second on those same weak beats as a manner of singing."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u084": {
+   "en": "V. There is seen in the following examples the proceeding of the above-described fourth in the air.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u085": {
+   "en": "X. Another manner is given of employing the fourth united to the sixth, which may be made as much in the air as on the ground and brings so good a sound to the ears that (by whoever it should please) one could call it a consonance.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u086": {
+   "en": "Y. She may still be considered a consonance in the manner that the present example signs.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u087": {
+   "en": "Z. Let the present example be observed, which seems in favour of the concord of the fourth, but syllogizing a little upon the said example the deceit is known, because the said fourth of herself is not a consonance, but is a consonance because she is governed by the octave that makes her foundation, so that she loses the fame of fourth and the musical world calls her with all reason an octave.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u088": {
+   "en": "&. This other example presents us the fourth situated in the midst of other consonances, which therefore is called by the practitioners a fourth among the parts, but she does not for this lose the name nor the worth of being the octave of the given foundation above which she stands displayed.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Quarta fralle parti: a fourth heard between inner parts, not against the bass. Però is the settecento 'therefore'. The bass-octave is the true interval; the inner fourth is only its appearance."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u089": {
+   "en": "Aa. These examples too would wish to carry the fourth in triumph under the name of consonance, but just as the surface fourth and the fourth among the parts inserted in the preceding examples have been declared by their foundation octaves, so likewise in this example the sixth is considered as consonance of the foundation and not the surface fourth at the accompaniment of the third, so that this whole sequence of fourths is nothing other than consonances of third and sixth.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Surface fourth (quarta superficiale): the fourth heard in the uppermost part, already distinguished from a fourth among the inner parts. The 6/3 sonority is a sixth against the bass; the fourth between upper voices does not make the fourth a consonance."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u090": {
+   "en": "Finally, O most delicious fourth, our musical friend, you well know how far we have thus far laboured on your behalf. We would have wished willingly to offer our cloak to cover and in part to make good that opinion you have of yourself of being able to lay claim to a perfect consonance, as the fifth and as the octave. To that end we have procured that the Harmonic Magistracy should approve you, if not perfect, at least a consonance, or else should retain you in the notion of amphibian, that is, participant of consonance and of dissonance. But the crowd (wisely incredulous) of your composers of music called by the magistracy to give judgment, having reasoned somewhat upon the first title of your process, have pronounced the following sentence: «As much figure of a consonance does the fourth make in music, as Pilate makes figure of importance in the Credo».",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Pilate in the Credo: a walk-on in the Creed ('suffered under Pontius Pilate'), present but of no doctrinal weight — so the fourth among the consonances. The cloak offered to cover her pretension is courtroom advocacy, not yet Liombruno's palliative mantle. Amphibian reprises the opening of this Treatise on the fourth."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u091": {
+   "en": "And of the second title they have smiled, dictating with unison voices the following words: «The architects say that buildings are begun from the foundations and not from the tops of the bell-towers. And the masters say that the computation of the consonances begins from the fundamental notes of the bass and not already from the inner parts nor from the surface consonances».",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u092": {
+   "en": "So much said the musicians above-called, and so much wrote and undersigned the Harmonic Magistracy, by means of which we presented ourselves appealing against such sentence (although the judges were practitioners approved by the Musical Sorbonne), and we said that (calculating them arithmetically) it might be that you deserve to be called by the mathematicians by the name of perfect consonance according to the will of your tutors. «But we musicians» (they answering furiously in a loud voice) «But we musicians maintain and declare to Signor Advocate of the Lost Cause that in harmonic practice the aforesaid quadruped does not afford the hearing the same pleasure of the consonances and, if she is not endowed with all the tackle that is found noted in the Treatise on the fourth in Chapter II of the Triumph of Musical Practice, she turns out altogether insipid to the ears, the judgment of which (as Cicero says) is most proud». Then a wag added: «Legitimate daughter of the octave is the fifth, but the fourth is spurious».",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Professori approvati dalla Sorbona Musicale are practitioners licensed by a mock Paris faculty of music — never 'professors'. Quadrupeda ('the four-footed one') is the Fourth as a beast of four; Signor Advocate of the Lost Cause is Veracini's title for himself in her defence. Bell'umore: a wag. The fifth as legitimate daughter of the octave (its arithmetic mean) and the fourth as spurious is the practitioners' last word against Boethius."
+    },
+    {
+     "type": "historical",
+     "text": "The interval chapters of Melpomene are Hill's 'concepts of consonance and dissonance' within a treatise that projects no Rameau-like system and prefers the ear to number (Hill, p. 59).",
+     "source": "Hill, p. 59"
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u093": {
+   "en": "Treatise on the fifth",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u094": {
+   "en": "The fifth is a consonance to which the attribute of perfect is given by reason of not being subject to mutation. And yet she presents herself before us of three diverse species.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u095": {
+   "en": "Bb. 1. plain, 2. diminished and 3. augmented. There follow divers manners of employing the plain fifth, joined to the consonances and to the dissonances",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u096": {
+   "en": "One makes: foundation and plain fifth; second, fourth and fifth; second and fifth; minor second, fourth and fifth; minor second, major third and fifth; major third and fifth; minor third and fifth; major third, fourth and fifth; minor third, fourth and fifth; fifth and major sixth; fifth and minor sixth; major third, plain fifth and major sixth; major third, plain fifth and minor sixth; minor third, plain fifth and minor sixth; major third, plain fifth and major seventh; major third, plain fifth and minor seventh; major third, fifth and octave; minor third, fifth and octave; fourth, fifth and octave; major third, fifth and ninth; minor third, fifth and ninth; major third, fifth and minor ninth; major third, sixth and ninth; major third, seventh and ninth, etc.[^14]",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u097": {
+   "en": "Cc. Of this species of plain fifths it is not granted to make two of them continually one after the other, that being judged an error by reason of the too great sweetness that the harmonic senses receive in hearing them.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u098": {
+   "en": "Making two plain fifths on purpose without grave necessity would be reputed presumption. But neither must one believe that two fifths or two octaves (that should be found in a composition) made on purpose, or slipped from the pen of a composer, have force enough to be able to destroy the price [worth] of the work. This is said inasmuch as so noisy a fracas is made of a trifle not small. We say rather that what ought rather to denigrate and destroy the merit and the worth of certain compositions is the unjust and dislocated modulation in which she walks backwards like the crayfish. To such an error is annexed the worst order with which she conducts herself. Such a manner of doing is found to have been already practised in a quantity of wretched writings, the merit of which is seen raised sicut aquila in nubilus[^15] by the unintelligent partisans of the unlettered, as much as inelegant, composer of them. And although the disorder of unregulated modulation is a greatest error in music, one never speaks of it, nay it is let pass with all the good peace of the world, without observation or any account being taken of it.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Sicut aquila in nubilus: 'as an eagle in the clouds', with Veracini's nubilus for nubibus left uncorrected. Modulation here is the conduct of the melody through the degrees — walking backwards like the crayfish is disordered circulation of the tone, worse in his scale than a pair of fifths. Price [worth] keeps Zanotelli's prezzo [pregio]."
+    },
+    {
+     "type": "musical",
+     "text": "The rant against consecutive fifths as a noisy trifle, while unregulated modulation and pessimo ordine pass in silence, is the treatise's polemic in miniature: practice and good order over school-casuistry (Hill, p. 59).",
+     "source": "Hill, p. 59"
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u099": {
+   "en": "It is found written too among the good rules of counterpoint that sometimes it is better to make two fifths than to mangle a motive or a fine masterly passage in order to flee them. We therefore counsel no one to make them on purpose, but if, even making them by reason of an engagement, they should come under the eyes of the intelligent, they will be admired as musical shrewdnesses and will be disapproved and marked as error only by the hucksters of other people's music, of whom, there not being found either at fair or in markets a note of their own, they do not fear to be called to account upon their invisible understanding by whoever practises music, although by chattering they will make themselves believed for him who sets the price of the fish, not therefore anywhere but in the market of ignorance. Let the whole be said with good grace and not already to praise whoever does not deserve it.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Chi musica professa is whoever practises music as a profession, never 'professor'. 'He who sets the price of the fish' is the market-authority of a Tuscan stall: the hucksters chatter themselves into that role only in the market of ignorance."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u100": {
+   "en": "Dd. Two fifths by step are tolerated, but one good and the other false, in compositions for two parts; in three they are not rejected; in four they are granted and (in our opinion they make an admirable and keen effect always).",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u101": {
+   "en": "N.B. In alla breve time, or a cappella, a minim on the second beat does not save the two plain fifths. The same is in common time, with the sole difference that a crotchet on a weak beat does not save the two fifths.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Tempo cattivo is the unaccented ('bad') beat. A passing minim (alla breve) or crotchet (common time) on that beat does not excuse consecutive plain fifths — the school-rule he has just relativized."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u102": {
+   "en": "Exceptions that are received by the whole musical world",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u103": {
+   "en": "Ee. Four quavers that ascend or descend do not save the two fifths.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u104": {
+   "en": "In compositions for four or for more parts, whether the same case be an error, some say yes and some say no. The greater number, and with them many reasons, give their vote to the yes. Whoever writes in a purged style judges it an error. Whoever says no deceives himself and the others who believe him.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u105": {
+   "en": "N.B. Two fifths as they are in these examples stand most well. They are called syncopations.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u106": {
+   "en": "Ff. Two fifths of the same species and in the same situation stand most well and are incontrovertible.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u107": {
+   "en": "N.B. In compositions for eight parts it is permitted to make two or more fifths of contrary motion, especially basses with basses: as need arises they are pardoned still in the other parts, because the more the parts are, the more the licences grow, if taken in due time, the two extremes excepted.[^16]",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u108": {
+   "en": "At times two fifths of contrary motion are permitted even in compositions for four parts, but of more contrary motion they are always permitted. Of this we shall speak in its place in Article III of Chapter IV.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "More contrary motion (moto più contrario) is the intensified species of Chapter IV: a contrary answering that preserves the placement of tones and semitones, and is held to save consecutive fifths where simple contrary motion may not."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u109": {
+   "en": "Gg. Motions to be avoided and others little praiseworthy belonging to the fifth.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u110": {
+   "en": "Divers of these above-said motions are to be reputed absolutely errors, rather than two fifths made with art: but no account is taken of them. And why ever is no account taken of them? Why yes or why no, whoever knows the reason, let him say it.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u111": {
+   "en": "Manner of employing the diminished fifth joined to the consonances and to the dissonances",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u112": {
+   "en": "One makes: foundation and diminished fifth; major third and diminished fifth; minor third and diminished fifth; fourth and diminished fifth; minor third, diminished fifth and major sixth; minor third, diminished fifth and minor sixth; major third, diminished fifth and major seventh; major third, diminished fifth and minor seventh; diminished third, diminished fifth and diminished seventh; diminished third, diminished fifth, major sixth and octave, etc.[^17]",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u113": {
+   "en": "N.B. The diminished fifth ought to be preceded by the sixth, for so the ancient classics used. Nowadays it is made from the ground up, but not already in solid compositions.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u114": {
+   "en": "The diminished fifth of which we treat has had a most great currency of being placed in the number of the dissonances, but having always brought pleasure to the hearing, the great, beautiful and keen effect that she makes with her sound, even without preventive preparation of the sixth, has brought it about that she has been spared the pain of being made to blush, with the brand of the name of dissonant, and in that stead has been honoured with the epithet of diminished fifth. This notwithstanding, someone pretends to impute to her (though wrongly) the odious name of false and imperfect, whence it is necessary that the students be informed that those who so unworthily vituperate her by calling her false and imperfect treat her far worse than the world treats certain little muscatel-flavoured pepin-hypocrites,[^18] of the wasted face and of the speech affectedly feeble and pronounced with half-closed mouth, who are esteemed (by whoever does not know them well) the Pesamondi in Libra and the Fermasoli in Taurus.[^19] For which things (although they be ignorant, and malicious within) they are seen most excellently characterised by the idiot world as satraps of the thirty-one hairs.[^20] But if then we make the just examination and the general trial of them by observing their operations, they all boast themselves (none excepted) to be of those men of whom St Augustine speaks upon Psalm LIV in the following learned form: «Omnis malus aut ideo vivit ut corrigatur, aut ideo vivit, ut per illum bonus exerceatur».[^21]",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Pesamondi in Libra and Fermasoli in Taurus are invented astrological know-alls (World-Weighers, Sun-Stoppers); keep the names. Satraps of the thirty-one hairs: a sparse beard, hence little cultivation. The Latin of Augustine stays; Zanotelli translates it."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u115": {
+   "en": "It is a certain thing that at least our diminished fifth (notwithstanding the aggravating names distributed to her) has the advantage of contenting the hearing of her listeners, but the above-mentioned false breast-beaters[^22] seem rained into the world on purpose to spoil the affairs of others under title of zeal and to deceive whoever treats with them, rather than to bring tranquillity and peace to the soul of whoever trusts himself to them.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Picchiapetti: breast-beaters, the showy penitents of hypocrisy; Zanotelli glosses the false persons, not the joke of the beating."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u116": {
+   "en": "Hh. The augmented fifth is employed in divers manners, some of which are demonstrated in the following examples.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u117": {
+   "en": "The above-said augmented fifth is considered as a straining of the degree that leads to the following note, which rises by step. It is employed by composers as one among the other little titbits of taste for singers. It is not condemnable since, if it is tasted rarely and in passing, it makes some sort of extraordinary allurement to the listeners, but if one frequents making them feed with so much strain, one runs the risk that their hearing will not well digest the superfluity of that fifth and will slacken the pleasure they would draw from using it as the Moon of Bologna.[^23] Galileo says that the fifth kisses and bites and is like the wine sweet and sharp.[^24] An expression no less beautiful than strong of the effect of the said consonance.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Sforzo di corda: a straining of the degree (leading-tone stretch) that pulls the ear up by step — the augmented fifth as a spice for singers, not a school-consonance. Galileo's kiss-and-bite is said of the plain fifth; Veracini borrows it here for the family."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u118": {
+   "en": "Treatise on the sixth",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u119": {
+   "en": "The sixth is a consonance (called) imperfect, because she is subject to mutation or alteration, but for all that she is full of harmony.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u120": {
+   "en": "Ii. She is given of three species: 1. major, 2. minor, 3. augmented.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u121": {
+   "en": "The major sixth is burdened with the name of harsh. The ears desire to hear her rise, but if the composer will it she may also descend according to the cases.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u122": {
+   "en": "Divers manners of employing the major sixth",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u123": {
+   "en": "One makes: foundation and major sixth; second, fourth and major sixth; second, augmented fourth and major sixth; major third and major sixth; minor third and major sixth; minor third, augmented fourth and major sixth; major third, plain fifth and major sixth; minor third, plain fifth and major sixth; minor third, diminished fifth and major sixth; plain fourth and major sixth; plain fourth, major sixth and minor seventh; major third, minor sixth and octave; minor third, major sixth and octave; diminished fourth, major sixth and ninth, etc.[^25]",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u124": {
+   "en": "The minor sixth is presented with the epithet of sweet.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u125": {
+   "en": "The hearing would long that she should descend, but if it please the composer she may also rise.[^26]",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u126": {
+   "en": "The manners of employing the minor sixth joined to the consonances and to the dissonances are more or less the same as those of the major sixth here above annotated mutatis mutandis.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Mutatis mutandis: 'the things that must be changed having been changed'. Left in Latin."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u127": {
+   "en": "The augmented sixth is unjustly named barbarous; whoever listens to her would long that she should rise, but she may still descend if only it please the composer wisely to deceive the listeners.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u128": {
+   "en": "Divers manners of employing the augmented sixth",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u129": {
+   "en": "One makes: foundation and augmented sixth; major third and augmented sixth; major third, augmented fourth and augmented sixth; major third, plain fifth and augmented sixth; augmented fourth and augmented sixth, etc.[^27]",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u130": {
+   "en": "(26) There follows a cancelled portion of the subsequent period.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Zanotelli's editorial footnote 26, leaked into the body as a unit (the opening bracket lost in extraction). No separate footnotes key: the marker is absent from the corpus footnotes list."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u131": {
+   "en": "That these three species of sixth have been surnamed harsh, sweet and barbarous matters little or nothing, since at the proper occasion of employing them we find them all equally of good effect and favourable to the intention for which they are judiciously employed.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u132": {
+   "en": "As many sixths as please the composer may be made, mixed of all the three above-said species.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u133": {
+   "en": "Kk. Divers forbidden motions belonging to the sixth are demonstrated in the following examples.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u134": {
+   "en": "We say we have observed that the sixth is a powerful vehicle for passing from one tone to another, with the greatest ease and without disconcerting the ears of whoever listens, although there were some extravagance in the modulation.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Tuono here is the tone (mode), not the whole-tone interval: the sixth as a vehicle from tone to tone. Modulation still includes that passage among degrees; extravagance in it is licensed if the ears are not disconcerted."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u135": {
+   "en": "Treatise on the seventh",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u136": {
+   "en": "The seventh is a dissonance and is rich in many manners of employing it with good effect.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u137": {
+   "en": "Ll. She is given of three species, namely: 1. major, 2. minor and 3. diminished.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u138": {
+   "en": "Preparations of the major seventh",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u139": {
+   "en": "The major seventh is prepared: upon the major third, upon the minor third, upon the plain fifth, upon the major sixth, upon the octave.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u140": {
+   "en": "Resolution of the major seventh",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u141": {
+   "en": "The major seventh is resolved upon the unison,[^28] upon the major third, upon the minor third, upon the fifth, upon the sixth, upon the major seventh [?], upon the minor seventh, upon the diminished seventh, upon the octave.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u142": {
+   "en": "N.B. Common preparation and resolution. Particular preparation and resolution (+), example:",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u143": {
+   "en": "Divers manners of employing the major seventh",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u144": {
+   "en": "One makes: foundation and major seventh; second, fifth and major seventh; minor second, fourth and major seventh; major third, fifth and major seventh; minor third, fifth and major seventh; one makes (but with dangerous effect) major third, major sixth, seventh and octave; major third, plain fifth, major seventh and octave; plain fourth, major seventh and major ninth; major third, plain fifth, major seventh and major ninth.[^29]",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u145": {
+   "en": "The preparations and the resolutions of the minor seventh are near enough the same as those of the major seventh, whence we judge that it is not worth the labour to describe them, remitting that to the diligence of the students.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u146": {
+   "en": "The divers manners of employing the said minor seventh are likewise the same and differ little from those of employing the major seventh demonstrated above.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u147": {
+   "en": "Mm. The diminished seventh, it is ad libitum of the composer to prepare it or not to prepare it, because in both manners it does well, if only it is made judiciously.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u148": {
+   "en": "Nn. It has been maintained by an author of the past century that the diminished seventh is the most perfect consonance of music not only for its effect, but by reason of the equal intervals that from one degree to the other are found in it, when all the consonances are written, as the present example demonstrates. A notice to be taken ad libitum, seeing that words, in coming out of the mouth and entering the world, pay no duty, and none of them has in itself so much force as not to let itself be pronounced.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "The stacked spelling of the diminished seventh yields equal (minor-third) steps from degree to degree — the 'equal intervals' of the past-century claim. Veracini files the opinion as untaxed talk, not as a rule."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u149": {
+   "en": "Oo. Movements of the seventh that do most well.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u150": {
+   "en": "Pp. Bad motions belonging to the seventh not permitted by the good schools and in effect they make a bad hearing, and therefore they have been judged (by musical know-alls) two octaves, although they seem watered-down to see them written.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Però here is the settecento 'therefore'. Annacquate: watered-down on the page, yet still consecutive octaves to the pedants."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u151": {
+   "en": "Treatise on the octave",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u152": {
+   "en": "Ptolemy calls the octave equison. The octave is equisonance and the others are consonances.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Equison / equisonance (equisono, equisonanza): Ptolemy's class of intervals whose two sounds are heard as the same pitch-class, distinct from the mere consonances. Keep the period term."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u153": {
+   "en": "The octave is a consonance (it is said) perfect. The name perfect is attributed to her from not being subject to mutation. We however observe that as much the fifth as the octave (although they are called perfect) are each of them of three species: from which thing it is clearly seen that they are subject to mutation, as are precisely the third and the sixth, which for that reason are called imperfect. But if it is so we ask: why must not the third and the sixth still be called perfect? or else why must not the fifth and the octave still be called imperfect?",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u154": {
+   "en": "It is read too that the octave and the fifth are deprived of harmony and that the third and the sixth are most rich in it. Such a proposition (in our opinion) contradicts not a little the vaunted perfection of the fifth and of the octave and draws near to the merit of perfection the third and the sixth. The octave and the fifth content the hearing with their perfection, but what harm do the third and the sixth do to the hearing with their pretended imperfection?",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u155": {
+   "en": "Let us cut short (if you please) this reasoning, useful rather to the curious than to the students, and let us continue to inform these well upon the traffic of the consonances and of the dissonances, because continuing to reason upon such matter it seems that we have not our aim intent upon instructing them, but rather upon wishing to make a show of a certain sort of knowing, which does not fail to present itself (even in the presence of the author himself) in the aspect of a useless master.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u156": {
+   "en": "It is concluded therefore that not only in music, but not even in the whole world is there found any other perfect and eternally immutable consonance than God Lord of the All. This He says Himself: «Ego sum Deus, et non mater».[^30]",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Ego sum Deus, et non mater: unidentified by Zanotelli; likely a memory-slip for Malachi 3:6, Ego Dominus, et non mutor ('I am the Lord, and I change not'), mater for mutor. The only truly immutable perfect consonance is God."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u157": {
+   "en": "Aristotle (speaking of music)[^31] says that among the consonances there is given no other perfect consonance than the octave, but he does not allege as reason her not being subject to mutation. It is a certain thing that her concord is the purest of all the others.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u158": {
+   "en": "The three species of this most sweet consonance are:",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u159": {
+   "en": "Qq. 1. The plain octave, 2. the diminished octave and 3. the augmented octave.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u160": {
+   "en": "The plain octave is the portrait in little of the fundamental degree, and because in the interrupted space that is found between the foundation and the octave is harboured the substance of all the degrees that run through music, she may be called absolutely the queen and, to say it better, the mother of all that which the universal harmonic orb contains in itself. She presents us the form that shuts up within itself all the concords and discords and the seven creative works of the twelve tones that must be observed in the unfolding of all musical compositions.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The octave as queen and mother of the harmonic orb: the space between foundation and octave harbours all seven degrees, which generate the twelve tones (modes) of Chapter VIII. The seven creative works glance at the week of creation as well as at the heptachord."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u161": {
+   "en": "The above-said octave may be employed with all the consonances and dissonances, being homogeneous with the whole consone and disone squadron subject to the hearing.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u162": {
+   "en": "N.B. The plain octave affords the ear such sweetness that it is forbidden by the philosophizing crowd of music to make two of them consecutively one after the other, reputing them vicious and esteeming this to be the greatest of errors in composing: but it is the greatest of errors to think so, since in these our centuries it is the practice of composers to make them by the thousands with impunity one after the other, without fear either of penalty or of punishment or even of any expense for the maintenance of such a musical vice.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "The school-rule against consecutive octaves is stated only to be laughed off: composers of 'these our centuries' write them by the thousand, and the vice costs nothing to keep. The satire is of the philosophizing crowd, not a licence to the student."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u163": {
+   "en": "Rr. It is indeed permitted by the good authors to make two octaves of the same species situated in the same place, as we demonstrate in the present example. But why give the example of it? And who does not know it? It is written even upon the jugs of Monte Lupo.[^32] Notwithstanding this we only warn of this because a copyist by profession, but an ass in music, said that with such a proceeding of consonances (albeit of immobile situation) two octaves are formed. To him it seemed he spoke well, but he spoke as a musical cobbler: «Sutor ne ultra crepidam».[^33]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Octaves 'situated in the same place' are unisons of pitch prolonged, not consecutive octaves in motion; the professional copyist who cannot tell them apart is the cobbler of the Plinian tag, left in Latin. Monte Lupo's painted jugs (Zanotelli) are the proverbial place for what everyone already knows."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u164": {
+   "en": "In compositions for eight parts divers octaves one after the other are permitted, particularly in the basses, but they must be by leap and of contrary motion. See the example at the sign (*).",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u165": {
+   "en": "In compositions for four parts two octaves of more contrary motion are permitted, but not indeed of contrary motion, if we would second the opinion of the classical authors, some of whom so prescribed, but divers others said that it was the same soup whichever of these two motions it might be. See at Article II of Chapter IV at letter G where it says: The other part etc.)[^34]",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "More contrary motion (moto più contrario) is the intensified species of Chapter IV: a mirror answering that preserves the placement of tones and semitones, and is held by some to 'save' consecutive octaves where simple contrary motion does not. 'The same soup' shrugs the distinction off. The stray closing parenthesis is the manuscript's."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u166": {
+   "en": "In solid compositions, of well-regulated design and of (as they say) Capuchin style,[^35] the movements too must be well regulated.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Capuchin style (stile cappuccino), his joke on the order's sobriety: a severe, unadorned church manner in which even the motions of the parts must be kept in order. First occurrence in this chapter."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u167": {
+   "en": "One among the other things that confer upon the neatness of composing in music is to avoid as much as possible the octave and the unison at the beginning of the measure, excepted those cases in which one cannot do better otherwise, but it is conceded to use it once only. All this has been ordained by the Harmonic Crusca[^36] with just reason. See Article VII of the present Chapter.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "The Harmonic Crusca (Crusca Armonica) parodies Florence's Accademia della Crusca, arbiter of the Tuscan tongue, as a mock academy of good musical usage — the same joke as the 'Musical Crusca' of Chapter III."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u168": {
+   "en": "N.B. In alla breve time, or a cappella, a minima does not save two octaves that sing on the downbeat, that is at the beginning of the measure, even when the weak beat (that is, in the air) were filled with four semiminims. The same evil is in common time, with the sole difference that a semiminima, or four crome and even eight semicrome, do not save the two octaves. And it is held that not even the rests of the value of the aforesaid figures are sufficient to save the two octaves nor the two fifths, as we already said in the Treatise on the fifth. See the example Ee.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Filling the upbeat ('in the air', the hand raised) with shorter notes, or inserting rests of the same value, was a school-dodge to 'save' consecutive perfects on the downbeat; Veracini refuses it in both alla breve and common time, as already in the Treatise on the fifth. Minima, semiminima, croma, semicroma keep the treatise's note-shape names."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u169": {
+   "en": "There are many and many other motions forbidden by Messer lo Scrupolo, which if we wished to write them all it would come to weary you to read them.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Messer lo Scrupolo (Messer Scruple) is pedantic Scruple personified, who bans endless forbidden motions; kin to the mock Harmonic Crusca. First appearance in this chapter."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u170": {
+   "en": "Ss. The diminished octave is employed in the following manner:",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u171": {
+   "en": "Tt. The augmented octave is employed in the following manner.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u172": {
+   "en": "This species of augmented octave will make a better effect employed with the instruments than with the voices, although nowadays a composer may trust himself to the valour of the Signori Virtuosi Cantanti, there being found among them those who know how to do justice to compositions, even if instead of notes they were nail-heads.[^37]",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u173": {
+   "en": "The augmented octave and the diminished octave have made shipwreck in the mouths of certain Indian composers: but by divers composers of our own they have been fished up again with the net of good effect in the rivers of experience, and they maintain that, with the property that nature has of conducting all operations to their end by way of the nearest and most expeditious means, not only the octaves both augmented and diminished are approved and magistrally made, although at first sight they surprise the eye and the ear. Let the examples S. T. be observed. Nor let one omit to observe still other most particular examples called by the intelligent professional musicians the unregulated beauties.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "'Indian composers' (compositori indiani) are outlandish, far-off bunglers — from the Indies, not a nation of theorists — in whose mouths the extreme octaves made shipwreck; 'our own' (nostrali) have netted them again by the ear."
+    },
+    {
+     "type": "musical",
+     "text": "Unregulated beauties (sregolate bellezze): his coinage for licensed asperities (augmented and diminished octaves among them) that surprise at first sight but are justified by effect. Professori intelligenti are intelligent professional musicians, never 'professors'."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u174": {
+   "en": "Treatise on the ninth",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u175": {
+   "en": "The ninth is nothing other than the second duplicated in little but, because it is employed by composers in divers other manners than the principal institution of the second, it deserves to have its treatise apart.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "The ninth as the second compounded at the octave ('duplicated in little') is the old replication-doctrine of Article II; it earns a separate treatise because composers treat it with preparations and resolutions of its own, not as a mere doubled second."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u176": {
+   "en": "Uu. The ninth is a dissonance and is given of two species, that is: 1. major and 2. minor.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u177": {
+   "en": "Preparations of the major ninth",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u178": {
+   "en": "The major ninth is prepared upon the major third, upon the minor third, upon the fifth, upon the sixth, etc.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u179": {
+   "en": "Resolutions of the major ninth",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u180": {
+   "en": "The major ninth is resolved upon the major third, upon the minor third, upon the augmented fourth, upon the fifth, upon the sixth, upon the octave, etc.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u181": {
+   "en": "Divers manners of employing the major ninth",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u182": {
+   "en": "One makes: foundation and major ninth; major third and major ninth; minor third and major ninth; fourth and major ninth; fourth, fifth and major ninth; fourth, sixth and major ninth; third, fifth and major ninth; third, fifth, sixth and major ninth; third, fifth, seventh and major ninth, etc.[^38]",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u183": {
+   "en": "Preparations of the minor ninth",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u184": {
+   "en": "The minor ninth is prepared upon the minor third, upon the diminished fifth, upon the minor sixth.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u185": {
+   "en": "Resolutions of the minor ninth",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u186": {
+   "en": "The minor ninth is resolved upon the major third, upon the minor third, upon the augmented fourth, upon the fifth, upon the sixth, upon the octave, upon the tenth, etc.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u187": {
+   "en": "Divers manners of employing the minor ninth",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u188": {
+   "en": "One makes: foundation and minor ninth; major third and minor ninth; minor third and major ninth; fourth and minor ninth; fourth, fifth and minor ninth; fourth, sixth and minor ninth; third, fifth (and if it please) octave and minor ninth; third, sixth and minor ninth; third, fifth, seventh and minor ninth, etc.[^39]",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u189": {
+   "en": "Prohibitions of some motions of the ninth",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u190": {
+   "en": "Xx. Let the ninth never be prepared upon the octave, because resolving it then upon the subsequent note of the bass at the octave is absolutely an error, worse than two octaves.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u191": {
+   "en": "Yy. Nor must one even pretend, in making the ninth prepared upon the octave, to save the two watered octaves by moving the bass as at chess[^40] in the manner we demonstrate in the example that follows, or similar to the said, since it would be reputed an error of two octaves notwithstanding; nor would it be to compose as a correct author, nay rather by the dictionary of musical negligences such a manner of proceeding with the ninth is called asininity.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u192": {
+   "en": "We shall say further that such a ninthish manner[^41] is not only not employed by the good authors, but not even received, nay rather blamed with vituperation by the same, being called by whoever understands the hanged ninth.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Nonastra is his pejorative coinage from nona (ninth); the practitioners' name for the same fault is the hanged ninth (nona impiccata) — a ninth prepared on the octave and resolved back into it, a consecutive-octave in disguise. Da vantaggio: further, in addition."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u193": {
+   "en": "This is as much as it was necessary to have said concerning the consonances and the dissonances. It remains now to make known to the students that, wishing to inquire whether there remain other manners of employing them besides those we have said, they will do well, because we have procured to describe many of them, but we have not then pretended to make a complete catalogue, it being already known only too well to the world that music gives birth day by day to some new wild beast.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u194": {
+   "en": "Article IV",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u195": {
+   "en": "On musical licences",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Musical licences (licenze musicali): sanctioned departures from the strict law of counterpoint, to be taken if at all in the inner parts. Illicit licence is simply error. First occurrence as the article's subject."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u196": {
+   "en": "The nine treatises of the present chapter teach what is the use we must make of the consonances and of the dissonances and which are the motions forbidden by the law of good counterpoint. To contravene the constitutions of said laws is error or illicit licence.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u197": {
+   "en": "Licences, when necessity of engagement requires it, let them be employed at least in the inner parts and, instead of making use of them in the extremes, it is always better to flee the necessity and the engagement even to changing one's election. But if by chance the composition were calculated with free counterpoint and with the new counterpoint, as often is wont to happen, see at Articles VII and XIII of Chapter III their discourteous outcome.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Inner parts (parti di mezzo) may take a licence; the extremes (outer voices) should rather change the choice of interval than break the law. Free counterpoint and the new counterpoint (Ch. III Arts. VII and XIII) are the fashionable manners whose 'discourteous outcome' is already on record."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u198": {
+   "en": "Article V",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u199": {
+   "en": "On the intervals that compose the consonances and the dissonances",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u200": {
+   "en": "Seven are the intervals of the octave, always one less than the denomination: whence Virgil says: «semptem discrimina vocum».[^42] Let the propriety be understood and not the impropriety, because, this proposition being tried upon the harpsichord, no black key is to be touched.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Virgil, Aeneid VI.645–646, with Veracini's semptem for septem, left unrestored; Zanotelli gives the English. The 'denomination' of the octave is eight, but the steps within it are seven — the diatonic property the next sentence tries on the white keys."
+    },
+    {
+     "type": "musical",
+     "text": "Tried on the harpsichord with no black key touched: the seven diatonic steps of the natural octave, not the twelve chromatic. Tuono in the catalogue that follows is the whole-tone interval, not the mode."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u201": {
+   "en": "The octave contains in all five tones and two major semitones; the augmented octave is composed of six tones and one semitone; the diminished octave of four tones and two semitones; the major seventh of five tones and one semitone; the minor seventh of four tones and two semitones; the diminished seventh of three tones and two semitones; the major sixth of four tones and one semitone; the minor sixth of three tones and two semitones; the augmented sixth of four tones and two semitones; the plain fifth of three tones and one semitone; the diminished fifth (called false or imperfect) of two tones and two semitones; the augmented fourth, or tritone, consists of three tones; the major third of two tones; the minor third of one tone and one semitone; the diminished third of two semitones; the major second of one tone; the minor second of one semitone; the unison of nothing. And just so much does it import to know by heart this whole rigmarole, which is a most convenient aid to wasting the time of whoever studies the important things of music. But because the lovers of musical vanity often weary the professional musicians with similar useless questions, believing them most important things to be known by heart by whoever composes, we have wished to register in this volume such a brain-teaser, considering that to omit doing so would have been judged by the false proto-cynics of music to be a most solemn crimen laesae Apollines maiestatis.[^43]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "The interval-catalogue is offered as a waste of time, enrolled only lest the falsi protocinici — a coinage glancing at the pedants of the protocinio (first rudiments) and at proto-Cynics as self-appointed censors — charge omission as lèse-majesté against Apollo. The Latin tag is left unrestored; tuono throughout the list is the whole-tone interval. Professori are professional musicians."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u202": {
+   "en": "Article VI",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u203": {
+   "en": "On musical metamorphoses or transmigrations",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Musical metamorphoses or transmigrations (metamorfosi o trasmigrazioni musicali): his coinage for the respelling of one note as another by accidentals, a shift of a comma which the ear immediately accepts. First occurrence as the article's subject."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u204": {
+   "en": "Zz. The musical metamorphoses or transmigrations are the notes that are found in the present examples.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u205": {
+   "en": "The said examples demonstrate how the notes of music transmigrate one into another and, although their transmigration consists in a comma, the ear accommodates itself to it at once. This explains that a comma of difference is not enough to make one distinguish the pretended major tone from the minor, so much celebrated by many: therefore the easiest way is deemed to be to divide the tone into five fifths instead of nine commas; and it is a better choice to measure the major semitone in three fifths and the minor in two (as we said above) in order to remove every doubt.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "The working arithmetic of meantone-era theory, already opened in Article I: the tone of five fifths (not nine commas) splits into a major semitone of three fifths and a minor of two. The 'pretended' major and minor tones distinguished by a comma are dismissed, because a comma's transmigration is inaudible. Però here is 'therefore'."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u206": {
+   "en": "Article VII",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u207": {
+   "en": "On the difference that runs between melody and harmony",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u208": {
+   "en": "The name harmony according to the writers on Politics[^44] signifies union, peace, concord of minds, etc., but according to the musicians it signifies conjunction, connection of voices or sounds in consonance. We already said that the musical consonances are the soul of harmony. The dissonances in themselves are disharmonic. It is quite true that they too may enjoy the same privilege of pleasing and alluring as the consonances, every time and when their dissonant be sweetened by preparing them and resolving them in the manners set forth in this chapter, where the second, the fourth, the seventh and the ninth are treated. Therefore the dissonances united to the said means lose their harshness and, acquiring a marvellous consonant, become harmonically elegant. With harmony is formed the concent: «Concentus est diversarum vocum modulatio».[^45]",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Harmony (armonia) is concerted euphony, the agreeable sounding-together of parts — not chord-progression. Concent (concento) is that sounding-together; the Bacchius tag is left in Latin. Dissonance, prepared and resolved, becomes 'the soul of harmony' already named in Article II."
+    },
+    {
+     "type": "linguistic",
+     "text": "The Politici are the writers on Politics (Aristotle's eight books, as Zanotelli notes). Modulatio in the Latin tag is the period sense: the conduct of diverse voices, not modern key-change."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u209": {
+   "en": "Melody may be called the musical treasure since it furnishes music with that sweet cantilena with which compositions full of true taste, which is justly so called by comparison with false taste, must necessarily be furnished, or rather enriched — a cantilena such that through the hearing it passes to the heart, is not indeed deduced (as some say) from harmony, daughter of the consonance, but rather is invented and guided by the idea of the musician composer and by his good taste, nay rather if ever it were naked and altogether stripped of consonances it would have more merit for its purity, because its song would not remain obscured by other degrees, sometimes importunate, and, albeit without harmony, it would be music notwithstanding. To pretend to wish to take from the cantilena for solo voice or solo sound the attribute of music is rather madness than ignorance, because it is altogether certainly the most tasteful and intelligible matter to the rich and to the poor of the musical world. Let us hear Dante the Divine where he says: the sweet melody of Paradise.[^46]",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Cantilena (the singing line or strain) is invented by the composer's idea and good taste, not deduced from harmony. A naked unaccompanied song is still music — the treatise's anti-speculative claim in melodic form. First use of cantilena as a term in this chapter."
+    },
+    {
+     "type": "esoteric",
+     "text": "Dante, Paradiso XXIII.97, 109, as Zanotelli: the 'sweet melody of Paradise' is enlisted to prove that melody, not concerted harmony, is music's treasure. The verse is given in English; the citation stays in the editorial note."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u210": {
+   "en": "Melus a mellis suavitate unde melodia quasi dulcis cantus.[^47]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Gaffurio's etymology, left in Latin: melos from the sweetness of honey, hence melody as it were a sweet song. Zanotelli gives the English and the 1492 locus."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u211": {
+   "en": "N.B. The name of melody cannot be given to those groups of insignificant notes of which one cannot comprehend their inhuman design in singing or playing them. Such groups or flying musical leaps are for the most part of barbarous style, but (with fierce deceit) they are called of Modern Style. When one sings or plays in such a style of overdoing, it makes one fail almost always in intonation and in neatness and one sings or plays in confession, that is very softly; but if indeed one forces sound to draw it from the instrument it turns out crude in such a manner as to crucify the hearing and the heart of the listeners, who, hearing that new barbarity from Barba Rossa [Barbarossa] or from Attila, will perhaps receive some sort of impression, but they will draw no delight from it, because without air one croaks or bursts.[^48]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "In confession, that is very softly: one whispers in the confessional, so the overdoer who cannot intone the barbarous leaps sings piano for fear. Without air (senz'aria) one croaks or bursts: aria is both breath and tune — the same death by different words, as Zanotelli's est idem per diversa."
+    },
+    {
+     "type": "musical",
+     "text": "Modern Style (Stile Moderno), capitalized as in the manuscript, is his name for the fashionable barbarity of insignificant groups and flying leaps — the same family as the strung-together notes of the new counterpoint (Ch. III Art. XIII). Barbarossa and Attila are the types of that new barbarity."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u212": {
+   "en": "Those compositions in which the composer unites scientifically to the melody the harmony of the consonances placed in their proper places, in such a manner that by these the design of that be not obscured, will be considered by whoever knows the most magistral, but by whoever does not know they will be judged ancient. And yet such persons ought not to be ignorant of the histories of severe antiquity, but since until these days they continue to speak as those quadrupeds chosen by Noah to preserve their species in the ark and think as the whale that was so bold as to swallow in a single mouthful the prophet Jonah, we may with all safety believe them either ignorant, or madmen.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Noah's ark-quadrupeds and Jonah's whale (Giona) are the credulous who still talk like beasts and gulp down whatever is offered: here, the fashionables who call well-ordered melody-with-harmony 'ancient'. Ornamental biblical colour, not a sacred argument."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u213": {
+   "en": "Article VIII",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u214": {
+   "en": "Specification concerning the musico-geometrical monochord",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u215": {
+   "en": "We believe absolutely that our student composers (not indeed singers nor the players of mere practice) will do well to examine what the great Galileo demonstrates with such exactness with the instrument called the monochord, in which he assigns to the natural consonances and dissonances the mathematical proportions computed from their essence and reduced to the measure of their first constitution.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "The musico-geometrical monochord (monocordo musico-geometrico) is the single-string instrument of interval demonstration. Galileo's ratios are given in full, then systematically demoted: numbers did not create the consonances they measure. Addressed to student composers, not to singers or players of mere practice."
+    },
+    {
+     "type": "historical",
+     "text": "The monochord article is the treatise's showpiece of practice over mathematical speculation — the old man 'fighting some old battles again'.",
+     "source": "Hill, p. 59"
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u216": {
+   "en": "A single string stretched upon the monochord and sounded open exhibits with its sound the fundamental degree of the tone that it indicates. E.g.,",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Corda here is both the physical string and the degree of the tone (mode) it indicates. Stopped open (tastata a vuoto): the full unstopped length, the fundamental."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u217": {
+   "en": "Let us figure to ourselves the tone of Gsolreut; upon the tone of Gsolreut therefore the proportions are formed in the manner we here indicate.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Gsolreut is G in the Gregorian gamut names, kept as written. Tuono here is the tone (mode) chosen as the monochord's fundamental, not the whole-tone interval."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u218": {
+   "en": "The aforesaid string compressed and stopped in the middle forms the sound at the octave of the entire string open [a vuoto]. Proportion dupla.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u219": {
+   "en": "Stopped at one third it forms the fifth respectively to the entire string open. P. sesquialtera",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u220": {
+   "en": "Stopped at one fourth, it forms the fourth. P. sesquiterza",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u221": {
+   "en": "Stopped at one fifth it forms the major third. P. sesquiquarta",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u222": {
+   "en": "Stopped at one sixth it forms the minor third. P. sesquiquinta",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u223": {
+   "en": "Stopped at two fifths it forms the major sixth. P. superbiparziente",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u224": {
+   "en": "Stopped at three eighths it forms the minor sixth. P. superbiparziente terza",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u225": {
+   "en": "Stopped at seven fifteenths it forms the maj. seventh. P. superparziente quarta",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u226": {
+   "en": "Stopped at four ninths it forms the minor seventh. P. superparziente quinta",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u227": {
+   "en": "The explanation of the said proportions, of their constitutive forms of the vibrations, of the divisions of measurable quantities, of the divisions of their parts, of discrete quantity and of continuous, of the genera of proportions, of the radical causes, of the progression of numbers, of the distributions of their accords, and a thousand other things belonging rather to mathematics than to music — (not being our purpose their translation, we invite our students to read them in the precious works of Galileo, of Euclid, and in other authors besides, but few. Who follows many authors also much errs.[^49]) We meanwhile, turning to music, observe that sound is a percussion of the air made by means of vibration. We observe that the string strikes the air so long as it trembles and generates not one but several sounds, not audible to us by reason of the least intervals being much conjoined among themselves and still by reason of their pleasantness. Whence the hearing remains deceived in the thing it hears, as the eye in the thing it sees, as if one should whirl a lighted firebrand swiftly there will appear in the air a circle of fire.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "The Boethian nomenclature is listed only to be waved away: its translation is not his purpose. The firebrand-circle (persistence of vision) figures the ear's like deceit — many conjoined micro-sounds heard as one pleasant tone. 'Who follows many authors also much errs' is marked uncertain by Zanotelli."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u228": {
+   "en": "We observed still that numbers are not the origin of music, but only by its [their] means were the natural principles of it investigated. We observed still that sounds have their principle from motion. Therefore insensate and immobile things, as for example are the most icy and inanimate numbers, have not activity enough to be able to generate harmony. We observed that music has no coherence whatever with mathematics, because arithmetic (which obtains the first place among the mathematical sciences) contemplates number as number, that is as simple number 1 2 3 4, etc., but music contemplates it as sounding number, belonging only to its harmony. And if instead of numbers there had been assigned to music other ciphers or characters different from those of the numbers, they would in the same manner have satisfied the intelligence of the professional musicians, as one sees that the shapes of the musical notes supply the reform of the points that the ancients used in contrapunting. We observed still that music considers quantity.[^50] The division of quantity is of three sorts, that is arithmetic, geometric and harmonic-sonorous; this last quantity separates itself from the other two anterior and is that quantity alone with which music measures the distribution of time and the value of the ten shapes of the musical notes, that is maxima, longa, breve, semibreve, etc. Not to leave the most important observation of all those already indicated we say that the consonances as much as the dissonances have their origin, or to say better their essence, from the forms given them by God who constitutes them such and not from the genus of the proportions, or from the vibrations, as some esteemed, who only reduced their forms already existing under those such genera of proportions (which Pythagoras did, and others), observed the variety and difference of their movements, coming thus to define them from their effects and not from their cause. As indeed the soul is that which constitutes the animal such, according to that species of which it is.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The anti-Pythagorean climax: numbers are icy and inanimate, cannot generate harmony; music contemplates sounding number, not arithmetic number; consonance has its essence from God-given form, not from the genus of proportions. Pythagoras measured effects, not the cause — as the soul, not the measurement of limbs, constitutes the animal. The sounding-number distinction paraphrases Steffani, Quanta certezza (1695), as Zanotelli."
+    },
+    {
+     "type": "musical",
+     "text": "The third, harmonic-sonorous, division of quantity is the only one music owns: it measures time and the ten note-shapes, not the ratios of the monochord. Other ciphers would have served practitioners as well as numbers, just as note-shapes replaced the ancients' points. Professori are professional musicians."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u229": {
+   "en": "It is true that from number the proportion was found but the reason was not therefore found by which one could prove that nature takes pleasure in the consonances and is offended by the dissonances. But, the pleasure of those and the displeasure of these being supposed, the being of both was shown by way of the proportions. Therefore the radical cause why the consonances please and the dissonances displease proceeds from the necessity of the natural constitution and not from the genus of the proportions.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u230": {
+   "en": "Divers authors affirm that proportion is the formal cause intrinsic and proximate of the consonances and that number is the universal cause extrinsic and remote.[^51] Such a definition is not a priori, but a posteriori, because the consonances and the dissonances are given us and inserted by nature, and (as we said before) by God, in such a manner that, although the mathematicians had not found or speculated under what proportions the consonances and the dissonances were, they would have been consonances and dissonances still in the same manner, and the having found and shown still under what ratios of numbers the consonances and the dissonances are has not caused the essence of the same. Therefore one cannot say that the consonances and the dissonances are an effect of the proportions and of number, but that they have been ordained and conformed to the organ of our hearing by the same nature. If Amerigo Vespucci, Columbus, Cortés[^52] and others discovered the unknown countries they did not therefore create them, but only made them known, whence we cannot say that the being of those countries, which newly appeared and exist, was caused by the knowledge of them that their finders gave. To the same purpose we say that cosmometry is divided into two parts, that is cosmography and geography. The cosmographer measures the sphere by degrees and minutes and demonstrates that the terrestrial places are subalternated by the celestial etc. The geographer measures the Earth by leagues and by miles and with a geographic chart (lined according to his art) demonstrates the globe of the Earth, «pingens in parvo totum volumine mundum»[^53] and makes the description of it. But he cannot therefore pretend to have created the world nor the whales of the Baltic and still less the crocodiles of the Nile.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Zarlino's doctrine of proportion as formal cause is quoted only to be ranked a posteriori: measuring did not create what God and nature had already inserted in the ear. The explorers (Vespucci, Columbus, Cortés) and the geographer who 'paints in little the whole world' (Agrippa's sceptical De vanitate, not the occult Agrippa) found lands and mapped them; they did not create the Baltic whales or the Nile crocodiles. Mapping is not making — the treatise's central claim in emblem."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u231": {
+   "en": "Already we have light enough to see without spectacles that the mathematical disciplines have never had a place in the sublime sphere of the scientific art[^54] and of this Pythagoras and Galileo are extra-validly most valid witnesses. And yet with all this notwithstanding a certain I-know-not-who, either a maestro di cappella, or one who has wanted to play the maestro di cappella, has pretended to make the world believe that Madama la Musica must be recommended to the protection of arithmetic, of geometry, of algebra and of cabala in order that they may deign to instruct her in the musical doctrines. She for all that has known how to shun the false counsel of that I-know-not-who, for which reason she has determined to remain in the harmonic circle of the heaven whence she was born and has not wished to lower herself to study under those terrestrial mistresses, knowing by experience that whoever musician hearkened to their lying precepts precipitated himself into the abyss of confusion and never more knew how to find the ladder to return above to see the brightness of musical truth.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Madama la Musica refuses schooling by the four terrestrial mistresses (arithmetic, geometry, algebra, cabala) and remains in the harmonic circle of the heaven whence she was born. I-know-not-who (Non so chi), a maestro di cappella or one playing the part, is the unnamed mixer of mathematics into music — plausibly a speculative theorist of the Martini or Tartini stamp, not identified. Scala is the ladder out of the abyss, and glances at the musical scale."
+    },
+    {
+     "type": "historical",
+     "text": "The scientific art (arte scientifica) is Veracini's coinage for music as art and science together; within it practice triumphs, and mathematics 'never had a place' in its sublime sphere — an observation Zanotelli flags as contradicted later, and part of the old battles the treatise fights again.",
+     "source": "Hill, p. 59"
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u232": {
+   "en": "… Facilis descensus Averno.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Virgil, Aeneid VI.126–129, left in Latin across the next four units; Zanotelli gives the English at n. 55. The descent into mathematical speculation is the easy road to Avernus; returning to musical truth is hoc opus, hic labor est."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u233": {
+   "en": "Noctes atque dies patet atri ianua Ditis;",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u234": {
+   "en": "sed revocare gradum superasque evadere ad auras,",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u235": {
+   "en": "hoc opus, hic labor est.[^55]",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u236": {
+   "en": "That same I-know-not-who who has pretended to invent things admirable and new, intermingling the mathematical disciplines with the studies of music, has done nothing other than sow a thousand disputes among the practitioners of both professions, and the greatest fruit of that sowing has been that its agriculturist, confounding himself, has forgotten himself.",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u237": {
+   "en": "[Et] eunt homines admirari alta montium, et ingentes fluctus maris,",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Augustine, Confessiones X.8, left in Latin; Zanotelli gives the English at n. 56. Men go to admire mountains, seas, rivers, ocean, and the gyres of the stars — and leave themselves behind: the mixer of mathematics into music has forgotten himself in just that way. The [Et] is Zanotelli's."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u238": {
+   "en": "et latissimos lapsus fluminum et oceani ambitum et giros syderum et relinquunt se ipsos.[^56]",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u239": {
+   "en": "Not to forget ourselves still of ourselves we wish to pursue our theme, counselling everyone who would give himself to the fair scientific art not to trust himself so much to musical theory and not to apply himself so long that he lose sight of practice, which finally is the end to which theory ought to aspire, since music has for its primary end to delight the ears with song, with playing, with taste, with ideas […], with the judicious handling of the circulation of the consonances, of the dissonances, of the fugues, of the inventions, adapting itself then to the qualities and to the style of the compositions whether church, or chamber, or theatre, and not with the use of the intellect alone, with theoretical speculations abstracted from the material. He who is more theorist than practitioner is easy to die of hunger. Theory alone gives no taste to the peasants, that is to those who do not know. Art, to whoever has neither good taste nor good judgment, spoils the head forever, and to whoever has both for a great while. Good taste and the good ear are not taught, because they consist in the natural disposition of each. Good judgment or common sense is not given to all; whence Martial says by a fine metaphor:",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "The chapter's — and the treatise's — primary end: music delights the ear by practice, not by intellect alone; theory exists for the sake of practice; 'he who is more theorist than practitioner is easy to die of hunger.' Good taste and a good ear cannot be taught. The three styles (church, chamber, theatre) are named as the adaptation of that practice. The […] is Zanotelli's lacuna.",
+     "source": "Hill, p. 59"
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u240": {
+   "en": "Non unicuique datum est habere nasum.[^57]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Martial, Epigrams I.41.18, left in Latin with Veracini's unicuique for cuicumque; Zanotelli gives the English. The nose is good taste and intuition — not given to everyone."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u241": {
+   "en": "A most important forewarning",
+   "notes": []
+  },
+  "parte1-c02-melpomene.u242": {
+   "en": "There was a time ago (but not indeed at present) one who boasted of being a master of music, that is a composer and, all his merit consisting in nothing other than the mere knowledge of the consonances and the dissonances, had notwithstanding the temerity to embark upon the famous ship entitled the Presumption and, ploughing with swelling sails the waves of the Ionian Sea,[^58] was driven by the wind Favonius[^59] into the Harbour of the Consonancists. There arrived and disembarked without paying the matriculation-fee he was courteously received by Signor Admiral Non plus ultra.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The Harbour of the Consonancists (Porto de' Consonanzisti) is the landfall of composers who know only consonance and dissonance; the ship is named Presumption (la Prosunzione), the receiving officer Signor Admiral Non plus ultra. First appearance of the little allegory; the next unit draws the moral. Favonius is the west wind, though Zanotelli's note calls it the Levant."
+    }
+   ]
+  },
+  "parte1-c02-melpomene.u243": {
+   "en": "The above-promised Forewarning consists in making known to whoever studies music that the mere knowledge of the consonant and the dissonant does not suffice to appropriate to oneself the name of maestro. To be characterized with the name of maestro does no great honour to the musician, inasmuch as maestro is still the name given as much to the master of justice as to the maestro di cappella, of title only, that is, etc.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "The Florentine maestro di giustizia is the public executioner: sharing the title maestro with the maestro di cappella strips the latter of honour when it rests on title only. Avvengaché: inasmuch as. The etc. is left hanging, as he left it."
+    }
+   ]
+  }
+ },
+ "footnotes": {
+  "1": "Cf. Chapter I, Articles V–VI.",
+  "2": "A juxtaposition of two elements which, in their contrasting action, increase their force. Cf. Chapter IX, note 8, and Part Two, note 111.",
+  "3": "The symbols, employed in writings of astrology and on the harmony of the spheres, represent in scalar order: Saturn, Jupiter, Mars, the Sun, Venus, Mercury, and the waning Moon.",
+  "4": "There follows a cancelled passage of the subsequent paragraph.",
+  "5": "Briareus, son of Heaven and Earth: Homer says that Nereus the sea-god, Juno, Neptune and Pallas conspired to fashion a chain with which to drag Jupiter from the sky; Jupiter, warned by Thetis goddess of the sea, called Briareus to his aid, who so terrified the conspirators that they abandoned the enterprise and fled headlong. Fables and ingenious lies permitted as much to the poets as to us who treat of the plausible jest of music.",
+  "9": "Son of Night, personification of slander; he was full of rage at not succeeding in finding a defect in Venus.",
+  "10": "SEVERINUS BOETHIUS, De institutione musica libri quinque, I, 21.",
+  "11": "In the manuscript there follows: 'Si fa raccolta di più o' cancelled.",
+  "13": "'Use will teach you more things.'",
+  "15": "'As the eagle among the clouds.'",
+  "16": "The outer voices.",
+  "18": "Most lively children, here for know-alls who pretend. The muscatel flavour is that of the moscatello wine of Montalcino.",
+  "19": "Referred to the know-all astrologers.",
+  "20": "Jocular for: with little beard, little cultivation and little wisdom.",
+  "21": "AUGUSTINE, Enarrationes in Psalmos, LIV: 'Every wicked man either lives in order to be brought back to the right way, or lives in order that the good man may be exercised by means of him.'",
+  "22": "Hypocritical and false persons.",
+  "23": "It refers, perhaps, to the alchemical Stone of Bologna or Moon-stone, which emits a weak luminosity and is used in crystal therapy.",
+  "24": "GALILEO GALILEI, Discorsi e dimostrazioni matematiche intorno a due nuove scienze, Leiden, Elzevier, 1638, pp. 97–108, First new science, on the resistance of solid bodies to being broken. First Day. (26) There follows a cancelled portion of the subsequent period.",
+  "28": "Upon the octave.",
+  "30": "Passage not identified.",
+  "31": "ARISTOTLE, De sensu, III–VIII passim.",
+  "32": "Montelupo Fiorentino, a Tuscan locality celebrated for the production of ceramics with painted mottoes.",
+  "33": "So said Apelles to a cobbler of shoes, who put in his word inopportunely upon a work of that famous painter. A story well enough known. ['Cobbler, do not go beyond the shoes', that is: do not talk at random.]",
+  "34": "The passage to which reference is made does not exist.",
+  "35": "Capuchin style, that is, a sober and severe style.",
+  "36": "An evident reference to the celebrated Florentine Accademia della Crusca founded in 1582–1583.",
+  "37": "Another colourful expression inspired by the resemblance between musical notes and the rounded heads of nails.",
+  "40": "By conjunct degrees in both voices.",
+  "41": "A pejorative term coined by Veracini with reference to the incorrect use of the ninth.",
+  "42": "VIRGIL, Aeneid, VI, 645–646: «Obloquitur numeris septem discrimina vocum». 'Seven different strings [chords] united together'.",
+  "43": "'Crime of lèse-majesté against Apollo'. An adaptation of the legal locution «crimen laesae maiestatis».",
+  "44": "A reference to the eight Aristotelian books of the Politics.",
+  "45": "BACCHIUS SENIOR, Bacchii senioris introductio artis musicae. [In MARCUS MEIBOM, Antiquae musicae auctores septem, Amsterdam, apud Ludovicum Elzevirium, 1652, vol. II, VI.]: 'Concent is a modulation of diverse voices'.",
+  "46": "Cf. Paradiso, XXIII, 97, 109.",
+  "47": "FRANCHINO GAFFURIO, Theorica musicae, Milan, Pietro Lomazzo, 1492, book V, ch. 2: «Melus enim a mellis suavitate dictus est: inde melodia quasi dulcis cantus». 'Melos is named from the sweetness of honey, hence melody as it were a sweet song'.",
+  "48": "One croaks or one bursts «est idem per diversa».",
+  "49": "Uncertain passage.",
+  "50": "The passage is paraphrased from a writing of Agostino Steffani, 'friend' of Veracini. (Cf. the Proemio), published at Amsterdam in 1695: AGOSTINO STEFFANI, Quanta certezza abbia da' suoi principii la musica, Amsterdam, 1695, n.p., modern ed. edited by Michele Geremia, Diastema, 2011, pp. 14–15: '[Music] is such because it considers quantity, the universal object of all the mathematics. It is subaltern to arithmetic because it has all three of the conditions that are required in this subordination. It has the object in common with arithmetic and it is number; in this object there is only an accidental difference, because arithmetic contemplates number as number, that is simple number, 1, 2, 3, 4, and music contemplates it as sounding number, that is related number or proportion, as 1 compared to 2, 2 to 3, 3 to 4, etc., and finally all the principles of music are taken from those of arithmetic its subalternating science, as the curious may see, without my fatiguing myself to string them together here'.",
+  "51": "See for example GIOSEFFO ZARLINO, Le Istitutioni harmoniche, Venice, Francesco Senese, 1562, Part One, Ch. XLI, p. 55; modern ed.: L'istituzioni armoniche, edited by Silvia Urbani, n.p., Diastema, 2011: 'Proportion therefore is the formal, intrinsic and proximate cause of the consonances, and number is the universal extrinsic and remote cause'.",
+  "52": "Hernán Cortés (1485–1547), Spanish navigator and conqueror of Mexico.",
+  "53": "AGRIPPA VON NETTESHEIM, Ungewissheit und Eitelkeit aller Künste und Wissenschaften, Kapitel XXVII, p. 106, De cosmimetria oder Von der Weltbeschreibung, Antwerp, 1530 and Cologne, n.p. 1713, p. 106: 'Depicting in little the whole world in its extent'.",
+  "54": "A strange observation which is contradicted further on.",
+  "55": "A sentence of the true poet of the musician or of the true philosopher. [VIRGIL, Aeneid, VI, 126: 'Easy is the descent to Avernus. / Night and day the door of dark Dis stands open; / but to recall one's steps and come out to the upper air, / this is the task, this is the labour'.]",
+  "56": "St Augustine in the Confessiones [X, 8]: 'Men go to admire the heights of mountains, the huge waves of the sea, the widest courses of rivers, the vastness of the ocean, the orbits of the stars, and they lose themselves there'.",
+  "57": "MARTIAL, Epigrammata, 1, 41,18: «Non cuicumque datum est habere nasum». 'It has not been granted to everyone to have a nose', that is, to have good taste and intuition.",
+  "58": "The Ionian Sea rolls between lower Calabria and Corfu.",
+  "59": "Ventus subsolanus [that is, of the Levant]."
+ }
+}

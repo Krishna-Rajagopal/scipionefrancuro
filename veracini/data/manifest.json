@@ -1,0 +1,155 @@
+[
+ {
+  "id": "front-01-frontespizio",
+  "title": "Frontespizio",
+  "part": "front",
+  "units": 3,
+  "footnotes": 0,
+  "status": "translated",
+  "translated_units": 3
+ },
+ {
+  "id": "front-02-autore",
+  "title": "L'Autore ai giovani studiosi di musica salute",
+  "part": "front",
+  "units": 12,
+  "footnotes": 13,
+  "status": "translated",
+  "translated_units": 12
+ },
+ {
+  "id": "front-03-avvertimento-protesta",
+  "title": "Avvertimento e Protesta",
+  "part": "front",
+  "units": 4,
+  "footnotes": 5,
+  "status": "translated",
+  "translated_units": 4
+ },
+ {
+  "id": "front-04-indice-laconico",
+  "title": "Indice laconico (Opusculo di Marco Serafino Riccanave)",
+  "part": "front",
+  "units": 55,
+  "footnotes": 1,
+  "status": "translated",
+  "translated_units": 55
+ },
+ {
+  "id": "front-05-frontispizio-interno",
+  "title": "Il Trionfo della Pratica Musicale (frontispizio)",
+  "part": "front",
+  "units": 16,
+  "footnotes": 0,
+  "status": "translated",
+  "translated_units": 16
+ },
+ {
+  "id": "front-06-proemio",
+  "title": "Proemio",
+  "part": "front",
+  "units": 75,
+  "footnotes": 20,
+  "status": "translated",
+  "translated_units": 75
+ },
+ {
+  "id": "parte1-c01-clio",
+  "title": "CLIO — Capitolo Primo",
+  "part": "parte1",
+  "units": 152,
+  "footnotes": 24,
+  "status": "translated",
+  "translated_units": 152
+ },
+ {
+  "id": "parte1-c02-melpomene",
+  "title": "MELPOMENE — Capitolo Secondo",
+  "part": "parte1",
+  "units": 243,
+  "footnotes": 47,
+  "status": "translated",
+  "translated_units": 243
+ },
+ {
+  "id": "parte1-c03-talia",
+  "title": "TALIA — Capitolo Terzo",
+  "part": "parte1",
+  "units": 87,
+  "footnotes": 26,
+  "status": "translated",
+  "translated_units": 87
+ },
+ {
+  "id": "parte1-c04-euterpe",
+  "title": "EUTERPE — Capitolo Quarto",
+  "part": "parte1",
+  "units": 102,
+  "footnotes": 10,
+  "status": "translated",
+  "translated_units": 102
+ },
+ {
+  "id": "parte1-c05-tersicore",
+  "title": "TERSICORE — Capitolo Quinto",
+  "part": "parte1",
+  "units": 123,
+  "footnotes": 42,
+  "status": "translated",
+  "translated_units": 123
+ },
+ {
+  "id": "parte1-c06-erato",
+  "title": "ERATO — Capitolo Sesto",
+  "part": "parte1",
+  "units": 141,
+  "footnotes": 41,
+  "status": "translated",
+  "translated_units": 141
+ },
+ {
+  "id": "parte1-c07-calliope",
+  "title": "CALLIOPE — Capitolo Settimo",
+  "part": "parte1",
+  "units": 57,
+  "footnotes": 13,
+  "status": "translated",
+  "translated_units": 57
+ },
+ {
+  "id": "parte1-c08-urania",
+  "title": "URANIA — Capitolo Ottavo",
+  "part": "parte1",
+  "units": 62,
+  "footnotes": 4,
+  "status": "translated",
+  "translated_units": 62
+ },
+ {
+  "id": "parte1-c09-polinnia",
+  "title": "POLINNIA — Capitolo Nono",
+  "part": "parte1",
+  "units": 165,
+  "footnotes": 104,
+  "status": "translated",
+  "translated_units": 165
+ },
+ {
+  "id": "parte1-c10-apollo",
+  "title": "APOLLO — Capitolo Decimo",
+  "part": "parte1",
+  "units": 145,
+  "footnotes": 101,
+  "status": "translated",
+  "translated_units": 145
+ },
+ {
+  "id": "parte2-c11-minerva",
+  "title": "MINERVA — Cronichetta",
+  "part": "parte2",
+  "units": 374,
+  "footnotes": 175,
+  "status": "translated",
+  "translated_units": 374
+ }
+]

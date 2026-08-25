@@ -1,0 +1,1217 @@
+{
+ "id": "parte1-c01-clio",
+ "title": "CLIO — Capitolo Primo",
+ "part": "parte1",
+ "units": [
+  {
+   "id": "parte1-c01-clio.u001",
+   "type": "heading",
+   "it": "CLIO",
+   "pdf_page": 46,
+   "edition_page": "15"
+  },
+  {
+   "id": "parte1-c01-clio.u002",
+   "type": "heading",
+   "it": "Capitolo Primo",
+   "pdf_page": 46,
+   "edition_page": "15"
+  },
+  {
+   "id": "parte1-c01-clio.u003",
+   "type": "heading",
+   "it": "Articolo I",
+   "pdf_page": 46,
+   "edition_page": "15"
+  },
+  {
+   "id": "parte1-c01-clio.u004",
+   "type": "centered",
+   "it": "Del tempo ordinario",
+   "pdf_page": 46,
+   "edition_page": "15"
+  },
+  {
+   "id": "parte1-c01-clio.u005",
+   "type": "para",
+   "it": "Il tempo ordinario si segna come dimostra l’esempio alla lettera & e negli esempi di questo libro stampati in caratteri musicali.[^40]",
+   "pdf_page": 46,
+   "edition_page": "15"
+  },
+  {
+   "id": "parte1-c01-clio.u006",
+   "type": "para",
+   "it": "Il detto tempo è il fondamento di tutti gli altri tempi musicali: si divide in quattro quarti, due de’ quali si battono in terra e gl’altri due in aria. Basta per ora intender bene il valore del tempo ordinario, che poi a suo luogo parleremo più amplamente e di lui e degl’altri tempi alla musica appartenenti.",
+   "pdf_page": 46,
+   "edition_page": "15"
+  },
+  {
+   "id": "parte1-c01-clio.u007",
+   "type": "heading",
+   "it": "Articolo II",
+   "pdf_page": 46,
+   "edition_page": "15"
+  },
+  {
+   "id": "parte1-c01-clio.u008",
+   "type": "centered",
+   "it": "Delle figure delle note e del loro valore nel tempo ordinario",
+   "pdf_page": 46,
+   "edition_page": "15"
+  },
+  {
+   "id": "parte1-c01-clio.u009",
+   "type": "para",
+   "it": "Le figure della note sono le seguenti:",
+   "pdf_page": 46,
+   "edition_page": "15"
+  },
+  {
+   "id": "parte1-c01-clio.u010",
+   "type": "item",
+   "it": "a  La massima vale otto battute e col punto dodici",
+   "pdf_page": 46,
+   "edition_page": "15"
+  },
+  {
+   "id": "parte1-c01-clio.u011",
+   "type": "item",
+   "it": "b  La longa vale quattro battute e col punto sei",
+   "pdf_page": 46,
+   "edition_page": "15"
+  },
+  {
+   "id": "parte1-c01-clio.u012",
+   "type": "item",
+   "it": "c  La breve vale due battute e col punto tre",
+   "pdf_page": 46,
+   "edition_page": "15"
+  },
+  {
+   "id": "parte1-c01-clio.u013",
+   "type": "item",
+   "it": "d  La semibreve vale una battuta e col punto una e mezza",
+   "pdf_page": 46,
+   "edition_page": "15"
+  },
+  {
+   "id": "parte1-c01-clio.u014",
+   "type": "item",
+   "it": "e La minima vale mezza battuta e col punto tre quarti e ne vanno due a battuta",
+   "pdf_page": 46,
+   "edition_page": "15"
+  },
+  {
+   "id": "parte1-c01-clio.u015",
+   "type": "item",
+   "it": "f La semiminima vale un quarto e col punto tre ottavi e ne vanno quattro a battuta",
+   "pdf_page": 46,
+   "edition_page": "15"
+  },
+  {
+   "id": "parte1-c01-clio.u016",
+   "type": "item",
+   "it": "g La croma vale un ottavo e col punto tre sedicesimi e ne vanno otto a battuta",
+   "pdf_page": 46,
+   "edition_page": "15"
+  },
+  {
+   "id": "parte1-c01-clio.u017",
+   "type": "item",
+   "it": "h La semicroma vale un sedicesimo e col punto tre trentaduesimi e ne vanno sedici a battuta",
+   "pdf_page": 46,
+   "edition_page": "15"
+  },
+  {
+   "id": "parte1-c01-clio.u018",
+   "type": "item",
+   "it": "i La fusèa o biscroma vale un trentaduesimo e ne vanno trentadue a battuta",
+   "pdf_page": 46,
+   "edition_page": "15"
+  },
+  {
+   "id": "parte1-c01-clio.u019",
+   "type": "item",
+   "it": "k La semifusèa vale la metà della fusèa e ne vanno sessantaquattro a battuta Le stesse figure del tempo ordinario servono anco negli altri tempi, ma mutandosi tempo variano il loro valore.",
+   "pdf_page": 46,
+   "edition_page": "15"
+  },
+  {
+   "id": "parte1-c01-clio.u020",
+   "type": "para",
+   "it": "Nell’Articolo VIII di questo capitolo dichiareremo la differenza del valore delle sopradette figure che è da un tempo all’altro e la dimostreremo negli esempi.",
+   "pdf_page": 46,
+   "edition_page": "15"
+  },
+  {
+   "id": "parte1-c01-clio.u021",
+   "type": "heading",
+   "it": "Articolo III",
+   "pdf_page": 47,
+   "edition_page": "16"
+  },
+  {
+   "id": "parte1-c01-clio.u022",
+   "type": "centered",
+   "it": "Delle pause musicali",
+   "pdf_page": 47,
+   "edition_page": "16"
+  },
+  {
+   "id": "parte1-c01-clio.u023",
+   "type": "para",
+   "it": "Le pause musicali del tempo ordinario sono le seguenti: l. quattro battute; m. due battute; n. una battuta; o. mezza battuta; p. un quarto; q. un ottavo; r. un sedicesimo; s. un trentaduesimo; t. un sessantaquattresimo.",
+   "pdf_page": 47,
+   "edition_page": "16"
+  },
+  {
+   "id": "parte1-c01-clio.u024",
+   "type": "centered",
+   "it": "LM      N      O       P    Q   R  S    T",
+   "pdf_page": 47,
+   "edition_page": "16"
+  },
+  {
+   "id": "parte1-c01-clio.u025",
+   "type": "para",
+   "it": "L’istesse pause servono a tutti gli altri tempi della musica.",
+   "pdf_page": 47,
+   "edition_page": "16"
+  },
+  {
+   "id": "parte1-c01-clio.u026",
+   "type": "para",
+   "it": "N.B. Variandosi i tempi varia ancora il valore delle pause, ma dimostreremo la loro differenza nell’Articolo VIII di questo capitolo.",
+   "pdf_page": 47,
+   "edition_page": "16"
+  },
+  {
+   "id": "parte1-c01-clio.u027",
+   "type": "heading",
+   "it": "Articolo IV",
+   "pdf_page": 47,
+   "edition_page": "16"
+  },
+  {
+   "id": "parte1-c01-clio.u028",
+   "type": "centered",
+   "it": "Dimostransi le forme delle chiavi musicali",
+   "pdf_page": 47,
+   "edition_page": "16"
+  },
+  {
+   "id": "parte1-c01-clio.u029",
+   "type": "para",
+   "it": "v.  La chiave di Ffaut in quarto rigo serve al basso e all’organo x.  La chiave di Ffaut in terzo rigo serve al baritono y.  La chiave di Csolfaut in primo rigo serve al soprano o canto z. La chiave di Csolfaut in secondo rigo serve al mezzo soprano &. La chiave di Csolfaut in terzo rigo serve al contralto aa. La chiave di Csolfaut in quarto rigo serve al tenore bb. La chiave di Gsolreut in secondo rigo serve al soprano, violino, tromba, flauto, oboe, ecc. cc. La chiave di Gsolreut in primo rigo serve al violino e agl’altri strumenti acuti",
+   "pdf_page": 47,
+   "edition_page": "16"
+  },
+  {
+   "id": "parte1-c01-clio.u030",
+   "type": "heading",
+   "it": "Articolo V",
+   "pdf_page": 47,
+   "edition_page": "16"
+  },
+  {
+   "id": "parte1-c01-clio.u031",
+   "type": "centered",
+   "it": "Prevenzione importante",
+   "pdf_page": 47,
+   "edition_page": "16"
+  },
+  {
+   "id": "parte1-c01-clio.u032",
+   "type": "para",
+   "it": "Prima di parlare degl’accidenti musicali ci permetta la strettezza in cui ci troviamo di notificare ai nostri studiosi che il tuono o grado si divide in cinque quinti.",
+   "pdf_page": 47,
+   "edition_page": "16"
+  },
+  {
+   "id": "parte1-c01-clio.u033",
+   "type": "para",
+   "it": "Tali cinque quinti si spartiscono in due semituoni uno de’ quali è maggiore e l’altro è minore.[^41]",
+   "pdf_page": 47,
+   "edition_page": "16"
+  },
+  {
+   "id": "parte1-c01-clio.u034",
+   "type": "para",
+   "it": "Il semituono maggiore costa [consta] di tre quinti e il semituono minore costa di due, di maniera tale che de’ suddetti due semituoni di diversa specie e di diverso valore si forma un grado o sia tuono. Per ora basti questo per intendere con chiarezza quel che diciamo nel presente Articoloe quel che in appresso spiegherà il restante.",
+   "pdf_page": 47,
+   "edition_page": "16"
+  },
+  {
+   "id": "parte1-c01-clio.u035",
+   "type": "para",
+   "it": "Vedesi ciò all’Articolo I del II capitolo.",
+   "pdf_page": 47,
+   "edition_page": "16"
+  },
+  {
+   "id": "parte1-c01-clio.u036",
+   "type": "heading",
+   "it": "Articolo VI.",
+   "pdf_page": 48,
+   "edition_page": "17"
+  },
+  {
+   "id": "parte1-c01-clio.u037",
+   "type": "centered",
+   "it": "Degli accidenti musicali e de’ loro effetti",
+   "pdf_page": 48,
+   "edition_page": "17"
+  },
+  {
+   "id": "parte1-c01-clio.u038",
+   "type": "para",
+   "it": "Gli accidenti musicali sono il diesis cromatico, il b.molle, il b.quadro, il diesis enarmonico, il b.quadro cromatico.",
+   "pdf_page": 48,
+   "edition_page": "17"
+  },
+  {
+   "id": "parte1-c01-clio.u039",
+   "type": "para",
+   "it": "A. Il diesis cromatico posto accanto alle note le fa crescere un semituono maggiore.",
+   "pdf_page": 48,
+   "edition_page": "17"
+  },
+  {
+   "id": "parte1-c01-clio.u040",
+   "type": "para",
+   "it": "N.B. Per levare il diesis cromatico d’accanto alle note bisogna adoprare il b.quadro e non già il b.molle e ciò per due ragioni.",
+   "pdf_page": 48,
+   "edition_page": "17"
+  },
+  {
+   "id": "parte1-c01-clio.u041",
+   "type": "para",
+   "it": "La prima è che pretendendosi di levare il diesis col b.molle parrebbe che quella tal nota dovesse calare un tono in vece di un semituono e sarebbe errore di degradazione.",
+   "pdf_page": 48,
+   "edition_page": "17"
+  },
+  {
+   "id": "parte1-c01-clio.u042",
+   "type": "para",
+   "it": "La seconda ragione è che, se al compositore dopo di aver preteso di levare il diesis col b.molle, occorresse poi di far sentire l’istessa nota col b.molle non averebbe altro segno accidentale da porle accanto.",
+   "pdf_page": 48,
+   "edition_page": "17"
+  },
+  {
+   "id": "parte1-c01-clio.u043",
+   "type": "para",
+   "it": "B.  Il b.molle posto accanto alle note le fa calare un semituono minore.",
+   "pdf_page": 48,
+   "edition_page": "17"
+  },
+  {
+   "id": "parte1-c01-clio.u044",
+   "type": "para",
+   "it": "N.B. Per levare il b.molle d’accanto alle note bisogna adoprare il b.quadro e non già il diesis per le seguenti ragioni.",
+   "pdf_page": 48,
+   "edition_page": "17"
+  },
+  {
+   "id": "parte1-c01-clio.u045",
+   "type": "para",
+   "it": "La prima è che pretendendosi di levare il b.molle col diesis parrebbe che la nota dovesse crescere un tuono, in vece di un semituono, e sarebbe errore di degradazione.",
+   "pdf_page": 48,
+   "edition_page": "17"
+  },
+  {
+   "id": "parte1-c01-clio.u046",
+   "type": "para",
+   "it": "La seconda è che, se al compositore occorresse poi far sentire l’istessa nota effettivamente col diesis, non averebbe poi altro segno accidentale da porle accanto.",
+   "pdf_page": 48,
+   "edition_page": "17"
+  },
+  {
+   "id": "parte1-c01-clio.u047",
+   "type": "para",
+   "it": "C.  Il b.duro o b.quadro distrugge il diesis e il b.molle e rimette le note alla loro posizione naturale.",
+   "pdf_page": 48,
+   "edition_page": "17"
+  },
+  {
+   "id": "parte1-c01-clio.u048",
+   "type": "para",
+   "it": "D.Il diesis enarmonico[^42] si aggiugne alle note che hanno già accanto di sé il diesis cromatico e tale aggiunta fa crescere ancorale dette note di un semituono minore.",
+   "pdf_page": 48,
+   "edition_page": "17"
+  },
+  {
+   "id": "parte1-c01-clio.u049",
+   "type": "para",
+   "it": "È necessario sapersi che il diesis enarmonico vien computato due quinti e il diesis cromatico tre; onde se si uniscono i due diesis cromatico ed enarmonico e si pongono accanto alle note le fanno crescere in musica pratica un tuono intero dalla loro natural posizione.",
+   "pdf_page": 48,
+   "edition_page": "17"
+  },
+  {
+   "id": "parte1-c01-clio.u050",
+   "type": "para",
+   "it": "Quando il diesis cromatico fosse segnato in chiave e che, nel progresso della composizione, arrivasse una nota che richedesse avere accanto di sé il diesis enarmonico, non si replicherà il diesis cromatico ma si dovrà porre accanto a quella nota il diesis enarmonico solamente; poiché quando il diesis cromatico non fosse segnato in chiave, e che venisse il caso di dover porre accanto a una nota due diesis, si ponga il diesis cromatico e l’enarmonico uno accanto all’altro. Avvertasi però di non segnare giammai accanto a una nota due diesis cromatici, perché in tutto il regno della musica non dassi tuono veruno che ecceda in pratica il valore di cinque quinti. Superfluità tale vedesi adoperata nell’opere stampate di chi non era informato della crocellina enarmonica, chiamata volgarmente secondo diesis e da’ pratici diesis enarmonico.",
+   "pdf_page": 48,
+   "edition_page": "17"
+  },
+  {
+   "id": "parte1-c01-clio.u051",
+   "type": "para",
+   "it": "N.B. Se mai occorresse levar d’accanto alle note il diesis enarmonico e si pretendesse di levarlo col diesis cromatico, parrebbe allora che si volesse significare che dette note dovessero crescere un semituono maggiore, in vece di calarne uno minore, e ciò farebbe confusione al cantante o al sonatore. Occorrendo altresì levare d’accanto alle note il detto diesis enarmonico e pretendendosi di levarlo col b.quadro, parrebbe che si volesse piuttosto significare che dette note dovessero scendere alla loro natural posizione, in vece che calare un semituono minore solamente, e sarebbe ingiusta la degradazione.",
+   "pdf_page": 49,
+   "edition_page": "18"
+  },
+  {
+   "id": "parte1-c01-clio.u052",
+   "type": "para",
+   "it": "E.  Il b.quadro cromatico rimedia a tali sconcerti, poiché leva il diesis enarmonico dalla nota che l’ha accanto e la rimette giustamente al diesis cromatico, facendola calare solamente (come debbe) un semituono minore.",
+   "pdf_page": 49,
+   "edition_page": "18"
+  },
+  {
+   "id": "parte1-c01-clio.u053",
+   "type": "para",
+   "it": "F.Esempio della degradazione (sì in crescere che in calare) degli accidenti musicali, appartenenti al b.quadro cromatico.",
+   "pdf_page": 49,
+   "edition_page": "18"
+  },
+  {
+   "id": "parte1-c01-clio.u054",
+   "type": "para",
+   "it": "E questo è quanto occorre intorno al valore e agli effetti che fanno gli accidenti musicali, come pure al modo di porgli e levargli d’accanto alle note.",
+   "pdf_page": 49,
+   "edition_page": "18"
+  },
+  {
+   "id": "parte1-c01-clio.u055",
+   "type": "para",
+   "it": "Oltre a detti avvertimenti ne aggiunghiamo altri intorno all’uso degli accidenti musicali.",
+   "pdf_page": 49,
+   "edition_page": "18"
+  },
+  {
+   "id": "parte1-c01-clio.u056",
+   "type": "para",
+   "it": "Alcune volte si trova alterato il diesis enarmonico nella presente forma ×, ma ciò non si reputa errore poiché si fa così dai pratici a solo fine di renderlo più visibile ed è ricevuto non ostante, come se egli fosse formato all’uso comune, come sopra dicemmo.",
+   "pdf_page": 49,
+   "edition_page": "18"
+  },
+  {
+   "id": "parte1-c01-clio.u057",
+   "type": "para",
+   "it": "G. È ottimo consiglio alle voltate di tuono il porre o un diesis o un b.molle, o un b.quadro (secondo bisogno) accanto a quella nota dalla quale dipende tal voltata e ciò per prevenire gli esecutori, che potrebbero lasciarsi trasportare dall’orecchie.[^43] Non si trascuri tal diligenza tutto che nella composizione che si produce i detti accidenti non vi abbiano realmente luogo.",
+   "pdf_page": 49,
+   "edition_page": "18"
+  },
+  {
+   "id": "parte1-c01-clio.u058",
+   "type": "para",
+   "it": "H. Si prenderà l’istessa precauzione ancora quando che essendo finito un andamento di terza maggiore ne comincia un altro che passa alla terza minore. E si farà il simile quando dalla terza minore passa alla maggiore. Non si trascuri tal diligenza, altrimenti il compositore sarà obbligato a gridare ad alta voce maggiore, minore, diesis, bemolle e, secondo l’occorrenza, piano, forte, la qualcosa fa dispiacevole udire e non piacevole vedere agli astanti ascoltatori.",
+   "pdf_page": 49,
+   "edition_page": "18"
+  },
+  {
+   "id": "parte1-c01-clio.u059",
+   "type": "para",
+   "it": "Non tornerà se non bene di riflettere che il porre molti diesis e b.molli in chiave più di quel che occorre cagiona talvolta confusione, perché spesso si dimenticano da chi canta o suona, onde il sentire la discordanza di chi tocca il diesis o b.molle e di chi lo lascia fa un pessimo effetto. Tal disordine non arriverebbe così facilmente se tanti diesis e b.molli non soliti a esser posti in chiave (se non da pochi giorni in qua)[^44] fossero posti piuttosto accanto alle note quelle poche volte solamente quando occorrono.",
+   "pdf_page": 50,
+   "edition_page": "19"
+  },
+  {
+   "id": "parte1-c01-clio.u060",
+   "type": "para",
+   "it": "Osserviamo di più che ponendosi un diesis o un b.molle in chiave da vantaggio muta il modo o tuono alla composizione a segno tale che la modulazione non corrisponde più al tuono che la chiave ha promesso.",
+   "pdf_page": 50,
+   "edition_page": "19"
+  },
+  {
+   "id": "parte1-c01-clio.u061",
+   "type": "para",
+   "it": "Ma il parlare presentemente di questo è vanità e il perché lo canta l’organo abbastanza per chiunque intende la legge tonitruante e il suo sistema.",
+   "pdf_page": 50,
+   "edition_page": "19"
+  },
+  {
+   "id": "parte1-c01-clio.u062",
+   "type": "para",
+   "it": "Dovendosi fare recitativi lunghi con gli strumenti o senza, ne’ quali si vuole andare spropositando col tuono stravagantemente, tornerà meglio al compositore di non s’imbrogliare a mettere diesis o b.molli in chiave, ma dovrà porgli accanto alle note, per troncare del tutto la strada alle orecchie di non condurre a spasso la voce o le mani di chiunque canti o suoni traviandole.",
+   "pdf_page": 50,
+   "edition_page": "19"
+  },
+  {
+   "id": "parte1-c01-clio.u063",
+   "type": "para",
+   "it": "Tanto abbiamo detto, perché abbiamo creduto che tanto occorresse dover esser prima avvertito e poi dimostrato cogli esempi per evitare gli errori di ortografia musico-accidentale e il pericolo di sconcertare in parte gli orecchi degli uditori.",
+   "pdf_page": 50,
+   "edition_page": "19"
+  },
+  {
+   "id": "parte1-c01-clio.u064",
+   "type": "heading",
+   "it": "Articolo VII",
+   "pdf_page": 50,
+   "edition_page": "19"
+  },
+  {
+   "id": "parte1-c01-clio.u065",
+   "type": "centered",
+   "it": "Si dimostrano diversi segni che occorrono nelle composizioni musicali",
+   "pdf_page": 50,
+   "edition_page": "19"
+  },
+  {
+   "id": "parte1-c01-clio.u066",
+   "type": "para",
+   "it": "I.  Il finale si pone in fine di tutte le composizioni.",
+   "pdf_page": 50,
+   "edition_page": "19"
+  },
+  {
+   "id": "parte1-c01-clio.u067",
+   "type": "para",
+   "it": "K. La sbarra o stanghetta che segna la divisione da una battuta all’altra è invenzione de’ pratici moderni per facilitare a chi canta e a chi suona l’intelligenza del tempo con più prontezza, particolarmente quando si canta e si suona all’improvviso.",
+   "pdf_page": 50,
+   "edition_page": "19"
+  },
+  {
+   "id": "parte1-c01-clio.u068",
+   "type": "para",
+   "it": "Chiamasi comunemente stanghetta perché serra le caselle di misura in misura, o pure di due, tre, o quattro misure per volta, secondo il comodo del compositore.",
+   "pdf_page": 50,
+   "edition_page": "19"
+  },
+  {
+   "id": "parte1-c01-clio.u069",
+   "type": "para",
+   "it": "N.B. È da sapere che, trovandosi alle volte impostate le stanghette in maggiore spazio d’una sola misura, non debbe considerarsi per una mutazione del valore costituito alla figure del tempo segnato al principio di quella composizione. Dicesi questo per evitare gli equivoci degl’intelligenti superficiali dottori in butroque conceputi,[^45] i quali vorrebbero far credere ai professori inveterati nell’arte scientifica, che quando trovansi nel tempo alla breve impostate le stanghette di due misure in due misure, debbesi allora battere in quattro tempi facendone una battuta sola, tutto chè la divisione del tempo alla breve sia costituita in due soli tempi, uno in terra e l’altro in aria. Oh Apollo! illumina quei che sono al buio, e tu Silenzio chiudi loro la bocca, poiché se tali o simili altre sentenze da impostori arrivassero mai più alle orecchie de’ veri professori, correrebbe rischio chi le pronunciò di farsi deridere come un monello di Quarquonia[^46] a dir poco, se non si disdicesse.",
+   "pdf_page": 50,
+   "edition_page": "19"
+  },
+  {
+   "id": "parte1-c01-clio.u070",
+   "type": "para",
+   "it": "L. Gli scioli[^47]che si pongono sopra le note significano portamento di voce o d’arco. Tali segni debbono esser copiati e posti ad unguem[^48]sopra di quelle note stesse che gli ha marcati il compositore, quando però sa quel che fa, acciò che i signori sonatori gli eseguiscano secondo l’intenzione del medesimo e non a capriccio loro e de’ signori copisti, avvegnaché gli uni e gl’altri, de’ quali spesse volte arbitrano per causa di superfluità di sapere, credendo che tali segni sieno per bellezza dello scritto e non necessari all’espressione.",
+   "pdf_page": 51,
+   "edition_page": "20"
+  },
+  {
+   "id": "parte1-c01-clio.u071",
+   "type": "para",
+   "it": "M. Questi seguenti segni, o altri ad libitum de signori copisti, indicano che si replica da dove sono apposti infino al finale o corona che segna il fine.",
+   "pdf_page": 51,
+   "edition_page": "20"
+  },
+  {
+   "id": "parte1-c01-clio.u072",
+   "type": "centered",
+   "it": "M",
+   "pdf_page": 51,
+   "edition_page": "20"
+  },
+  {
+   "id": "parte1-c01-clio.u073",
+   "type": "para",
+   "it": "Il medesimo effetto fa il famoso da capo, autore universale da tutti conosciuto e obbedito.",
+   "pdf_page": 51,
+   "edition_page": "20"
+  },
+  {
+   "id": "parte1-c01-clio.u074",
+   "type": "para",
+   "it": "N. La mostra che si costuma di mettere alla fine del verso[^49] indica qual è la prima nota del verso seguente.",
+   "pdf_page": 51,
+   "edition_page": "20"
+  },
+  {
+   "id": "parte1-c01-clio.u075",
+   "type": "para",
+   "it": "O. Il trillo si segna come vedesi negli esempi.",
+   "pdf_page": 51,
+   "edition_page": "20"
+  },
+  {
+   "id": "parte1-c01-clio.u076",
+   "type": "para",
+   "it": "P. Questi segnetti significano note staccate o battute e ognuna con la sua arcata e non già ricciolo.",
+   "pdf_page": 51,
+   "edition_page": "20"
+  },
+  {
+   "id": "parte1-c01-clio.u077",
+   "type": "para",
+   "it": "Q. Questo segno [S] significa sole: cioè tutte quelle note che succedono a detto segno si debbono suonare sull’organo o sul cimbalo con un tasto solo, finché si trovino le segnature, indi accompagnarle al solito con le consonanze.",
+   "pdf_page": 52,
+   "edition_page": "21"
+  },
+  {
+   "id": "parte1-c01-clio.u078",
+   "type": "para",
+   "it": "R.  Quando trovasi questo seguente segno sulle note tenute o sia pedale significa nota sola, cioè senza più ribatterla finché passi tutto il tempo del di lei valore, poiché per dir vero tal ribattimento di basso fuori di proposito disturba grandemente chi canta, chi suona, o chi ascolta, ed è tanto malacreanza nella musica un tal modo di accompagnare, quant’è mal termine nel modo civile di vivere l’interrompere chi parla. Tal segno serve al cimbalo, tiorba e liuto. L’organo e gli altri strumenti da fiato e d’arco che possono, debbono sostenere la detta nota, finché non termini il tempo del suo valore.",
+   "pdf_page": 52,
+   "edition_page": "21"
+  },
+  {
+   "id": "parte1-c01-clio.u079",
+   "type": "para",
+   "it": "N.B. Se il compositore desidera che le voci e gli strumenti sostengano assolutamente una nota bianca che arrivi in mezzo alle semicrome dovrà scrivervi sopra tenuta, altrimenti facendo non sarà eseguita la sua intenzione, perché sarà toccata quella nota e lasciata subito.",
+   "pdf_page": 52,
+   "edition_page": "21"
+  },
+  {
+   "id": "parte1-c01-clio.u080",
+   "type": "para",
+   "it": "Experto crede Ruberto[^50]",
+   "pdf_page": 52,
+   "edition_page": "21"
+  },
+  {
+   "id": "parte1-c01-clio.u081",
+   "type": "para",
+   "it": "S. La corona o comune che si pone sopra alle pause, significa che ognuno tace. Tal vacuo osservasi più o meno tempo, dovendo ciò dipendere dall’ordine e dalla battuta e dal cenno che il compositore farà a chi canta o suona.",
+   "pdf_page": 52,
+   "edition_page": "21"
+  },
+  {
+   "id": "parte1-c01-clio.u082",
+   "type": "para",
+   "it": "L’istesso segno chiamato corona si pone ancora ad libitum sull’ultima pausa o sull’ultima nota de’ componimenti.",
+   "pdf_page": 52,
+   "edition_page": "21"
+  },
+  {
+   "id": "parte1-c01-clio.u083",
+   "type": "para",
+   "it": "Serve pure ne’ canoni chiamati inaeternum cantabo per denotare che ivi dov’è la corona finisce il canone e che quel che ne segue e il residuo del medesimo, quale serve di semplice ripieno per non finire in secco.",
+   "pdf_page": 52,
+   "edition_page": "21"
+  },
+  {
+   "id": "parte1-c01-clio.u084",
+   "type": "para",
+   "it": "La detta corona o comune se si pone sopra di una nota qualche volta significa nota tenuta, alcuna altra volta significa fermata.",
+   "pdf_page": 52,
+   "edition_page": "21"
+  },
+  {
+   "id": "parte1-c01-clio.u085",
+   "type": "para",
+   "it": "L’occasione e l’avviso che darà il compositore, faranno conoscere qual trattamento deva risquotere tal segno coronale. Ciò anco si concerta e stabilisce nelle prove dell’opere teatrali a comodo e intelligenza (tale quale ella siasi) de’ Signori Virtuosi Cantanti e delle Signore Virtuose Cantatrici, poiché (da quel che odesi dire) quando godono l’onore di qualche autorevole protezione,[^51] bisogna ingiustamente che il maestro compositore ubbidisca in tutto e per tutto a loro: ma se poi il caso fa che l’opera (a causa di simili caponaggini), non piacerà e vada a terra, tutta la colpa è del compositore e la perdita è dell’impresario e a cantanti (nel modo stesso che a loro protettori) non importa nulla; ma intanto niuno ripara al discredito del compositore né al danno dell’impresario.",
+   "pdf_page": 52,
+   "edition_page": "21"
+  },
+  {
+   "id": "parte1-c01-clio.u086",
+   "type": "para",
+   "it": "T. Il mordente è un mezzo trillo che si batte sulla nota scritta con un’altra nota un semituono sotto e si segna come vedesi nell’esempio.",
+   "pdf_page": 53,
+   "edition_page": "22"
+  },
+  {
+   "id": "parte1-c01-clio.u087",
+   "type": "para",
+   "it": "V. Il seguente segno N.B. significa nota bene, cioè avvertimento.",
+   "pdf_page": 53,
+   "edition_page": "22"
+  },
+  {
+   "id": "parte1-c01-clio.u088",
+   "type": "para",
+   "it": "X. Il seguente segno + quando trovasi nel libro degli esempi di quest’opera significa errore overo malecreanze proibite dal Galateo musicale.",
+   "pdf_page": 53,
+   "edition_page": "22"
+  },
+  {
+   "id": "parte1-c01-clio.u089",
+   "type": "para",
+   "it": "N.B. Che dal diesis alla detta crocellina + che segna gli errori è la differenza dall’obliquo al perpendicolare. Vedasi di non prendere equivoco ×.",
+   "pdf_page": 53,
+   "edition_page": "22"
+  },
+  {
+   "id": "parte1-c01-clio.u090",
+   "type": "para",
+   "it": "Non si tralascia di accennare che tocca al compositore di scrivere la sua intenzione, cioè piano, forte, Adagio, Presto, Allegro moderato, Andante moderato, etc., accioché il suo componimento sia eseguito più vicino che sia possibile al suo desiderio, tanto più se egli fosse per essere assente quando debbesi eseguire, nel qual caso saltano fuori più maestri di cappella di quel che sono i cantanti e i sonatori, tra de’ quali chi la vuole in guazzetto e chi arrosto, onde le cose vanno a traverso e la colpa è data al componimento, perché riesce longo, o troppo fiero e senza chiari scuri.[^52]",
+   "pdf_page": 53,
+   "edition_page": "22"
+  },
+  {
+   "id": "parte1-c01-clio.u091",
+   "type": "para",
+   "it": "Y. Le segnature o cifre che si pongono sopra o sotto al basso continuo per accompagnare col cimbalo o coll’organo le voci e i suoni portano gl’istessi nomi delle consonanze e dissonanze e sono i seguenti:",
+   "pdf_page": 53,
+   "edition_page": "22"
+  },
+  {
+   "id": "parte1-c01-clio.u092",
+   "type": "para",
+   "it": "Unisono, seconda, terza, quarta, quinta, sesta, settima, ottava e nona. Solevasi segnare anche la decima ma, perché la segnatura della terza ha l’istesso effetto, la decima è stata scartata come inutile anticaglia.",
+   "pdf_page": 53,
+   "edition_page": "22"
+  },
+  {
+   "id": "parte1-c01-clio.u093",
+   "type": "para",
+   "it": "È necessarissimo affare per un compositore saper disporre e collocare le segnature sopra o sotto al basso continuo da sonarsi col cimbalo o coll’organo per accompagnamento delle voci o degli strumenti, ma come materia tale richiede un libro a parte e, non essendo istituto nostro dare le regole di accompagnare il basso continuo col cimbalo o coll’organo, proseguiremo a dare gl’insegnamenti che convengono a chiunque studia il modo d’imparare a comporre, come il nostro Trionfo promette in fronte di quest’opera.",
+   "pdf_page": 53,
+   "edition_page": "22"
+  },
+  {
+   "id": "parte1-c01-clio.u094",
+   "type": "para",
+   "it": "Avendo noi osservato che il basso continuo de’ componimenti volgari (come cantate, oratori, serenate, opere da teatro, ecc.) sia scritto senza segnature, perché si suona sulla partitura, avvertiamo perciò i nostri giovani studenti di non omettere giamai le segnature ne’ suoi componimenti; avvengaché, accompagnando un altro fuori dell’autore, abbiamo spesse volte veduto diversi cimbalisti che, in vece di accompagnare le voci e gli strumenti, accompagnano la padrona alla messa le feste o i bambini a scuola i dì feriali,facendo gli accompagnamenti e (alle volte) anche il basso a capriccio loro, perché le mani del sonatore non hanno tempo abbastanza per addomesticarsi con le note del compositore. Ma intorno a tal particolare bisogna tacere e lasciarsi governare dalla prudenza. Già temiamo di aver detto troppo (col non aver detto ancora nulla) parlando intorno all’abuso affatto inveterato, figlio del proverbio che dice: la poca fatica è sana.",
+   "pdf_page": 53,
+   "edition_page": "22"
+  },
+  {
+   "id": "parte1-c01-clio.u095",
+   "type": "para",
+   "it": "Z.  I seguenti segni significano replica e si chiamano ritornelli.",
+   "pdf_page": 54,
+   "edition_page": "23"
+  },
+  {
+   "id": "parte1-c01-clio.u096",
+   "type": "heading",
+   "it": "Articolo VIII",
+   "pdf_page": 54,
+   "edition_page": "23"
+  },
+  {
+   "id": "parte1-c01-clio.u097",
+   "type": "centered",
+   "it": "De tempi musicali e della loro battuta",
+   "pdf_page": 54,
+   "edition_page": "23"
+  },
+  {
+   "id": "parte1-c01-clio.u098",
+   "type": "para",
+   "it": "La battuta musicale è un alzare e un abbassare della mano, con la quale si regolano i tempi della musica. Il fondamento di tutti gli altri tempi musicali è il tempo ordinario.",
+   "pdf_page": 54,
+   "edition_page": "23"
+  },
+  {
+   "id": "parte1-c01-clio.u099",
+   "type": "para",
+   "it": "A. Il tempo ordinario si batte in quattro quarti, due in terra e due in aria come sopra necessariamente indicammo.",
+   "pdf_page": 54,
+   "edition_page": "23"
+  },
+  {
+   "id": "parte1-c01-clio.u100",
+   "type": "para",
+   "it": "B. In tempo alla breve, altrimenti detto a cappella, molte volte si scrive con la divisione della stanghetta di due misure in due misure, il che si fa dal compositore per non fare tante stanghette, ma per altro debbesi battere in due tempi, uno in terra e l’altro in aria, e la sua misura non eccede il valore di una semibreve. Scriviamo ciò per avvertire chi è male informato, ma non già per disputare contro l’ostinazione o, per dir meglio, contro l’ignoranza piuttosto magra che crassa.",
+   "pdf_page": 54,
+   "edition_page": "23"
+  },
+  {
+   "id": "parte1-c01-clio.u101",
+   "type": "para",
+   "it": "C.Dupla. Di quelle figure, che in tempo ordinario ne andavano quattro a battuta, in questo tempo ne vanno due. Talvolta si scrive anco questo suddetto tempo di due misure in due misure, e ciò si fa per non avere il tedio di fare tante stanghette, ma si batte non ostante in due tempi, uno in terra e uno in aria.",
+   "pdf_page": 54,
+   "edition_page": "23"
+  },
+  {
+   "id": "parte1-c01-clio.u102",
+   "type": "para",
+   "it": "D.Dodecupla. Di quelle figure, che in tempo ordinario ne andavano otto, in questo tempo ne vanno dodici a battuta. Si batte in quattro quarti come il tempo ordinario.",
+   "pdf_page": 54,
+   "edition_page": "23"
+  },
+  {
+   "id": "parte1-c01-clio.u103",
+   "type": "para",
+   "it": "E.Sestupla. Di quelle figure, che in tempo ordinario ne andavano quatto a battuta, in questo tempo ne vanno sei.  Si batte in sei tempi, tre in terra e tre in aria.",
+   "pdf_page": 54,
+   "edition_page": "23"
+  },
+  {
+   "id": "parte1-c01-clio.u104",
+   "type": "para",
+   "it": "F.Sestupletta. Di quelle figure, che in tempo ordinario ne andavano otto, in questo tempo ne vanno sei a battuta.",
+   "pdf_page": 54,
+   "edition_page": "23"
+  },
+  {
+   "id": "parte1-c01-clio.u105",
+   "type": "para",
+   "it": "In tempo largo o adagio, come sarebbe una siciliana o altro simile componimento, si batte in sei tempi, tre in terra e tre in aria, ma in tempo allegro o presto battesi in due tempi, uno in terra e l’altro in aria, a causa della strettezza del tempo.",
+   "pdf_page": 54,
+   "edition_page": "23"
+  },
+  {
+   "id": "parte1-c01-clio.u106",
+   "type": "para",
+   "it": "G.Proporzione maggiore, così chiamata dai moderni, ma per avventura poco o punto adoprata dai medesimi. Ne’ componimenti a cappella degli autori migliori si trova spesso questo tempo.",
+   "pdf_page": 54,
+   "edition_page": "23"
+  },
+  {
+   "id": "parte1-c01-clio.u107",
+   "type": "para",
+   "it": "Di quelle figure, che in tempo ordinario ne andava una a battuta, in questo tempo ne vanno tre. Si batte questa proporzione in tre tempi, uno in terra e due in aria. Vi è anche chi la divide in due tempi, uno in terra e uno in aria. L’effetto è il medesimo.",
+   "pdf_page": 54,
+   "edition_page": "23"
+  },
+  {
+   "id": "parte1-c01-clio.u108",
+   "type": "para",
+   "it": "Le pause di questo tempo sono alterate come le figure, perché quella pausa che in tempo ordinario denota una battuta, in questo tempo significa solamente il valore d’un terzo.",
+   "pdf_page": 54,
+   "edition_page": "23"
+  },
+  {
+   "id": "parte1-c01-clio.u109",
+   "type": "para",
+   "it": "H.Proporzione minore, così chiamata da’ moderni. Anco questa proporzione ha cominciato a soffrire l’ingiuria di essere stata alquanto riformata, particolarmente in quelle composizioni dove si praticano crome e semicrome a bizzeffe.[^53]",
+   "pdf_page": 54,
+   "edition_page": "23"
+  },
+  {
+   "id": "parte1-c01-clio.u110",
+   "type": "para",
+   "it": "Di quelle figure, che in tempo ordinario ne andavano due a battuta, in questo tempo ne vanno tre.",
+   "pdf_page": 55,
+   "edition_page": "24"
+  },
+  {
+   "id": "parte1-c01-clio.u111",
+   "type": "para",
+   "it": "Si batte in tre tempi come la proporzione maggiore.",
+   "pdf_page": 55,
+   "edition_page": "24"
+  },
+  {
+   "id": "parte1-c01-clio.u112",
+   "type": "para",
+   "it": "Le pause di questo tempo sono alterate, come anco le figure, perché quella pausa che in tempo ordinario denota mezza battuta in questo tempo denota il terzo di battuta.",
+   "pdf_page": 55,
+   "edition_page": "24"
+  },
+  {
+   "id": "parte1-c01-clio.u113",
+   "type": "para",
+   "it": "Potrà ognuno con poca fatica ritrovare il valore del restante delle pause di questo tempo e vedrà la differenza dall’antecedente proporzione chiamata maggiore.",
+   "pdf_page": 55,
+   "edition_page": "24"
+  },
+  {
+   "id": "parte1-c01-clio.u114",
+   "type": "para",
+   "it": "I.Tripla. Di quelle figure, che in tempo ordinario ne andavano quattro a battuta, in questo tempo ne vanno tre. Si batte in tre tempi come le sopradette proporzioni.",
+   "pdf_page": 55,
+   "edition_page": "24"
+  },
+  {
+   "id": "parte1-c01-clio.u115",
+   "type": "para",
+   "it": "K. Tripletta. Di quelle figure, che in tempo ordinario ne andavano otto a battuta, in questo tempo ne vanno tre. Si batte in tre tempi come le altre proporzioni.",
+   "pdf_page": 55,
+   "edition_page": "24"
+  },
+  {
+   "id": "parte1-c01-clio.u116",
+   "type": "para",
+   "it": "L. Di quelle figure, che in tempo ordinario ne andavano quattro a battuta, in questo tempo ne vanno cinque. Tempo strano e aborrito dai pellegrini di Apollo. Si batte in cinque tempi due in terra e tre in aria.",
+   "pdf_page": 55,
+   "edition_page": "24"
+  },
+  {
+   "id": "parte1-c01-clio.u117",
+   "type": "para",
+   "it": "M.Nonecupla. Di quelle figure, che in tempo ordinario ne andavano otto a battuta, in questo tempo ne vanno nove. Si batte in tre tempi.",
+   "pdf_page": 55,
+   "edition_page": "24"
+  },
+  {
+   "id": "parte1-c01-clio.u118",
+   "type": "para",
+   "it": "Tutti questi sopradetti tempi, con diversi altri (che per brevità si tralasciano), solevansi segnare preceduti dal tempo ordinario, ed era cosa ottima, volendo denotare che dal tempo ordinario si regolano tutti gli altri tempi. Oggidì non considera più il regolatore de’ tempi musicali, perché con la diminuzione della teorica è cresciuta grandemente la pratica.",
+   "pdf_page": 55,
+   "edition_page": "24"
+  },
+  {
+   "id": "parte1-c01-clio.u119",
+   "type": "para",
+   "it": "N.B. A chiunque occorresse sapere come gli antichi segnassero e nominassero i tempi musicali loro, e desiderasse vedere le note legate una all’altra situate in diversi righi, debbe aver ricorso all’ottimo Zarlino che, non solo in questa ma ancora in cose di maggior rilievo, potrà essere soddisfatto. Noi abbiamo solamente accennato i tempi e le figure delle note che si adoprano ne secolo del 1700 ab incarnatione e nel nuovo stile.",
+   "pdf_page": 55,
+   "edition_page": "24"
+  },
+  {
+   "id": "parte1-c01-clio.u120",
+   "type": "heading",
+   "it": "Articolo IX",
+   "pdf_page": 55,
+   "edition_page": "24"
+  },
+  {
+   "id": "parte1-c01-clio.u121",
+   "type": "centered",
+   "it": "[De’ nomi delle note secondo l’ordine gregoriano]",
+   "pdf_page": 55,
+   "edition_page": "24"
+  },
+  {
+   "id": "parte1-c01-clio.u122",
+   "type": "para",
+   "it": "I nomi delle note secondo l’ordine gregoriano[^54] sono i seguenti: Alamire, Bemi, Csolfaut, Delasolre, Elami, Ffaut, Gsolreut.",
+   "pdf_page": 55,
+   "edition_page": "24"
+  },
+  {
+   "id": "parte1-c01-clio.u123",
+   "type": "para",
+   "it": "I sopradetti sette nomi che cominciano con le sette lettere dell’alfabeto si dividono in sette ordini e, se ascendono o discendono sulla loro scala, mutano situazione, non mutano però né nome né sostanza ma bensì gravità ed acutezza.",
+   "pdf_page": 55,
+   "edition_page": "24"
+  },
+  {
+   "id": "parte1-c01-clio.u124",
+   "type": "para",
+   "it": "N. Esempio: a. ordine sottograve; b. natura grave; c. natura acuta; d. natura sopracuta; e. natura arcisopracuta; f. natura sopracutissima; g. ordine arcisopracutissimo.",
+   "pdf_page": 55,
+   "edition_page": "24"
+  },
+  {
+   "id": "parte1-c01-clio.u125",
+   "type": "para",
+   "it": "Per quanto a noi dalla modestia è permesso, avvertiamo i nostri bene amati studiosi a non volere intrigarsi mai a scrivere note dell’ordine arcisopracutissimo, che noi altri spazzatavolini[^55] facciamo spesso sentire avvengaché noi medesimi giudichiamo che sarà ottimo consiglio sfuggirne l’occasione, o se pure avremo genio di porre in opra certe cordicine, sarà bene adoprarle in modo di Giubileo, ogni venticinque anni una volta; e credesi per certo che facendosi altrimenti, oltre all’essere stimati di genio musico emperico [empirico], bisognerà ancora avere la sofferenza di sentir dire che scortichiamo gli orecchi con quella tale arcisopracutissima agrimonia. Meglio è scansare le difficultà che superarle. Il superarle è bravura e lo scansarle è saviezza.",
+   "pdf_page": 56,
+   "edition_page": "25"
+  },
+  {
+   "id": "parte1-c01-clio.u126",
+   "type": "para",
+   "it": "Noi non vogliamo ora parlare delle orribilissime stonature che sogliono il più delle volte accadere sonando o cantando negli ordini anco naturali e vogliamo ancora lasciare a parte la lode che merita l’esecuzione di tante e tante bravure che si fanno cantando e sonando, tutto ché il più delle volte si dia in cenci.[^56]",
+   "pdf_page": 56,
+   "edition_page": "25"
+  },
+  {
+   "id": "parte1-c01-clio.u127",
+   "type": "para",
+   "it": "Ricorderemo bensì a chiunque musica esercita che i nostri antichi eccellentissimi maestri fecero in sorte che i componimenti loro non passassero i righi e per non forzare i cantanti a fargli cantare fuori delle corde naturali della loro voce e per non tormentare gli orecchi degli uditori. Così ancora se i cantanti presenti e futuri risparmiassero i loro gattillanti gnaulii e i sonatori di violino e di violoncello serbassero a miglior uso le loro stridulette topinace,[^57] riuscirebbe più grata la voce di quegli e più umano all’udito il suono di questi.",
+   "pdf_page": 56,
+   "edition_page": "25"
+  },
+  {
+   "id": "parte1-c01-clio.u128",
+   "type": "para",
+   "it": "Siate voi più devoti, e men bizzarri,",
+   "pdf_page": 56,
+   "edition_page": "25"
+  },
+  {
+   "id": "parte1-c01-clio.u129",
+   "type": "para",
+   "it": "E camminate per la via de’ carri.[^58]",
+   "pdf_page": 56,
+   "edition_page": "25"
+  },
+  {
+   "id": "parte1-c01-clio.u130",
+   "type": "heading",
+   "it": "Articolo X",
+   "pdf_page": 56,
+   "edition_page": "25"
+  },
+  {
+   "id": "parte1-c01-clio.u131",
+   "type": "centered",
+   "it": "De’ nomi delle note secondo l’ordine guidoniano",
+   "pdf_page": 56,
+   "edition_page": "25"
+  },
+  {
+   "id": "parte1-c01-clio.u132",
+   "type": "para",
+   "it": "I nomi delle note che si adoprano leggendole e solfeggiandole sono Ut, Re, Mi, Fa, Sol, La ascendendo, la, sol, fa, mi, re, ut discendendo.",
+   "pdf_page": 56,
+   "edition_page": "25"
+  },
+  {
+   "id": "parte1-c01-clio.u133",
+   "type": "para",
+   "it": "Per questa lettura musicale (necessaria a sapersi da chiunque tratti solfa) debbesi eleggere un maestro a parte, onde non ci dilunghiamo maggiormente a parlarne, lasciandone la cura totale all’abbondante quantità di quegli che esercitano ex professo l’impiego di maestro solfeggiatorio.",
+   "pdf_page": 56,
+   "edition_page": "25"
+  },
+  {
+   "id": "parte1-c01-clio.u134",
+   "type": "para",
+   "it": "È stato posto in uso un secondo modo di solfeggiar le note con diversa lettura dalla predetta, dicendosi Ut, Re, Mi, Fa, Sol, La, Si ascendendo, Si, La, Sol, Fa, Mi, Re, Ut discendendo. Non ostante tanta facilità che apparisce in questo secondo modo di leggere e solfeggiare, occorre il maestro per informare il principiante intorno alle piccole eccezioni che porta seco.",
+   "pdf_page": 56,
+   "edition_page": "25"
+  },
+  {
+   "id": "parte1-c01-clio.u135",
+   "type": "para",
+   "it": "Un terzo modo di solfeggiare, assai più breve de’ sopradetti, è venuto in uso da poco tempo in qua, e benché sia tenuto per un segreto massiccio, vogliamo palesarlo per uso appunto di chi vuol cantareesaper presto ma facilmente poco.[^59]",
+   "pdf_page": 56,
+   "edition_page": "25"
+  },
+  {
+   "id": "parte1-c01-clio.u136",
+   "type": "para",
+   "it": "Dovrà dunque il desideroso di saper presto solfeggiare (per non francarsi mai nel tempo musicale) pigliare un maestro dal quale imparerà sopra d’un solfeggio a conoscere le figure delle note e a saperne i nomi. Dopo di che il maestro canterà diverse volte sulle vocali a a a a, e e e e, o o o o il predetto solfeggio, fintanto che il buonissimoscolare (secondando la voce del maestro) mugoli anch’egli l’istesso e lo impari a mente. Poscia con medesimo metodo imparerà a mente un libro intero di solfeggi, con patto però che nel tempo che egli studia il secondo solfeggio, si dimentichi sempre del primo per causa di non avere imparato mai né a leggere né a solfeggiare le note chiamandole co’ loro nomi con sicurezza.[^60]",
+   "pdf_page": 56,
+   "edition_page": "25"
+  },
+  {
+   "id": "parte1-c01-clio.u137",
+   "type": "para",
+   "it": "Non è a nostra notizia che il maestro possa insegnare agli altri quel che non sa nemeno lui medesimo e ciò molte volte succede per causa del buio scuro.",
+   "pdf_page": 57,
+   "edition_page": "26"
+  },
+  {
+   "id": "parte1-c01-clio.u138",
+   "type": "heading",
+   "it": "Articolo XI",
+   "pdf_page": 57,
+   "edition_page": "26"
+  },
+  {
+   "id": "parte1-c01-clio.u139",
+   "type": "centered",
+   "it": "De’ generi musicali e della diversità de’ nomi de’ componenti",
+   "pdf_page": 57,
+   "edition_page": "26"
+  },
+  {
+   "id": "parte1-c01-clio.u140",
+   "type": "para",
+   "it": "I generi musicali sono tre, diatonico, cromatico ed enarmonico.",
+   "pdf_page": 57,
+   "edition_page": "26"
+  },
+  {
+   "id": "parte1-c01-clio.u141",
+   "type": "para",
+   "it": "Il genere diatonico nasce dalle corde naturali della musica. Egli è della categoria dell’arte metabolica, cioè trasmutativa, e contiene virtualmente il genere cromatico e il genere enarmonico e alfine gli produce in atto.",
+   "pdf_page": 57,
+   "edition_page": "26"
+  },
+  {
+   "id": "parte1-c01-clio.u142",
+   "type": "para",
+   "it": "Il diatonico è più nobile degli altri due generi perché il generante è più nobile del generato.",
+   "pdf_page": 57,
+   "edition_page": "26"
+  },
+  {
+   "id": "parte1-c01-clio.u143",
+   "type": "para",
+   "it": "Il genere diatonico si trasmuta in genere cromatico col porre antecedentemente alle corde naturali o il diesis o il b.molle.",
+   "pdf_page": 57,
+   "edition_page": "26"
+  },
+  {
+   "id": "parte1-c01-clio.u144",
+   "type": "para",
+   "it": "Il genere diatonico si trasmuta parimente in genere enarmonico con porre antecedentemente alle corde naturali il diesis cromatico e il diesis enarmonico.",
+   "pdf_page": 57,
+   "edition_page": "26"
+  },
+  {
+   "id": "parte1-c01-clio.u145",
+   "type": "para",
+   "it": "Noi vogliamo parlare ancora dell’amplissima diversità colla quale si caratterizzano i componimenti de’ moderni e, se vorremo chiamargli generi musicali, potremo farlo senza offesa della severa antichità.",
+   "pdf_page": 57,
+   "edition_page": "26"
+  },
+  {
+   "id": "parte1-c01-clio.u146",
+   "type": "para",
+   "it": "Gli andamenti chiamati fuga, ricercare, capriccio sono i componimenti magistrali della musica. Il metodo di questi tre componimenti è l’istesso, tutto che debbono essere di stile diverso uno dall’altro. Nel Cap. V renderemo conto del trattamento che meritano. Per ora seguitiamo a dettare, per piacevolezza, altri nomi di componimenti caratterizzati, sopra de’ quali può adattarsi il canto, il suono, il ballo.",
+   "pdf_page": 57,
+   "edition_page": "26"
+  },
+  {
+   "id": "parte1-c01-clio.u147",
+   "type": "para",
+   "it": "N.B. Non senza considerabile errore di ben pensare fu scritto d’aver maliziosamente osservato che la musica procede dal ballo: ma il maggior numero degli esaminatori di questa inutile rimarca giudica che, credendo l’osservatore di aver fatto un miracolo a promulgare questa sua malizia, abbia piuttosto dato a conoscere una sua dappocaggine coperta di troppo poco discernimento, poiché il ballo va a seconda della musica ecc. E soggiongono i medesimi giudici: «Se noi vedessimo ballare o saltare questo e quello senza suono lo giudicherebbamo [sic] pazzo e le fanciulle che proposizione tale udissero tacerebbero per mostrare la dovuta modestia, ma la maggior parte di esse canterebbero quel loro solito versetto: «Chi balla senza suono, non è marito buono».[^61]",
+   "pdf_page": 57,
+   "edition_page": "26"
+  },
+  {
+   "id": "parte1-c01-clio.u148",
+   "type": "para",
+   "it": "I nomi soprapromessi e posti in uso dalla musica moderna sono: introduzione, overture, preludio, alemanda, sarabanda, giga, boré [bourrée], menuet, gavotta, passagallo, ciaccona, paesana, forlana, gagliarda, trescone, ballo de’ cavalli, ballo de’ giganti, ballo de’ centauri, ballo de’ diavoli, contraddanza, alcune volte con variazioni di buon gusto e altre volte (perlopiù) svenevoli e stravaganti, con un basso continuo sotto che bestemmia Plutone e Proserpina per ordine dell’Ombra di Orfeo sbranato in pezzi dalle femmine di Tracia per la fedeltà che serbava alla perduta Euridice.",
+   "pdf_page": 57,
+   "edition_page": "26"
+  },
+  {
+   "id": "parte1-c01-clio.u149",
+   "type": "para",
+   "it": "L’imitazione della trombetta, del corno da posta, del corno da caccia, della piva, della cornamusa, della musetta, della pastorale, del tamburo, del tamburino, della tempesta, del mare, dell’usignolo, ecc.",
+   "pdf_page": 57,
+   "edition_page": "26"
+  },
+  {
+   "id": "parte1-c01-clio.u150",
+   "type": "para",
+   "it": "Arie: aria italiana, aria francese, aria tedesca, aria spagniola, Follia con variazioni o virtuose o fantastiche o difficilissime senza gusto, aria inglese, hornepipe, aria scozzese, rondò, aria rustica, aria da teatro, aria veneziana o barcariola, chiamata a Venezia aria barona[^62] per antonomasia.",
+   "pdf_page": 58,
+   "edition_page": "27"
+  },
+  {
+   "id": "parte1-c01-clio.u151",
+   "type": "para",
+   "it": "Altri nomi che si trovano scritti molte volte sui componimenti sono il Vento, la Notte, le Nozze, la Bellezza, il Sole, le Quattro Stagioni, il Terremoto, ecc. Ma se poi i componimenti non vengono ad rem col non contraffare o almeno imitare quel che promettono quei titoli a loro soprapposti, come spesso segue, gli ascoltanti potranno dire: «Vanitas vanitatum et omnia vanitas».[^63] Falso disse e falso scrisse, non già Salomone, ma bensì l’autore musicante.",
+   "pdf_page": 58,
+   "edition_page": "27"
+  },
+  {
+   "id": "parte1-c01-clio.u152",
+   "type": "para",
+   "it": "Noi consideriano seriamente che la descrizione di questi nomi comincia a fare strana fisionomia di perditempo e, perché supponiamo che chiunque vuole studiare il modo di comporre in musica sia già professore di tutto quanto, con brevità (non però senza le necessarie rimarche) abbiamo proposto in questo capitolo, non vogliamo infastidire davantaggio i nostri studiosi con questi principi musicali.",
+   "pdf_page": 58,
+   "edition_page": "27"
+  }
+ ],
+ "footnotes": [
+  {
+   "marker": "40",
+   "text": "Anche qui Veracini menziona la stampa degli esempi incisi in rame.",
+   "pdf_page": 46,
+   "edition_page": "15"
+  },
+  {
+   "marker": "41",
+   "text": "Semitono maggiore o cromatico e semitono minore o diatonico.",
+   "pdf_page": 47,
+   "edition_page": "16"
+  },
+  {
+   "marker": "42",
+   "text": "Il moderno doppio diesis.",
+   "pdf_page": 48,
+   "edition_page": "17"
+  },
+  {
+   "marker": "43",
+   "text": "Le alterazioni di precauzione.",
+   "pdf_page": 49,
+   "edition_page": "18"
+  },
+  {
+   "marker": "44",
+   "text": "L’uso di tonalità con molti diesis o bemolli in chiave non era frequente ai tempi di Veracini.",
+   "pdf_page": 50,
+   "edition_page": "19"
+  },
+  {
+   "marker": "45",
+   "text": "Storpiatura del titolo di dottore in utroque iure, nell’uno e nell’altro diritto, ossia nel diritto civile e nel diritto canonico.",
+   "pdf_page": 51,
+   "edition_page": "20"
+  },
+  {
+   "marker": "46",
+   "text": "Quarquonia o Quarconia: zona del centro storico di Firenze dov’era ubicato l’Ospizio della Quarconia per gli orfani vagabondi.",
+   "pdf_page": 51,
+   "edition_page": "20"
+  },
+  {
+   "marker": "47",
+   "text": "Legature di portamento.",
+   "pdf_page": 51,
+   "edition_page": "20"
+  },
+  {
+   "marker": "48",
+   "text": "Espressione latina: «fino all’unghia», ossia «alla perfezione, riferito ai minuti controlli che praticano gli scultori appunto con l’unghia».",
+   "pdf_page": 51,
+   "edition_page": "20"
+  },
+  {
+   "marker": "49",
+   "text": "Il custos collocato alla fine di un rigo per indicare la nota iniziale del rigo successivo.",
+   "pdf_page": 51,
+   "edition_page": "20"
+  },
+  {
+   "marker": "50",
+   "text": "Proverbio medievale: «Fidati di Roberto l’esperto», ossia: Si deve credere a chi ha più esperienza. È citato da GIULIO CESARE CROCE, Selva di esperienza nella quale si sentono mille, e tanti Proverbi, provati, & sperimentati da’ nostri Antichi, Bologna, Bartolomeo Cochi¸ 1618, e da altri autori.",
+   "pdf_page": 52,
+   "edition_page": "21"
+  },
+  {
+   "marker": "51",
+   "text": "Cfr. BENEDETTO MARCELLO, Il Teatro alla moda, [Venezia], All’insegna dell’Orso in Peata, s.d., Alle Cantatrici, pp. 28-38.",
+   "pdf_page": 52,
+   "edition_page": "21"
+  },
+  {
+   "marker": "52",
+   "text": "Chiari scuri. Termine di pittura a proposito nostro, [inteso] abbastanza.",
+   "pdf_page": 53,
+   "edition_page": "22"
+  },
+  {
+   "marker": "53",
+   "text": "A bizzeffe. Vale abondantemente.",
+   "pdf_page": 54,
+   "edition_page": "23"
+  },
+  {
+   "marker": "54",
+   "text": "Da Gregorio Magno venne il canto gregoriano.",
+   "pdf_page": 55,
+   "edition_page": "24"
+  },
+  {
+   "marker": "55",
+   "text": "Si riferisce forse ai violinisti.",
+   "pdf_page": 56,
+   "edition_page": "25"
+  },
+  {
+   "marker": "56",
+   "text": "NICCOLO’TOMMASEO-BERNARDO BELLINI,Dizionario della lingua italiana, 8 voll., Torino, Unione Tipografico Editrice, 1861-1879, ad vocem:«Dare in cenci. Lo stesso che Dare in ceci. Modo basso, Bellin. lett. Malp. 319 (Man.). Qui c’è sempre qualche lazzo, ma perché gli autori di essi sono un innesto d’una somma bricconeria, ma d’un’altrettanta eccedente asinità, dànno in cenci, e sempre terminano con la loro derisione. Magal. Lett. fam. 1. 74. Dubito grandemente che l’interesse, o il poco cervello l’abbia a fare dare in cenci quanto prima».",
+   "pdf_page": 56,
+   "edition_page": "25"
+  },
+  {
+   "marker": "57",
+   "text": "Miagolii gatteschi e stridii di topi.",
+   "pdf_page": 56,
+   "edition_page": "25"
+  },
+  {
+   "marker": "58",
+   "text": "Salvator Rosa. [In realtà si tratta di un passo di ALESSANDRO TASSONI,La secchia rapita, ottava XXXVI, 7-8. Esortazione a procedere per la via più agevole.]",
+   "pdf_page": 56,
+   "edition_page": "25"
+  },
+  {
+   "marker": "59",
+   "text": "Osservazione ironica.",
+   "pdf_page": 56,
+   "edition_page": "25"
+  },
+  {
+   "marker": "60",
+   "text": "Critica del metodo d’insegnare il solfeggio da parte di mediocri maestri. B.MARCELLO, op. cit., A musici, p. 23: «Non dovrà il virtuoso moderno aver solfeggiato né mai solfeggiare per non cader nel pericolo di fermar la voce, d’intonar giusto, d’andar a tempo, etc., essendo tali cose fuori affatto del moderno costume».",
+   "pdf_page": 57,
+   "edition_page": "26"
+  },
+  {
+   "marker": "61",
+   "text": "Proverbio noto con diverse varianti: «Chi balla senza suono… può cavalcar senza staffa, oppure:… è matto oppur minchione, oppure… balla da minchione».",
+   "pdf_page": 57,
+   "edition_page": "26"
+  },
+  {
+   "marker": "62",
+   "text": "Si vedano le varie accezioni in GIUSEPPE BOERIO, Dizionario del dialetto veneziano, Venezia, Andrea Santini e Figlio, 1829, s.v.Baròn, pp. 40-41.",
+   "pdf_page": 58,
+   "edition_page": "27"
+  },
+  {
+   "marker": "63",
+   "text": "Ecclesiaste, I, 2 e XII, 8: «Vanità delle vanità, tutto è vanità».",
+   "pdf_page": 58,
+   "edition_page": "27"
+  }
+ ]
+}

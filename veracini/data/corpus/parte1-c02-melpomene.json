@@ -1,0 +1,1992 @@
+{
+ "id": "parte1-c02-melpomene",
+ "title": "MELPOMENE — Capitolo Secondo",
+ "part": "parte1",
+ "units": [
+  {
+   "id": "parte1-c02-melpomene.u001",
+   "type": "heading",
+   "it": "MELPOMENE",
+   "pdf_page": 59,
+   "edition_page": "28"
+  },
+  {
+   "id": "parte1-c02-melpomene.u002",
+   "type": "heading",
+   "it": "Capitolo Secondo",
+   "pdf_page": 59,
+   "edition_page": "28"
+  },
+  {
+   "id": "parte1-c02-melpomene.u003",
+   "type": "para",
+   "it": "Dovendosi trattare nel presente capitolo di materie importantissime per comporre in musica, le quali essendo per loro stesse miste e confuse, abbiamo pensato di separarle e dare la spiegazione di ciascuna di esse a nostri beneamati studiosi.",
+   "pdf_page": 59,
+   "edition_page": "28"
+  },
+  {
+   "id": "parte1-c02-melpomene.u004",
+   "type": "heading",
+   "it": "Articolo I",
+   "pdf_page": 59,
+   "edition_page": "28"
+  },
+  {
+   "id": "parte1-c02-melpomene.u005",
+   "type": "centered",
+   "it": "Che cosa sia tuono in generale",
+   "pdf_page": 59,
+   "edition_page": "28"
+  },
+  {
+   "id": "parte1-c02-melpomene.u006",
+   "type": "para",
+   "it": "Per evitare gli equivoci che potrebbero succedere diciamo che la parola tuono ha diversi significati. Il primo de’ quali è il tuono o grado musicale. Il secondo chiamasi tuono o modo. Il terzo si riferisce alla voce. Il quarto è il tuono che viene dopo al baleno.",
+   "pdf_page": 59,
+   "edition_page": "28"
+  },
+  {
+   "id": "parte1-c02-melpomene.u007",
+   "type": "para",
+   "it": "Presentemente parliamo del tuono o grado e del semituono.",
+   "pdf_page": 59,
+   "edition_page": "28"
+  },
+  {
+   "id": "parte1-c02-melpomene.u008",
+   "type": "para",
+   "it": "Primo. Il tuono o grado è una distanza che trovasi tra un suono e l’altro di misura di cinque quinti o di nove comma. Il detto grado non può dividersi in metà perfetta, perché è composto di due semituoni, uno de’ quali chiamasi maggiore, l’altro minore.[^1]",
+   "pdf_page": 59,
+   "edition_page": "28"
+  },
+  {
+   "id": "parte1-c02-melpomene.u009",
+   "type": "para",
+   "it": "A. Il semituono maggiore costa di tre quinti.",
+   "pdf_page": 59,
+   "edition_page": "28"
+  },
+  {
+   "id": "parte1-c02-melpomene.u010",
+   "type": "para",
+   "it": "B. Il semituono minore costa di due quinti.",
+   "pdf_page": 59,
+   "edition_page": "28"
+  },
+  {
+   "id": "parte1-c02-melpomene.u011",
+   "type": "para",
+   "it": "C. Esempio de’ tuoni e semituoni che porta seco un’ottava.",
+   "pdf_page": 59,
+   "edition_page": "28"
+  },
+  {
+   "id": "parte1-c02-melpomene.u012",
+   "type": "para",
+   "it": "N.B. Il detto esempio si può trasportare in tutti i tuoni.",
+   "pdf_page": 59,
+   "edition_page": "28"
+  },
+  {
+   "id": "parte1-c02-melpomene.u013",
+   "type": "para",
+   "it": "Fin qui del tuono o grado e del semituono.",
+   "pdf_page": 59,
+   "edition_page": "28"
+  },
+  {
+   "id": "parte1-c02-melpomene.u014",
+   "type": "para",
+   "it": "2do. Il tuono o modo appartiene a dodici tuoni musicali. Di questo parleremo al Cap. VIII.",
+   "pdf_page": 59,
+   "edition_page": "28"
+  },
+  {
+   "id": "parte1-c02-melpomene.u015",
+   "type": "para",
+   "it": "3zo. Il tuono che si riferisce alla voce altro non è che l’espressione della particolarità della medesima dicendosi, che bel tuono di voce!, voce alta di tuono, tuono chiaro di voce, sonoro, rauco, di gola, di naso,ecc., ovvero, parlando di uno strumento, dicesi cattivo tuono, tuono sonoro, nasardo, buono, poco, molto, dolce, asprigno. Molte volte in vece di tuono dicesi suono. Ma parlandosi di strumenti non si può dire la parola voce, perché ogni voce è suono ma ogni suono non è voce.",
+   "pdf_page": 59,
+   "edition_page": "28"
+  },
+  {
+   "id": "parte1-c02-melpomene.u016",
+   "type": "para",
+   "it": "4to. Il tuono che formasi dall’antiparistasi[^2] delle nuvole lo spiega Aristotile e Plinio Maggiore ragionando delle meteore. Musica tale impaurisce gli uditori, particolarmente quando, dopo balenato e tonato, ne segue madama la saetta. Preghiamo Dio che ce ne guardi, scampi e liberi.",
+   "pdf_page": 60,
+   "edition_page": "29"
+  },
+  {
+   "id": "parte1-c02-melpomene.u017",
+   "type": "heading",
+   "it": "Articolo II",
+   "pdf_page": 60,
+   "edition_page": "29"
+  },
+  {
+   "id": "parte1-c02-melpomene.u018",
+   "type": "centered",
+   "it": "Delle consonanze e dissonanze",
+   "pdf_page": 60,
+   "edition_page": "29"
+  },
+  {
+   "id": "parte1-c02-melpomene.u019",
+   "type": "para",
+   "it": "Le consonanze e le dissonanze sono figlie degl’intervalli musicali. I detti intervalli sono quelle distanze che si trovano tra tuoni e semituoni nella scala ordinaria delle note e sono di due sorti, cioè di grado e di salto.",
+   "pdf_page": 60,
+   "edition_page": "29"
+  },
+  {
+   "id": "parte1-c02-melpomene.u020",
+   "type": "para",
+   "it": "D. Esempio degli intervalli di grado.",
+   "pdf_page": 60,
+   "edition_page": "29"
+  },
+  {
+   "id": "parte1-c02-melpomene.u021",
+   "type": "para",
+   "it": "E. Esempio degli intervalli di salto.",
+   "pdf_page": 60,
+   "edition_page": "29"
+  },
+  {
+   "id": "parte1-c02-melpomene.u022",
+   "type": "para",
+   "it": "Quando alcuno de’ suddetti intervalli battono insieme con la distanza di grave e di acuto, formano le consonanze e le dissonanze: quelle dilettano perché il loro suono perviene alle nostre orecchie soave e dolcemente, queste per sé medesime offendono perché lo perquotono aspramente.",
+   "pdf_page": 60,
+   "edition_page": "29"
+  },
+  {
+   "id": "parte1-c02-melpomene.u023",
+   "type": "para",
+   "it": "Bene è vero che, adoprandole conforme al metodo già accordato dagl’eccellenti compositori, contentano l’udito al pari delle consonanze e rendono eleganti i componimenti. Talmente che tanto le consonanze e quanto le dissonanze possono chiamarsi l’anima dell’armonia.",
+   "pdf_page": 60,
+   "edition_page": "29"
+  },
+  {
+   "id": "parte1-c02-melpomene.u024",
+   "type": "para",
+   "it": "L’uso delle dissonanze serve a temperare la soverchia dolcezza delle consonanze continuate. Colle consonanze e dissonanze si forma il contrappunto e col contrappunto regolato dall’ordine che conduce la modulazione per la vera e retta via si formano tutti i componimenti musicali.",
+   "pdf_page": 60,
+   "edition_page": "29"
+  },
+  {
+   "id": "parte1-c02-melpomene.u025",
+   "type": "para",
+   "it": "I nomi delle consonanze e dissonanze sono i seguenti: 1. unisono, 2. seconda, 3. terza, 4. quarta, 5. quinta, 6. sesta, 7. settima, 8. ottava, 9. nona.",
+   "pdf_page": 60,
+   "edition_page": "29"
+  },
+  {
+   "id": "parte1-c02-melpomene.u026",
+   "type": "para",
+   "it": "La seguente tavoletta, disegnata a guisa dell’efemeridi astronomiche, accenna quali sieno le duplicazioni, le triplicazioni delle sette corde che formano le consonanze e le dissonanze musicali.",
+   "pdf_page": 60,
+   "edition_page": "29"
+  },
+  {
+   "id": "parte1-c02-melpomene.u027",
+   "type": "para",
+   "it": "La loro aumentazione non fa mutare specie né sostanza a loro tuoni, ma bensì la loro trasposizione rende più grave o più acuto il loro suono diversificandolo notabilmente colla sua alterazione dal suo principale istituto.",
+   "pdf_page": 60,
+   "edition_page": "29"
+  },
+  {
+   "id": "parte1-c02-melpomene.u028",
+   "type": "para",
+   "it": "Non sia giudicata superflua l’aggiunta di corde che perviene al n. 41 se prima il giudice non intende che ciò debbesi all’estensione de’ suoni che contengono gli strumenti che presentemente s’adoprano ne’ concerti musicali, poiché in avvenire ne fossero inventati altri, che potessero esprimere tutti i suoni che la penna della musica in sé stessa riserra, sarebbe permesso al suono di tutte quante le loro corde il poter salire all’arcisopraincielo acutissimo della superficie e averebbero campo di potere ancora discendere all’arcisottoinferno profondissimo del centro musicale.",
+   "pdf_page": 61,
+   "edition_page": "30"
+  },
+  {
+   "id": "parte1-c02-melpomene.u029",
+   "type": "para",
+   "it": "Sotto alla soprannotata tavoletta si pongono i caratteri de’ sette pianeti[^3] comparati da Tolomeo Alessandrino alle sette corde della musica per far memoria di un autore degno e in molte scienze maestro.[^4]",
+   "pdf_page": 61,
+   "edition_page": "30"
+  },
+  {
+   "id": "parte1-c02-melpomene.u030",
+   "type": "heading",
+   "it": "Articolo III",
+   "pdf_page": 61,
+   "edition_page": "30"
+  },
+  {
+   "id": "parte1-c02-melpomene.u031",
+   "type": "centered",
+   "it": "Dell’uso delle consonanze e delle dissonanze",
+   "pdf_page": 61,
+   "edition_page": "30"
+  },
+  {
+   "id": "parte1-c02-melpomene.u032",
+   "type": "para",
+   "it": "L’uso delle consonanze e dissonanze è un albero di tanti e tanti rami che potrebbe assomigliarsi a Briareo Gigante,[^5] del quale dicesi che avesse cinquanta capi e cento braccia e che, sonando cinquanta strumenti a un tratto, componesse egli solo un’orchestra intera. Mirabile monstrum. E tutto che non sia facile impegno il porre in chiaro gli intrighi di tanti rami, che porta seco l’uso delle consonanze e delle dissonanze, ci siamo non ostante ciò ingegnati (per sollievo degli amici studiosi) a descrivere e dimostrare quanto a quelle spetta, infino ancora a loro moti proibiti.",
+   "pdf_page": 61,
+   "edition_page": "30"
+  },
+  {
+   "id": "parte1-c02-melpomene.u033",
+   "type": "centered",
+   "it": "Trattato dell’unisono",
+   "pdf_page": 61,
+   "edition_page": "30"
+  },
+  {
+   "id": "parte1-c02-melpomene.u034",
+   "type": "para",
+   "it": "L’unità è principio di bene, la moltitudine di male. L’unità non è numero ma principio del medesimo. Una cosa accioché sia tutta e intera debbe aver principio, mezzo e fine. L’unità è mero principio e non ha mezzo né fine e però non è numero: per tal ragione l’unità è chiamata Genitrice: Da uno a uno non si dà proporzione. L’unisono non è consonanza né dissonanza ma solamente è una corda raddoppiata. L’esecuzione di un tale raddoppiamento non può chiamarsi armonia, ma bensì rumore. Tal rumore rassembra piuttosto al perquotimento del tamburo, allo sbarro [sparo] degli schioppi, de’ mortaretti, de’ cannoni, ecc. ed è piuttosto strepito che suono.",
+   "pdf_page": 61,
+   "edition_page": "30"
+  },
+  {
+   "id": "parte1-c02-melpomene.u035",
+   "type": "para",
+   "it": "L’unisono è il centro, l’ottava è la circonferenza musicale. Fatto a proposito è ottimo pel suo effetto, perché aiuta a far comprendere quel che si canta e suona; e che questo sia vero si odono grandissime quantità di unisoni nella musica moderna, senza veruno scandalo, anzi con sommo piacere degli uditori e con poca fatica de’ compositori.",
+   "pdf_page": 62,
+   "edition_page": "31"
+  },
+  {
+   "id": "parte1-c02-melpomene.u036",
+   "type": "para",
+   "it": "F. L’unisono in posizione di battuta nelle composizioni regolate bene non è lodabile, se pure non si facesse per sostenere l’impegno di un soggetto sincopato sull’istessa corda.",
+   "pdf_page": 62,
+   "edition_page": "31"
+  },
+  {
+   "id": "parte1-c02-melpomene.u037",
+   "type": "centered",
+   "it": "Trattato della seconda",
+   "pdf_page": 62,
+   "edition_page": "31"
+  },
+  {
+   "id": "parte1-c02-melpomene.u038",
+   "type": "para",
+   "it": "G. La seconda è dissonanza. Si dà: 1. maggiore, 2. minore e 3. superflua.",
+   "pdf_page": 62,
+   "edition_page": "31"
+  },
+  {
+   "id": "parte1-c02-melpomene.u039",
+   "type": "para",
+   "it": "H. Il primo modo di procedere colla seconda è quando il basso si prepara con la legatura per ricever la nota sopra di sé. Dissonanza tale fa così buono effetto che può chiamarsi l’abito nuziale della seconda. Quando la seconda è minore può affacciarsi a pretendere in dolcezza con tutte quante le consonanze.",
+   "pdf_page": 62,
+   "edition_page": "31"
+  },
+  {
+   "id": "parte1-c02-melpomene.u040",
+   "type": "para",
+   "it": "I. Quando la parte acuta lega e che il basso va ad incontrarla sotto alla legatura (formando la seconda) è di pericoloso effetto.",
+   "pdf_page": 62,
+   "edition_page": "31"
+  },
+  {
+   "id": "parte1-c02-melpomene.u041",
+   "type": "para",
+   "it": "K. Quando si passa la seconda in seconda e in quarto tempo senza veruna preparazione, non si considera per dissonanza, ma per modo di cantare, essendo permesso dall’udito e dalle buone regole di contrappunto l’uso delle dissonanze in tal forma.",
+   "pdf_page": 62,
+   "edition_page": "31"
+  },
+  {
+   "id": "parte1-c02-melpomene.u042",
+   "type": "para",
+   "it": "L. La seconda superflua si può adoprare in primo tempo senza veruna preparazione considerandola per nota cambiata. Vedasi Note cambiate all’Art. XIV, al Cap. III.",
+   "pdf_page": 62,
+   "edition_page": "31"
+  },
+  {
+   "id": "parte1-c02-melpomene.u043",
+   "type": "para",
+   "it": "Si descrivono diversi altri modi di adoprare la seconda con altri accompagnamenti",
+   "pdf_page": 63,
+   "edition_page": "32"
+  },
+  {
+   "id": "parte1-c02-melpomene.u044",
+   "type": "para",
+   "it": "Si fa: fondamento, seconda maggiore e quarta; seconda maggiore e quarta superflua; seconda maggiore e quinta; seconda maggiore, quarta e sesta maggiore; seconda maggiore, quarta e sesta minore; seconda maggiore, quarta e settima maggiore; seconda maggiore, quarta e settima minore, ecc.[^6]",
+   "pdf_page": 63,
+   "edition_page": "32"
+  },
+  {
+   "id": "parte1-c02-melpomene.u045",
+   "type": "para",
+   "it": "La seconda minore può trattarsi appresso a poco co’ medesimi accompagnamenti della seconda maggiore.",
+   "pdf_page": 63,
+   "edition_page": "32"
+  },
+  {
+   "id": "parte1-c02-melpomene.u046",
+   "type": "para",
+   "it": "Si fa: seconda superflua, quarta superflua e sesta; seconda superflua, quarta superflua e sesta",
+   "pdf_page": 63,
+   "edition_page": "32"
+  },
+  {
+   "id": "parte1-c02-melpomene.u047",
+   "type": "para",
+   "it": "superflua, ecc.[^7]",
+   "pdf_page": 63,
+   "edition_page": "32"
+  },
+  {
+   "id": "parte1-c02-melpomene.u048",
+   "type": "para",
+   "it": "I moti proibiti della seconda si leggono nel Trattato della nona.",
+   "pdf_page": 63,
+   "edition_page": "32"
+  },
+  {
+   "id": "parte1-c02-melpomene.u049",
+   "type": "para",
+   "it": "Moto proibito particolare:",
+   "pdf_page": 63,
+   "edition_page": "32"
+  },
+  {
+   "id": "parte1-c02-melpomene.u050",
+   "type": "centered",
+   "it": "Trattato della terza",
+   "pdf_page": 63,
+   "edition_page": "32"
+  },
+  {
+   "id": "parte1-c02-melpomene.u051",
+   "type": "para",
+   "it": "La terza è consonanza (dicesi) imperfetta, a causa di esser soggetta a mutazione. Ella per tanto è ricchissima d’armonia.",
+   "pdf_page": 63,
+   "edition_page": "32"
+  },
+  {
+   "id": "parte1-c02-melpomene.u052",
+   "type": "para",
+   "it": "Si dà: 1. maggiore, 2. minore e 3. diminuita o sia diminuta.",
+   "pdf_page": 63,
+   "edition_page": "32"
+  },
+  {
+   "id": "parte1-c02-melpomene.u053",
+   "type": "para",
+   "it": "Il suo effetto migliore si riceve ponendola in superficie.",
+   "pdf_page": 63,
+   "edition_page": "32"
+  },
+  {
+   "id": "parte1-c02-melpomene.u054",
+   "type": "para",
+   "it": "Si può replicare quanto volte piace al compositore ed è un massimo aiuto per comporre in musica ideale speditamente e con piacevole effetto, perché fa sguazzare le orecchie degli uditori.",
+   "pdf_page": 63,
+   "edition_page": "32"
+  },
+  {
+   "id": "parte1-c02-melpomene.u055",
+   "type": "centered",
+   "it": "Descrizione intorno a’ diversi modi di adoprare la terza",
+   "pdf_page": 63,
+   "edition_page": "32"
+  },
+  {
+   "id": "parte1-c02-melpomene.u056",
+   "type": "para",
+   "it": "Si fa: fondamento e terza maggiore; terza maggiore e quarta; terza maggiore e quarta superflua; terza maggiore e quinta; terza maggiore, quinta e sesta maggiore; terza maggiore, quinta e sesta minore; terza maggiore e sesta minore; terza maggiore e sesta superflua; terza maggiore, quinta e settima minore; terza maggiore, quinta e settima maggiore; terza maggiore, quinta e ottava; terza maggiore, quinta e ottava diminuita; terza maggiore, quinta e ottava superflua; terza maggiore",
+   "pdf_page": 63,
+   "edition_page": "32"
+  },
+  {
+   "id": "parte1-c02-melpomene.u057",
+   "type": "centered",
+   "it": "Usati ovviamente in vari contesti armonici.",
+   "pdf_page": 63,
+   "edition_page": "32"
+  },
+  {
+   "id": "parte1-c02-melpomene.u058",
+   "type": "para",
+   "it": "e nona maggiore; terza maggiore e nona minore; terza maggiore, quinta, settima e nona; terza maggiore, sesta e nona, ecc.[^8]",
+   "pdf_page": 64,
+   "edition_page": "33"
+  },
+  {
+   "id": "parte1-c02-melpomene.u059",
+   "type": "para",
+   "it": "La terza minore riceve a un bel circa gl’istessi accompagnamenti della terza maggiore.",
+   "pdf_page": 64,
+   "edition_page": "33"
+  },
+  {
+   "id": "parte1-c02-melpomene.u060",
+   "type": "para",
+   "it": "Si fa fondamento e terza diminuita. Questa specie di terza, se pure si adopra ne’ componimenti, fa migliore effetto nel secondo e nel quarto tempo che nel primo e nel terzo e, perché il suo suono perquote aspramente l’udito, fa d’uopo non ispesseggiare con essa.",
+   "pdf_page": 64,
+   "edition_page": "33"
+  },
+  {
+   "id": "parte1-c02-melpomene.u061",
+   "type": "para",
+   "it": "Ben’è vero che puossi adoprare in qualche recitativo (per ragione di dare una dolente espressione) con felice successo, particolarmente se le parole poetiche dicessero tormento, languire, morire, per dolore, per amore, per dolcezza.",
+   "pdf_page": 64,
+   "edition_page": "33"
+  },
+  {
+   "id": "parte1-c02-melpomene.u062",
+   "type": "para",
+   "it": "O. Le cattive relazioni della terza che possono inasprire l’armonia si vedono in questi esempi. In tempo largo puossi azzardarne qualcuna ma non bigogna spesseggiare.",
+   "pdf_page": 64,
+   "edition_page": "33"
+  },
+  {
+   "id": "parte1-c02-melpomene.u063",
+   "type": "para",
+   "it": "P. Moti proibiti della terza che si debbono evitare ne’ componimenti a due sono chiamati sospetti di due ottave. In cadenza non se ne fa caso, impercioché facendosi altrimenti non si comporrebbe con naturalezza ma per via di seccaggini e sotterfugi impropri che sono veri nemici del buon gusto musicale.",
+   "pdf_page": 64,
+   "edition_page": "33"
+  },
+  {
+   "id": "parte1-c02-melpomene.u064",
+   "type": "para",
+   "it": "N.B. Nelle cadenze della musica strumentale puossi arbitrare con diverse bizzarrie nelle quali sieno combinati i sospetti di due ottave, senza pericolo che Momo[^9] se ne risenta.",
+   "pdf_page": 64,
+   "edition_page": "33"
+  },
+  {
+   "id": "parte1-c02-melpomene.u065",
+   "type": "centered",
+   "it": "Trattato della quarta",
+   "pdf_page": 64,
+   "edition_page": "33"
+  },
+  {
+   "id": "parte1-c02-melpomene.u066",
+   "type": "para",
+   "it": "Q. La quarta si dà: 1. semplice, 2. diminuita e 3. superflua e può chiamarsi l’amfibia [anfibia] musicale, poiché da alcuni è giudicata dissonanza e da altri viene riputata consonanza e di più consonanza perfetta.",
+   "pdf_page": 64,
+   "edition_page": "33"
+  },
+  {
+   "id": "parte1-c02-melpomene.u067",
+   "type": "para",
+   "it": "Ella dunque (a quel che odesi dire) movesi sulla terra, sguazza nell’acqua, vola in aria e può darsi ancora che (a guisa di salamandra) viva nel fuoco musico. La controversia che verte intorno al suo stato è tuttavia in lite. Il disputare intorno al consono e dissono della quarta sarebbe un perdere il tempo. Noi vogliamo piuttosto esaminare i due titoli del suo processo e mostrarne l’uso.",
+   "pdf_page": 65,
+   "edition_page": "34"
+  },
+  {
+   "id": "parte1-c02-melpomene.u068",
+   "type": "para",
+   "it": "Il primo titolo vuole che la quarta sia nel numero delle dissonanze e questa è l’opinione più comune ma non universale perché vien contrastata. E poiché non è permesso dall’udito d’adoprarla senza una previa preparazione e poi risolverla all’uso dell’altre dissonanze, il contrasto non fa legge ma bensi l’uso e l’effetto la dichiara dissonanza, a riserva delle piccole eccezioni, quali annoteremo per consolazione dei protettori del di lei consono. Boezio chiama la quarta minore ma consonanza.[^10]",
+   "pdf_page": 65,
+   "edition_page": "34"
+  },
+  {
+   "id": "parte1-c02-melpomene.u069",
+   "type": "para",
+   "it": "R. L’uso comune di adoprare la quarta è di prepararla nel tempo (come dicesi) in aria sulla consonanza e tenendo la nota legata ancora nel battere in terra, diventa quarta con la mutazione che fa il basso d’una nota, che poi nel secondo tempo della qual nota la quarta movendosi si risolve in consonanza. Vedasi l’esempio.",
+   "pdf_page": 65,
+   "edition_page": "34"
+  },
+  {
+   "id": "parte1-c02-melpomene.u070",
+   "type": "para",
+   "it": "S. Un altro modo di far uso della quarta è il battere in primo tempo sulla nota legata del basso, movesi il basso nel secondo tempo e la quarta senza moversi resta risoluta dal detto basso. Vedasi il facilissimo esempio.",
+   "pdf_page": 65,
+   "edition_page": "34"
+  },
+  {
+   "id": "parte1-c02-melpomene.u071",
+   "type": "centered",
+   "it": "Si specificano le preparazioni della quarta semplice",
+   "pdf_page": 65,
+   "edition_page": "34"
+  },
+  {
+   "id": "parte1-c02-melpomene.u072",
+   "type": "para",
+   "it": "La quarta semplice si può preparare sulla terza maggiore o minore, sulla quinta semplice o diminuita, sulla sesta maggiore o sulla minore o sulla sesta superflua, sulla settima maggiore o sulla minore o sulla diminuita, sull’ottava, ecc.",
+   "pdf_page": 65,
+   "edition_page": "34"
+  },
+  {
+   "id": "parte1-c02-melpomene.u073",
+   "type": "centered",
+   "it": "Si specificano le risoluzioni della quarta semplice",
+   "pdf_page": 65,
+   "edition_page": "34"
+  },
+  {
+   "id": "parte1-c02-melpomene.u074",
+   "type": "para",
+   "it": "La quarta semplice si può risolvere sulla terza maggiore o sulla minore, sulla quarta superflua, sulla quinta semplice o sulla diminuita, sulla sesta maggiore o sulla minore o sulla superflua, sulla settima maggiore o sulla minore o sulla diminuita, sull’ottava, ecc.",
+   "pdf_page": 65,
+   "edition_page": "34"
+  },
+  {
+   "id": "parte1-c02-melpomene.u075",
+   "type": "para",
+   "it": "Di tutte le preparazioni e risoluzioni della quarta cha abbiamo specificato ne accennammo qui disopra due soli esempi R. S.; sia però cura degli studiosi di ritrovare il rimanente formandone gli esempi e spostargli in qualunque altro tuono oltre a quello che abbiamo accennato.",
+   "pdf_page": 65,
+   "edition_page": "34"
+  },
+  {
+   "id": "parte1-c02-melpomene.u076",
+   "type": "para",
+   "it": "Diversi modi di adoprare la quarta semplice congiunta alle consonanze e alle dissonanze[^11]",
+   "pdf_page": 66,
+   "edition_page": "35"
+  },
+  {
+   "id": "parte1-c02-melpomene.u077",
+   "type": "para",
+   "it": "Si fa: fondamento e quarta; seconda maggiore e quarta; seconda minore e quarta; seconda maggiore, quarta e quinta; seconda minore, quarta e quinta; seconda; quarta e sesta maggiore; seconda minore, quarta e sesta maggiore; seconda maggiore, quarta e settima maggiore; seconda minore, quarta e settima minore; terza maggiore e quarta; terza minore e quarta; quarta e quinta semplice; quarta e quinta diminuita; quarta semplice, sesta maggiore e ottava; quarta semplice, sesta minore e ottava; quarta semplice e sesta superflua; quarta, quinta e nona maggiore; quarta, quinta e nona minore; quarta, settima e nona.[^12]",
+   "pdf_page": 66,
+   "edition_page": "35"
+  },
+  {
+   "id": "parte1-c02-melpomene.u078",
+   "type": "para",
+   "it": "Oltre ai predetti modi di far uso della quarta se ne osservino altri (essendovene) nel Trattato della seconda all’Art. III del presente Cap.",
+   "pdf_page": 66,
+   "edition_page": "35"
+  },
+  {
+   "id": "parte1-c02-melpomene.u079",
+   "type": "para",
+   "it": "Intorno a modi di adoprare la quarta diminuita e la quarta superflua ci rapportiamo (dal più al meno) all’istesso metodo che abbiamo dato dell’uso della quarta semplice né ci dilunghiamo a dilucidare a un per uno i movimenti di queste parti accidentali, perché mostreressimo troppo bassa estimazione de’ nostri studiosi. Solo ricordiamo a chiunque siasi di loro questo famoso: «Usus te plura docebit».[^13]",
+   "pdf_page": 66,
+   "edition_page": "35"
+  },
+  {
+   "id": "parte1-c02-melpomene.u080",
+   "type": "para",
+   "it": "T. Nella quarta superflua dassi un caso che, facendola senza preparazione veruna, tanto sola quanto accompagnata con la terza minore e la sesta, fa buonissimo effetto e non vi è replica ne contradizione, ma non però è ricevuta come consonanza. Ella chiamasi comunemente tritono perché è composta di tre tuoni.",
+   "pdf_page": 66,
+   "edition_page": "35"
+  },
+  {
+   "id": "parte1-c02-melpomene.u081",
+   "type": "para",
+   "it": "Il secondo titolo dichiara in qual modo la quarta possa chiamarsi consonanza.",
+   "pdf_page": 66,
+   "edition_page": "35"
+  },
+  {
+   "id": "parte1-c02-melpomene.u082",
+   "type": "para",
+   "it": "Finora abbiamo parlato della quarta trattandola come dissonanza. Da qui avanti vogliamo esaminare il secondo titolodel suo processo, quale propone che ella sia non solo consonanza, ma ancora consonanza perfetta. Intorno al quale articolo dassi chi lo dice, dassi chi l’asserisce e dassi chi lo niega. E perché a noi pare assai difficile che ella possa da per sé stessa sostenere l’impegno del carattere che le viene assegnato da’ protettori del suo consono, abbiamo intrapreso di avvocare la sua causa a nostre spese, trasferendola nel Tribunale Armonico e in esso esporre i suoi problematici emblemi in presenza de’ più famosi giudici, spregiudicati e amatori della verità, per riceverne il loro giudizio e non arbitrare noi medesimi a decidere di un articolo già per diversi secoli disputato e sempre mai restato indeciso.",
+   "pdf_page": 66,
+   "edition_page": "35"
+  },
+  {
+   "id": "parte1-c02-melpomene.u083",
+   "type": "para",
+   "it": "Dunque per ben servire la Signora Quarta non abbiamo trascurato d’informare il Magistrato de’ Musicali Filosofanti di questa importuna divisione intorno al consono e al dissono di sua Signoria e già abbiamo esposto in quali modi ella debba trattarsi considerandola dissonanza secondo l’opinione de’ buoni autori. Ora proseguendo con la sentenza dei medesimi esponiamo che ogni volta e quando la quarta sale e scende di grado, sì nel secondo che nel quarto tempo, cioè in aria, può esser considerata (da chi tal genio avesse) per consonanza, perché, abbenché ella non sia preparata, non offende l’udito e fa appunto l’istesso effetto che farebbe una mano sospesa in aria per perquotere e mai non desse il colpo. Vedasi di ciò alla lett[era]K nel Trattato della seconda.",
+   "pdf_page": 66,
+   "edition_page": "35"
+  },
+  {
+   "id": "parte1-c02-melpomene.u084",
+   "type": "para",
+   "it": "V. Vedesi ne’ seguenti esempi il procedere della sopradescritta quarta in aria.",
+   "pdf_page": 67,
+   "edition_page": "36"
+  },
+  {
+   "id": "parte1-c02-melpomene.u085",
+   "type": "para",
+   "it": "X. Si dà un’altra maniera di adoprare la quarta unita alla sesta, la quale si può fare tanto in aria quanto in terra e reca sì buon suono all’orecchie, che (da chiunque piacesse) potrebbe chiamare consonanza.",
+   "pdf_page": 67,
+   "edition_page": "36"
+  },
+  {
+   "id": "parte1-c02-melpomene.u086",
+   "type": "para",
+   "it": "Y. Può considerarsi ancora consonanza nel modo che segna il presente esempio.",
+   "pdf_page": 67,
+   "edition_page": "36"
+  },
+  {
+   "id": "parte1-c02-melpomene.u087",
+   "type": "para",
+   "it": "Z. Osservisi il presente esempio che pare in favore del consono della quarta, ma sillogizzando un poco sul detto esempio conoscesi l’inganno, perché detta quarta per sé stessa non è consonanza, ma è consonanza perché è retta dall’ottava che le fa fondamento, talmente che ella perde la fama di quarta e il mondo musico la chiama con tutta ragione ottava.",
+   "pdf_page": 67,
+   "edition_page": "36"
+  },
+  {
+   "id": "parte1-c02-melpomene.u088",
+   "type": "para",
+   "it": "&. Quest’altro esempio ci presenta la quarta situata in mezzo ad altre consonanze, che però chiamasi dai pratici quarta fralle parti, ma non per questo perde il nome né il pregio d’essere ottava del dato fondamento sopra del quale campeggia.",
+   "pdf_page": 67,
+   "edition_page": "36"
+  },
+  {
+   "id": "parte1-c02-melpomene.u089",
+   "type": "para",
+   "it": "Aa. Questi esempi ancora vorrebbero portare la quarta in trionfo con nome di consonanza, ma siccome la quarta superficiale e la quarta tralle parti inserite ne’ precedenti esempi sono state dichiarate dal loro fondamento ottave, così ancora in questo esempio si considera la sesta come consonanza del fondamento e non la quarta superficiale all’accompagnamento della terza, talmente ché tutta questa sequenza di quarte altro non sono che consonanze di terza e sesta.",
+   "pdf_page": 67,
+   "edition_page": "36"
+  },
+  {
+   "id": "parte1-c02-melpomene.u090",
+   "type": "para",
+   "it": "Finalmente, o deliziosissima quarta, amica nostra musicale, tu ben conosci quanto finora a tuo pro ci siamo adoperati. Noi avrebbamo [avremmo] voluto volentieri porgere il nostro mantello per coprire e far valere in parte quella opinione che hai di te stessa di poter pretendere a consonanza perfetta, come la quinta e come l’ottava. A tal fine abbiamo procurato che il Magistrato Armonico ti approvi, se non perfetta, almeno consonanza, o pure ti ritenga in concetto di amfibia, cioè partecipante di consonanza e di dissonanza. Ma la turba (saviamente incredula) de’ tuoi compositori di musica chiamati dal magistrato a dar giudizio, avendo ragionato alquanto sul primo titolo del tuo processo hanno pronunziato la seguente sentenza: «Tanto fa figura di consonanza la quarta nella musica, quanto fa figura d’importanza Pilato nel Credo».",
+   "pdf_page": 68,
+   "edition_page": "37"
+  },
+  {
+   "id": "parte1-c02-melpomene.u091",
+   "type": "para",
+   "it": "E del secondo titolo hanno sorriso dettando a voci unisone le seguenti parole: «Dicono gli architetti che le fabbriche si cominciano dai fondamenti e non dalle cime de’ campanili. E i maestri dicono che il computo delle consonanze comincia dalle note fondamentali del basso e non già dalle parti di mezzo né dalle consonanze superficiali».",
+   "pdf_page": 68,
+   "edition_page": "37"
+  },
+  {
+   "id": "parte1-c02-melpomene.u092",
+   "type": "para",
+   "it": "Tanto dissero i musici soprachiamati e tanto scrisse e sottoscrisse il Magistrato Armonico per mezzo del quale ci portammo appellandoci a tal sentenza (tuttoché i giudici fossero professori approvati dalla Sorbona Musicale) e dicemmo che (calcolandoli arimmeticamente) potrebb’essere che tu meritassi di esser chiamata dai mattematici con nome di consonanza perfetta secondo il volere de’ tuoi tutori. «Ma noi musici»(rispondendo eglino furiosamente ad alta voce) «Ma noi musici sostenghiamo e dichiariamo al Sig.r Avvocato della Causa Persa che in pratica armonica la predetta quadrupeda non porge all’udito l’istesso piacere delle consonanze e, se non è dotata di tutto l’equipaggio che trovasi notato nel Trattato della quarta al Cap. II del Trionfo della Pratica Musicale, riesce affatto insipida alle orecchie, il giudizio delle quali (al dire di Cicerone) è superbissimo». Poi soggiunse un bell’umore: «Figliuola legittima dell’ottava è la quinta, ma la quarta è spuria».",
+   "pdf_page": 68,
+   "edition_page": "37"
+  },
+  {
+   "id": "parte1-c02-melpomene.u093",
+   "type": "centered",
+   "it": "Trattato della quinta",
+   "pdf_page": 68,
+   "edition_page": "37"
+  },
+  {
+   "id": "parte1-c02-melpomene.u094",
+   "type": "para",
+   "it": "La quinta è consonanza alla quale vien dato attributo di perfetta per ragione di non essere soggetta a mutazione. Intanto però ella ci si presenta avanti di tre diverse specie.",
+   "pdf_page": 68,
+   "edition_page": "37"
+  },
+  {
+   "id": "parte1-c02-melpomene.u095",
+   "type": "para",
+   "it": "Bb. 1. semplice, 2. diminuita e 3. superflua. Seguono diversi modi di adoprare la quinta semplice, congiunta alle consonanze e alle dissonanze",
+   "pdf_page": 68,
+   "edition_page": "37"
+  },
+  {
+   "id": "parte1-c02-melpomene.u096",
+   "type": "para",
+   "it": "Si fa: fondamento e quinta semplice; seconda, quarta e quinta; seconda e quinta; seconda minore, quarta e quinta; seconda minore, terza maggiore e quinta; terza maggiore e quinta; terza minore e quinta; terza maggiore, quarta e quinta; terza minore, quarta e quinta; quinta e sesta maggiore; quinta e sesta minore; terza maggiore, quinta semplice e sesta maggiore; terza maggiore, quinta semplice e sesta minore; terza minore, quinta semplice e sesta minore; terza maggiore, quinta semplice e settima maggiore; terza maggiore, quinta semplice e settima minore; terza maggiore, quinta e ottava; terza minore, quinta e ottava; quarta, quinta e ottava; terza maggiore, quinta e nona; terza minore, quinta e nona; terza maggiore, quinta e nona minore; terza maggiore, sesta e nona; terza maggiore, settima e nona, ecc.[^14]",
+   "pdf_page": 68,
+   "edition_page": "37"
+  },
+  {
+   "id": "parte1-c02-melpomene.u097",
+   "type": "para",
+   "it": "Cc. Di questa specie di quinte semplici non si concede il farne due continuamente una dopo l’altra, essendo giudicato ciò errore per la troppa dolcezza che ne ricevono i sensi armonici nell’udirle.",
+   "pdf_page": 69,
+   "edition_page": "38"
+  },
+  {
+   "id": "parte1-c02-melpomene.u098",
+   "type": "para",
+   "it": "Facendosi due quinte semplici apposta senza grave necessità sarebbe reputata presunzione. Ma però non bisogna ne anco credere che due quinte o due ottave (che si trovassero in un componimento) fatte apposta, o scappate dalla penna di un compositore, abbiano forza bastante a poter distruggere il prezzo [pregio] dell’opera. Ciò dicesi poiché di non piccola minuzia vien fatto tanto rumoroso fracasso. Diciamo bensì che piuttosto dovrebbe denigrare e distruggere il merito e il pregio di certi componimenti la non giusta e slogata modulazione ne’ quali ella cammina indietro come il gambero. A tale errore è annesso il pessimo ordine col quale ella conduce sé stessa. Tal modo di fare trovasi essere già stato praticato in una quantità di miserabili scritti, il merito de’ quali vedesi inalzato sicut aquila in nubilus[^15] da’ non intelligenti partitanti dell’inerudito, quanto non elegante, compositore di essi. E tutto che sconcerto della modulazione sregolata sia un massimo errore nella musica, non se ne parla mai, anzi si lascia passare con tutta la buona pace del mondo, senza farne osservazione né conto veruno.",
+   "pdf_page": 69,
+   "edition_page": "38"
+  },
+  {
+   "id": "parte1-c02-melpomene.u099",
+   "type": "para",
+   "it": "Trovasi pure scritto tralle buone regole di contrappunto che qualche volta è meglio fare due quinte che stroppiare un motivo o un bel passo da maestro per fuggirle. Noi per tanto non consigliamo niuno a farle apposta ma se, pure facendole per ragione d’impegno, capiteranno sotto gl’occhi degli intelligenti, saranno ammirate come accortezze musicali e saranno solamente disapprovate e appuntate per errore dai rivenduglioli di musica d’altri, dei quali, non trovandosi né in fiera né in mercati una nota del suo, non temono di essere riconvenuti sul loro invisibile intendimento da chi musica professa, tutto che ciarlando si faranno credere per quello che dà il prezzo al pesce, non però altrove che sul mercato dell’ignoranza. Il tutto sia detto con buona grazia e non già per lodare chi nol merita.",
+   "pdf_page": 69,
+   "edition_page": "38"
+  },
+  {
+   "id": "parte1-c02-melpomene.u100",
+   "type": "para",
+   "it": "Dd. Si tolerano due quinte di grado, ma una buona e l’altra falsa ne’ componimenti a due; a tre non si rigettano; a quattro si concedono e (al parere nostro fanno ammirabile e risentito effetto sempre).",
+   "pdf_page": 69,
+   "edition_page": "38"
+  },
+  {
+   "id": "parte1-c02-melpomene.u101",
+   "type": "para",
+   "it": "N.B. In tempo alla breve o sia a cappella una minima in secondo tempo non salva le due quinte semplici. L’istesso è in tempo ordinario, colla sola differenza che una semiminima in tempo cattivo non salva le due quinte.",
+   "pdf_page": 70,
+   "edition_page": "39"
+  },
+  {
+   "id": "parte1-c02-melpomene.u102",
+   "type": "centered",
+   "it": "Eccezioni che sono ricevute da tutto il mondo musico",
+   "pdf_page": 70,
+   "edition_page": "39"
+  },
+  {
+   "id": "parte1-c02-melpomene.u103",
+   "type": "para",
+   "it": "Ee. Quattro crome che ascendono o discendono non salvano le due quinte.",
+   "pdf_page": 70,
+   "edition_page": "39"
+  },
+  {
+   "id": "parte1-c02-melpomene.u104",
+   "type": "para",
+   "it": "Nelle composizioni a quattro o a più parti, se sia errore il medesimo caso chi dice di sì e chi dice di no. I più e con essi molte ragioni danno il loro voto al sì. Chi scrive purgato la giudica errore. Chi dice di no inganna sé stesso e gli altri che gli credono.",
+   "pdf_page": 70,
+   "edition_page": "39"
+  },
+  {
+   "id": "parte1-c02-melpomene.u105",
+   "type": "para",
+   "it": "N.B. Due quinte come sono in questi esempi stanno benissimo. Si chiamano sincope.",
+   "pdf_page": 70,
+   "edition_page": "39"
+  },
+  {
+   "id": "parte1-c02-melpomene.u106",
+   "type": "para",
+   "it": "Ff. Due quinte della medesima specie e nell’istessa situazione stanno benissimo e sono incontravertibili.",
+   "pdf_page": 70,
+   "edition_page": "39"
+  },
+  {
+   "id": "parte1-c02-melpomene.u107",
+   "type": "para",
+   "it": "N.B.  Ne’ componimenti a otto si permette di fare due o più quinte di moto contrario, specialmente bassi con bassi: occorrendo si perdonano ancora nelle altre parti, perché quante più sono le parti più crescono le licenze, se prese in tempo opportuno, eccettuandosi i due estremi.[^16]",
+   "pdf_page": 70,
+   "edition_page": "39"
+  },
+  {
+   "id": "parte1-c02-melpomene.u108",
+   "type": "para",
+   "it": "Talvolta si permettono due quinte di moto contrario anco nelle composizioni a quattro ma di moto più contrario si permettono sempre. Di ciò parleremo a suo luogo nell’Art. III del Cap. IV.",
+   "pdf_page": 70,
+   "edition_page": "39"
+  },
+  {
+   "id": "parte1-c02-melpomene.u109",
+   "type": "para",
+   "it": "Gg. Moti da fuggirsi e altri poco lodevoli appartenenti alla quinta.",
+   "pdf_page": 70,
+   "edition_page": "39"
+  },
+  {
+   "id": "parte1-c02-melpomene.u110",
+   "type": "para",
+   "it": "Diversi di questi sopradetti moti sono da essere riputati assolutamente errori, piuttosto che due quinte fatte ad arte: ma non se ne fa caso. E perché mai non fassene caso? Perché sì o perché no chi ne sa la ragione la dica.",
+   "pdf_page": 70,
+   "edition_page": "39"
+  },
+  {
+   "id": "parte1-c02-melpomene.u111",
+   "type": "para",
+   "it": "Modo di adoprare la quinta diminuita congiunta alle consonanze e alle dissonanze",
+   "pdf_page": 70,
+   "edition_page": "39"
+  },
+  {
+   "id": "parte1-c02-melpomene.u112",
+   "type": "para",
+   "it": "Si fa: fondamento e quinta diminuita; terza maggiore e quinta diminuita; terza minore e quinta diminuita; quarta e quinta diminuita; terza minore, quinta diminuita e sesta maggiore; terza minore, quinta diminuita e sesta minore; terza maggiore, quinta diminuita e settima maggiore; terza maggiore, quinta diminuita e settima minore; terza diminuita, quinta diminuita e settima diminuita; terza diminuita, quinta diminuita, sesta maggiore e ottava, ecc.[^17]",
+   "pdf_page": 70,
+   "edition_page": "39"
+  },
+  {
+   "id": "parte1-c02-melpomene.u113",
+   "type": "para",
+   "it": "N.B. La quinta diminuita dovrebbe essere preceduta dalla sesta, ché così usavano gli antichi classici. In oggi si fa di pianta, ma non già ne’ componimenti solidi.",
+   "pdf_page": 71,
+   "edition_page": "40"
+  },
+  {
+   "id": "parte1-c02-melpomene.u114",
+   "type": "para",
+   "it": "La quinta diminuita della quale trattiamo ha corso grandissimo di esser posta nel numero delle dissonanze, ma avendo recato sempre piacere all’udito, il grande bello e risentito effetto che ella fa col suo suono, anco senza preventiva preparazione della sesta, ha fatto sì che è stata risparmiata a lei la pena di farla arrossire, collo sfregio del nome di dissonante e in quella vece è stata onorata coll’epiteto di quinta diminuita. Ciò non ostante taluno pretende d’imputarla (sebene a torto) coll’odioso nome di falsa ed imperfetta, laonde è necessario che gli studiosi sieno informati che coloro i quali così indegnamente la vituperano col chiamarla falsa e imperfetta la trattano assai peggio di quel che il mondo tratti certi ipocritini pepini moscadellati,[^18] dal viso macilento e dalla loquela affettatamente fiacca e pronunziata a bocca socchiusa, che sono stimati (da chi non gli conosce bene) i Pesamondi in Libra e i Fermasoli in Tauro.[^19] Per le quali cose (abbenché ignoranti, e maliziosi addentro sieno) si vedono ottimamente caratterizzati dal mondo idiota per satrapi del trentun pelo.[^20]Ma se poi ne facciamo l’esame giusto e la prova generale dall’osservare le loro operazioni, si bravano tutti (eccettuato nessuno) di quegli uomini de’ quali parla S. Agostino sopra il Salmo LIV nella dotta seguente forma: «Omnis malus aut ideo vivit ut corrigatur, aut ideo vivit, ut per illum bonus exerceatur».[21])",
+   "pdf_page": 71,
+   "edition_page": "40"
+  },
+  {
+   "id": "parte1-c02-melpomene.u115",
+   "type": "para",
+   "it": "Certa cosa è che almeno la nostra quinta diminuita (non ostante i nomi aggravanti a lei distribuiti) ha l’avvantaggio di contentare l’udito de’ suoi ascoltanti, ma i sopraccennati falsi picchiapetti[^22] paiono piovuti nel mondo apposta per guastare i fatti altrui sotto titolo di zelo e per ingannare chiunque con loro tratta, piuttosto che per apportare tranquillità e pace all’animo di chi a loro si fida.",
+   "pdf_page": 71,
+   "edition_page": "40"
+  },
+  {
+   "id": "parte1-c02-melpomene.u116",
+   "type": "para",
+   "it": "Hh. La quinta superflua adoprasi in diverse maniere, alcune delle quali si dimostrano ne’ seguenti esempi.",
+   "pdf_page": 71,
+   "edition_page": "40"
+  },
+  {
+   "id": "parte1-c02-melpomene.u117",
+   "type": "para",
+   "it": "La sopradetta quinta superflua si considera come uno sforzo di corda che conduce alla nota seguente, che sale di grado. Adoprasi dai compositori per uno fra gl’altri gusterellini di cantanti. Non è condannabile poiché, se si gusta rare volte e di volo, fa qualche sorte di allettamento straordinario agli uditori, ma se si spesseggia a fargli cibare con tanto sforzo, corresi rischio che l’udito loro non digerisca bene la superfluità di quella quinta e allenti il piacere che ne ritrarrebbero a usarla come la Luna di Bologna.[^23] Il Galileo dice che la quinta bacia e morde ed è come il vino dolce e piccante.[^24] Espressione non meno bella che forte dell’effetto di detta consonanza.",
+   "pdf_page": 71,
+   "edition_page": "40"
+  },
+  {
+   "id": "parte1-c02-melpomene.u118",
+   "type": "centered",
+   "it": "Trattato della sesta",
+   "pdf_page": 72,
+   "edition_page": "41"
+  },
+  {
+   "id": "parte1-c02-melpomene.u119",
+   "type": "para",
+   "it": "La sesta è consonanza (chiamata) imperfetta, perché è soggetta a mutazione o alterazione, ma con tutto ciò è piena d’armonia.",
+   "pdf_page": 72,
+   "edition_page": "41"
+  },
+  {
+   "id": "parte1-c02-melpomene.u120",
+   "type": "para",
+   "it": "Ii. Si dà di tre specie: 1. maggiore, 2. minore, 3. superflua.",
+   "pdf_page": 72,
+   "edition_page": "41"
+  },
+  {
+   "id": "parte1-c02-melpomene.u121",
+   "type": "para",
+   "it": "La sesta maggiore è aggravata col nome di cruda. Le orecchie desiderano di sentirla salire ma volendosi dal compositore può anche scendere secondo i casi.",
+   "pdf_page": 72,
+   "edition_page": "41"
+  },
+  {
+   "id": "parte1-c02-melpomene.u122",
+   "type": "centered",
+   "it": "Modi diversi di adoprare la sesta maggiore",
+   "pdf_page": 72,
+   "edition_page": "41"
+  },
+  {
+   "id": "parte1-c02-melpomene.u123",
+   "type": "para",
+   "it": "Si fa: fondamento e sesta maggiore; seconda, quarta e sesta maggiore; seconda, quarta superflua e sesta maggiore; terza maggiore e sesta maggiore; terza minore e sesta maggiore; terza minore, quarta superflua e sesta maggiore; terza maggiore, quinta semplice e sesta maggiore; terza minore, quinta semplice e sesta maggiore; terza minore, quinta diminuita e sesta maggiore; quarta semplice e sesta maggiore; quarta semplice, sesta maggiore e settima minore; terza maggiore, sesta minore e ottava; terza minore, sesta maggiore e ottava; quarta diminuita, sesta maggiore e nona, ecc.[^25]",
+   "pdf_page": 72,
+   "edition_page": "41"
+  },
+  {
+   "id": "parte1-c02-melpomene.u124",
+   "type": "para",
+   "it": "La sesta minore è regalata dall’epiteto di dolce.",
+   "pdf_page": 72,
+   "edition_page": "41"
+  },
+  {
+   "id": "parte1-c02-melpomene.u125",
+   "type": "para",
+   "it": "L’udito bramerebbe che scendesse ma piacendo al compositore può anco salire.[^26]",
+   "pdf_page": 72,
+   "edition_page": "41"
+  },
+  {
+   "id": "parte1-c02-melpomene.u126",
+   "type": "para",
+   "it": "I modi di adoprare la sesta minore congiunta alle consonanze e alle dissonanze sono dal più o meno gli stessi che quei della sesta maggiore qui sopra annotati mutatis mutandis.",
+   "pdf_page": 72,
+   "edition_page": "41"
+  },
+  {
+   "id": "parte1-c02-melpomene.u127",
+   "type": "para",
+   "it": "La sesta superflua è ingiustamente nominata barbara; chi l’ascolta bramerebbe che ella salisse ma può ancora scendere se solamente piace al compositore di saggiamente ingannare gl’uditori.",
+   "pdf_page": 72,
+   "edition_page": "41"
+  },
+  {
+   "id": "parte1-c02-melpomene.u128",
+   "type": "centered",
+   "it": "Modi diversi di adoprare la sesta superflua",
+   "pdf_page": 72,
+   "edition_page": "41"
+  },
+  {
+   "id": "parte1-c02-melpomene.u129",
+   "type": "para",
+   "it": "Si fa: fondamento e sesta superflua; terza maggiore e sesta superflua; terza maggiore, quarta superflua e sesta superflua; terza maggiore, quinta semplice e sesta superflua; quarta superflua e sesta superflua, ecc.[^27]",
+   "pdf_page": 72,
+   "edition_page": "41"
+  },
+  {
+   "id": "parte1-c02-melpomene.u130",
+   "type": "para",
+   "it": "]26] Segue una parte del periodo successivo cassata.",
+   "pdf_page": 72,
+   "edition_page": "41"
+  },
+  {
+   "id": "parte1-c02-melpomene.u131",
+   "type": "para",
+   "it": "Che queste tre specie di sesta sieno state cognominate crude, dolci e barbare poco nulla importa, poiché all’occasione propria di adoprarle le troviamo tutte ugualmente di buono effetto e favorevoli all’intenzione per cui giudiziosamente s’impiegano.",
+   "pdf_page": 73,
+   "edition_page": "42"
+  },
+  {
+   "id": "parte1-c02-melpomene.u132",
+   "type": "para",
+   "it": "Si possono fare quante seste piace al compositore miste di tutte le tre le sopradette specie.",
+   "pdf_page": 73,
+   "edition_page": "42"
+  },
+  {
+   "id": "parte1-c02-melpomene.u133",
+   "type": "para",
+   "it": "Kk. Diversi moti proibiti appartenenti alla sesta si dimostrano ne’ seguenti esempi.",
+   "pdf_page": 73,
+   "edition_page": "42"
+  },
+  {
+   "id": "parte1-c02-melpomene.u134",
+   "type": "para",
+   "it": "Diciamo di avere osservato che la sesta è un veicolo possente per passare da un tuono all’altro, con disinvoltura grandissima e senza sconcertare le orecchie di chi ascolta, quantunque fosse qualche stravaganza nella modulazione.",
+   "pdf_page": 73,
+   "edition_page": "42"
+  },
+  {
+   "id": "parte1-c02-melpomene.u135",
+   "type": "centered",
+   "it": "Trattato della settima",
+   "pdf_page": 73,
+   "edition_page": "42"
+  },
+  {
+   "id": "parte1-c02-melpomene.u136",
+   "type": "para",
+   "it": "Le settima è dissonanza ed è ricca di molte maniere di adoprarla con buono effetto.",
+   "pdf_page": 73,
+   "edition_page": "42"
+  },
+  {
+   "id": "parte1-c02-melpomene.u137",
+   "type": "para",
+   "it": "Ll. Si dà di tre specie cioè: 1. maggiore, 2. minore e 3. diminuita.",
+   "pdf_page": 73,
+   "edition_page": "42"
+  },
+  {
+   "id": "parte1-c02-melpomene.u138",
+   "type": "centered",
+   "it": "Preparazioni della settima maggiore",
+   "pdf_page": 73,
+   "edition_page": "42"
+  },
+  {
+   "id": "parte1-c02-melpomene.u139",
+   "type": "para",
+   "it": "La settima maggiore si prepara: sulla terza maggiore, sulla terza minore, sulla quinta semplice, sulla sesta maggiore, sull’ottava.",
+   "pdf_page": 73,
+   "edition_page": "42"
+  },
+  {
+   "id": "parte1-c02-melpomene.u140",
+   "type": "centered",
+   "it": "Risoluzione della settima maggiore",
+   "pdf_page": 73,
+   "edition_page": "42"
+  },
+  {
+   "id": "parte1-c02-melpomene.u141",
+   "type": "para",
+   "it": "La settima maggiore si risolve sull’unisono,[^28] sulla terza maggiore, sulla terza minore, sulla quinta, sulla sesta, sulla settima maggiore [?], sulla settima minore, sulla settima diminuita, sull’ottava.",
+   "pdf_page": 73,
+   "edition_page": "42"
+  },
+  {
+   "id": "parte1-c02-melpomene.u142",
+   "type": "para",
+   "it": "N.B. Preparazione e risoluzione comune. Preparazione e risoluzione particolare (+), esempio:",
+   "pdf_page": 73,
+   "edition_page": "42"
+  },
+  {
+   "id": "parte1-c02-melpomene.u143",
+   "type": "centered",
+   "it": "Modi diversi di adoprare la settima maggiore",
+   "pdf_page": 74,
+   "edition_page": "43"
+  },
+  {
+   "id": "parte1-c02-melpomene.u144",
+   "type": "para",
+   "it": "Si fa: fondamento e settima maggiore; seconda, quinta e settima maggiore; seconda minore, quarta e settima maggiore; terza maggiore, quinta e settima maggiore; terza minore, quinta e settima maggiore; si fa (ma con pericoloso effetto) terza maggiore, sesta maggiore, settima e ottava; terza maggiore, quinta semplice, settima maggiore e ottava; quarta semplice, settima maggiore e nona maggiore; terza maggiore, quinta semplice, settima maggiore e nona maggiore.[^29]",
+   "pdf_page": 74,
+   "edition_page": "43"
+  },
+  {
+   "id": "parte1-c02-melpomene.u145",
+   "type": "para",
+   "it": "Le preparazioni e le risoluzioni della settima minore sono appress a’ poco l’istesse che quella della settima maggiore, onde stimiamo che non sia il prezzo dell’opera la loro descrizione, rimettendo ciò alla diligenza degli studiosi.",
+   "pdf_page": 74,
+   "edition_page": "43"
+  },
+  {
+   "id": "parte1-c02-melpomene.u146",
+   "type": "para",
+   "it": "I modi diversi di adoprare la detta settima minore sono altresì gl’istessi e poco differiscono da quei di adoprare la settima maggiore di sopra dimostrata.",
+   "pdf_page": 74,
+   "edition_page": "43"
+  },
+  {
+   "id": "parte1-c02-melpomene.u147",
+   "type": "para",
+   "it": "Mm. La settima diminuitaè ad libitum del compositore il prepararla o il non prepararla, perché in tutte due i modi fa bene, se solo è fatta giudiziosamente.",
+   "pdf_page": 74,
+   "edition_page": "43"
+  },
+  {
+   "id": "parte1-c02-melpomene.u148",
+   "type": "para",
+   "it": "Nn. È stato sostenuto da un autore del secolo passato che la settima diminuita sia la più perfetta consonanza della musica non solo pel suo effetto, ma per causa degl’intervalli eguali che da una corda all’altra in essa si trovano, quando sono scritte tutte le consonanze, come dimostra il presente esempio. Notizia da prendersi ad libitum, poiché le parole a uscir di bocca e entrare nel mondo non pagano gabella e niuna di loro ha in sé tanta forza da non lasciarsi pronunziare.",
+   "pdf_page": 74,
+   "edition_page": "43"
+  },
+  {
+   "id": "parte1-c02-melpomene.u149",
+   "type": "para",
+   "it": "Oo. Movimenti della settima che fanno assai bene.",
+   "pdf_page": 74,
+   "edition_page": "43"
+  },
+  {
+   "id": "parte1-c02-melpomene.u150",
+   "type": "para",
+   "it": "Pp. Moti cattivi appartenenti alla settima non permessi dalle buone scole e in effetto fanno cattivo sentire, e però sono state giudicate (da saccenti musicali) due ottave, tuttoché annacquate sembrino a vederle scritte.",
+   "pdf_page": 74,
+   "edition_page": "43"
+  },
+  {
+   "id": "parte1-c02-melpomene.u151",
+   "type": "centered",
+   "it": "Trattato dell’ottava",
+   "pdf_page": 75,
+   "edition_page": "44"
+  },
+  {
+   "id": "parte1-c02-melpomene.u152",
+   "type": "para",
+   "it": "Tolomeo chiama equisono l’ottava. L’ottava è equisonanza e l’altre sono consonanze.",
+   "pdf_page": 75,
+   "edition_page": "44"
+  },
+  {
+   "id": "parte1-c02-melpomene.u153",
+   "type": "para",
+   "it": "L’ottava è consonanza (dicesi) perfetta. Il nome perfetta le viene attribuito dal non essere soggetta a mutazione. Noi però osserviamo che tanto la quinta quanto l’ottava (tuttoché sieno chiamate perfette) sono ciascuna di loro di tre specie: dalla qual cosa chiaramente scorgesi che sieno soggette a mutazione, come sono appunto la terza e la sesta, le quali per tal ragione sono chiamate imperfette. Ma se così è domandiamo: perché non debbonsi chiamare perfette ancora la terza e la sesta? oppure perché non dovrassi chiamare ancora imperfetta la quinta e l’ottava?",
+   "pdf_page": 75,
+   "edition_page": "44"
+  },
+  {
+   "id": "parte1-c02-melpomene.u154",
+   "type": "para",
+   "it": "Leggesi ancora che l’ottava e la quinta sono prive d’armonia e che la terza e la sesta ne sono ricchissime. Proposizione tale (al parer nostro) contradice non poco alla vantata perfezione della quinta e dell’ottava e avvicina al merito di perfezione la terza e la sesta. L’ottava e la quinta contentano l’udito con la loro perfezione ma qual male fanno all’udito la terza e la sesta colla loro pretesa imperfezione?",
+   "pdf_page": 75,
+   "edition_page": "44"
+  },
+  {
+   "id": "parte1-c02-melpomene.u155",
+   "type": "para",
+   "it": "Tronchiamo (in grazia) questo ragionamento, utile piuttosto ai curiosi che agli studiosi, e seguitiamo a bene informar questi sopra il traffico delle consonanze e delle dissonanze, perché proseguendo a ragionare sopra tal materia pare che non abbiamo la mira intenta a istruirgli, ma piuttosto di volere ostentare un certo tal qual sapere, che non lascia di presentarsi (anche in presenza dell’autore istesso) in aspetto di maestro inutile.",
+   "pdf_page": 75,
+   "edition_page": "44"
+  },
+  {
+   "id": "parte1-c02-melpomene.u156",
+   "type": "para",
+   "it": "Concludesi dunque che non solo nella musica, ma nemeno in tutto il mondo non trovasi altra consonanza perfetta ed eternamente immutabile che Dio Signore del Tutto. Ciò dice egli stesso: «Ego sum Deus, et non mater».[^30]",
+   "pdf_page": 75,
+   "edition_page": "44"
+  },
+  {
+   "id": "parte1-c02-melpomene.u157",
+   "type": "para",
+   "it": "Aristotile (parlando di musica)[^31] dice che tralle consonanze non dessi veruna altra consonanza perfetta che l’ottava, ma non allega per ragione il non esser soggetta a mutazione. Certa cosa è che il suo consono è il più puro di tutti gli altri.",
+   "pdf_page": 75,
+   "edition_page": "44"
+  },
+  {
+   "id": "parte1-c02-melpomene.u158",
+   "type": "para",
+   "it": "Le tre specie di questa dolcissima consonanza sono:",
+   "pdf_page": 75,
+   "edition_page": "44"
+  },
+  {
+   "id": "parte1-c02-melpomene.u159",
+   "type": "para",
+   "it": "Qq. 1. L’ottava semplice, 2. l’ottava diminuita e 3. l’ottava superflua.",
+   "pdf_page": 75,
+   "edition_page": "44"
+  },
+  {
+   "id": "parte1-c02-melpomene.u160",
+   "type": "para",
+   "it": "L’ottava semplice è il ritratto in piccolo della corda fondamentale e perché nello spazio interrotto che trovasi tra il fondamento e l’ottava si ricovra la sostanza di tutte le corde che per la musica scorrono, può chiamarsi assolutamente la regina e, per dir meglio, la madre di tutto quello che in sé contiene l’orbe universale armonico. Ella ci presenta la forma che racchiude in sé tutti i consoni e dissoni e le sette opere creatrici de’ dodici tuoni che debbono osservarsi nel disteso di tutti i componimenti musicali.",
+   "pdf_page": 76,
+   "edition_page": "45"
+  },
+  {
+   "id": "parte1-c02-melpomene.u161",
+   "type": "para",
+   "it": "La sopradetta ottava puossi adoprare con tutte le consonanze e dissonanze, essendo ella omogenea con tutta la squadra consona e dissona soggetta all’udito.",
+   "pdf_page": 76,
+   "edition_page": "45"
+  },
+  {
+   "id": "parte1-c02-melpomene.u162",
+   "type": "para",
+   "it": "N.B. L’ottava semplice porge all’orecchio tanta dolcezza che è proibito dalla turba filosofante della musica il farne due consecutivamente una dopo l’altra, reputandole viziose e stimando che questo sia il massimo degl’errori nel comporre: ma è il massimo degli errori il pensare così, poiché in questi nostri secoli si pratica dai compositori di farne a migliaia impunemente una dopo l’altra, senza timore né di pena né di gastigo e nemeno di niuno dispendio per il mantenimento di tal vizio musicale.",
+   "pdf_page": 76,
+   "edition_page": "45"
+  },
+  {
+   "id": "parte1-c02-melpomene.u163",
+   "type": "para",
+   "it": "Rr. È bensì permesso da’ buoni autori di fare due ottave della medesima specie situate nell’istesso luogo, come dimostriamo nel presente esempio. Ma perché darne l’esempio? E chi nol sa? Egli è scritto fino ne’ boccali di Monte Lupo.[^32] Non ostante ciò solo avvertiamo questo perché un copista di professione, ma asino in musica disse, che con tal procedere di consonanze (abbenché di situazione immobile) si formano due ottave. A lui parve di dir bene, ma parlò da ciabattino musicale: «Sutor ne ultra crepidam».[^33]",
+   "pdf_page": 76,
+   "edition_page": "45"
+  },
+  {
+   "id": "parte1-c02-melpomene.u164",
+   "type": "para",
+   "it": "Nelle composizioni a otto si permettono diverse ottave una dopo l’altra, particolarmente nei bassi, ma debbano essere di salto e di moto contrario. Vedasi l’esempio al segno (*).",
+   "pdf_page": 76,
+   "edition_page": "45"
+  },
+  {
+   "id": "parte1-c02-melpomene.u165",
+   "type": "para",
+   "it": "Nelle composizioni a quattro si permettono due ottave di moto più contrario, ma non già di moto contrario, se vogliamo secondare l’opinione degl’autori classici, alcuni de’ quali così prescrissero, ma diversi altri dissero che fosse l’istessa minestra qualunque siasi di questi due moti. Vedasi all’Art. II del Cap. IV. alla lett.a G dove dice: L’altra parte ecc.)[^34]",
+   "pdf_page": 76,
+   "edition_page": "45"
+  },
+  {
+   "id": "parte1-c02-melpomene.u166",
+   "type": "para",
+   "it": "Nelle composizioni solide, di disegno ben regolato e di stile (come dicesi) cappuccino,[^35] bisogna che sieno anche ben regolati i movimenti.",
+   "pdf_page": 77,
+   "edition_page": "46"
+  },
+  {
+   "id": "parte1-c02-melpomene.u167",
+   "type": "para",
+   "it": "Una tra l’altre cose che conferiscono alla pulizia di comporre in musica è di scansare più che sia possibile l’ottava e l’unisono in principio di battuta, eccettuati quei casi che non puossi far meglio altrimenti, ma è concesso una volta sola usarla. Tutto ciò è stato ordinato dalla Crusca Armonica[^36] con giusta ragione. Vedasi l’Art. VII del presente Cap.",
+   "pdf_page": 77,
+   "edition_page": "46"
+  },
+  {
+   "id": "parte1-c02-melpomene.u168",
+   "type": "para",
+   "it": "N.B. In tempo alla breve o sia a cappella una minima non salva due ottaveche cantano in battere, cioè in principio di battuta, quando anche fosse ripieno il tempo cattivo (cioè in aria) di quattro semiminime. L’istesso male è in tempo ordinario, con la sola differenza che una semiminima, o quattro crome e anco otto semicrome non salvano le due ottave. E ne meno le pause del valore delle sopradette figure vuolsi che non sieno bastanti a salvare le due ottave né le due quinte, come già dicemmo nel Trattato della quinta. Vedi l’esempio Ee.",
+   "pdf_page": 77,
+   "edition_page": "46"
+  },
+  {
+   "id": "parte1-c02-melpomene.u169",
+   "type": "para",
+   "it": "Vi sono molti e molti altri moti proibiti da Messer lo Scrupolo, che se gli volessimo scrivere tutti vi verrebbe a noia il leggerli.",
+   "pdf_page": 77,
+   "edition_page": "46"
+  },
+  {
+   "id": "parte1-c02-melpomene.u170",
+   "type": "para",
+   "it": "Ss. L’ottava diminuita si adopera nel seguente modo:",
+   "pdf_page": 77,
+   "edition_page": "46"
+  },
+  {
+   "id": "parte1-c02-melpomene.u171",
+   "type": "para",
+   "it": "Tt. L’ottava superflua si adopra nel seguente modo.",
+   "pdf_page": 77,
+   "edition_page": "46"
+  },
+  {
+   "id": "parte1-c02-melpomene.u172",
+   "type": "para",
+   "it": "Questa specie di ottava superflua farà meglio effetto adoprata cogli strumenti che con le voci, quantunque oggi giorno un compositore può fidarsi al valore de’ Signori Virtuosi Cantanti, trovandosi fra loro chi sa render giustizia ai componimenti, ancorché in vece di note fossero cappelli di chiodi.[^37]",
+   "pdf_page": 77,
+   "edition_page": "46"
+  },
+  {
+   "id": "parte1-c02-melpomene.u173",
+   "type": "para",
+   "it": "L’ottava superflua e l’ottava diminuita hanno fatto naufragio nelle bocche di certi compositori indiani: ma da diversi compositori nostrali sono state ripescate colla rete del buono effetto nelle riviere dell’esperienza e sostengono che, colla proprietà che ha la natura di condurre tutte le operazioni al suo fine per via de’ mezzi più prossimi e più spediti, non solamente le ottave sì superflue che diminuite sono approvate e magistralmente fatte, tuttoché a prima vista sorprendono l’occhio e l’orecchio. Si osservino gli esempi S. T. Ne si tralasci di osservare ancora altri esempi molto particolari chiamati da’ professori intelligenti le sregolate bellezze.",
+   "pdf_page": 78,
+   "edition_page": "47"
+  },
+  {
+   "id": "parte1-c02-melpomene.u174",
+   "type": "centered",
+   "it": "Trattato della nona",
+   "pdf_page": 78,
+   "edition_page": "47"
+  },
+  {
+   "id": "parte1-c02-melpomene.u175",
+   "type": "para",
+   "it": "La nona altro non è che la seconda duplicata in piccolo ma, perché si adopra dai compositori in diverse altre maniere della principale istituzione della seconda, merita avere il suo trattato a parte.",
+   "pdf_page": 78,
+   "edition_page": "47"
+  },
+  {
+   "id": "parte1-c02-melpomene.u176",
+   "type": "para",
+   "it": "Uu. La nona è dissonanza e si dà di due specie, cioè: 1. maggiore e 2. minore.",
+   "pdf_page": 78,
+   "edition_page": "47"
+  },
+  {
+   "id": "parte1-c02-melpomene.u177",
+   "type": "centered",
+   "it": "Preparazioni della nona maggiore",
+   "pdf_page": 78,
+   "edition_page": "47"
+  },
+  {
+   "id": "parte1-c02-melpomene.u178",
+   "type": "para",
+   "it": "La nona maggiore si prepara sulla terza maggiore, sulla terza minore, sulla quinta, sulla sesta, ecc.",
+   "pdf_page": 78,
+   "edition_page": "47"
+  },
+  {
+   "id": "parte1-c02-melpomene.u179",
+   "type": "centered",
+   "it": "Risoluzioni della nona maggiore",
+   "pdf_page": 78,
+   "edition_page": "47"
+  },
+  {
+   "id": "parte1-c02-melpomene.u180",
+   "type": "para",
+   "it": "La nona maggiore si risolve sulla terza maggiore, sulla terza minore, sulla quarta superflua, sulla quinta, sulla sesta, sull’ottava, ecc.",
+   "pdf_page": 78,
+   "edition_page": "47"
+  },
+  {
+   "id": "parte1-c02-melpomene.u181",
+   "type": "centered",
+   "it": "Modi diversi di adoprare la nona maggiore",
+   "pdf_page": 78,
+   "edition_page": "47"
+  },
+  {
+   "id": "parte1-c02-melpomene.u182",
+   "type": "para",
+   "it": "Si fa: fondamento e nona maggiore; terza maggiore e nona maggiore; terza minore e nona maggiore; quarta e nona maggiore; quarta, quinta e nona maggiore; quarta, sesta e nona maggiore; terza, quinta e nona maggiore; terza, quinta, sesta e nona maggiore; terza, quinta, settima e nona maggiore, ecc.[^38]",
+   "pdf_page": 78,
+   "edition_page": "47"
+  },
+  {
+   "id": "parte1-c02-melpomene.u183",
+   "type": "centered",
+   "it": "Preparazioni della nona minore",
+   "pdf_page": 78,
+   "edition_page": "47"
+  },
+  {
+   "id": "parte1-c02-melpomene.u184",
+   "type": "para",
+   "it": "La nona minore si prepara sulla terza minore, sulla quinta diminuita, sulla sesta minore.",
+   "pdf_page": 78,
+   "edition_page": "47"
+  },
+  {
+   "id": "parte1-c02-melpomene.u185",
+   "type": "centered",
+   "it": "Risoluzioni della nona minore",
+   "pdf_page": 78,
+   "edition_page": "47"
+  },
+  {
+   "id": "parte1-c02-melpomene.u186",
+   "type": "para",
+   "it": "La nona minore si risolve sulla terza maggiore, sulla terza minore, sulla quarta superflua, sulla quinta, sulla sesta, sull’ottava, sulla decima, ecc.",
+   "pdf_page": 79,
+   "edition_page": "48"
+  },
+  {
+   "id": "parte1-c02-melpomene.u187",
+   "type": "centered",
+   "it": "Modi diversi di adoprare la nona minore",
+   "pdf_page": 79,
+   "edition_page": "48"
+  },
+  {
+   "id": "parte1-c02-melpomene.u188",
+   "type": "para",
+   "it": "Si fa: fondamento e nona minore; terza maggiore e nona minore; terza minore e nona maggiore; quarta e nona minore; quarta, quinta e nona minore; quarta, sesta e nona minore; terza, quinta (e se piace) ottava e nona minore; terza, sesta e nona minore; terza, quinta, settima e nona minore, ecc.[^39]",
+   "pdf_page": 79,
+   "edition_page": "48"
+  },
+  {
+   "id": "parte1-c02-melpomene.u189",
+   "type": "centered",
+   "it": "Proibizioni di alcuni movimenti della nona",
+   "pdf_page": 79,
+   "edition_page": "48"
+  },
+  {
+   "id": "parte1-c02-melpomene.u190",
+   "type": "para",
+   "it": "Xx. Non si prepari mai la nona sull’ottava, perché risolvendola poi sulla susseguente nota del basso in ottava è assolutamente errore, peggio di due ottave.",
+   "pdf_page": 79,
+   "edition_page": "48"
+  },
+  {
+   "id": "parte1-c02-melpomene.u191",
+   "type": "para",
+   "it": "Yy. Non debbesi nemeno pretendere nel far la nona preparata sull’ottava di salvare le due ottave annacquate movendo il basso a scacco[^40] nel modo che dimostriamo nell’esempio che segue, o simile al detto, poiché sarebbe riputato non ostante errore di due ottave; né sarebbe comporre da autore corretto, anziché dal dizionario delle negligenze musicali chiamasi asinaggine un [tal] modo di procedere colla nona.",
+   "pdf_page": 79,
+   "edition_page": "48"
+  },
+  {
+   "id": "parte1-c02-melpomene.u192",
+   "type": "para",
+   "it": "Diremo da vantaggio che tal maniera nonastra[^41] non solo non è adoprata da’ buoni autori, ma nemeno ricevuta, anziché biasimata con vituperio da’ medesimi, essendo chiamata da chi intende la nona impiccata.",
+   "pdf_page": 79,
+   "edition_page": "48"
+  },
+  {
+   "id": "parte1-c02-melpomene.u193",
+   "type": "para",
+   "it": "Questo è quanto doveva necessariamente essere detto intorno alle consonanze e alle dissonanze. Resta adesso da far sapere agli studiosi che volendo indagare se vi restino altri modi da adoprarle oltre a quei che abbiamo detto, faranno bene, perché abbiamo procurato di descriverne molti, ma non abbiano preteso poi di farne un completo catalogo, essendo già noto pur troppo al mondo che la musica partorisce di giorno in giorno qualche nuova fiera.",
+   "pdf_page": 79,
+   "edition_page": "48"
+  },
+  {
+   "id": "parte1-c02-melpomene.u194",
+   "type": "heading",
+   "it": "Articolo IV",
+   "pdf_page": 80,
+   "edition_page": "49"
+  },
+  {
+   "id": "parte1-c02-melpomene.u195",
+   "type": "centered",
+   "it": "Delle licenze musicali",
+   "pdf_page": 80,
+   "edition_page": "49"
+  },
+  {
+   "id": "parte1-c02-melpomene.u196",
+   "type": "para",
+   "it": "I nove trattati del presente capitolo insegnano qual sia l’uso che dobbiamo fare delle consonanze e delle dissonanze e quali sono i moti proibiti dalla legge del buon contrappunto. Il contravvenire alle costituzioni di dette leggi è errore o licenza illecita.",
+   "pdf_page": 80,
+   "edition_page": "49"
+  },
+  {
+   "id": "parte1-c02-melpomene.u197",
+   "type": "para",
+   "it": "Le licenze, quando necessità d’impegno lo richieda, si adoprino almeno nelle parti di mezzo e, in vece di farne uso negl’estremi, è sempre meglio fuggire la necessità e l’impegno fino a mutare elezione. Ma se a sorte il componimento fosse calcolato col contrappunto sciolto e col contrappunto nuovo, come spesso suol succedere, vedasi al VII e al XIII Art. del Cap. III la loro scortese riuscita.",
+   "pdf_page": 80,
+   "edition_page": "49"
+  },
+  {
+   "id": "parte1-c02-melpomene.u198",
+   "type": "heading",
+   "it": "Articolo V",
+   "pdf_page": 80,
+   "edition_page": "49"
+  },
+  {
+   "id": "parte1-c02-melpomene.u199",
+   "type": "centered",
+   "it": "Degli intervalli che compongono le consonanze e le dissonanze",
+   "pdf_page": 80,
+   "edition_page": "49"
+  },
+  {
+   "id": "parte1-c02-melpomene.u200",
+   "type": "para",
+   "it": "Sette sono gl’intervalli dell’ottava, sempre uno meno della denominazione: onde Virgilio dice: «semptem discrimina vocum».[^42]Intendasi la proprietà e non l’improprietà, perché sperimentandosi questa proposizione sul cimbalo non debbesi toccare niun tasto nero.",
+   "pdf_page": 80,
+   "edition_page": "49"
+  },
+  {
+   "id": "parte1-c02-melpomene.u201",
+   "type": "para",
+   "it": "L’ottava contiene in tutto cinque tuoni e due semituoni maggiori; l’ottava superflua è composta di sei tuoni e un semituono; l’ottava diminuita di quattro tuoni e due semituoni; la settima maggiore di cinque tuoni e un semituono; la settima minore di quattro tuoni e due semituoni; la settima diminuita di tre tuoni e due semituoni; la sesta maggiore di quattro tuoni e un semituono; la sesta minore di tre tuoni e due semituoni; la sesta superflua di quattro tuoni e due semituoni; la quinta semplice di tre tuoni e un semituono; la quinta diminuita (chiamata falsa o imperfetta) di due tuoni e due semituoni; la quarta superflua o sia tritono costa di tre tuoni; la terza maggiore di due tuoni; la terza minore di un tuono ed un semituono; la terza diminuita di due semituoni; la seconda maggiore di un tuono; la seconda minore di un semituono; l’unisono di nulla. E tanto appunto importa il sapere a mente tutta quanta questa filastrocca, la quale è un comodissimo aiuto a far perdere il tempo a chi studia le cose importanti della musica. Ma perché dagli amatori della vanità musicale sono seccati spesso i professori con simili inutili questioni, credendole cose importantissime a sapersi a mente da chiunque compone, abbiamo voluto registrare in questo volume rompicapo tale, considerando che a tralasciar di farlo sarebbe stato giudicato da’ falsi protocinici di musica esser questo un solennissimo crimen laesae Apollines maiestatis.[^43]",
+   "pdf_page": 80,
+   "edition_page": "49"
+  },
+  {
+   "id": "parte1-c02-melpomene.u202",
+   "type": "heading",
+   "it": "Articolo VI",
+   "pdf_page": 80,
+   "edition_page": "49"
+  },
+  {
+   "id": "parte1-c02-melpomene.u203",
+   "type": "centered",
+   "it": "Delle metamorfosi o trasmigrazioni musicali",
+   "pdf_page": 80,
+   "edition_page": "49"
+  },
+  {
+   "id": "parte1-c02-melpomene.u204",
+   "type": "para",
+   "it": "Zz. Le metamorfosi o trasmigrazioni musicali sono le note che si trovano ne’ presenti esempi.",
+   "pdf_page": 80,
+   "edition_page": "49"
+  },
+  {
+   "id": "parte1-c02-melpomene.u205",
+   "type": "para",
+   "it": "I detti esempi dimostrano come le note della musica si trasmigrano una in un’altra e, tutto che la loro trasmigrazione consista in un comma, l’orecchio ci si accomoda subito. Ciò spiega che un comma di differenza non è bastante a far distinguere il preteso tuono maggiore dal minore decantato da molti: che però stimasi la via più facile il compartire il tuono in cinque quinti in vece di nove comma: ed è migliore scelta misurare il semituono maggiore in tre quinti e il minore in due (come di sopra dicemmo) per togliere ogni dubbio.",
+   "pdf_page": 80,
+   "edition_page": "49"
+  },
+  {
+   "id": "parte1-c02-melpomene.u206",
+   "type": "heading",
+   "it": "Articolo VII",
+   "pdf_page": 81,
+   "edition_page": "50"
+  },
+  {
+   "id": "parte1-c02-melpomene.u207",
+   "type": "centered",
+   "it": "Della differenza che corre fra la melodia e l’armonia",
+   "pdf_page": 81,
+   "edition_page": "50"
+  },
+  {
+   "id": "parte1-c02-melpomene.u208",
+   "type": "para",
+   "it": "Il nome armonia secondo i Politici[^44] significa unione, pace, concordia degli animi, ecc. ma secondo i musici significa congiunzione, connessione di voci o suoni in consonanza. Già dicemmo che le consonanze musicali sono l’anima dell’armonia. Le dissonanze per sé sono disarmoniche. Bene è vero che ancora elle ponno godere l’istesso privilegio di piacere e allettare come le consonanze, ogni volta e quando si addolcisca il loro dissono col prepararle e risolverle ne’ modi preposti in questo capitolo, dove trattasi della seconda, della quarta, della settima e della nona. Dunque le dissonanze unite ai detti mezzi perdono la loro asprezza e, acquistando un mirabile consono, divengono armonicamente eleganti. Coll’armonia formasi il concento: «Concentus est diversarum vocum modulatio».[^45]",
+   "pdf_page": 81,
+   "edition_page": "50"
+  },
+  {
+   "id": "parte1-c02-melpomene.u209",
+   "type": "para",
+   "it": "La melodia può chiamarsi il tesoro musicale poiché essa fornisce la musica di quella dolce cantilena della quale debbono necessariamente essere forniti, o piuttosto arricchiti, i componimenti pieni del gusto vero, che giustamente questo chiamasi a comparazione del gusto falso, cantilena tale che per l’udito passa al cuore, non è già dedotta (come dicono alcuni) dall’armonia, figlia delle consonanza, ma bensì è inventata e guidata dall’idea del musico compositore e dal suo buon gusto, anziché se mai fosse nuda e affatto spogliata di consonanze averebbe più merito per la sua purità, perché non resterebbe offuscato il suo canto da altre corde, qualche volta importune e, abbenché senza armonia, sarebbe non ostante musica. Il pretendere di voler togliere alla cantilena a voce o a suono solo l’attributo di musica, è piuttosto pazzia che ignoranza, perché è tutta materia certamente la più gustosa e intelligibile ai ricchi e ai poveri del mondo musicale. Udiamo Dante il Divino dove dice: la dolce melodia del Paradiso.[^46]",
+   "pdf_page": 81,
+   "edition_page": "50"
+  },
+  {
+   "id": "parte1-c02-melpomene.u210",
+   "type": "para",
+   "it": "Melus a mellis suavitate unde melodia quasi dulcis cantus.[^47]",
+   "pdf_page": 81,
+   "edition_page": "50"
+  },
+  {
+   "id": "parte1-c02-melpomene.u211",
+   "type": "para",
+   "it": "N.B. Non può darsi nome di melodia a quei gruppi di note insignificanti dei quali non puossi comprendere il loro inumano disegno cantandoli o sonandoli. Tali gruppi o sbalzi musicali volanti sono perlopiù di stile barbaro, ma (con fiero inganno) si chiamano di Stile Moderno. Cantandosi o sonandosi in tale stile di strafare, fa mancare quasi sempre nell’intonazione e nella pulizia e si canta o suona in confessione, cioè pian piano, ma se pure si forza suono per cavare strumento riesce crudo in modo tale da crucifiggere l’udito e il cuore degli ascoltanti, i quali, udendo quella nuova barbarie da Barba Rossa[Barbarossa] o da Attila farà loro forse qualche sorte d’impressione, ma non ne ritrarranno alcun diletto, perché senz’aria si crepa o si scoppia.[^48]",
+   "pdf_page": 81,
+   "edition_page": "50"
+  },
+  {
+   "id": "parte1-c02-melpomene.u212",
+   "type": "para",
+   "it": "Quei componimenti nei quali il compositore unisce scientificamente alla melodia l’armonia delle consonanze poste a loro luoghi, in modo tale che da queste non sia oscurato il disegno di quella, saranno considerati da chi sa i più magistrali ma da chi non sa saranno giudicati antichi. Eppure soggetti tali non dovrebbero ignorare le storie della severa antichità, ma poiché fino a questi giorni seguitano a parlare come quei quadrupedi eletti da Noè a conservare la loro specie nell’arca e pensano come la balena che fu cotanto ardita d’ingozzare in un solo boccone il profeta Giona, possiamo con tutta sicurezza credergli o ignoranti, o mentecatti.",
+   "pdf_page": 81,
+   "edition_page": "50"
+  },
+  {
+   "id": "parte1-c02-melpomene.u213",
+   "type": "heading",
+   "it": "Articolo VIII",
+   "pdf_page": 82,
+   "edition_page": "51"
+  },
+  {
+   "id": "parte1-c02-melpomene.u214",
+   "type": "centered",
+   "it": "Specificazione intorno al monocordo musico-geometrico",
+   "pdf_page": 82,
+   "edition_page": "51"
+  },
+  {
+   "id": "parte1-c02-melpomene.u215",
+   "type": "para",
+   "it": "Noi crediamo assolutamente che i nostri studiosi compositori (non già cantanti né i sonatori di semplice pratica) faranno bene a esaminare quel che con tanta aggiustatezza dimostra il grande Galileo con lo strumento chiamato monocordo nel quale assegna alle consonanze e alle dissonanze naturali le mattematiche proporzioni computate dall’essenza loro e ridotte a misura della loro prima costituzione.",
+   "pdf_page": 82,
+   "edition_page": "51"
+  },
+  {
+   "id": "parte1-c02-melpomene.u216",
+   "type": "para",
+   "it": "Una sola corda stesa sul monocordo e tastata a vuoto esibisce col suo suono la corda fondamentale del tuono che ella addita. Ex[empli] G[ratia],",
+   "pdf_page": 82,
+   "edition_page": "51"
+  },
+  {
+   "id": "parte1-c02-melpomene.u217",
+   "type": "para",
+   "it": "Figuriamoci il tuono di Gsolreut, sopra il tuono di Gsolreut dunque si formano le proporzioni nel modo che qui accenniamo.",
+   "pdf_page": 82,
+   "edition_page": "51"
+  },
+  {
+   "id": "parte1-c02-melpomene.u218",
+   "type": "para",
+   "it": "La sopradetta corda compressa e tastata in mezzo forma il suono all’ottava della corda intera avvuoto [a vuoto]. Proporzione dupla.",
+   "pdf_page": 82,
+   "edition_page": "51"
+  },
+  {
+   "id": "parte1-c02-melpomene.u219",
+   "type": "para",
+   "it": "Tastata a unterzo forma la quinta respettivamente alla corda intera avvuoto. P. sesquialtera",
+   "pdf_page": 82,
+   "edition_page": "51"
+  },
+  {
+   "id": "parte1-c02-melpomene.u220",
+   "type": "para",
+   "it": "Tastata a unquarto, forma la quarta. P. sesquiterza",
+   "pdf_page": 82,
+   "edition_page": "51"
+  },
+  {
+   "id": "parte1-c02-melpomene.u221",
+   "type": "para",
+   "it": "Tastata a unquinto forma la terzamaggiore. P. sesquiquarta",
+   "pdf_page": 82,
+   "edition_page": "51"
+  },
+  {
+   "id": "parte1-c02-melpomene.u222",
+   "type": "para",
+   "it": "Tastata a unsesto forma la terza minore. P. sesquiquinta",
+   "pdf_page": 82,
+   "edition_page": "51"
+  },
+  {
+   "id": "parte1-c02-melpomene.u223",
+   "type": "para",
+   "it": "Tastata a duequinti forma la sesta maggiore. P. superbiparziente",
+   "pdf_page": 82,
+   "edition_page": "51"
+  },
+  {
+   "id": "parte1-c02-melpomene.u224",
+   "type": "para",
+   "it": "Tastata a treottavi forma la sesta minore. P. superbiparziente terza",
+   "pdf_page": 82,
+   "edition_page": "51"
+  },
+  {
+   "id": "parte1-c02-melpomene.u225",
+   "type": "para",
+   "it": "Tastata a sette quindicesimi forma la settima mag.e P. superparziente quarta",
+   "pdf_page": 82,
+   "edition_page": "51"
+  },
+  {
+   "id": "parte1-c02-melpomene.u226",
+   "type": "para",
+   "it": "Tastata a quattro noni forma la settima minore. P. superparziente quinta",
+   "pdf_page": 82,
+   "edition_page": "51"
+  },
+  {
+   "id": "parte1-c02-melpomene.u227",
+   "type": "para",
+   "it": "La spiegazione delle dette proporzioni, delle loro forme costitutive delle vibrazioni, delle divisioni delle quantità mensurabili, delle divisioni delle loro parti, della quantità discreta e della continua, de’ generi delle proporzioni, delle cagioni radicali, della progressione de’ numeri, delle distribuzioni de’ loro accordi, e altre mille cose piuttosto appartenenti alla mattematica che alla musica, (non essendo nostro istituto la loro traduzione invitiamo i nostri studiosi a leggerle nelle opere preziose del Galileo, d’Euclide e in altri poi ma pochi autori. Chi molto autori seguita anco molto erra.[^49]Noi intanto volgendoci alla musica osserviamo che il suono è una percossa dell’aria fatta per mezzo della vibrazione. Osserviamo che la corda perquote l’aria finché ella trema e genera non uno ma più suoni, non udibili da noi per li minimi intervalli molto fra sé congiunti e ancora per la loro piacevolezza. Onde l’udito resta ingannato nella cosa che ode, come l’occhio nella cosa che vede, come se uno giri velocemente un tizzone acceso apparirà nell’aria un cerchio di fuoco.",
+   "pdf_page": 82,
+   "edition_page": "51"
+  },
+  {
+   "id": "parte1-c02-melpomene.u228",
+   "type": "para",
+   "it": "Osservammo ancora che i numeri non sono l’origine della musica, ma solo per suo [loro] mezzo furono investigati i principi naturali di essa. Osservammo ancora che i suoni hanno il loro principio dal movimento. Dunque le cose insensate e immobili, come per esempio sono i freddissimi e inanimati numeri, non hanno attività da poter generare armonia. Osservammo che la musica non abbia niuna coerenza con la mattematica, perché l’arimmetica (che ottiene il primo luogo fra le mattematiche scienze) contempla il numero come numero, cioè come numero semplice 1 2 3 4, ecc., ma la musica lo contempla come numero sonoro, appartenente solo alla sua armonia. E se invece di numeri fossero state assignate alla musica altre cifre o caratteri diversi da quei de’ numeri, averebbero nel medesimo modo sodisfatto all’intelligenza dei professori, come vedesi che suppliscono le figure delle note musicali alla riforma de’ punti che usavano gli antichi contrappunteggiando. Osservammo ancora che la musica considera la quantità.[^50] La divisione della quantità è di tre sorte, cioè arimmetica, geometrica e armonico-sonora, quest’ultima quantità si separa dall’altre due anteriori ed è quella quantità solacolla quale la musica misura la distribuzione del tempo e il valore delle dieci figure delle note musicali, cioè massima, longa, breve, semibreve, ecc. Per non lasciare la più importante osservazione di tutte le già accennate diciamo che tanto le consonanze quanto le dissonanze hanno la loro origine, o per dir meglio la loro essenza, dalle forme date loro da Dio che le costituisce tali e non dal genere delle proporzioni, o dalle vibrazioni, come stimarono alcuni, i quali ridussero solo le loro forme già esistenti sotto quei tali generi di proporzioni (il che fece Pittagora e altri), osservarono la varietà e differenza de’ loro movimenti, venendo così a definirle da loro effetti e non dalla loro cagione. Come appunto l’anima è quella che costituisce l’animale tale, secondo quella specie di cui è.",
+   "pdf_page": 82,
+   "edition_page": "51"
+  },
+  {
+   "id": "parte1-c02-melpomene.u229",
+   "type": "para",
+   "it": "È vero che dal numero fosse trovata la proporzione ma non fu però trovata la ragione per la quale si potesse provare che la natura si compiace delle consonanze e offendesi delle dissonanze. Ma, supposto il piacere di quelle e il dispiacere di queste, fu mostrato per via delle proporzioni l’essere di amendue. Dunque la cagione radicale perché piacciono le consonanze e dispiacciono le dissonanze, proviene dalla necessità della costituzione naturale e non dal genere delle proporzioni.",
+   "pdf_page": 83,
+   "edition_page": "52"
+  },
+  {
+   "id": "parte1-c02-melpomene.u230",
+   "type": "para",
+   "it": "Diversi autori affermano che la proporzione è la causa formale intrinseca e propinqua delle consonanze e che il numero è la causa universale estrinseca e remota.[^51] Definizione tale non è a priori, ma a posteriori, perché le consonanze e le dissonanze ci sono date e inserite dalla natura, e (come dicemmo prima) da Dio, di maniera che, quantunque dai mattematici non fosse stato ritrovato o speculato sotto quali proporzioni erano le consonanze e le dissonanze, sarebbero state tuttavia consonanze e dissonanze nel medesimo modo, e l’aver trovato e mostrato ancora sotto quali ragioni di numeri sono le consonanze e le dissonanze non ha causato l’essenza delle medesime. Dunque non si può dire che le consonanze e le dissonanze sono effetto delle proporzioni e del numero, ma che sieno state ordinate e conformate all’organo del nostro udito dalla medesima natura. Se Amerigo Vespucci, il Colombo, il Cortese[^52] e altri scoprirono i paesi incogniti non però gli crearono, ma solo gli palesarono, onde non possiamo dire che l’essere di quei paesi, che nuovamente apparvero ed esistono, fosse causato dalla cognizione che ne diedero i loro ritrovatori. All’istesso proposito diciamo che la cosmometria dividesi in due parti, cioè cosmografia e geografia. Il cosmografo misura la sfera per gradi e minuti e dimostra che i luoghi terrestri sono subalternati dai celesti ecc. Il geografo misura la Terra a leghe e a miglia e con una carta geografica (allineata secondo l’arte sua) dimostra il globo della Terra, «pingens in parvo totum volumine mundum»[^53] e ne fa la descrizione. Ma non per questo può pretendere d’aver creato il mondo né le balene del Baltico e tantomeno i coccodrilli del Nilo.",
+   "pdf_page": 83,
+   "edition_page": "52"
+  },
+  {
+   "id": "parte1-c02-melpomene.u231",
+   "type": "para",
+   "it": "Già abbiamo lume bastante per vedere senza occhiali che le mattematiche discipline non abbiano mai avuto luogo nella sublime sfera dell’arte scientifica[^54] e di questo ne sono stravalidissimi testimoni Pittagora e il Galileo. E pure con tutto ciò non ostante uno Non so chi, o maestro di cappella, o che ha voluto fare da maestro di cappella, ha preteso di far credere al mondo, che Madama la Musica debba essere raccomandata alla protezione dell’arimmetica, della geometria, dell’algebra e della cabala accioché si degnino di ammaestrarla nelle musicali dottrine. Ella per tanto ha saputo schivare il falso consiglio di quel Non so chi, per la qual cosa ha determinato di restarsene nell’armonico cerchio del cielo ond’ella nacque e non ha voluto abbassarsi a studiare sotto quelle terresti maestre, sapendo per esperienza che chiunque musico ascoltò i loro mendaci precetti precipitossi nel baratro della confusione e mai più non seppe trovare la scala per tornare in su a vedere il chiarore della verità musicale.",
+   "pdf_page": 84,
+   "edition_page": "53"
+  },
+  {
+   "id": "parte1-c02-melpomene.u232",
+   "type": "para",
+   "it": "… Facilis descensus Averno.",
+   "pdf_page": 84,
+   "edition_page": "53"
+  },
+  {
+   "id": "parte1-c02-melpomene.u233",
+   "type": "para",
+   "it": "Noctes atque dies patet atri ianua Ditis;",
+   "pdf_page": 84,
+   "edition_page": "53"
+  },
+  {
+   "id": "parte1-c02-melpomene.u234",
+   "type": "para",
+   "it": "sed revocare gradum superasque evadere ad auras,",
+   "pdf_page": 84,
+   "edition_page": "53"
+  },
+  {
+   "id": "parte1-c02-melpomene.u235",
+   "type": "para",
+   "it": "hoc opus, hic labor est.[^55]",
+   "pdf_page": 84,
+   "edition_page": "53"
+  },
+  {
+   "id": "parte1-c02-melpomene.u236",
+   "type": "para",
+   "it": "Quel medesimo Non so chi il quale ha preteso di inventare cose ammirabili e nuove, framischiando le mattematiche discipline agli studi della musica, altro non ha fatto che seminare mille dispute tra professori di amendue le professioni, e il frutto maggiore di quella sementa è stato che il suo agricoltore confondendosi si è scordato di sé medesimo.",
+   "pdf_page": 84,
+   "edition_page": "53"
+  },
+  {
+   "id": "parte1-c02-melpomene.u237",
+   "type": "para",
+   "it": "[Et] eunt homines admirari alta montium, et ingentes fluctus maris,",
+   "pdf_page": 84,
+   "edition_page": "53"
+  },
+  {
+   "id": "parte1-c02-melpomene.u238",
+   "type": "para",
+   "it": "et latissimos lapsus fluminum et oceani ambitum et giros syderum et relinquunt se ipsos.[^56]",
+   "pdf_page": 84,
+   "edition_page": "53"
+  },
+  {
+   "id": "parte1-c02-melpomene.u239",
+   "type": "para",
+   "it": "Per non iscordarsi ancora noi di noi medesimi vogliamo proseguire il nostro tema, consigliando a ciascuno che vuol darsi alla bell’arte scientifica di non fidarsi tanto alla teorica musicale e di non applicarsi sì lungamente che perda di vista la pratica, che finalmente è il termine a cui aspirar dee la teorica, giaché la musica ha per suo fine primario il dilettar l’orecchie col canto, col suono, col gusto, colle idee […], col giudizioso maneggio della circolazione delle consonanze, delle dissonanze, delle fughe, delle invenzioni, con adattarsi poi alle qualità e allo stile dei componimenti o da chiesa, o da camera, o da teatro e non coll’uso del solo intelletto, colle speculazioni teoriche e astratte dalla materia. Chi è più teorico che pratico è facile a morir di fame. La teorica sola non dà gusto ai contadini, cioè a chi non sa. L’arte a chi non ha buon gusto né buon giudizio guasta il capo per sempre, e a chi ha l’uno e l’altro per un gran tempo. Il buon gusto e il buono orecchio non s’insegna, perché consiste nella disposizione naturale di ciascuno. Il buon giudizio o senso comune non è dato a tutti; onde Marziale per bella metafora dice:",
+   "pdf_page": 84,
+   "edition_page": "53"
+  },
+  {
+   "id": "parte1-c02-melpomene.u240",
+   "type": "para",
+   "it": "Non unicuique datum est habere nasum.[^57]",
+   "pdf_page": 84,
+   "edition_page": "53"
+  },
+  {
+   "id": "parte1-c02-melpomene.u241",
+   "type": "centered",
+   "it": "Avvertimento importantissimo",
+   "pdf_page": 84,
+   "edition_page": "53"
+  },
+  {
+   "id": "parte1-c02-melpomene.u242",
+   "type": "para",
+   "it": "Eravi tempo fa (ma non già presentemente) chi si vantava di esser maestro di musica, cioè compositore e, non consistendo tutto il suo merito in altro che nella pura cognizione delle consonanze e delle dissonanze, aveva non ostante la temerità d’imbarcarsi sulla famosa nave intitolata la Prosunzione e solcando a vele gonfie l’onde del Mare Ionico[^58] era spinto dal Vento Favonio[^59] nel Porto de’ Consonanzisti. Quivi giunto e sbarcato senza pagar matricola era cortesemente ricevuto da Sig.r Ammiraglio Non plus ultra.",
+   "pdf_page": 84,
+   "edition_page": "53"
+  },
+  {
+   "id": "parte1-c02-melpomene.u243",
+   "type": "para",
+   "it": "Il soprapromesso Avvertimento consiste nel far sapere a chi musica studiache la semplice cognizione del consono e del dissono non basta per appropriarsi il nome di maestro. L’essere caratterizzato con nome di maestro non fa grande onore al musico, avvengaché maestro ancora chiamasi tanto il maestro di giustizia quanto il maestro di cappella, di solo titolo cioè ecc.",
+   "pdf_page": 85,
+   "edition_page": "54"
+  }
+ ],
+ "footnotes": [
+  {
+   "marker": "1",
+   "text": "Cfr. Cap. I, Articoli V-VI.",
+   "pdf_page": 59,
+   "edition_page": "28"
+  },
+  {
+   "marker": "2",
+   "text": "Contrapposizione di due elementi che, nella loro azione contrastante, accrescono la loro forza. Cfr. Cap. IX, nota 8 e Parte Seconda, nota 111.",
+   "pdf_page": 60,
+   "edition_page": "29"
+  },
+  {
+   "marker": "3",
+   "text": "I simboli, impiegati negli scritti di astrologia e sull’armonia delle sfere, rappresentano in ordine scalare: Saturno, Giove, Marte, Sole, Venere, Mercurio e la Luna decrescente.",
+   "pdf_page": 61,
+   "edition_page": "30"
+  },
+  {
+   "marker": "4",
+   "text": "Segue un passo, cassato, del paragrafo successivo.",
+   "pdf_page": 61,
+   "edition_page": "30"
+  },
+  {
+   "marker": "5",
+   "text": "Briareo figlio del Cielo e della Terra, dice Omero che Nerèo dio marino, Giunone, Nettuno e Pallade congiurassero di fabbricare una catena per tirar fuora con essa Giove dal cielo, ed essendone avvertito Giove da Teti dea del mare chiamò Briareo in suo aiuto, il quale impaurì talmente i congiurati, che lasciata l’impresa fuggiro tutti a rotta di collo. Favole e bugie ingegnose permesse tanto ai poeti, quanto a noi che trattiamo del plausibile scherzo della musica.",
+   "pdf_page": 61,
+   "edition_page": "30"
+  },
+  {
+   "marker": "9",
+   "text": "Figlio della Notte, personificazione della maldicenza, era pieno di rabbia non riuscendo a trovare un difetto in Venere.",
+   "pdf_page": 64,
+   "edition_page": "33"
+  },
+  {
+   "marker": "10",
+   "text": "SEVERINO BOEZIO, De institutione musica libri quinque, I, 21.",
+   "pdf_page": 65,
+   "edition_page": "34"
+  },
+  {
+   "marker": "11",
+   "text": "Nel manoscritto segue: «Si fa raccolta di più o» cassato.",
+   "pdf_page": 66,
+   "edition_page": "35"
+  },
+  {
+   "marker": "13",
+   "text": "«L’uso t’insegnerà più cose».",
+   "pdf_page": 66,
+   "edition_page": "35"
+  },
+  {
+   "marker": "15",
+   "text": "«Come l’aquila tra le nubi».",
+   "pdf_page": 69,
+   "edition_page": "38"
+  },
+  {
+   "marker": "16",
+   "text": "Le voci esterne.",
+   "pdf_page": 70,
+   "edition_page": "39"
+  },
+  {
+   "marker": "18",
+   "text": "Bambini vivacissimi, qui per saccenti e che fingono. Il sapore moscadellato è quello del vino moscadello di Montalcino.",
+   "pdf_page": 71,
+   "edition_page": "40"
+  },
+  {
+   "marker": "19",
+   "text": "Riferiti agli astrologi saccenti.",
+   "pdf_page": 71,
+   "edition_page": "40"
+  },
+  {
+   "marker": "20",
+   "text": "Scherzoso per dire: con poca barba, poco colti e poco saggi.",
+   "pdf_page": 71,
+   "edition_page": "40"
+  },
+  {
+   "marker": "21",
+   "text": "AGOSTINO,Enarrationes inPsalmos,LIV: «Ogni malvagio o vive per essere ricondotto sulla retta via, o vive affinché chi è buono si eserciti per mezzo suo».",
+   "pdf_page": 71,
+   "edition_page": "40"
+  },
+  {
+   "marker": "22",
+   "text": "Persone ipocrite e false.",
+   "pdf_page": 71,
+   "edition_page": "40"
+  },
+  {
+   "marker": "23",
+   "text": "Si riferisce, forse, all’alchemica Pietra di Bologna o Pietra di Luna che emana una debole luminosità ed è usata in cristalloterapia.",
+   "pdf_page": 71,
+   "edition_page": "40"
+  },
+  {
+   "marker": "24",
+   "text": "GALILEO GALILEI,Discorsi e dimostrazioni matematiche intorno a due nuove scienze, Leida, Elzevier, 1638, pp. 97-108, Scienza nuova prima, intorno alla resistenza dei corpi solidi all’essere spezzati. Giornata prima.",
+   "pdf_page": 71,
+   "edition_page": "40"
+  },
+  {
+   "marker": "28",
+   "text": "Sull’ottava.",
+   "pdf_page": 73,
+   "edition_page": "42"
+  },
+  {
+   "marker": "30",
+   "text": "Passo non identificato.",
+   "pdf_page": 75,
+   "edition_page": "44"
+  },
+  {
+   "marker": "31",
+   "text": "ARISTOTELE, De sensu, III-VIII passim.",
+   "pdf_page": 75,
+   "edition_page": "44"
+  },
+  {
+   "marker": "32",
+   "text": "Montelupo Fiorentino, località toscana celebre per la produzione di ceramiche con motti dipinti.",
+   "pdf_page": 76,
+   "edition_page": "45"
+  },
+  {
+   "marker": "33",
+   "text": "Così disse Apelle a un rattacconatore di scarpe, che pose bocca male a proposito in un opera di quel famoso pit- tore. Storia nota abbastanza. [«Ciabattino non andare oltre le scarpe», ossia: non parlare a vanvera.]",
+   "pdf_page": 76,
+   "edition_page": "45"
+  },
+  {
+   "marker": "34",
+   "text": "Il passo cui si fa riferimento non esiste.",
+   "pdf_page": 76,
+   "edition_page": "45"
+  },
+  {
+   "marker": "35",
+   "text": "Lo stile cappuccino, ossia uno stile sobrio e severo.",
+   "pdf_page": 77,
+   "edition_page": "46"
+  },
+  {
+   "marker": "36",
+   "text": "Evidente riferimento alla celebre Accademia della Crusca fiorentina fondata nel 1582-1583.",
+   "pdf_page": 77,
+   "edition_page": "46"
+  },
+  {
+   "marker": "37",
+   "text": "Altra espressione colorita ispirata dalla somiglianza tra le note musicali e la testa arrotondata dei chiodi.",
+   "pdf_page": 78,
+   "edition_page": "47"
+  },
+  {
+   "marker": "40",
+   "text": "Per gradi congiunti in entrambe le voci.",
+   "pdf_page": 79,
+   "edition_page": "48"
+  },
+  {
+   "marker": "41",
+   "text": "Termine dispregiativo coniato da Veracini in riferimento all’uso scorretto della nona.",
+   "pdf_page": 79,
+   "edition_page": "48"
+  },
+  {
+   "marker": "42",
+   "text": "VIRGILIO, Aeneidos, VI, 645-646: «Obloquitur numeris septem discrimina vocum». «Sette nervi [corde] diversi insieme uniti».",
+   "pdf_page": 80,
+   "edition_page": "49"
+  },
+  {
+   "marker": "43",
+   "text": "«Crimine di lesa apollinea maestà». Adattamento della locuzione giuridica «crimen laesae maiestatis».",
+   "pdf_page": 80,
+   "edition_page": "49"
+  },
+  {
+   "marker": "44",
+   "text": "Riferimento agli otto libri aristotelici della Politica.",
+   "pdf_page": 81,
+   "edition_page": "50"
+  },
+  {
+   "marker": "45",
+   "text": "BACCHIO SENIORE,Bacchii senioris introductio artis musicae. [In MARCUS MEIBOM, Antiquae musicae auctores septem, Amstelodami, apud Ludovicum Elzevirium, 1652, vol. II, VI.]: «Il concento è una modulazione di voci diverse».",
+   "pdf_page": 81,
+   "edition_page": "50"
+  },
+  {
+   "marker": "46",
+   "text": "Cfr. Paradiso, XXIII, 97, 109.",
+   "pdf_page": 81,
+   "edition_page": "50"
+  },
+  {
+   "marker": "47",
+   "text": "FRANCHINO GAFFURIO,Theorica musicae, Milano, Pietro Lomazzo, 1492, libro V, cap. 2: «Melus enim a mellis suavitate dictus est: inde melodia quasi dulcis cantus». «Melos deriva dalla dolcezza del miele, quindi la melodia è come un dolce canto».",
+   "pdf_page": 81,
+   "edition_page": "50"
+  },
+  {
+   "marker": "48",
+   "text": "O si crepa o si scoppia «est idem per diversa».",
+   "pdf_page": 81,
+   "edition_page": "50"
+  },
+  {
+   "marker": "49",
+   "text": "Passo incerto.",
+   "pdf_page": 82,
+   "edition_page": "51"
+  },
+  {
+   "marker": "50",
+   "text": "Il passo è parafrasato da uno scritto di Agostino Steffani, “amico” di Veracini. (Cfr. Proemio), pubblicato ad Amsterdam nel 1695: AGOSTINO STEFFANI,Quanta certezza abbia da’ suoi principii la musica, Amsterdam, 1695, s.e., ediz. moderna a cura di Michele Geremia, Diastema, 2011, pp. 14-15: «[La musica] è tale perché considera la quantità oggetto universale di tutte le matematiche. Ella è subalterna dell’aritmetica perché ha tutte tre le condizioni che si ricercano in questa subordinazione. Ella ha l’oggetto comune con l’aritmetica ed è il numero; in quest’oggetto non è che una differenza accidentale, perché l’aritmetica contempla il numero come numero, cioè numero semplice, 1, 2, 3, 4, e la musica lo contempla come numero sonoro, cioè numero relato o proporzione, come 1 comparato al 2, 2 al 3, 3 al 4, ecc., e finalmente tutti i principii della musica sono presi da quelli dell’aritmetica sua subalternante, come i curiosi possono vedere, senza ch’io m’affatichi a farne qui un’infilzata».",
+   "pdf_page": 83,
+   "edition_page": "52"
+  },
+  {
+   "marker": "51",
+   "text": "Si veda ad esempio GIOSEFFO ZARLINO,Le Istitutioni harmoniche, Venezia, Francesco Senese, 1562, Parte prima, Cap. XLI, p. 55; ediz. moderna: L’istituzioni armoniche, a cura di Silvia Urbani, s.l., Diastema, 2011: «La proportione adunque è la causa formale, intrinseca e propinqua delle consonanze, e il numero è la causa universale estrinseca e remota».",
+   "pdf_page": 83,
+   "edition_page": "52"
+  },
+  {
+   "marker": "52",
+   "text": "Hernán Cortés (1485-1547), navigatore e conquistatore spagnolo del Messico.",
+   "pdf_page": 83,
+   "edition_page": "52"
+  },
+  {
+   "marker": "53",
+   "text": "AGRIPPA VON NETTESHEIM, Ungewissheit und Eitelkeit aller Künste und Wissenschaften, Kapitel XXVII, p. 106, De cosmimetria oder Von der Weltbeschreibung, Antwerpen, 1530 e Köln, s.e. 1713, p. 106: «Rappresenta in piccolo il mondo intero nella sua ampiezza».",
+   "pdf_page": 83,
+   "edition_page": "52"
+  },
+  {
+   "marker": "54",
+   "text": "Osservazione strana che viene contraddetta più avanti.",
+   "pdf_page": 84,
+   "edition_page": "53"
+  },
+  {
+   "marker": "55",
+   "text": "Sentenza del vero poeta del musico o del vero filosofo. [VIRGILIO, Aeneidos, VI, 126: «Agevole è la discesa all’Averno. / Notte e giorno sta spalancata la porta dell’atro Dite; / ma tornar sui propri passi e uscir all’aria aperta, / ecco l’impresa, ecco il problema».]",
+   "pdf_page": 84,
+   "edition_page": "53"
+  },
+  {
+   "marker": "56",
+   "text": "S. Agostino nelle Confessiones [X, 8]: «Vanno gli uomini ad ammirare le vette dei monti, gli imponenti flutti del mare, le amplissime correnti dei fiumi, la vastità dell’oceano, le orbite degli astri e vi si smarriscono».",
+   "pdf_page": 84,
+   "edition_page": "53"
+  },
+  {
+   "marker": "57",
+   "text": "MARZIALE, Epigrammata, 1, 41,18: «Non cuicumque datum est habere nasum». «Non a tutti è stato concesso avere naso», ossia avere buon gusto e intuito.",
+   "pdf_page": 84,
+   "edition_page": "53"
+  },
+  {
+   "marker": "58",
+   "text": "Mare Ionico ondeggia tra la bassa Calabria e Corfù.",
+   "pdf_page": 85,
+   "edition_page": "54"
+  },
+  {
+   "marker": "59",
+   "text": "Ventus subsolanus [ossia di Levante].",
+   "pdf_page": 85,
+   "edition_page": "54"
+  }
+ ]
+}

@@ -1,0 +1,716 @@
+{
+ "id": "parte1-c05-tersicore",
+ "units": {
+  "parte1-c05-tersicore.u001": {
+   "en": "TERSICORE",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Terpsichore, Muse who 'moves, commands, and augments the affects' in the Ausonian catalogue quoted in the Proem, presides over the true fugue — for Veracini the wisest and most elevated form of music, the royal genre that rules the affections. The chapter opens with the treatise's most grandiose Parnassian proem."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u002": {
+   "en": "Chapter Five",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u003": {
+   "en": "On the true fugue",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Fuga vera is Veracini's ideal: the genuine, well-ordered fugue, as against the false, palliative, prolix, and monstrous species of Chapter VI. The term is broader than the modern genre: any regulated imitation that meets his requirements, including the ricercar and the concerted capriccio treated below."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u004": {
+   "en": "Preliminary discourse",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u005": {
+   "en": "Since we must treat of the fugue we shall show its ways at large and shall say a great many things which have never yet been written, although they are true and necessary to be known; and if they are well understood and diligently observed by the students of music in composing, we hope they will not repent the time spent in reading them, since they are most learned institutes for directing the composition of the musical fugue upon its just course, it being (without comparison) the most difficult of all others to unfold with modest moderation.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u006": {
+   "en": "Blessed is he who understands and knows how to pass straight along the royal path of the fugue, which is seen enamelled with precious gems of harmonic science: for the dispassionate world, intelligent of the truth, would condemn Fame as too avaricious a rewarder of the merit of so rare a musico-harmonic pilgrim (who with his shining pomp knows how to put to flight the darkness of music) if she did not hymn him unwearyingly with her golden trumpets as the most excellent composer of all the others; and Glory shall be scolded in her mind as too sluggish if she delays a single moment in offering with arch-swiftness an adamantine seat to so sublime a subject, rendered worthy by his study of being placed among the Pindo-Thessalian demigods;[^1] and finally, if ever Envy should wish to exercise her livid fury by opposing the universal approval of the excellence of the works of that decreed virtuoso, it shall be the care of just and magnanimous Apollo to shoot with fire that Hydra of a thousand reviving heads, and the same hand that once hurled its burning thunderbolts against the proud Giants in the Valley of Hegra[^2] shall know how to encircle with its ever-green laurel the temples of that poor follower of his studies, by means of which whoever cultivates them may ascend to the fatherland of the heroes, who crowned with immortal wreath are admired and shall be admired in every age.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The chapter's Parnassian proem: Fame, Glory, Envy's Hydra, Apollo, and the Giants of Hegra frame the composer of true fugue as a hero who 'puts to flight' (fugare) musical darkness and is seated among the demigods of Pindus. Arcivelocemente ('arch-swiftly') is one of Veracini's piled arci- coinages; the period is kept, as the pile-up is the argument."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u007": {
+   "en": "… sertisque recentibus halant.[^3]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Virgil, Aeneid I.417: 'and they breathe perfume of fresh garlands.' Left in Latin; Zanotelli identifies the verse."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u008": {
+   "en": "So much and more does whoever is possessor of the ways of the fugue deserve — the name of which is often found written upon feeble musical rough notebooks, but very often still, or almost never, the composition does not answer to the title of fugue.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u009": {
+   "en": "Titulo tenus, et non rei…[^4]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "'As to the title, and not as to the thing': a scholastic tag for names that do not match the substance. Left in Latin."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u010": {
+   "en": "This most wise directress of good compositions ought (in truth) to be called the marrow of music; but because the ancient musical archimandrites[^5] observed that her motions are fugitive, they would have her called fugue, those fountains of science concluding that she takes her etymology from the verb to flee — and not without reason, since, such a composition being able to be made in two, three, four and more voices and more instruments, they observed that the parts concerned in the fugue vie with one another to sing the undertaken subject that composes it, proceeding in such a manner as if they made a scramble of flight one after another, fearing to be hindered by their companions from singing it again many times. Be it well noted, therefore, that our aforesaid first masters meant to give the name of fugue to that composition which in this genre has all the requirements due to it, and not to those fugues made without any reflection or observation or rule. Some time ago, when certain Lombard virtuosi met with a fugue badly made, whether by the composer's negligence or by his incompetence, they called it (in derision) by the name of Fugazza.[^6]",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "The fugue is 'the marrow of music' — Veracini's master-claim for the genre, which Hill restates as the marrow or essence of music. Fuggire (to flee) supplies the first etymology: the parts chase one another. Fugazza is an invented jibe, left untranslated.",
+     "source": "Hill, p. 297"
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u011": {
+   "en": "They said also that the fugue takes its etymology from the verb to put to flight. In sequel to this the celebrated Buggiaschi[^7] writes that when the fugue is good and well made it puts to flight, that is, it drives out, the devil, since he, being the fiercest enemy of concord and of harmony, takes fright at seeing a quantity of rules so well united and so well combined, from which results the most excellent event that can be desired in music. And the same Buggiaschi goes on to say that if then the fugue is false and ill made it sets the devil dancing again and puts the listeners to flight, because in their fleeing they call upon him saying: What the devil of thieving music is this ever? Fugues made with the axe deserve the hatchet and the saw, or better still, the fire; and for this we take it to heart and will have all care in the present chapter to insinuate the manner of making fugues and of refining them with the sharpest file that Apollo, sharpener of rare wits, ever employed,[^8] so that our students may not engage themselves to set the title of fugue upon those compositions that would contradict in all and through all the following opinion of the rhetoricians: «Fuga est aversio a malo».[^9]",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Buggiaschi is an invented mock-authority (the name hints at buggia, a fib). The double etymology fuggire/fugare — to flee and to put to flight — is the chapter's governing pun: a good fugue routs the devil, a bad one routs the audience. The Latin tag is left in the text."
+    },
+    {
+     "type": "linguistic",
+     "text": "«Fuga est aversio a malo»: 'Flight is aversion from evil' — Aquinas, as Zanotelli notes. Veracini lifts a moral definition of fuga to police the musical genre."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u012": {
+   "en": "Whoever has a genius for making fugues and for conducting every other composition of his into the Temple of Applause must take the trouble of observing these our advertisements, since in dictating them we have trusted to the learned promise of St Paul, who says: «Seminatur quod animale est: et resurget quod spiritale est»,[^10] whence nothing is wanting but the diligence of whoever studies in order to strike the point of the target.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Veracini's Latin paraphrases 1 Corinthians 15:44; Zanotelli prints the Vulgate. Left in Latin: 'It is sown a natural body; it shall rise a spiritual body' (Douay-Rheims). Practice is the seed; the fugue that rises from it is the spiritual body."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u013": {
+   "en": "Article I",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u014": {
+   "en": "In what the fugue consists, and its examples",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u015": {
+   "en": "Let it be permitted us to recall (to whoever reads and takes kindly these our writings, such as they are) the teaching that the supreme Aristotle offers us in the First of Firsts,[^11] where he says that there is a saying everything and a saying nothing. It appears to us that that philosopher full of high genius[^12] who wrote marvellously in every doctrine did not exclude from his admirable works speaking also of musical compositions; we therefore explain (according to his saying) that in the true fugue consists the saying everything; then in the following chapter we shall likewise explain what the false fugue may be, in whose malignant symptoms is gathered the saying nothing.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u016": {
+   "en": "The true fugue is reduced to three species, which, although they have diverse name and style, must never degenerate from the good rules, in order to preserve the polish that is required by the best of all the good compositions that music boasts.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u017": {
+   "en": "The first of these three species is called true fugue.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u018": {
+   "en": "The true fugue is an art of modulating in good order and of subtly connecting every musical artifice whatsoever, above and below the subjects proposed by the composer, in order to build a sumptuous composition. In it no wasted note must be found, that is, one that is not to the purpose and does not answer to the promises it has indicated. It may be composed in all the tones and in all the musical meters, none reserved.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "First use in this chapter of modulazione and tuono: modulation is the orderly conduct of the melody through the degrees of the elected tone (mode), not a Romantic change of key; 'tones' are the church modes / tonal frames, never 'keys' unless the context is unambiguously modern-tonal. 'Musical meters' renders tempi musicali."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u019": {
+   "en": "A. Example of the true fugue on five subjects.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Example A, the unascribed five-subject instrumental fugue. Hill notes that it presents its subject twice in bare octaves in all four instruments — melancholy, almost morbid — with a marked dissonant cross-relation the text never explains.",
+     "source": "Hill, pp. 304–307"
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u020": {
+   "en": "The second species of the true fugue is called ricercar.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Ricercar (retained): the grave, exploratory learned fugue, 'the religious gravity of the ricercars.' Veracini ranks it above ordinary fugue in strictness of order and counterpoint."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u021": {
+   "en": "The ricercar must stand at the full rigour of order and of counterpoint; besides which flutterings of song are not permitted in it, but the good composer must make it proceed with serious Palestrina gravity, interlocking it with the above-mentioned double counterpoints. It is the composition that requires more observation in the use of the rules than all the others, whence it may be called (so to speak) a composition of the Anchoritic Order[^13] and the Theology of Music.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Gravità palestinesca: Palestrina style, the stile a cappella palestinesco. Veracini's spelling Palestina is normalised silently. The Anchoritic Order (Ordine Anacoretico) is his joke for a composition stripped of superfluity, as of a hermit's cell — Zanotelli's note covers the sense."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u022": {
+   "en": "This sublime composition[^14] is written in time alla breve, or, as we would say, a cappella. It admits two systems, the first of which is that ricercar which conducts with it to the end all the thoughts it has taken from the very beginning and introduced thereafter, and with them wishes constantly to remain. Its second system is that which takes and then leaves in their place the thoughts introduced, passing to others anew, according to the exigency of the new words that follow.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u023": {
+   "en": "B. Example of the ricercar on five subjects, first system.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u024": {
+   "en": "[example follows]",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u025": {
+   "en": "N.B. Example of the ricercar of the second system.[^15]",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "The two Crucifixus ricercars (systems one and two) are highly chromatic, with sharp dissonances and cross-relations; Hill takes them as Veracini's latest works, in his own neo-Palestrina style, and possibly performable at his Florentine churches. Zanotelli's note documents Niccolò Valenti sending a Crucifixus to Padre Martini in 1760.",
+     "source": "Hill, pp. 307, 313"
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u026": {
+   "en": "The third species of the true fugue is called concerted capriccio.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Capriccio concertato is Veracini's third species of true fugue: the same rules as fugue and ricercar, but admitting invented 'caprices' that converse with the principal subjects. Retain capriccio; do not confuse with the violinist's unaccompanied show-passage he is about to denounce."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u027": {
+   "en": "The capriccio has the same rules as the true fugue and the ricercar: but there is admitted in it the entrance of divers caprices grafted on by the invention of the provident composer, so that they may converse with the principal subjects of this composition. To make it well one must know a great deal, much idea and tasteful variety.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u028": {
+   "en": "C. Example of the capriccio on four subjects",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Example C, 'Fuga o capriccio con quattro soggetti': Hill notes three triply-invertible subjects, circle-of-fifths harmony, and dramatic homophonic climaxes out of character with the strict fugal style of the early eighteenth century.",
+     "source": "Hill, pp. 304–307"
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u029": {
+   "en": ".",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u030": {
+   "en": "N.B. To call by the name of capriccio those passages, arpeggios and sequence of things one after another without texture or any conclusion, which consist in a quantity of notes heaped up without rhyme or reason, is nothing other than a tolerated abuse, but sometimes unseasonably applauded by whoever judges in music without having even seen the covers of the musical pandects.[^16] This sort of pretended capriccios are accustomed for the most part to be played on the violin alone, without bass or any other accompaniment, to show the player's bravura, but which otherwise have nothing to do either with the sonata or with the concerto in which they are introduced.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u031": {
+   "en": "Such a piece of charlatanry, which (so to speak) turns the spit and has no correlation whatever with the composition to which it is added, deserves with more justice the name of Non so che instead of being called capriccio. But if such a Non so che were made with rule and design, continuing the thought of the concerto already played, or if a new subject were taken and continued as a man of honour (that is, without telling lies) unto the end, then instead of Non so che it might be called a ricercata or an extemporary fantasia, although it were premeditated. But because the Devil brings it about that one begins with the sermon of Paradise and finishes with the panegyric of Hell, it is judged that the worthiest eulogy that can be granted to such a capricious and vain fire of straw is a gracious silence.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Non so che ('I-know-not-what') is Veracini's coinage for the unconnected violin display-passage passing under the name of capriccio. Gira l'arrosto: turns the spit — a sideshow that does not belong to the roast. Da galantuomo: as a man of honour, not 'honestly'."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u032": {
+   "en": "Article II",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u033": {
+   "en": "Sundry precautions that must be taken before unfolding the fugue",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u034": {
+   "en": "1. In order to give a beginning and to pursue with good taste the true fugue, the good composer will take care to choose a subject worthy of attention, pleasing, noble, delightful, tuneful, and that sings with propriety. It must be considered the principal object of the whole composition. It treats of itself, it re-enters itself, it answers itself, and is re-entered and answered by the other parts many times in the body of its treatise, to the delight of whoever hears it — provided, however, that it possess the above-mentioned conditions. Wherefore the composer must refer himself in all and through all to the following sentence of the excellent Guarini: 'He who begins well has half the work done.'[^17]",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "First working use of the fugal triad: soggetto (subject), replica (re-entry), risposta (answer). The subject is personified as treating, re-entering, and answering itself."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u035": {
+   "en": "2. The composition of the true fugue may be begun from any degree whatsoever of the tone elected by the composer's idea, provided that the said degree be justly corresponded in its due places. This is said because certain slaves of musical rancidness contradict such a truth, executed with excellent success by whoever writes from a foundation not dry but tasteful. Such rancid ones say that one must begin any composition whatsoever from the fundamental degree of the tone or from the third or from the fifth or from the octave and not from other degrees; but experience (not by chance called rerum magistra) teaches otherwise.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Corda = scale-degree of the tone (mode), not a string. The 'rancid' school would start only from tonic, third, fifth, or octave; Veracini, the practitioner, allows any degree if the correspondences (rapporti) are just. Rerum magistra ('mistress of things') is left in Latin."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u036": {
+   "en": "3. Let it be examined and tried whether it may turn out better to begin the fugue from one degree rather than from another, since such observation leads where one ought to go and where one would not wish. So much does the good and the bad beginning matter, and knowing well beforehand (as the saying is) the cut of the razor or the lie of the water.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u037": {
+   "en": "4. After the division of the octave the principal parts must barter the subject among themselves, that is:",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u038": {
+   "en": "Who sang in the tone, let him sing at the fifth",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u039": {
+   "en": "Who sang at the fifth, let him sing in the tone.[^18]",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u040": {
+   "en": "5. Let the places of the correspondences (*rapporti*) be designed in order to balance the modulation.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u041": {
+   "en": "6. The counterpoints at the octave and at the twelfth may be employed in any place whatsoever of the fugue, where it is more to the purpose of the good order of the said composition.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u042": {
+   "en": "7. The true mirror inversions (*rovesci veri*) may be placed (if one wishes) after the four parts have set forth the subject in the direct, with the division of the octave.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u043": {
+   "en": "8. If it should please one to give a close to the fugue with a canon, one shall begin with the principal subject of the same and, after the canon has been concluded according to the art, the composition shall be terminated with divers solemn cadences.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u044": {
+   "en": "9. In another manner one might terminate the fugue with the coda, making use of it as we said in Article XII of Chapter IV.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u045": {
+   "en": "10. One might also terminate the fugue with a gracious conclusion guided by a most brief epilogue, adorned with whatever of the best is employed in it, recalling to the listeners the deeds of that fugue which has known how to make of itself a noble triumph, by saying everything that is needful to sustain its engagement.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u046": {
+   "en": "11. It is not ordinarily convenient to modulate, or to make a cadence, on the middle degrees, before having re-entered at least all four parts of the fugue dividing the octave. To do otherwise would be like putting the ass in the saddle.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u047": {
+   "en": "Article III",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u048": {
+   "en": "A declaration to be observed",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u049": {
+   "en": "Every living soul of the musical world knows that the name of fugue gives its character to that genre of composition which is called fugue. And who does not know still more?: that not only the subject which is proposed in order to construct it, but also its answers at the fourth, at the fifth, at the octave and at the unison, are all equally called (but by abuse) by the same name of fugue? This abuse is father of a blunder, since the part that begins the fugue ought to be called the guide: the name of its followers, to speak properly, ought to be answer or re-entry of the subject or thought, or else consequent, which Zarlino calls reditta, and instead of that one ought to say re-entry (*rimessa*) of the fugue, just as coachmen call rimessa that ground-floor room in which they put away the carriages. We well know [sic] that it is a manner of speaking not conforming to the terms of the scientific art, and no small impropriety, to call Titius by the name of Sempronius and Paul by that of John; but, to facilitate universal understanding, we find ourselves obliged to accommodate our speech to the common abuse, which by now has made law for ever, and therefore we too write the fugal names following what the marketplace does, calling fugue the title of the composition, fugue likewise the subject that proposes it, fugue also its answer, and finally we call re-entry of the fugue all its other re-entries and answers. And thus by this means we have re-established a generous peace with Signor Abuse; but for the rest much remains for us to say again, which we remit to the judgment of the kindly reader.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Veracini's own glossary, then his capitulation to usage. Properly: guida (guide) = the proposing voice; risposta (answer) or replica (re-entry) of the subject, or consequent — Zarlino's reditta; rimessa (re-entry), by the coach-house metaphor, = later restatements. In running prose he will still call all of these 'fugue', as the piazza does. Signor Abuse is a mock-persona; Tizio/Sempronio/Paolo/Giovanni are the Italian John Does."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u050": {
+   "en": "Article IV",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u051": {
+   "en": "On the subject that proposes the fugue and the diversity of the answers due to it",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u052": {
+   "en": "The subject that is proposed in any composition whatsoever depends on the composer's idea and is the principal object that governs the whole machine.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u053": {
+   "en": "From the propositions of the subjects, and sometimes from the answers mutable as to the intervals, is distinguished the difference that is found from one fugue to another. Such distinction is reduced to the six following qualities.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u054": {
+   "en": "The first of which is the fugue according to the tone.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u055": {
+   "en": "The second is the fugue according to the intervals.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u056": {
+   "en": "The third is the real fugue.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u057": {
+   "en": "The fourth is the more real fugue.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u058": {
+   "en": "The fifth is the fugue in true mirror inversions.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u059": {
+   "en": "The sixth is the fugue of imitation.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Veracini's six species of fugue by the quality of the answer — not the later sciolta/legata pair, which he never uses. (1) according to the tone = tonal answer, adjusted to the mode; (2) according to the intervals = exact interval-imitation (Mi remains Mi); (3) real = at the octave above or below; (4) more real (*più reale*) = on the same degrees (unison); (5) in true mirror inversions (*rovesci veri*); (6) of imitation = on the non-principal degrees (2nd, 3rd, 6th, 7th), which he will brand false."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u060": {
+   "en": "D. The fugue according to the tone is that which regulates itself and its answers by passing through the degrees of the tone, and it is the most employed and the most known of all the others; and although most times its answers are seen altered by certain notes that vary the distances given in the proposed subject, it is not considered a false or irregular fugue, but is held just and perfect, because it nourishes itself and comforts the hearing of others with the degrees of the elected tone.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u061": {
+   "en": "N.B. Re-entry according to the tone, approved, and it stands magistrally well. Example:",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u062": {
+   "en": "12. E. The fugue according to the intervals is that which answers naturally and without any artifice to the proposition of the subject and, although it be displaced to the fourth or to the fifth, Mi always says Mi, Fa always says Fa.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Exact real answer in the period sense of interval-quality: solmization syllables are preserved (Mi stays Mi), even when the entry is at the fourth or fifth. Distinct from the 'real fugue' of no. 13, which is merely at the octave."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u063": {
+   "en": "It stands and shall stand well in eternity.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u064": {
+   "en": "F. There are certain motives that suffer that the proposition of the fugue begin with the fugue of the intervals. Example:",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u065": {
+   "en": "N.B. Proposition according to the tone.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u066": {
+   "en": "There is given also some motive or subject that suffers the fugue according to the tone and the fugue according to the intervals. In every case it stands at the pure pleasure of the composer to employ both those fugues in the same composition, and it is a virtue to know how to dispose them in their place for the sake of variety in modulating, so as not to make a liar of the tone in which the composition is instituted.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u067": {
+   "en": "From the examples D, E, F it is clearly seen that such subjects can receive the fugue according to the tone and the fugue according to the intervals.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u068": {
+   "en": "There are other subjects that suffer no other re-entry than the fugue of the intervals. Concerning this particular it is most necessary to narrate that in the Jubilee Year 1700 there appeared at Rome an anonymous Spanish virtuoso, who, discoursing of music with the famous Pelagatti,[^19] proposed to him a subject to be answered in the manner of a fugue.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Pelagatti ('Skin-the-cats') is an invented or altered name, unidentified, as Zanotelli notes; left as written. The Anonymous Virtuoso is likewise unidentified. The 1700 Jubilee supplies a Roman dating for the anecdote, whether or not the encounter is historical."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u069": {
+   "en": "G. Subject proposed by the Anonymous to Pelagatti.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u070": {
+   "en": "H. Answer given by Pelagatti to the proposition of the Anonymous.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u071": {
+   "en": "I. Every beginner grants that Pelagatti's answer is the answer to the proposition that the present example demonstrates, but not the answer to the proposition of the subject proposed by the Spaniard. This virtuoso remained astonished at seeing that a man of such fame as Pelagatti should not know how to give the answer to the subject proposed by him, by reason of not knowing what the fugue according to the intervals may be. And what resolution did the said Anonymous Virtuoso take so as not to commit an incivility? He raised his eyes to heaven in token of stupor, did not contradict, did not approve, did not decide, was silent; he looked at Pelagatti, then smiling (without further ceremonies) turned his back[^20] upon him and went elsewhere.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u072": {
+   "en": "K. The proposition of the fugue of the Anonymous Virtuoso is repeated.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u073": {
+   "en": "L. The true answer of the said fugue according to the intervals is demonstrated, with which, wishing to conduct it justly in the tone, one cannot answer otherwise.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u074": {
+   "en": "N.B. Another fugue according to the intervals which leads to the fourth of the tone.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u075": {
+   "en": "M. Proposition of another fugue important to be understood.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u076": {
+   "en": "N. Answer to the said fugue according to the tone.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u077": {
+   "en": "O. Answer to the said proposition according to the intervals.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u078": {
+   "en": "One would almost say absolutely that the said fugue according to the intervals is not so well known even today as the fugue according to the tone is commonly known to the crowd of composers, because the first time one happens to see its use, whoever does not know the rule opens his mouth and, blundering, says: «It is a most great error to re-enter the fugue in such a guise. And let this be true; the first note of that re-entry is outside the tone».[^21]",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u079": {
+   "en": "A little fool of such a nature that he does not know what he says (by reason of not yet knowing all the rules) must be charitably made capable by whoever knows them. But if after having heard the reasons, and seen the examples both of Palestrina and of other classics, such as Morales, Cifra, Asola, Vittoria, Stefani, he should nevertheless persist in contradicting, in condemning and in maintaining that the fugue of the intervals is a musical error, let him be left to stew in his own broth and be compared to those blind men who would maintain that the sun makes darkness.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "The 'classics' of the stile antico: Palestrina (Veracini's Palestina), Cristóbal de Morales, Antonio Cifra, Giovanni Matteo Asola, Tomás Luis de Victoria, and Agostino Steffani — the last named in the Proem as 'friend of the author.' Cuocersi nel suo brodo: stew in his own juice."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u080": {
+   "en": "The fifth of the fifth, that is the ninth, is not (as the vulgar judge) a degree outside the tone, but only remote, and in fuguing and modulating it is marvellous.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u081": {
+   "en": "«To believe nothing is an error equal to believing everything», and therefore our Lippi[^22] says in his poem:",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u082": {
+   "en": "And one finds a fellow who is such a blockhead,",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u083": {
+   "en": "That of a thing one touches and sees,",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u084": {
+   "en": "And that people besides affirm,",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u085": {
+   "en": "He will be obstinate, and will not believe it.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u086": {
+   "en": "Another is so round and such a simpleton,",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u087": {
+   "en": "That he swallows it all, and gives credence to everyone",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u088": {
+   "en": "And there are men so baboonish,",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u089": {
+   "en": "That they would believe an ass could fly.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u090": {
+   "en": "13. The real fugue is that which answers by re-entering at the octave above or at the octave below the proposition previously heard. No example is needed.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u091": {
+   "en": "14. The more real fugue is that which exactly re-enters the proposition already heard on the same degrees.[^23] No example is needed.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Fuga più reale: Veracini's comparative grade of exactness — replication on the same degrees (unison), stricter than the 'real' answer at the octave. Keep 'more real'; do not collapse it into modern 'real answer'."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u092": {
+   "en": "15. The fugue of true mirror inversions is seen in Article II of Chapter IV.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u093": {
+   "en": "16. The fugue of imitation is that which re-enters the subject on the degrees of the second, of the third, of the sixth and of the seventh of the given tone. No example is needed, because the bad example sends to Hell whoever gives it and whoever follows it.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u094": {
+   "en": "This sort of re-entries, or rimesse of false fugues, are found in the works of whoever composes by ear, and such an abuse is called an extreme musical misery, worthy of being brought to light only by a composer of little idea and who in the genre of music is as poor as a mouse.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u095": {
+   "en": "N.B. When the fugue is proposed in a tone of the major third, it is observed that the answers of the fourth and of the fifth keep their intervals according to the given tone; but, the fugues of imitation being admitted, they sing in the minor third. Conversely if the fugues proposed are in a tone of the minor third, the answers or re-entries of the fugues of imitation are in the major third. We conclude, therefore, that (these imitations being irregular and not conforming to the tones nor to the semitones proposed in the principal subject) their very inobservance declares them false fugues, that is, not to be employed in order to carry off applause from the intelligent.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u096": {
+   "en": "Exception",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u097": {
+   "en": "In the progress of a long ricercar, after the principal answers have been given to the subject proposed by the guide, one may answer through all the other ordinary degrees of the octave of the given tone, that is 1, 2, 3, 4, 5, 6, 7, 8, without fearing any judicial condemnation or tax, still less a pecuniary one. The fact consists in preparing and well disposing the road for them. Such a licence is granted only in the ricercar preserve,[^24] for the sake of variety, since the ricercar is of itself a beggar of colours and restricted to the observance of the tones that have short confines, unlike the other compositions, in which the modern practitioner regulates himself by the essential division of the tone, considering it of major or minor third, and therefore (according to many) there are principally two tones.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Bandita ricercaresca: the reserved hunting-ground of the ricercar — licence to answer on every degree of the octave once the principal answers (guide, fifth, fourth, octave, unison) have been given. The 'two tones' of major and minor third are the modern practitioner's reduction of the modal system; Veracini reports it without fully endorsing it for the true fugue."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u098": {
+   "en": "The other divisions consist in accidental differences. For which reason the composer does not ordinarily bind himself to the exact and rigorous observance of the elected tone, but runs free and wanders where talent most leads him, mixing the diatonic, the chromatic and the enharmonic. But in the true fugue and in the concerted capriccio (which of themselves are most rich in colours, in ideas and in enthusiasms) he must not go outside the good and regular re-entries, which are according to the tone, according to the intervals, at the octave, at the fifth, at the fourth, at the unison and their replications. Just then to the judgment and the taste of each, to whom it succeeds well and to whom ill.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u099": {
+   "en": "Article V",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u100": {
+   "en": "On the true fugue with a single subject",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u101": {
+   "en": "The true fugue with a single subject requires all observation, both of the tone undertaken, and of good order in the modulation, and concerning the answers, and the re-entries, following the precepts previously given in this work. Let it be procured also that the counterpoints placed above or below the subject be neither insignificant nor strung-together notes (*note infilzate*) for mere filling, but rather to the purpose of what is being treated. The same shall be observed in all the other minutiæ that intervene in the said composition, according to the measure of the preceding advertisements.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Note infilzate (lit. 'skewered' notes): Veracini's mock term for mechanical modern runs, already used in Chapter III. Ripieno here is mere filling, not the orchestral ripieno."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u102": {
+   "en": "P. Example of the true fugue with a single subject by Gallario Riccoleno.[^25]",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Gallario Riccoleno is Veracini's anagram of Arcangiolo Corelli, left unresolved in the text. Hill argues that example P is not Corelli's but Veracini's revision of Corelli, Op. VI no. 1, movement vi, and that the Hallelujah-like subject tacitly implicates Handel in plagiarism.",
+     "source": "Hill, pp. 300–304"
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u103": {
+   "en": "(24) Within the domain of the ricercar.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u104": {
+   "en": "Article VI",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u105": {
+   "en": "On the fugue on several subjects",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u106": {
+   "en": "Certain most simple discoursers upon music would have their clients believe that it is easier to compose the true fugue on several subjects than to conduct it to an end with a single subject. Such a problem is not to be disputed, since it is much more difficult to know how to drive three or four horses than one alone. Witness of this truth let Phaethon be;[^26] he (if he could speak) would say that his unskilled hand was overcome by Pyrois, Eous, Aethon and Phlegon,[^27] who, fleeing off the road, descended even beneath the heaven of the Moon, whence, when the chariot of the Sun had drawn near the Earth, it burned every thing whatsoever in the world. Wherefore Jove, in wrath, shot the rash son of the Sun and of the nymph Clymene, who, having let go the reins, fell into the Po and there pulled the bird-net.[^28] From the false thought insinuated by those feeble discoursers to their clients it is seen that Phaethon's fate frightens them, since instead of teaching them to drive with mastery the Apollonian chariot upon the musico-practical spheres, they encourage them to ride, without whip and without spurs, the single broken-shouldered nag of Sloth, to go with it to visit the little-illustrious and still less reverend Conservatory of Asinorum Valle,[^29] where incessantly those slothful inhabitants sing:",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Phaethon, who could not drive the Sun's four horses, is the emblem of the composer who cannot govern a multi-subject fugue — 'more difficult to know how to drive three or four horses than one alone.' Asinorum Valle (Asses' Vale) puns on the liturgical valle lacrimarum; the Conservatory is Veracini's invented academy of laziness."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u107": {
+   "en": "O slothful lady, mother of the wretched",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u108": {
+   "en": "You entered this body and never left.[^30]",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u109": {
+   "en": "Public voice and fame has it that one of the aforesaid counsellors, half converted, having distanced himself from such a strange opinion, conferred upon his comrades the following degradation: «Alone one stands ill, in two well, in three better, in four ill, in five worse and in six most miserably». It is judged, however, by divers musically ingenious brains, that that half-converted discourser (who did not yet know so much as would serve for his own consumption) spoke well but did not sting, since with study and with genius every engagement whatsoever is conducted to an end most excellently; so thought whoever pronounced the following sentence:",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u110": {
+   "en": "One does not go to glory without toil.[^31]",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u111": {
+   "en": "Article VII",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u112": {
+   "en": "Further precautions that must be taken in fugues on several subjects",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u113": {
+   "en": "Whoever shall know and shall wish to enrich his fugues with several and diverse subjects will first observe the same precautions given in Article II of the present Chapter. He must then take greater pains than in making it with a single subject, since the lesser subjects must combine above and below the principal subject of the fugue proposed in the first place, and this is a fixed obligation, because if it were not necessary to observe such a particularity, one might produce in a single fugue a hundred thousand subjects and continue with them in saecula saeculorum, but vainly and without concluding any. Such a manner of proceeding would be to compose in fugal counterpoint but would never be a true fugue.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "In saecula saeculorum ('unto ages of ages') is left in Latin. Comporre fugato = to write fugal counterpoint, Veracini's species from Chapter III; it is not yet the true fugue, which requires the lesser subjects to combine with the principal."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u114": {
+   "en": "It is needful also that the said subjects have sufficient space to make their congress one at a time, alone with one another. Besides which one must observe to situate them in such a manner that they do not confound one with another, procuring that the listeners have first distinctly understood their tenour, which can easily be done at the beginning of a fugue, when the parts sing either alone or two together, that is few at a time.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u115": {
+   "en": "Let it be procured also, with all possible diligence, to colour differently one from another each of those subjects that may be placed in a fugue, since to make them all of one colour would not be perceptible to the listeners the difference there might be from one to the other.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u116": {
+   "en": "N.B. By colours we mean to say not only the diversity that there must be in the musical note-shapes, but also the variety necessary to be found in the courses of those subjects. To do otherwise would be to compose like the painting of wall-whitewashers.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u117": {
+   "en": "It is a most dangerous and most easy thing, on the occasion of making fugues with diverse subjects, that the composition should turn out prolix, particularly if the principal subject of the fugue were broad, in which case one must make less welcome to the lesser subjects, it being esteemed a virtue at times to reserve some dart in the quiver. Any orator (though excellent) who with his speaking overpasses the limits of what is due runs the risk of wearying even the benches, let alone the listeners.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u118": {
+   "en": "Q. Example of the true fugue on four subjects by Sgranfione Miniacci.[^32]",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Sgranfione Miniacci (from sgranfio, claw) is Veracini's anagram of Francesco Geminiani, left unresolved in the text. Example Q is Hill's identification of Veracini's own rewriting of the second movement of Geminiani, Concerti grossi Op. VII no. 1 (1748) — the 'monstrous fugue' dissected in Chapter VI — rewoven as a true fugue. Geminiani is the treatise's hardest-hit disguised target.",
+     "source": "Hill, pp. 297–298"
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u119": {
+   "en": "A most important caution to be observed in making the true fugue",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u120": {
+   "en": "We have many times heard it said by divers musico-practical virtuosi, most intelligent of the proceeding of the true fugue, that her model must be a statue of white marble superfinely sculpted representing a person formed with excellent perfection;[^33] they said besides that they had seen many fugues which, had they been called monstrous Sphinxes,[^34] would have been praised, since Sphinxes are regularly well designed; but wishing to make a just parallel, one ought instead of true fugues to have called them devil-possessed witches, because they wear one eye in the sinciput and the other in the occiput,[^35] the legs in the places of the arms and conversely the arms in the places of the legs, the face without nose and without mouth, or else immeasurably wide and situated in the nape or in the stomach, etc. In such wise that the aforesaid masters, most expert in the scientific art and worthy of faith, have declared the artificers of such mangled fugues chimerical composers,[^36] whence by such an assertion one must not put in doubt that divulged proverb of the Peripatetics which says: «Unicuique perito in arte sua credendum est».[^37]",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The statue-and-Sphinx comparison prepares the monstrous fugue of Chapter VI: a true fugue is a well-membered marble body; a false one is a witch with organs in the wrong places. Sinciput and occiput are kept as Veracini's medical terms (Zanotelli explains). The Latin proverb is left in the text."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u121": {
+   "en": "The statuary, or better to say the composer of music who wishes to make the true fugue (following the advertisements of the sublime virtuosi), must therefore guard himself from falling into similar displacements and will procure to place upon the body of the fugue all those materials that compose it, in that same guise precisely in which all the well-designed members were admirably placed upon the human body by the great Architect of the Universe.",
+   "notes": []
+  },
+  "parte1-c05-tersicore.u122": {
+   "en": "Already it appears that we have spoken enough in this genre; nevertheless we think it well (in order to do a musico-harmonic work of mercy) to venture to tell the observers of the fine arts who compose in music to colour, to sculpt (that is, to give the due expression), to architect and musically to design well their compositions, conforming themselves as much as possible to the paintings, the statues and the architectures of Michelangelo the Divine, since they are eternal, inalterable models of a perfect knowing. Let the aforesaid observers remember also to write among the annotations of their studies that those statues have no need of gilding, as have those of papier-mâché or of plastered rags that were once and a hundred thousand times and more re-fried to make a hired parade[^38] at sumptuous funerals, or else (mutandis [mutatis] mutandis) at Bacchanalian feasts and, some other time, to serve as lamp-stands or candelabra for a quantity of lugubrious or festive illuminations. And because it happens that the rag-and-bone statuaries or the scrap-dealer composers do not understand enough to recognise the manglings of their befane[^39] and, not knowing how to design enough to set them right, resolve to cover them with gewgaws and snares[^40] tinselled with false gold. But (as God lives) they always do worse, since, according to Catullus, «inaurata statua pallidior».[^41]",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Michelangelo il Divino is the standard of inalterable design — Veracini's anti-galant aesthetic in the language of the fine arts. Rifritti ('re-fried') anticipates the Rifriggitori of Part II; ferravecchi are scrap-metal dealers. Mutandis [mutatis] mutandis keeps Zanotelli's correction. The Catullus tag is left in Latin."
+    }
+   ]
+  },
+  "parte1-c05-tersicore.u123": {
+   "en": "And Plautus teaches: «Poliri, expoliri, pingi, fingi»,[^42] whence to render the due perfection to compositions one must study and labour to make of one's own and not steal that of others. In sum (for conclusion of this chapter) we say that whoever composes and does not know how to make the true fugue, with all the dogmas [dogmi] described by us in this work and demonstrated with the examples according to the decrees of our supra-sublimest authors, will have the honour of being considered by the experts of the scientific art a musical monster and will remain excluded from the sect of the Supreme Composers,[^43] although his feeble enthusiasms were applauded by those judges who in «umbra musices sedent».[^44]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Plautus is left in Latin: 'to be polished, repolished, painted, fashioned.' Suprasublimissimi is kept as 'supra-sublimest.' «Umbra musices sedent» ('they sit in the shadow of music') ironises Luke 1:79, in umbra mortis sedent; Zanotelli flags the parody. The closing anathema — musical monster, exclusion from the Supreme Composers — points forward to the monstrous fugue of Erato."
+    }
+   ]
+  }
+ },
+ "footnotes": {
+  "1": "He alludes to the Centaurs, to Castor and Pollux, to Theseus, and to other demigods.",
+  "2": "Ancient city of northern Arabia, twin of Petra.",
+  "3": "Virgil [Aeneid, I, 417: 'They breathe perfume of fresh garlands.']",
+  "4": "'As to the title and not as to the substance.'",
+  "5": "Archimandrite: superior of a monastery or of a congregation of the Eastern Church.",
+  "6": "Fugazza in Tuscan speech sounds like focaccia, a flattened loaf of unleavened bread cooked on the embers.",
+  "7": "It appears to be a name of fancy.",
+  "8": "Sannazaro. [IACOPO SANNAZARO, Arcadia di Messer Giacomo Sannazaro, prose 10, In Vinegia, appresso Gabriel Giolito De Ferrari, 1549 and reprints.]",
+  "9": "THOMAS AQUINAS, Summa Theologica, Dissertation I, Article III. 'Flight is aversion from evil.'",
+  "10": "1 Corinthians 15:44: 'Seminatur corpus animale / surget corpus spirituale'. 'It is sown a natural body and it shall rise a spiritual body.'",
+  "11": "ARISTOTLE, Prior Analytics, I, 1.",
+  "12": "Petrarch speaking of Aristotle.",
+  "13": "In the sense of rigorous and without superfluous elements.",
+  "14": "Giovanni Marco Rutini (1723–1797), Florentine, pupil of Padre Martini and perhaps also of Veracini, in a letter addressed to Padre Martini of 28 June 1763, writes: '[...] The other day, having gone to Signor Veracini, he made me a long discourse of ricercars, telling me that whoever does not know how to make them does not know how to compose; I remained cold, it did not even kindle the idea; I therefore beg Your Reverence, when you honour me with a copy of those fugues, to mix in some ricercar, and inform me whether there are rules different from those of the fugues.' Bologna, Museo Internazionale e biblioteca della musica (I.8.107). Cf. ANNE SCHNOEBELEN, Padre Martini's collection of letters in the Civico Museo Bibliografico in Bologna. An annotated index, New York, Pendragon Press, 1979. Other letters to Padre Martini that contain references to Veracini are found at nos. 3566, 3567, 4529, 5410, 5412, 5414, 5415.",
+  "15": "It is probably to one of these ricercars that Niccolò Valenti, Florentine, refers in two letters addressed to Padre Martini in reply to his request that he procure him some music of Veracini. Cf. A. SCHNOEBELEN, op. cit., no. 5412 of 8 July 1760: 'I enclose the Crucifixus of Signor Veracini, endeavouring to keep at him in order to detach some other thing'; and no. 5414 of 23 August 1760, in which he also mentions the Dissertazioni sopra l'Opera V del Corelli: 'This evening, or tomorrow, Signor Giovanni Manzuoli departs from here, who is coming your way, to whom I have consigned the Dissertazioni sopra l'opera quinta del Corelli made by Signor Francesco Veracini […]. I beg you to give me some news whether you have received the Crucifixus of Signor Francesco Veracini.'",
+  "16": "Pandects: collections of laws and sentences, here in the sense of musical treatises.",
+  "17": "GIAMBATTISTA GUARINI, Il Pastor fido, Act I, Venice, Presso G. Battista Bonfadino, 1590.",
+  "18": "They are the tonal correspondences of the subject and of the answer derived from the division of the octave.",
+  "19": "Pelagatti. A name altered in deference to whoever bears it. [Musicians not identified.]",
+  "20": "Arista. est quoddam edulium [that is, the back].",
+  "21": "Illegible passage.",
+  "22": "Lorenzo Lippi, Florentine. Celebrated painter and author of Il Malmantile racquistato. The anagram of his name is Pelone Zipoli: a most rare work. [Imperfect anagram. LORENZO LIPPI, Il Malmantile racquistato, canto 5, 1–8, Florence, Stamperia di G. T. Rossi, 1676]. Capone: a stubborn man.",
+  "23": "That is, at the unison.",
+  "25": "Pure anagram. [It is the anagram of Arcangiolo Corelli. The fugue in question was discovered by Mario Fabbri at the Conservatory of Florence in 1963: MARIO FABBRI, Tredici ignote composizioni attribuite a Corelli in due manoscritti di Firenze e di Assisi, «Accademia musicale chigiana», XX, 1963, pp. 25–42. The attribution is uncertain. The subject resembles that of the penultimate Allegro of Corelli's Concerto Op. VI, no. 1 and that of the Hallelujah of Handel's Messiah. See the critical edition in ARCANGELO CORELLI, Gesamtausgabe der musikalische Werke, vol. V, Werke ohne Opuszahl, ed. Hans Joachim Marx, Köln, Arno Volk Verlag, 1976, pp. 82–85 (Anh. 15). Some hypotheses on the attribution and a minute analysis are found in THOMAS WALKER, Due apocrifi corelliani, in Nuovissimi studi corelliani. Atti del congresso internazionale (Fusignano 4–7 settembre 1980), ed. Sergio Durante and Pierluigi Petrobelli, Florence, Olschki, 1982, pp. 381–401: 390–397. See also: RALPH LEAVIS, Three impossible Handel borrowings, «The Musical Times», vol. 123, no. 1673, Jul. 1982, pp. 470–471; JOHN WALTER HILL, The Life and Works of Francesco Maria Veracini, Ann Arbor, UMI Research Press, 1979; LUCA TUTINO, Procedimenti tematici nei fugati delle sonate a tre, in Studi Corelliani, V. Atti del Quarto Congresso Internazionale (Fusignano 4–7 settembre 1986) sotto il patrocinio della Società Italiana di Musicologia, ed. Pierluigi Petrobelli and Gloria Staffieri, pp. 109–121: 118–120.]",
+  "26": "Phaethon. See in Ovid, Metamorphoses I, Book II.",
+  "27": "Names of the horses of the chariot of the Sun.",
+  "28": "Tirar l'aiolo. A metaphor meaning to die. [The aiolo is the net that is stretched on the threshing-floor to catch birds.]",
+  "29": "Asinorum valle. A most well-known conservatory. [Assonance with Lachrimarum valle.]",
+  "30": "Author not identified.",
+  "31": "Popular Italian proverb.",
+  "32": "Sgranfione Miniacci. Pure anagram. [It is the nearly perfect anagram of Francesco Geminiani. The fugue, presumably by Veracini himself, is based on three of the four subjects of the 'monstrous fugue' analysed critically in Chapter VI.]",
+  "33": "See for example the statue of Christ Our Saviour beside the high altar of the Minerva in Rome. [He alludes perhaps to Michelangelo's statue of the Redeemer.]",
+  "34": "The Sphinx is a monster among the Thebans, whose head and hands are those of a girl, the body of a dog, the wings of a bird, the voice of a man, the claws of a lion, and the tail of a dragon. The name of Sphinx also means an enigma or obscure allegory difficult to resolve. But in our case it may be declared a composition ill made, false and insignificant. (35) Medical terms indicating respectively the upper half, the frontal bone, and the posterior, middle and inferior region of the skull.",
+  "36": "Chimera is a mountain in Lycia, which vomits flames like Etna in Sicily. In the case we are in, it is figured that the chimera is the smoke made by those sheets of music of which are fabricated the fireworks of joy called […] which by force of powder go to the stars. The loss of that music called wholly modern will not be reckoned a great damage, which by just law will have the same fate as the aforesaid chimerical music, for inobservance of the VIIth commandment [Thou shalt not steal.], whether by theft or by robbery, whether by incompetence or by negligence.",
+  "37": "'Cuilibet in arte sua perito credendum est'. 'Every expert deserves trust in his art.'",
+  "38": "To give or take a nolo: that is, to make a loan of any thing whatsoever at interest.",
+  "39": "Befane: ill-made figures, or puppets made of rags, that are carried round the city (with brooms or lighted torches, with noise of horns of clay, of glass or of bone, with drums and the shrieks of the rabble) on the fifth evening of January as a token of the beginning of Carnival in Florence.",
+  "40": "Fronzoli or tranelli. Our ribbons and other ornaments customarily worn by women to make themselves believed of good taste, since they are already beautiful and most prized even by the orbi, that is the blind.",
+  "41": "CATULLUS, Carmina, Book III, 81: 'inaurata pallidior statua': 'Paler than a gilded statue.'",
+  "42": "PLAUTUS, Poenulus, Act I, scene 2, v. 11: 'To polish, repolish, embellish, transform.'",
+  "43": "'Sectam eam non appellari, quae dogmata non habet'. Laertius [DIOGENES LAERTIUS, Vitae philosophorum, Proemium III: 'Let that not be called a school which does not possess doctrinal principles.']",
+  "44": "Derived ironically from Luke 1:79: 'In umbra mortis sedent'."
+ }
+}

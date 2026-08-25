@@ -1,0 +1,1788 @@
+{
+ "id": "parte1-c09-polinnia",
+ "title": "POLINNIA — Capitolo Nono",
+ "part": "parte1",
+ "units": [
+  {
+   "id": "parte1-c09-polinnia.u001",
+   "type": "heading",
+   "it": "POLINNIA",
+   "pdf_page": 198,
+   "edition_page": "167"
+  },
+  {
+   "id": "parte1-c09-polinnia.u002",
+   "type": "heading",
+   "it": "Capitolo Nono",
+   "pdf_page": 198,
+   "edition_page": "167"
+  },
+  {
+   "id": "parte1-c09-polinnia.u003",
+   "type": "heading",
+   "it": "Articolo I",
+   "pdf_page": 198,
+   "edition_page": "167"
+  },
+  {
+   "id": "parte1-c09-polinnia.u004",
+   "type": "centered",
+   "it": "Centuria d’aforismi musicali,",
+   "pdf_page": 198,
+   "edition_page": "167"
+  },
+  {
+   "id": "parte1-c09-polinnia.u005",
+   "type": "centered",
+   "it": "ovvero",
+   "pdf_page": 198,
+   "edition_page": "167"
+  },
+  {
+   "id": "parte1-c09-polinnia.u006",
+   "type": "centered",
+   "it": "Epilogo delle predette regole, con diverse aggiunte per uso di chiunque",
+   "pdf_page": 198,
+   "edition_page": "167"
+  },
+  {
+   "id": "parte1-c09-polinnia.u007",
+   "type": "para",
+   "it": "abbia genio di comporre con tutta la rigorosa ragione che appartiensi al vero musico.",
+   "pdf_page": 198,
+   "edition_page": "167"
+  },
+  {
+   "id": "parte1-c09-polinnia.u008",
+   "type": "para",
+   "it": "Ars longa, vita brevis, occasio praeceps, experimentum periculosum, iudicium difficile.[^1]",
+   "pdf_page": 198,
+   "edition_page": "167"
+  },
+  {
+   "id": "parte1-c09-polinnia.u009",
+   "type": "para",
+   "it": "Ars longa appartiene al compositore. Vita brevis appartiene a chiunque studia troppo. Occasio praeceps appartiene a chi compone in fretta, a chi canta e a chi suona all’improvviso. Esperimentum periculosum appartiene a chi sa poco comporre, poco sonare e poco cantare. Iudicium difficile appartiene a quel pubblico che ode colle sue proprie orecchie e sa giudicare con giusta verità, ma non appartiene già a quella parte di pubblico che ode musica colle orecchie altrui e poi narra quel che udì dire in favore o in disfavore degli autori che si espongono all’altrui giudizio, lo che viene (il più delle volte) dettato dalla passione e replicato da’ pappagalli indiani.",
+   "pdf_page": 198,
+   "edition_page": "167"
+  },
+  {
+   "id": "parte1-c09-polinnia.u010",
+   "type": "item",
+   "it": "1. Prima di cominciare un componimento debbe eleggersi un tuono come guida di tutta la mole. Il principio del componimento suggerisce la forma più propria della cadenza finale.",
+   "pdf_page": 198,
+   "edition_page": "167"
+  },
+  {
+   "id": "parte1-c09-polinnia.u011",
+   "type": "item",
+   "it": "2. Si osserverà quali sieno le corde principali del tuono eletto, cioè l’ottava, la quinta e la quarta.",
+   "pdf_page": 198,
+   "edition_page": "167"
+  },
+  {
+   "id": "parte1-c09-polinnia.u012",
+   "type": "item",
+   "it": "3. Si osserverà se le corde medie (cioè la terza e la sesta) sieno di terza maggiore o di terza minore.",
+   "pdf_page": 198,
+   "edition_page": "167"
+  },
+  {
+   "id": "parte1-c09-polinnia.u013",
+   "type": "item",
+   "it": "4. Osserverassi parimente se le corde forestiere (cioè la seconda e la settima) debbono essere di terza maggiore o di terza minore per non s’ingannare.",
+   "pdf_page": 198,
+   "edition_page": "167"
+  },
+  {
+   "id": "parte1-c09-polinnia.u014",
+   "type": "item",
+   "it": "5. Se il tuono eletto sarà di terza maggiore puossi modulare la corda del tuono sopra, considerandola come quinta della quinta e adoprandola per rapporto della medesima al vero luogo, che la modulazione richiede.",
+   "pdf_page": 198,
+   "edition_page": "167"
+  },
+  {
+   "id": "parte1-c09-polinnia.u015",
+   "type": "item",
+   "it": "6. Se il tuono eletto sarà di terza minore, puossi modulare, in vece della sesta, la corda del tuono sotto, adoprandolo per rapporto della terza.",
+   "pdf_page": 198,
+   "edition_page": "167"
+  },
+  {
+   "id": "parte1-c09-polinnia.u016",
+   "type": "item",
+   "it": "7. Avanti di cominciare il componimento si farà la pianta della situazione di tutte le corde che racchiude in sé l’ottava di quel tuono, distribuendole in modo che ognuna di esse abbia la precedenza che se le perviene. Assegnerassi a loro la dose dovutale modulando, lo che si conoscerà dalla misura del primo periodo del componimento, e finalmente si disegneranno i luoghi pe’ loro rapporti.",
+   "pdf_page": 198,
+   "edition_page": "167"
+  },
+  {
+   "id": "parte1-c09-polinnia.u017",
+   "type": "item",
+   "it": "8. Volendosi fare stravaganze, osservisi ancora in esse la natura del cantare e la via della buona modulazione. Convien sapersi dal compositore che stravaganza musicale e strampalatura sregolata sono due cose diverse. Ilfacile èpiù difficile ch’ogn’altro. Assioma tale se osservasi nel facile si corre manifesto pericolo di scemare in gran parte la novità o di dar nel triviale o nel troppo basso; se sfuggesi il difficile si può impedire in gran parte il diletto e la sorpresa; se adoprasi il difficilissimo si corre pericolo di dare nell’improprio e nell’oscuro e nella mala esecuzione de’ cantanti e de’ sonatori: «Medium tenuere beati».[^2] Debbesi però tenere la strada di mezzo che è molto angusta tra due estremi ugualmente pericolosi. Per arrivare al naturale e al facile si passa ordinariamente pe’ suoi contrari ne’ quali molti vivono e muoiono. N.B. Lo stile cromatico è nel rango delle difficultà musicali. In tempo largo fa migliore effetto che in tempo stretto.[^3]",
+   "pdf_page": 198,
+   "edition_page": "167"
+  },
+  {
+   "id": "parte1-c09-polinnia.u018",
+   "type": "item",
+   "it": "9. La modulazione è la guida sicurissima di tutte le composizioni, quando solamente è giusta, e però bisogna intender bene le sue procedure e adoprarle secondo abbiamo insegnato a suo luogo.",
+   "pdf_page": 199,
+   "edition_page": "168"
+  },
+  {
+   "id": "parte1-c09-polinnia.u019",
+   "type": "para",
+   "it": "N.B. In ordine alla modulazione e in ordine ai movimenti non si può dare una regola determinata.",
+   "pdf_page": 199,
+   "edition_page": "168"
+  },
+  {
+   "id": "parte1-c09-polinnia.u020",
+   "type": "item",
+   "it": "10. Più che le consonanze saranno vicine (particolarmente nelle composizioni vocali) recheranno maggiore armonia e maggior piacere agl’uditori, ancorché fossero deboli nell’intelligenza dell’armonia, lo che è scusabile, purché non volessero far da giudice senza prima conoscere Bartolo e Baldo.[^4]",
+   "pdf_page": 199,
+   "edition_page": "168"
+  },
+  {
+   "id": "parte1-c09-polinnia.u021",
+   "type": "item",
+   "it": "11. Il Mi contro Fa è riprovato particolarmente nelle composizioni rigorosamente condotte e con buon ordine regolate. Ex[empli] gr[atia] nello stile a cappella palestinesco.",
+   "pdf_page": 199,
+   "edition_page": "168"
+  },
+  {
+   "id": "parte1-c09-polinnia.u022",
+   "type": "item",
+   "it": "12. Bisogna sapere che dassi lo stile a cappella palestinesco elo stile a cappella lombardo. Chiamasi stile palestinesco quel tempo alla breve che battesi in due tempi e che il compositore osserva in esso il buon ordine nel disporre la modulazione e non trascura le buone regole del contrappunto, non permettendo svolazzi indecenti a quello stile. Adoprasi in esso un passaggio al più di quattro crome per una volta tanto e concedesi ancora una sillaba sotto a una semiminima o sotto a due crome. Lo stile a cappella palestinesco ha la sua etimologia dal suo primo legislatore, Gio. Pier Luigi Palestina, maestro di color che sanno.[^5]",
+   "pdf_page": 199,
+   "edition_page": "168"
+  },
+  {
+   "id": "parte1-c09-polinnia.u023",
+   "type": "para",
+   "it": "Lo stile acappella lombardo dà tutta la libertà al compositore di contravvenire a tutte le buone regole, senza timore di essere tassato dagl’ignoranti per virtuoso di bassa lega; anziché talvolta corre rischio di essere esaltato per uomo di primo rango da’ suoi partitanti, i quali ascrivono a loro somma gloria di mostrare al mondo i veri e reali orecchi frigi[^6] che ombreggiano le loro gemelle tempia.",
+   "pdf_page": 199,
+   "edition_page": "168"
+  },
+  {
+   "id": "parte1-c09-polinnia.u024",
+   "type": "para",
+   "it": "N.B. Sono differenti tra loro questi tre stili da chiesa, da camera, e da teatro.",
+   "pdf_page": 199,
+   "edition_page": "168"
+  },
+  {
+   "id": "parte1-c09-polinnia.u025",
+   "type": "item",
+   "it": "13. L’ottava in tempo di battere non è lodata, contuttociò nonostante, quando ben collocata e approposito fa buono effetto.",
+   "pdf_page": 199,
+   "edition_page": "168"
+  },
+  {
+   "id": "parte1-c09-polinnia.u026",
+   "type": "item",
+   "it": "14. L’unisono ha la medesima taccia e la medesima lode dell’ottava.",
+   "pdf_page": 199,
+   "edition_page": "168"
+  },
+  {
+   "id": "parte1-c09-polinnia.u027",
+   "type": "item",
+   "it": "15. I componimenti si possono cominciare da qualunque corda del tuono eletto che dia la Musa, basta poi che nel complesso della composizione se ne renda conto, col farne giusto commercio. Intorno a questo particolare varie sono le opinioni, ma altri tempi e altri usi.",
+   "pdf_page": 199,
+   "edition_page": "168"
+  },
+  {
+   "id": "parte1-c09-polinnia.u028",
+   "type": "item",
+   "it": "16. Il trattenersi sempre coll’armonia nelle corde basse in cantina a borbottare o viceversa star sempre in colombaia a stridere è parimente vizio. Ciò potrebbesi fare espressamente in occasione di esprimere in cantina il Deprofundis e in colombaia e nelle nuvole il qui in altis habitat ecc.,[^7] purché quel sempre non sia incomodo ai cantanti e ridicolo a udirsi.",
+   "pdf_page": 199,
+   "edition_page": "168"
+  },
+  {
+   "id": "parte1-c09-polinnia.u029",
+   "type": "item",
+   "it": "17. L’andare in su o in giù con tutte le parti a un tratto è contro le regole del mondo, il quale vedesi armonizzato e compartito di alto e di basso, di altissimo e di profondissimo. Si vedono in esso i moti contrari e più contrari che la simpatia e l’antipatia e l’antiparistasi[^8] producono per essi degli elementi e delle meteore. L’istesso maneggio debbe adoprare il compositore nel guidare le parti cantanti e sonanti per uso del concerto musicale. Il contrasto regge sicuramente le macchine e le fabbriche.",
+   "pdf_page": 199,
+   "edition_page": "168"
+  },
+  {
+   "id": "parte1-c09-polinnia.u030",
+   "type": "item",
+   "it": "18. Se i contrappunti delle composizioni sono senza errori e che cantano male, sarà ottimo consiglio il mutargli, privandosi alle volte di qualche consonanza, in grazia del buon cantare, avvengaché per fare una buona composizione non basta che i contrappunti accordino e che sieno esenti da due quinte e da due ottave, i quali errori si raccomodano colla saliva,[^9]ma bisogna che le parti che formano i contrappunti s’imitino fra di loro, cantino bene di buon gusto e nobilmente, progettando una coll’altra a proposito e non cervelloticamente a modo del compositore. Tal modo di trattare le composizioni sarà meglio di quel che non sarebbe un semplice ripieno di consonanze fatto senza ragione, con un bosco di note non appartenenti a quel che si avesse proposto.",
+   "pdf_page": 200,
+   "edition_page": "169"
+  },
+  {
+   "id": "parte1-c09-polinnia.u031",
+   "type": "item",
+   "it": "19. Si scansi in ogni maniera tanto il contrappunto irregolare, quanto la fuga regolata dall’irregolarità, poiché questa risponde falsamente alle proposizioni e quello non dice la verità.",
+   "pdf_page": 200,
+   "edition_page": "169"
+  },
+  {
+   "id": "parte1-c09-polinnia.u032",
+   "type": "para",
+   "it": "Peggio d’entrambi loro sono le note infilzate,[^10] che non dicono nulla e sono sulla carta perché ivi sono state scritte. Sarà sempre da potersi chiamare buona musica quella che sarà corredata di buona armonia, quella che sarà di stile nobile e che, unito a un sapere regolato, sia accompagnata dal buon gusto; quella appunto sarà la musica che non invecchia mai.",
+   "pdf_page": 200,
+   "edition_page": "169"
+  },
+  {
+   "id": "parte1-c09-polinnia.u033",
+   "type": "item",
+   "it": "20. L’adoprare nelle composizioni il contrappunto irregolare, le fughe similmente irregolari e le note infilzate aiutano il compositore a far presto ma a farsi ancora giudicare dagl’intelligenti di musica un uomo ricco di poco sapere.",
+   "pdf_page": 200,
+   "edition_page": "169"
+  },
+  {
+   "id": "parte1-c09-polinnia.u034",
+   "type": "item",
+   "it": "21. Il fare spesso cadenza attedia signorilmente gli uditori, quantunque ella sia una delle parti che nobilita la musica. Giudicasi dai naturalisti che i componimenti assediati da tante cadenze sieno simili al mercurio, poiché se viene agitato in una caraffa di vetro fa cadenza in perle grosse, ma vane, fa poscia cadenza in perle minute e finalmente fa cadenza in atomi e, riscaldato col fuoco, se ne va in fumo che dà alla testa, con offesa del cervello di chi l’odora o l’attrae.",
+   "pdf_page": 200,
+   "edition_page": "169"
+  },
+  {
+   "id": "parte1-c09-polinnia.u035",
+   "type": "item",
+   "it": "22. Le sincope sono un gran segreto per rendere spiritose e vive le composizioni, ma vogliono essere tagliate o rotte dalle altre parti, altrimenti facendosi pare che manchi il terreno sotto ai piedi agl’ascoltatori e a ballerini che ballano sul fondo.",
+   "pdf_page": 200,
+   "edition_page": "169"
+  },
+  {
+   "id": "parte1-c09-polinnia.u036",
+   "type": "item",
+   "it": "23. Il sincopare con tutte le parti a un tratto nello stile a cappella fa grandemente bene ed è chiamato segreto grande da diversi oratori che stanno di casa vicino al rancidume.",
+   "pdf_page": 200,
+   "edition_page": "169"
+  },
+  {
+   "id": "parte1-c09-polinnia.u037",
+   "type": "item",
+   "it": "24. Il seguitare a tagliare di continuo le sincope colla nota unisona in principio di battuta farà che tal movimento degeneri in vizio, essendo ciò ufizio del basso.",
+   "pdf_page": 200,
+   "edition_page": "169"
+  },
+  {
+   "id": "parte1-c09-polinnia.u038",
+   "type": "item",
+   "it": "25. Il far de’ salti è più conveniente agli strumenti che alle parti cantanti a solo, a riserva del basso, nella qual parte i salti fanno buono effetto, ma bisogna guardarsi di non far, cantando, la cavallerizza, specialmente nelle composizioni ecclesiastiche perché tale stile fa ridere facilmente l’udienza. Le voci e i suoni quanto più si muovono di grado tanto più riescono naturali, perché l’armonia è quantità continua e non discreta.",
+   "pdf_page": 200,
+   "edition_page": "169"
+  },
+  {
+   "id": "parte1-c09-polinnia.u039",
+   "type": "item",
+   "it": "26. I salti mortali di decima e di duodecima, che si odono adoprare anco dai soprani cantanti, hanno stretta comunicazione coll’azzardo di non lasciare ritornare in terra a piè pari chi gli fa, come (non volendo) alle volte accade.",
+   "pdf_page": 200,
+   "edition_page": "169"
+  },
+  {
+   "id": "parte1-c09-polinnia.u040",
+   "type": "item",
+   "it": "27. Sull’I e sull’U sieno per sempre sbanditi i passaggi musicali dalla penna di quei compositori che compongono in qualsivoglia lingua: perché l’I col passaggio sarebbe a proposito se si dovesse imitare i nitrito del cavallo e l’U sarebbe una graziosa imitazione dell’ululato del lupo e del bubolare del barbagianni. La musica non è ancora affatto esente dal pregiudizio di far gorgo-gliare i passaggi sull’I e sull’U, almeno ultra montes.[^11]",
+   "pdf_page": 200,
+   "edition_page": "169"
+  },
+  {
+   "id": "parte1-c09-polinnia.u041",
+   "type": "item",
+   "it": "28. Il fare in sorte che la musica esprima la parola osservando le lunghe e le brevi non sarà se non bene, perché [il non farlo] non solo fa cattivo sentire alle orecchie di chi sa leggere ma il più delle volte è reso equivoco il sentimento e si dà occasione agli ascoltanti di ridere. Per esempio dicesi quonìam per quoniâm, factôrem per factòrem, deprecatiônem per deprecatiònem, saecùla per saecûla, ecc. come già accennammo intorno alle parole volgari.[^12]",
+   "pdf_page": 200,
+   "edition_page": "169"
+  },
+  {
+   "id": "parte1-c09-polinnia.u042",
+   "type": "item",
+   "it": "29. Tutto quel che debbe essere cantato o sonato asolo è necessario che esprima perfettamente e di maggior gusto delle altre composizioni a più voci.",
+   "pdf_page": 201,
+   "edition_page": "170"
+  },
+  {
+   "id": "parte1-c09-polinnia.u043",
+   "type": "item",
+   "it": "30. Il comporre a due debbe essere più purgato e di più buon gusto di tutti gli altri componimenti a più di due voci. Non debbesi usare in essi superchieria, cioè se una parte propone et, l’altra parte non dovrà rispondere et con ron e bus, ma uniscasi di concerto a dire il medesimo, una parte quanto l’altra, o nel tuono istesso o spostato alla quinta o alla quarta.",
+   "pdf_page": 201,
+   "edition_page": "170"
+  },
+  {
+   "id": "parte1-c09-polinnia.u044",
+   "type": "item",
+   "it": "31. Il comporre a tre succede all’antecedente componimento a due e debbe osservarsi, oltre al gusto e alla politezza, che non sia mancante delle consonanze bisognevoli, essendo esse l’anima dell’armonia come già dicemmo.",
+   "pdf_page": 201,
+   "edition_page": "170"
+  },
+  {
+   "id": "parte1-c09-polinnia.u045",
+   "type": "item",
+   "it": "32. Non può chiamarsi a tre quel componimento che il basso non è interessato colle due parti principali, ma che serve solo di puro accompagnamento o ripieno e pieno di code per abbondanza del poco sapere del compositore.[^13]",
+   "pdf_page": 201,
+   "edition_page": "170"
+  },
+  {
+   "id": "parte1-c09-polinnia.u046",
+   "type": "item",
+   "it": "33. Oltre al buon ordine osservisi ne’ componimenti a quattro che le consonanze sieno situate a suoi luoghi e questo (in genere l’armonia) è un segreto grandissimo. Le consonanze sono introdotte dalla natura, le dissonanze dall’arte. Queste per sé medesime offendono, quelle dilettano, talmente che ecc.",
+   "pdf_page": 201,
+   "edition_page": "170"
+  },
+  {
+   "id": "parte1-c09-polinnia.u047",
+   "type": "item",
+   "it": "34. Ne’ componimenti a quattro voci facendosi cavalcare il tenore dal basso e il contralto dal tenore, molte volte è arte e fa buono effetto, altre volte è strana cosa a udire. L’esperienza regoli qual partito debba prendere il compositore.",
+   "pdf_page": 201,
+   "edition_page": "170"
+  },
+  {
+   "id": "parte1-c09-polinnia.u048",
+   "type": "item",
+   "it": "35. L’uso di far cavalcare tenori dai bassi farà ottimo effetto in occasione che dovessero esprimere le seguenti o simili altre parole: «Insurrexerunt in me testes iniqui». Fin qui i bassi cavalchino i tenori, poi alle parole «et mentita est iniquitas sibi»,[^14] tornino i bassi a soggiacere ai tenori. Ex abundanti diciamo un altro esempio per l’espressione ex[empli] gr[atia]:«corpora Sanctorum qui dormierant»; fin qui i bassi cantino nelle note profonde e tenute ma poi alla parola surrexerunt i bassi cavalchino sopra de’ tenori con note risentite e da tutte le altre parti ancora facciasi strepitosa allegria.",
+   "pdf_page": 201,
+   "edition_page": "170"
+  },
+  {
+   "id": "parte1-c09-polinnia.u049",
+   "type": "item",
+   "it": "36. Si procuri (ne’ componimenti a quattro) che la quarta parte, o sia la parte di mezzo, dimandi l’elemosina manco che sia possibile alle altre tre parti; lo che spesso accade, ma non fassene conto da chiunque compone a braccia quadre.[^15]",
+   "pdf_page": 201,
+   "edition_page": "170"
+  },
+  {
+   "id": "parte1-c09-polinnia.u050",
+   "type": "item",
+   "it": "37. Ne’ componimenti a quattro da sonare non si fa tanto caso se la parte di mezzo domanda l’elemosina all’altre tre, quanto ne’ componimenti da cantare. Già due violini primo e secondo debbono brillare. Il basso dee corrispondere e reggere la macchina e la violetta ordinariamente suol reggersi sulla cabala[^16] passeggiando da tartaruga. Ma se il componimento fosse una fuga anco la violetta debbe esere corredata de’ soggetti al pari delle altre parti, lo che osservasi raramente, e pure ecc.",
+   "pdf_page": 201,
+   "edition_page": "170"
+  },
+  {
+   "id": "parte1-c09-polinnia.u051",
+   "type": "item",
+   "it": "38. Merita stima grande quel compositore che sa regolare i suoi componimenti a quattro in modo tale che una parte aduli l’altra e che veruna di esse non canti mai un ripieno insignificante.",
+   "pdf_page": 201,
+   "edition_page": "170"
+  },
+  {
+   "id": "parte1-c09-polinnia.u052",
+   "type": "item",
+   "it": "39. Il componimento a cinque è il più comodo, di più grande effetto e il più brillante di tutti gli altri, particolarmente nei concerti vocali. Ma per ottenere da esso la brillantatura bisogna che egli sia impostato con due soprani, contralto, tenore e basso. Si può altresì distendere con un soprano, contralto, due tenori e basso, ma riesce cupo per la scarsezza degli acuti.",
+   "pdf_page": 201,
+   "edition_page": "170"
+  },
+  {
+   "id": "parte1-c09-polinnia.u053",
+   "type": "item",
+   "it": "40. Non dovranno annoiarsi gli studiosi se incontreranno maggiori difficoltà a comporre pulitamente a cinque voci (concertando sano modo con tutte le parti) che a comporre vanamente a sedicimila,[^17] poiché componimenti a cinque si possono ridurre all’ultima pulitezza ma i componimenti a tante voci saranno sempre indispensabilmente pieni d’errori sotto coperta di licenze. Il numero cinque porta in fronte il favore di tutta la musica e, benché la quinta sia in numero dispari, dà per sua natura un consono purissimo.",
+   "pdf_page": 201,
+   "edition_page": "170"
+  },
+  {
+   "id": "parte1-c09-polinnia.u054",
+   "type": "para",
+   "it": "Numero Deus impare gaudet.[^18]",
+   "pdf_page": 202,
+   "edition_page": "171"
+  },
+  {
+   "id": "parte1-c09-polinnia.u055",
+   "type": "item",
+   "it": "41. Chiunque compone a sei, sette e otto parti dee regolarsi dall’occorrenza e dalle situazioni dei luoghi nei quali debbonsi porre in opra tali componimenti. Possono farsi delle ottave continuate di moto contrario e unisoni ne’ bassi e si permettono cose tali ne’ componimenti a otto, che a quattro e cinque sarebbero errori madornali e imperdonabili.",
+   "pdf_page": 202,
+   "edition_page": "171"
+  },
+  {
+   "id": "parte1-c09-polinnia.u056",
+   "type": "item",
+   "it": "42. Si ritrarrà migliore armonia e si otterrà ancora migliore effetto da un componimento a otto, che da un altro a sedici voci, avvengaché un componimento tessuto con tanta quantità di parti obbliga il compositore a fare con esse de’ salti mortali, per non ammetter errori di contrappunto e con tutto ciò non ostante il componimento sarà pieno di strafalcioni dell’ottanta.[^19]",
+   "pdf_page": 202,
+   "edition_page": "171"
+  },
+  {
+   "id": "parte1-c09-polinnia.u057",
+   "type": "item",
+   "it": "43. A dodici, a sedici e a ventiquatto voci, crescendo le parti in gran numero crescono ancora più le licenze nel contrappunteggiare e non sono nemeno considerati errori gli spropositi da centauri, che si trovano in tali componimenti, anzi sono stimabili da’ semplici ludimagistri[^20] come errori ausiliari.",
+   "pdf_page": 202,
+   "edition_page": "171"
+  },
+  {
+   "id": "parte1-c09-polinnia.u058",
+   "type": "item",
+   "it": "44. Ne’ componimenti a molti cori si procurerà di fare il contrappunto fine, nobile e grandioso più che sarà possibile in tali angustie, guardandosi di non fare sminuzzature, particolarmente se tali componimenti dovessero cantarsi in S. Piero di Roma, nel duomo di Firenze, nel duomo di Milano, o in altri luoghi di magnifica distanza, dovendosi avere quell’istesso riguardo che un valente pittore averebbe nel fare le sue figure della proporzione conveniente alla distanza del posto del luogo nel quale doverebbero essere collocate, avvengaché quella relazione che[^21] corre tra il colore e l’occhio corre altresì tra il suono e l’udito.",
+   "pdf_page": 202,
+   "edition_page": "171"
+  },
+  {
+   "id": "parte1-c09-polinnia.u059",
+   "type": "item",
+   "it": "45. Quando mai si desse il caso che tanti cori vocali fossero accompagnati da ben mille altri cori strumentali potrà il compositore fare in sorte che gli strumenti diminuiscano quanto a lui parrà, purché tali diminuzioni sieno fatte con qualche disegno, motivo, andamento ostinato che significhi o esprima le parole pronunciate dai cantanti, facendo apparire agli uditori più che sia possibile il vero del loro significato. Ex[empli] gr[atia] quando le parti cantassero conquassabit, iudicabit, impletis ruinas, vivos et mortuos, volate, intrate, manete o simili parole, che gli strumenti lavorassero della sopraccennata tinta, farà migliore spicco la composizione tutta insieme e farà ancora qualche sorte d’impressione agl’uditori, quantunque sordi fossero, cioè che non intendessero (tutto che udissero) quel che si cantasse o sonasse.",
+   "pdf_page": 202,
+   "edition_page": "171"
+  },
+  {
+   "id": "parte1-c09-polinnia.u060",
+   "type": "item",
+   "it": "46. Volendosi adoprare il sistema buono di comporre a più cori avrassi cura di fare entrare il secondo coro avanti che il primo finisca di far cadenza. Il modo de’ grandi uomini è di far cominciare il coro che non cantava, avanti che finisca il coro cantante.",
+   "pdf_page": 202,
+   "edition_page": "171"
+  },
+  {
+   "id": "parte1-c09-polinnia.u061",
+   "type": "item",
+   "it": "47. Abbenché i componimenti suddetti sieno con tante parti, avvertiamo premurosamente di non mutare giamai né alterare la giustezza dovuta alla modulazione da’ modi o dalla forma che sopra abbiamo dato. Si debbono dunque osservare i dogmi di essa, tanto non meno che nelle composizioni a due, a tre, quattro e cinque, poiché in qualsivoglia parte di componimento la modulazione è padrona e guida del buon ordine, ma il contrappunto è il servitore che debbe portare la sua livrea, cioè debbe obbedirla, accompagnandola da un luogo all’altro a rendere le visite a chi ella comanda, ma non a chi pare a lui, poiché la modulazione, la varietà del tempo e la fuga sono i tre ministri principali della musica.",
+   "pdf_page": 202,
+   "edition_page": "171"
+  },
+  {
+   "id": "parte1-c09-polinnia.u062",
+   "type": "item",
+   "it": "48. L’apparente sfarzo di uno spartito di ventiquattromila voci diviso (dicesi) in cento cori, fa temere che nessuna di loro abbia luogo di poter cantare ragionevolmente bene, anzi che, senza verun dubbio, debbono cantar tutte indifferentemente e, mirando ben dritto, scorgesi che sieno tutte obbligate a cantare (il più delle volte) assai male e (per non adularle) diciamo svelatamente che canteranno sempre malissimo.",
+   "pdf_page": 202,
+   "edition_page": "171"
+  },
+  {
+   "id": "parte1-c09-polinnia.u063",
+   "type": "item",
+   "it": "49. È da sapersi che il comporre in guisa tale, cioè con tanta generosa baldanza di parti, è giudicata temeraria impertinenza e un volerne troppa, e credesi da chi ha non poca pratica de’ traffichi del mondo musico, che sia il vero segreto pe’ compositori per morir ricchi di mancanza d’estimazione e poveri di monete.",
+   "pdf_page": 203,
+   "edition_page": "172"
+  },
+  {
+   "id": "parte1-c09-polinnia.u064",
+   "type": "item",
+   "it": "50. Quando le funzioni pubbliche saranno assistite da magnati, da’ vescovi e da’ sovrani dovrà il compositore osservare attentamente la brevità. Ma quando sono feste per le quali i preti, frati o le monache spendano il loro danaro, la brevità non è accettata volentieri dal santo di cui celebrasi la festa. Anche il loro maestro di cappella è obbligato a tenersi lungo per essere solenne. Condizione tale e poco intesa dai musici che cantano e pure sanno per esperienza che se la funzione riesce breve, tanto i preti che i frati che le monache fanno subito capitolo e danno l’erba capia[^22]al maestro di cappella e alle volte mandano a monte la musica e in quella vece fanno un piatto di più in refettorio.",
+   "pdf_page": 203,
+   "edition_page": "172"
+  },
+  {
+   "id": "parte1-c09-polinnia.u065",
+   "type": "item",
+   "it": "51. Il vantarsi di comporre velocemente fa credere al mondo incredulo che la musica stia appoggiata lemme lemme[^23] sulla testa del vantatore, cioè che non intenda da vantaggio di quello che non ha mai saputo, ma non già per farlo apprendere quel che non saprà mai. La prosopopea[^24] colla quale il Sig.re Vantafrezza[^25] sermoneggia non è figura bastante da poter persuadere chichesia che senza tempo sufficiente si possa comporre con peso e misura e che sia finalmente permesso di fare cosa buona. Però dice il Verino.",
+   "pdf_page": 203,
+   "edition_page": "172"
+  },
+  {
+   "id": "parte1-c09-polinnia.u066",
+   "type": "para",
+   "it": "Discentum carmina, dicis, in nocte fecisti,",
+   "pdf_page": 203,
+   "edition_page": "172"
+  },
+  {
+   "id": "parte1-c09-polinnia.u067",
+   "type": "para",
+   "it": "Sed nescis scombris carmina quanta facis.[^26]",
+   "pdf_page": 203,
+   "edition_page": "172"
+  },
+  {
+   "id": "parte1-c09-polinnia.u068",
+   "type": "para",
+   "it": "Ma se poi è caccia fatta nelle altrui bandite[^27] rendasi a Cesare quel che già è di Cesare e crediamo alle schegge, cioè che sia velocemente copiata da quel medesimo che dice esserne il compositore.",
+   "pdf_page": 203,
+   "edition_page": "172"
+  },
+  {
+   "id": "parte1-c09-polinnia.u069",
+   "type": "item",
+   "it": "52. Nel componimento abbiasi gran riguardo al significato e all’espressione delle parole, procurando di rappresentare il sentimento ma soprattutto con artifizio usato senza affettazione a luogo e tempo. Altrimenti si dà nel ridicolo e nel puerile.",
+   "pdf_page": 203,
+   "edition_page": "172"
+  },
+  {
+   "id": "parte1-c09-polinnia.u070",
+   "type": "item",
+   "it": "53. Nella messa de’ morti non si farà l’istessa musica che si farebbe pel resurrexit tertia die, perché una messa di requiem, cantata con tanta allegria, converrebbe piuttosto a una nascita che a un funerale, onde gl’uditori potrebbero muoversi a graziosamente esclamare: Evviva, evviva i morti.",
+   "pdf_page": 203,
+   "edition_page": "172"
+  },
+  {
+   "id": "parte1-c09-polinnia.u071",
+   "type": "item",
+   "it": "54. Il non far cantare le parole sacre sull’Aria della Ghirumetta o della Bella Irene[^28] sarà cosa santa, ricordandosi che «Domus mea domus orationis»[^29] e però distinguere le parole sacre dalle profane: «Odi profanum vulgus, et arces [arceo]».[^30]",
+   "pdf_page": 203,
+   "edition_page": "172"
+  },
+  {
+   "id": "parte1-c09-polinnia.u072",
+   "type": "item",
+   "it": "55. Il compositore debbe aver cura che le composizioni ecclesiastiche sieno tali da potere eccitare alla devozione e sollevare l’animo di chi ascolta a contemplare la gloria del Paradiso, dove tra quei cori celestiali si esercita una divina interminabil musica, con voci mirabilmente unisone, le quali tutte d’accordo cantano incessabilmente il Trisagio udito già dal profeta Isaia.[^31]Quest’inno dunque cantato da’ beatissimi spiriti noi chiameremo (se ci venga permesso) un canone infinito col quale si confessa e si loda UNO e TRINO, quell’eccelso monarca che, con providenza imperscrutabile, governa l’universo.",
+   "pdf_page": 203,
+   "edition_page": "172"
+  },
+  {
+   "id": "parte1-c09-polinnia.u073",
+   "type": "item",
+   "it": "56. Intorno a quei componimenti che non corrispondono né vengono ad rem di quel carattere che esprimono i titoli loro soprapposti ci rapportiamo a quanto sopra dicemmo.",
+   "pdf_page": 204,
+   "edition_page": "173"
+  },
+  {
+   "id": "parte1-c09-polinnia.u074",
+   "type": "item",
+   "it": "57. A quell’aria intitolata gavotta che debbe essere gagliarda e piuttosto di stile rustico, se darassele(32) un andamento dolce ed amoroso sarà sproposito per far ballare i minutissimi pimmei e le delicatissime pimmee abitatrici de’ Monti della Serifinnia,[^33] posti tra l’Islanda e l’Iperborei, ma non potrà già servire (come dovrebbe) per far saltare i villani di Puglia morsicati dalla tarantella.[^34] Onde in vece di gavotta potrassi intitolare Ballo de’ pimmei.[^35]",
+   "pdf_page": 204,
+   "edition_page": "173"
+  },
+  {
+   "id": "parte1-c09-polinnia.u075",
+   "type": "item",
+   "it": "58. A quell’aria intitolata menuetto, il quale debbe essere di stile dolce e galante, da ballarsi da dame e cavalieri con gentilezza, se daremo (componendolo) un andamento feroce e bellicoso sarà atto piuttosto a ballarsi dai giganti che mossero guerra alle stelle nella Valle di Hegra in Tessaglia, onde quel titolo menuetto meriterà il nome di Ballo delle Amazzoni[^36] e de’ Giganti.",
+   "pdf_page": 204,
+   "edition_page": "173"
+  },
+  {
+   "id": "parte1-c09-polinnia.u076",
+   "type": "item",
+   "it": "59. A quella sinfonia intitolata Lamento pel Venerdi Santo che debbe essere tutta di stile flebile, non si frammischieranno i romei, la forlana, il trescone, i fantolini né la Ghirumetta.",
+   "pdf_page": 204,
+   "edition_page": "173"
+  },
+  {
+   "id": "parte1-c09-polinnia.u077",
+   "type": "item",
+   "it": "60. A quella sinfonia intitolata Pastorella pel Santo Natale, che debbe essere tutta di stile affatto gaio, non si framischieranno le Lagrime della Maddalena né LePenitenze del Barone Messer S. Antonio.[^37]",
+   "pdf_page": 204,
+   "edition_page": "173"
+  },
+  {
+   "id": "parte1-c09-polinnia.u078",
+   "type": "item",
+   "it": "61. A proposito delle espressioni musicali non osservate dai compositori narrasi che a bagni di Tritoli, o sia Accademia già Villa di Cicerone, nel teatro di Via dell’Uva si recitava in illo tempore il dramma di Teseo e Arianna.[^38] Rappresentava la parte di Teseo un nuovo Orfeo venuto dagl’Elisi;[^39] egli terminava l’atto primo con un aria intitolata sullo spartito Aria con eco di tromba. Al di dentro delle scene faceva eco alla voce un trombettiero abitatore di Petella.[^40] Giudicò unitamenteil pubblico che quell’aria non facesse al cantante l’onore ch’ei meritava perché scoprivansi in essa tre errori d’improprietà contradicenti al verisimile del titolo.",
+   "pdf_page": 204,
+   "edition_page": "173"
+  },
+  {
+   "id": "parte1-c09-polinnia.u079",
+   "type": "para",
+   "it": "Primo errore. L’eco naturale replica fedelmente la medesima musica che la voce propone, ma la tromba non può eseguire la giusta risposta, mediante l’imperfezioni dello strumento, se il cantante non canta cose de Comunibus Madonnarum;[^41] realmente così era, perché la voce e la tromba facevano due fuochi.",
+   "pdf_page": 204,
+   "edition_page": "173"
+  },
+  {
+   "id": "parte1-c09-polinnia.u080",
+   "type": "para",
+   "it": "Secondo errore. L’eco ridice le parole tali quali sono state pronunziate dal cantante ma alla tromba non è permesso pronunciarle.",
+   "pdf_page": 204,
+   "edition_page": "173"
+  },
+  {
+   "id": "parte1-c09-polinnia.u081",
+   "type": "para",
+   "it": "Terzo errore. L’eco debbe essere l’ombra della voce che propone ma la tromba che risponde coll’eco ha tuono più gagliardo della voce.",
+   "pdf_page": 204,
+   "edition_page": "173"
+  },
+  {
+   "id": "parte1-c09-polinnia.u082",
+   "type": "para",
+   "it": "Uditasi la prima sera l’opera fu consigliato il Pissenscitti compositore[^42] della musica di mutare assolutamente l’aria dell’eco ma, intestato del suo proprio merito, disprezzò il consiglio, per non far torto (diss’egli al Pantomimo Minotauro che gestiva così bene quel recitativo hendelliopolitano,[^43] quantunque ottimamente cantata fosse poi quell’aria, l’udienza smascellavasi dalle risa per causa dell’eco improprio che faceva alla voce il trombetta petellino.[^44] Per la qual cosa un medico dilettante di musica (per far la corte all’udienza) disse: «In vece di aria con eco di tromba noi la chiameremo aria catartica».[^45]",
+   "pdf_page": 205,
+   "edition_page": "174"
+  },
+  {
+   "id": "parte1-c09-polinnia.u083",
+   "type": "item",
+   "it": "62. Tre sono gli stili che la musica in sé contiene, cioè da chiesa, da camera e da teatro. Dicesi che questi tre stili sieno fra loro differenti ma finalmente è tutta musica. In molti luoghi avviene che lo stile teatrale, come più allegro degl’altri e più confacevole e più frequentato, colle sue arie più sensibilmente misurate e più brevi ed espresse co’ gesti, a esser gustato da tutti e tiri tanto a sé e riempia delle sue specie l’orecchio del popolo che gl’altri due e principalmente l’ecclesiastico, come più grave e virile e imitatore de’ modi che usa la chiesa nel canto e nel suono sembri malinconico e insipido ai poco periti, i quali non vogliono o (non sanno) distinguere da strumento a strumento, da luogo a luogo e da funzione e parole sacre e profane. Lo stile della camera partecipa (come mezzano) della gravità della chiesa e della ilarità del teatro.",
+   "pdf_page": 205,
+   "edition_page": "174"
+  },
+  {
+   "id": "parte1-c09-polinnia.u084",
+   "type": "item",
+   "it": "63. Le arie vocali per uso del teatro richiedono che la parte cantante esprima bene il significato delle parole e che gli strumenti figurino co’ loro ritornelli e co’ loro accompagnamenti le imagini e i movimenti suggeriti dalla poesia, cosa poco osservata e meno adoprata.",
+   "pdf_page": 205,
+   "edition_page": "174"
+  },
+  {
+   "id": "parte1-c09-polinnia.u085",
+   "type": "item",
+   "it": "64. Le arie vocali inserite negli oratori o in altri componimenti drammatici, da non recitarsi ma da esser cantati colla parte in mano, dovranno esprimere colla musica il significato delle parole assai più che l’arie da cantarsi in teatro. La ragione di questo è che negli oratori si debbono persuadere gli ascoltanti colla musica, restando ascose ai medesimi le mutazioni della faccia, l’asciugar delle lagrime, il guardar sospirando, i movimenti delle braccia, le battute dei piedi, il guardare il cielo e la terra a suo tempo e tutte le altre azioni che il teatro richiede, quali servono di aiuto all’espressione e all’intelligenza di chi ascolta e guarda.",
+   "pdf_page": 205,
+   "edition_page": "174"
+  },
+  {
+   "id": "parte1-c09-polinnia.u086",
+   "type": "item",
+   "it": "65. Componendosi musica bisogna osservare di fare tutto quello che contenta l’udito e il cuore, purché sia diretto da una vera e giusta ragione, come debbesi osservare in tutte le arti e in tutte le scienze ma più di tutto nel modo di saper vivere, come richiede l’uso di una civile e retta politica.",
+   "pdf_page": 205,
+   "edition_page": "174"
+  },
+  {
+   "id": "parte1-c09-polinnia.u087",
+   "type": "item",
+   "it": "66. Accettandosi dal compositore un pensiero suggerito dalla propria fantasia, osserverà (prima di distenderlo) in quanti modi potrebbesi adoprare, poi farà elezione del migliore, scartando il mediocre e tanto più il cattivo.",
+   "pdf_page": 205,
+   "edition_page": "174"
+  },
+  {
+   "id": "parte1-c09-polinnia.u088",
+   "type": "para",
+   "it": "Non rincresca né sembri prolisso agli studiosi della pratica musicale l’udire ancora rammemorare che dagl’intervalli musici uniti con armonica proporzionalità di grave e d’acuto nascono le consonanze e le dissonanze, quali debbono adoprarsi ne’ modi da noi registrati nel Cap. II. Da tale unione nasce quel concento che chiamasi armonia. La differenza della dolcezza delle consonanze e dell’asprezza delle dissonanze non può essere distinta né misurata altrimenti che dall’udito. Ora, se l’udito è il solo giudice atto a decidere della dolcezza del consono e della durezza del dissono, e se egli è la sola via per la quale penetrano i componimenti eseguiti dal canto e dal suono, chi potrà mai sostenere che tante diversità di passione, di commozioni e d’agitazioni che nascono nell’animo di chi ascolta sieno a questo tramandate da’ freddi e insensati numeri dell’arimmetica, dal compasso geometrico? dalla cognizione della quantità ignota dell’algebra? e dalle fittizie tavolette della cabala? A noi pare che per voler persuadere i non musici (invece di ricorrere a tante scienze) dovrebbonsi piuttosto perscrutare le ragioni dei principi naturali dettati dalla fisica e, quindi, converrebesi che l’udito è sempre stato e sarà sempre il maestro di musica maggiore di tutti gli altri che («ab orbe condito»)[^46] abbia saputo rettamente giudicare del suono che l’aria in lui trasporta. Questa è la sola verità; che però non potrà mai chiamarsi ignorante, né imputarsi di un sapere superficiale colui che, esercitando l’arte scientifica, sappia a fondo le sue vere regole e metodicamente le adopri.",
+   "pdf_page": 205,
+   "edition_page": "174"
+  },
+  {
+   "id": "parte1-c09-polinnia.u089",
+   "type": "para",
+   "it": "A che dunque tanto filosofare con una quantità di gingilli? A che avere tante scienze sulla punta delle dita, se ad altro non servono che a rompersi il capo per discervellarsi? Non sarebbe egli meglio nascere senza capo che empirlo di tante pazzie? Il vero musico o sia compositore, che intenda gli aforismi sparsi in questa nostra fatica, conoscerà di saper fare i suoi componimenti più precauzionati d’un altro che non né sappia far conto. Il modo d’intendergli non è difficile, essendo eglino infallibili sperimenti con tutta chiarezza spiegati. L’adoprargli senza prima intendergli bene è poco male perché l’ignoranza non ha luogo di azzardare la pelle di tanti galantuomini che no’l meritano, come appunto seguiva a toccapolsi[^47] della prisca età, quali, leggendo gli aforismi d’Ippocrate e interpetrandoli male, più ne ammazzavano di quel che ne sanassero. Ma non è così a questi nostri giorni, poiché quegli illustri professori, dai quali si maneggiano quelle preziose carte da Coo,[^48] studiano continuamente sopra i mali alla loro cura commessi e medicano con tanta e tale attenzione che finalmente chi vive vive e chi non muore campa.",
+   "pdf_page": 206,
+   "edition_page": "175"
+  },
+  {
+   "id": "parte1-c09-polinnia.u090",
+   "type": "para",
+   "it": "Poiché questa è una certa novella",
+   "pdf_page": 206,
+   "edition_page": "175"
+  },
+  {
+   "id": "parte1-c09-polinnia.u091",
+   "type": "para",
+   "it": "Una materia astratta, una minestra",
+   "pdf_page": 206,
+   "edition_page": "175"
+  },
+  {
+   "id": "parte1-c09-polinnia.u092",
+   "type": "para",
+   "it": "Che non la sa capire ogni scodella.[^49]",
+   "pdf_page": 206,
+   "edition_page": "175"
+  },
+  {
+   "id": "parte1-c09-polinnia.u093",
+   "type": "heading",
+   "it": "Articolo II",
+   "pdf_page": 206,
+   "edition_page": "175"
+  },
+  {
+   "id": "parte1-c09-polinnia.u094",
+   "type": "centered",
+   "it": "Del modo di guidare le proprie e le altrui composizioni colla battuta e senza",
+   "pdf_page": 206,
+   "edition_page": "175"
+  },
+  {
+   "id": "parte1-c09-polinnia.u095",
+   "type": "item",
+   "it": "67. Era ne’ tempi andati un numero infinito di compositori eccellenti, le composizioni de’ quali (tutto che ottime fossero) non avevano l’onore di risquotere gli applausi che elle meritavano. Perscrutatasi per tanto da noi la ragione di tale assurdo, abbiamo trovato che ciò derivasse dalla poca pratica che aveva l’autore intorno al modo di guidarle. Ed ecco perché noi ci affaticheremo quanto sia possibile a dimostrare nel presente Articolo il modo di dirigere, non solo le proprie fatiche, ma ancora le altrui, giaché bene spesso arriva il caso, anco ai buoni compositori, di dover guidare, o per politica (quando il padrone della festa desidera che sieno prodotte in pubblico) opure per mancanza di fogli, come spesso succede a’ battitori[^50] per non sapere fabbricarle.",
+   "pdf_page": 206,
+   "edition_page": "175"
+  },
+  {
+   "id": "parte1-c09-polinnia.u096",
+   "type": "item",
+   "it": "68. Dovendosi produrre dal musico (che tale è il vero nome del compositore) le sue composizioni in chiesa o in teatro o in camera procurerà di disporre le voci e gli strumenti in modo tale che, con una sola occhiata, veda tutti quegli che operano, perché a loro non resti occulta la battuta.",
+   "pdf_page": 206,
+   "edition_page": "175"
+  },
+  {
+   "id": "parte1-c09-polinnia.u097",
+   "type": "item",
+   "it": "69. Dove poi occorra farà la battuta con le mani o col solito foglio, chiara, visibile, distinta e marcata con pulizia in tutti i suoi tempi ma con minore strepito che sia possibile.",
+   "pdf_page": 206,
+   "edition_page": "175"
+  },
+  {
+   "id": "parte1-c09-polinnia.u098",
+   "type": "item",
+   "it": "70. Se la battuta debbesi fare di due tempi battasi direttamente di due tempi, se di tre similmente di tre, se di quattro parimente di quattro, senza imbrogliarla col ribatter forte il secondo tempo, dal qual metodo slontanisi il vero compositore per non incorrere nelle imbecilli e fiacchissime finanze musicali degl’innocenti battitori che regolano cogli scherzi d’acqua la loro battuta né nascondere con essi le vergognose stroppiature, che fuori di tempo o in terra o in aria, vedrebbesi e udirebbesi chiaramente senza dubitare se le fraudolenti papiracee battiture[^51]siene giuste o no.",
+   "pdf_page": 206,
+   "edition_page": "175"
+  },
+  {
+   "id": "parte1-c09-polinnia.u099",
+   "type": "item",
+   "it": "71. Il lasciar di fare tanti sminuzzamenti, schisi[^52] e fioretti colla battuta (per mostrar bravura a chi la crede tale) non sarebbe se non bene e, se i veri compositori volessero tenere un così imbrogliato stile di battere, correrebbero rischio che la battuta loro fosse poco intesa e meno obedita, onde per causa tale la musica (ancorché buona fosse) non farebbe il premeditato effetto.",
+   "pdf_page": 207,
+   "edition_page": "176"
+  },
+  {
+   "id": "parte1-c09-polinnia.u100",
+   "type": "item",
+   "it": "72. Quando occorra sospendere la battuta per qualche nota segnata sopra colla corona, opure volendosi trattenere una cadenza finale più del valore delle note che la formano, bisogna che il maestro (per essere obedito subito) alzi tuttedue le braccia e, guardando prestamente verso degli operanti, tenga sospesa in aria la battuta fintantoché la sua intenzione sia appieno sodisfatta e poi risolva.",
+   "pdf_page": 207,
+   "edition_page": "176"
+  },
+  {
+   "id": "parte1-c09-polinnia.u101",
+   "type": "item",
+   "it": "73. Viceversa, se nel mezzo di un andamento di un salmo o altro genere di componimento, si trovino parole che meritino qualche sorte di alterazione nella battuta, cioè di doverla regolare più presto o più adagio, dovrà il maestro sul principio di quella alterazione portare in alto tuttedue le mani e batter forte col piede almeno per due o tre volte, fintanto che tutti gli operanti abbiano intesa la sua nuova intenzione e sieno uniti a obbedirlo.",
+   "pdf_page": 207,
+   "edition_page": "176"
+  },
+  {
+   "id": "parte1-c09-polinnia.u102",
+   "type": "item",
+   "it": "74. Quando il compositore sedesse al cimbalo per guidare qualsivoglia componimento, dopo aver detto ad alta voce una,dovrà cominciare secondo la battuta, visibilmente colla vita e sensibilmente col piede, sintantoché l’orchestra siasi unita affatto al tempo che ei desidera. Ma se poi fosse sulla cantoria batterà forte col foglio e col piede, perché l’orchestra eseguisca subito la di lui intenzione, essendo spesse volte accaduto di dover lasciare stare e ricominciare da capo per causa di non essere stato preso bene il tempo da principio dal primo violino, onde in tale occasione parte dell’udienza ha detto zucche e poponelle[^53](non seriamente ma ridendo) in lode dell’orchestra.",
+   "pdf_page": 207,
+   "edition_page": "176"
+  },
+  {
+   "id": "parte1-c09-polinnia.u103",
+   "type": "item",
+   "it": "75. Benché l’intenzione di un andamento sia scritta talvolta col titolo di Allegro assai o di Presto non comincerà però il maestro a battere subito subito un tempo tanto stretto, ma piuttosto un poco più agevole di quel che dovrebbe, perché nel progresso dell’esecuzione si stringe sempre naturalmente il tempo. E se mai il maestro non usasse tal metodo per volere osservare la rigorosa giustezza del tempo dal principio al fine, azzarderebbe che i barberi facessero una brutta scappata,[^54] onde farà migliore elezione a cominciare con un tempo più mite e poi incalzarlo a poco a poco per ridursi colla battuta e eseguire l’intenzione che egli ebbe nel comporre, ricordandosi che la via di mezzo è la migliore in tutto e beato quello che sa starvi.",
+   "pdf_page": 207,
+   "edition_page": "176"
+  },
+  {
+   "id": "parte1-c09-polinnia.u104",
+   "type": "item",
+   "it": "76. Visibile e invisibile puossi portare la battuta musicale. La visibile è quella che misura giudiziosamente il tempo coll’agitazione di un foglio in terra e in aria, dalla quale prendono regola i cantanti e i sonatori.",
+   "pdf_page": 207,
+   "edition_page": "176"
+  },
+  {
+   "id": "parte1-c09-polinnia.u105",
+   "type": "item",
+   "it": "77. La battuta invisibile è guidata dal tempo che prende il compositore stando al cimbalo o il capo di orchestra col suo strumento. Una e l’altra di queste battute possono adoprarsi (secondo l’occorrenza) in chiesa e in camera. In Francia si adopra visibile sensibilmente, anche in teatro, ed è disobbligante assaissimo quell’udir bastonare tutta l’opera.",
+   "pdf_page": 207,
+   "edition_page": "176"
+  },
+  {
+   "id": "parte1-c09-polinnia.u106",
+   "type": "item",
+   "it": "78. Il canterellare lallà lallà battendo al principio de’ tempi, per dare ad intendere ai professori il movimento delle composizioni, non è da farsi né in pubblico né in privato dal vero maestro, perché il lallà lallà conviensi solamente nelle scole del solfeggio agli studenti di musica.",
+   "pdf_page": 207,
+   "edition_page": "176"
+  },
+  {
+   "id": "parte1-c09-polinnia.u107",
+   "type": "item",
+   "it": "79. Quel compositore (se pure è tale) che nella prima prova della sua opera vuol dare ad intendere all’orchestra la sua intenzione col sopraccennato lallà lallà lallà, ton ton ton, tin tin tin, fa conoscere che non sa sonare col cimbalo o con altri strumenti quel motivo o ritornello che copiò o rifrisse (mostruosa cosa); per certo è quella mala maniera di spiegare la sua intenzione. Ma perché rammentiamo il modo di guidare usato da’ lavacenci? in vece di proseguire il nostro istituto?",
+   "pdf_page": 207,
+   "edition_page": "176"
+  },
+  {
+   "id": "parte1-c09-polinnia.u108",
+   "type": "item",
+   "it": "80. Stia avvertito il compositore di non cominciare giamai la zuffa musicale, tanto in chiesa che in teatro o altrove, se non dopo aver fatto un cenno universale a tutti i suoi soldati armonici, accioché stieno pronti a dar fuoco tutti a un tratto. Se comincierà all’improvviso, senza avvisare, egli azzarderà di cominciare a voto o con pochi, particolarmente le arie. La ragione di ciò si è che l’usanza solita de’ sonatori dell’opera è di tenere strettissima conferenza tra loro nel tempo de’ recitativi o di presentare il tabacco a loro vicini, o di smoccolare con un chiodo le candele, o di accordar forte per far sentire le virtù loro, o di cominciare a mettersi adagio adagio sul naso gli occhiali e poi sonare a tutto bell’agio dopo agl’altri, opure di ripigliare dal leggio (con tutta pausa) l’arco e nel tempo appunto che doverebbero aver cominciato insieme coll’orchestra, ma non già uno dopo l’altro, come fanno i sonatori delle campane quando principiano a sonare solennemente a festa.",
+   "pdf_page": 207,
+   "edition_page": "176"
+  },
+  {
+   "id": "parte1-c09-polinnia.u109",
+   "type": "item",
+   "it": "81. Ottima cosa sarà ancora pel compositore di non dare mai principio alla sua musica se non averà prima riscontrato come sia bene accordata la sua orchestra. Comincierà dal confrontare attentamente i corni colle trombe, ma prima le trombe coll’organo o col cimbalo e se, a caso, i corni scarseggiassero un pochetto e non potesse ottenersi che arrivassero esattamente al tuono per essere troppo grandi o troppo lunghi, gli lascerà stare così calanti, avvengaché i corni sempre crescono per causa del caldo del fiato nel sonargli.",
+   "pdf_page": 208,
+   "edition_page": "177"
+  },
+  {
+   "id": "parte1-c09-polinnia.u110",
+   "type": "item",
+   "it": "82. L’osservarsi dal compositore se tutti gli strumenti sieno accordati farà sì che gli ascoltanti non averanno mai più occasione di urlare contro dell’orchestra, recitando il seguente solito elogio: «Accordate bene voi che sonate male».",
+   "pdf_page": 208,
+   "edition_page": "177"
+  },
+  {
+   "id": "parte1-c09-polinnia.u111",
+   "type": "item",
+   "it": "83. L’accordìo dell’orchestra debbe essere fatto presto, piano e giusto, avanti di cominciare l’overtura dell’opera, per lasciare il perfido fidecommisso[^55] lasciatoci dagl’antichi sonatori, qual è il cominciare scordati e poi fare un continuo vespaio nel tempo che gli interlocutori cantano i recitativi; e credasi pure che quel maledettissimo gun gun gun gun che fanno i violini e i violoni accordando forte infino all’ultimo coro (senza mai essere accordati) disturba chi canta e strapazza orribilmente chi ascolta. Per la qual cosa pare che, in vece dell’opera, si voglia piuttosto rappresentare la Veglia del Padella.[^56]",
+   "pdf_page": 208,
+   "edition_page": "177"
+  },
+  {
+   "id": "parte1-c09-polinnia.u112",
+   "type": "item",
+   "it": "84. Ora diciamo che per ben dirigere le composizioni altrui bisogna saper tanto da conoscere qual sia stata l’intenzione dell’autore nel comporle e, secondo quella guida che cogl’istessi documenti che sopra abbiamo dato, usando grandissima diligenza e operando da galantuomo come se facessero propri parti: Sapienti pauca. Già ci siamo visti.",
+   "pdf_page": 208,
+   "edition_page": "177"
+  },
+  {
+   "id": "parte1-c09-polinnia.u113",
+   "type": "para",
+   "it": "N.B. Per chi batte semplicemente e non sa comporre non occorrono tanti avvertimenti, poiché servono piuttosto di confusione che di aiuto.",
+   "pdf_page": 208,
+   "edition_page": "177"
+  },
+  {
+   "id": "parte1-c09-polinnia.u114",
+   "type": "item",
+   "it": "85. Se mai una parte cantante uscisse (come spesso succede) dovrà il compositore cantare (sapendo) fintanto che la detta parte sia rimessa e vada bene. Ma non dovrà mai più (in quella vece) chiudere il libro dello spartito e, per non saperne più, fuggirsene nella stanza dietro all’organo e, con errore badiale,[^57] lasciare i cantanti e i sonatori a benefizio degl’abeti,[^58] e poi dire: «Chi non fa non falla».",
+   "pdf_page": 208,
+   "edition_page": "177"
+  },
+  {
+   "id": "parte1-c09-polinnia.u115",
+   "type": "item",
+   "it": "86. Noi per tanto non possiamo restar capaci in qual modo sapessero guidare colla loro battuta gli altrui componimenti diversi non compositori de’ tempi andati, quali dopo avere appena imparato a conoscere in superficie le figure delle note musicali, senza niun maestro e senza altro preventivo proprio studio, erano tanto temerari di prodursi in faccia al pubblico a dirigere (per così dire) un armata intera fra cantanti e sonatori, con una battuta guidata da una testa semiviva e, in genere di musica, affatto innocente. Noi possiamo bensì parimente credere (secondo la relazione avutane) che battessero a maltempo, a diluvio, a grandire, a vento, a bufera, a turbini e a tempesta, flagellando, trilliando e distruggendo e profanando con fiera ingiustizia quei poveri componimenti, figurandosi di far mostra al pubblico (collo sgraziato rumore di quel fogliaccio) delle fatiche d’Ercole, tanto che a forza di battere, ribattere e sprofondar con esso il parapetto della cantoria, con più e meno battute del dovere, davano occasione di paragonare quell’andirivieni alla coda del porcellino che tutto il giorno va in qua e in là e poi vien sera e non ha fatto nulla. Ond’è che il tanto benemerito Guido Aretino dice in proposito di simili battitori del suo tempo: «Qui facit quod non sapit definitur bestia».[^59]",
+   "pdf_page": 208,
+   "edition_page": "177"
+  },
+  {
+   "id": "parte1-c09-polinnia.u116",
+   "type": "para",
+   "it": "S. Bernardo, parlando dell’immaterialità dell’anima de’ bruti, dice che l’anima delle bestie: «cum tempore transit, et cum tempore deficit»,[^60] ond’è che per quelle anime non siasi Paradiso o Inferno. Tale appunto e anche peggio vedesi che sia l’esito di quei miserabili centoni impasticciati, rifritti e mal guidati dai battisalsiccia musico-falsi che si vantano avergli composti ab arte, ma avvengaché in vece di abiti d’oro filato, tempestati di brillanti, (come esser dovrebbero) rassembrano piuttosto tanti sconcertatissimi vestiti da Zanni di canovaccio di stoppa e capecchio di toppe ineguali di mille colori,[^61] che nel tempo istesso della loro esecuzione «transeunt et deficiunt».[^62] Ma lasciando le allegorie diciamo svelatamente che sono centoni alienigeni[^63] di robe vecchie ricopiate di fresco in fogli nuovi, i quali, senza corda,[^64] confessano le loro solennissime rapine, quindi è che il celebre poeta dice:",
+   "pdf_page": 209,
+   "edition_page": "178"
+  },
+  {
+   "id": "parte1-c09-polinnia.u117",
+   "type": "para",
+   "it": "Oh veri della gloria animalacci!",
+   "pdf_page": 209,
+   "edition_page": "178"
+  },
+  {
+   "id": "parte1-c09-polinnia.u118",
+   "type": "para",
+   "it": "Inclito figlio di Minerva è quello,",
+   "pdf_page": 209,
+   "edition_page": "178"
+  },
+  {
+   "id": "parte1-c09-polinnia.u119",
+   "type": "para",
+   "it": "che fa del suo, e chi non cuce stracci.[^65] E nel Viaggio di Parnaso leggesi:",
+   "pdf_page": 209,
+   "edition_page": "178"
+  },
+  {
+   "id": "parte1-c09-polinnia.u120",
+   "type": "para",
+   "it": "Gente a rubar fin dalla cuna avvezza,",
+   "pdf_page": 209,
+   "edition_page": "178"
+  },
+  {
+   "id": "parte1-c09-polinnia.u121",
+   "type": "para",
+   "it": "che mentre sulle forche un se n’impicca,",
+   "pdf_page": 209,
+   "edition_page": "178"
+  },
+  {
+   "id": "parte1-c09-polinnia.u122",
+   "type": "para",
+   "it": "un altro ruba al boia la cavezza.[^66]",
+   "pdf_page": 209,
+   "edition_page": "178"
+  },
+  {
+   "id": "parte1-c09-polinnia.u123",
+   "type": "item",
+   "it": "87. La diligente copiatura molto conferisce alla retta esecuzione de’ componimenti, che però dovrà l’accorto compositore fare scelta di copisti accurata e avvertigli di non far note ambigue, ma di porle nei righi e negli spazi determinati dove debbono giustamente essere. Item di aver cura che al fine delle facciate le parti degli strumenti non voltino tutte a un tratto, altrimenti facendosi imiterebbesi il poeta Caio, che fea con molti lumi parer buio.",
+   "pdf_page": 209,
+   "edition_page": "178"
+  },
+  {
+   "id": "parte1-c09-polinnia.u124",
+   "type": "para",
+   "it": "Item che scanzino di voltare in mezzo di un ritornello quando gli strumenti suonano soli. Item gli avverta premurosamente di scrivere piano, forte, adagio, allegro, andante, ecc. tutto intero visibile, chiaro e non abbreviato come pia., fo., ad.o, allo, Ande., e peggio sarebbe se facesse p. f., poiché sonando non se ne fa caso. Item gli avverta che le abbreviature che fa il compositore sullo spartito, ne’ violini e ne’ bassi debbono essere decifrate dai copisti nelle parti che ricopiano collo scrivere distintamente tutte quelle note che significano quei barbarismi moderni di note bianche semicromate non bene intese né eseguite da’ sonatori, coll’oscurare le note vere. Item dovranno evitare di far niuna simile cifra nelle parti e, se non fossero nello spartito, tanto meno le faranno i copisti di loro invenzione per non contradire all’intenzione dell’autore. Item gli avvertirà di osservare che gli scioli[^67] dell’arco posti sopra due, tre, quattro o più note non servono di bellezza allo scritto, ma debbono esser copiati dove e come stanno sull’originale, accioché dai sonatori adoprisi l’arco in modo di dare l’espressione che il compositore ha avuta in mente; così è ancora dei segnetti che significano notte staccate, salvo però che il compositore non abbia segnati gli scioli a fanfera.[^68] Item non è utile niuno a chi canta o suona il leggere scritto nelle parti dei componimenti musicali Messa o Salmo a 400 voci con violini, trombe, timpani, corni, oboe, flauti, fagotti, violoncelli, contrabassi, organo e scacciapensieri. In vece di un così ridicolo inventario basterà e strabasterà il titolo del componimento, il nome delle parti vocali o strumentali da arco, da fiato o da perquotere [sic] e gioverà piuttosto lo scrivere tutte le note specificatamente, perché il più delle volte (a scriverle in cifra barbara) si fognano, per la qual cosa il compositore e gl’uditori non hanno il conto suo. Il nome dell’autore non dovrebbesi trascurare se non con un secondo fine.[69)",
+   "pdf_page": 209,
+   "edition_page": "178"
+  },
+  {
+   "id": "parte1-c09-polinnia.u125",
+   "type": "centered",
+   "it": "Avvertimenti importantissimi",
+   "pdf_page": 210,
+   "edition_page": "179"
+  },
+  {
+   "id": "parte1-c09-polinnia.u126",
+   "type": "item",
+   "it": "88. Si guardino pure con tutto il loro potere i nostri studiosi di non arrestarsi alla magnifica caterva delle inutili e seccanti cance [ciancie] de’ fumivendoli di musica, la scienza de’ quali è simile a una strada senza riuscita, che se in essa a caso si inoltra un passeggiero desideroso di proseguire il suo viaggio, sarà necessitato a tornare indietro per rintracciare il vero e diritto cammino che riconduce dove destinò portarsi. Frutto delle parole inutili: «Satis verbose, sed quid postea?».[^70]",
+   "pdf_page": 210,
+   "edition_page": "179"
+  },
+  {
+   "id": "parte1-c09-polinnia.u127",
+   "type": "para",
+   "it": "Si guardino ancora dal non imitare i rammassatori delle fatiche altrui, per poi batterle a forza di una semplice pratica, senz’arte né parte, («Bestia non cantore, qui non canit arte sed usu»)]71] ma procurino piuttosto contentare il pubblico colle loro proprie composizioni, perfezionandole e guidandole in modo tale da non esservi più luogo da poter desiderare da vantaggio, per quindi dire con Virgilio e Nefro:",
+   "pdf_page": 210,
+   "edition_page": "179"
+  },
+  {
+   "id": "parte1-c09-polinnia.u128",
+   "type": "para",
+   "it": "Primam merui qui laude coronam.[^72]",
+   "pdf_page": 210,
+   "edition_page": "179"
+  },
+  {
+   "id": "parte1-c09-polinnia.u129",
+   "type": "heading",
+   "it": "Articolo III",
+   "pdf_page": 210,
+   "edition_page": "179"
+  },
+  {
+   "id": "parte1-c09-polinnia.u130",
+   "type": "para",
+   "it": "Quanto importante sia il saper criticare spassionatamente i proprii e gli altrui componimenti",
+   "pdf_page": 210,
+   "edition_page": "179"
+  },
+  {
+   "id": "parte1-c09-polinnia.u131",
+   "type": "item",
+   "it": "89. Non è di così lieve importanza, come forse potrebbe parere a chiunque tratta un’arte o una scienza, il saper conoscere i difetti che accadono nei componimenti di Tizio o di Sempronio, col farne la giusta critica e sapergli correggere colla ragione alla mano, approvata dalle buone regole e corroborata dagl’esempi di gravi autori. E poiché più facile cosa sia il vedere un tenue filo di paglia negl’occhi altrui, che una grossa trave negl’occhi propri, specchiandosi negl’errori degl’altri imparerassi a conoscere e correggere quei che dalla propria penna sdrucciolano o a caso o per ignoranza.",
+   "pdf_page": 210,
+   "edition_page": "179"
+  },
+  {
+   "id": "parte1-c09-polinnia.u132",
+   "type": "para",
+   "it": "La critica ovvero filologia, arte ingegnosa quanto virtuosa, conosce per solo autore Messala Corvino.[^73] Ella esamina il buono, il migliore e l’ottimo e separandolo dal cattivo, dal peggiore e dal pessimo appigliasi al vero e confuta il falso; ella insegna a giudicare utilmente le opere altrui per accostarsi alla perfezione nel formare le proprie in qualsisia arte o scienza che trattisi. Ma non debbesi già credere che il nome di critica significar voglia quella così fatta cattiva azione, che chiamasi maldicenza. Questa donnucciaccia studia giorno e notte per trovare a ridire o sulle opere o sulle azioni del terzo e del quarto, senza prima esaminare se parla giustamente, ma purché dica male apre bocca e lascia andare, ancorché le sue parole potessero far torto a chiunque viva con tutta la più commendabile probità. Tal modo improprio di trattare col mondo suol essere generato (per lo più) da dolor d’animo di coloro che si attristano nel veder prosperare le cose altrui, quantunque non sieno a loro nocive. Vizio tale in ottimo volgare italiano chiamasi invidia, nemica della virtù e del bene altrui.",
+   "pdf_page": 210,
+   "edition_page": "179"
+  },
+  {
+   "id": "parte1-c09-polinnia.u133",
+   "type": "item",
+   "it": "90. Il nome di critica spiegato bene vale quanto esame, osservazione, avvedimento, precauzione, ecc. ed è la più sottile arte delle arti e la più arguta scienza delle scienze. Con essa affinasi e riconducesi alla verità tutto quel che è oscuro, rozzo, male inteso e peggio spiegato. Per ispiegare una tal verità non debbe un intelligente virtuoso criticare giamai i componimenti altrui senza d’esserne pregato, perché ognuno fa quel che sa e può.[^74] E se mai fosse pregato a dirne il suo parere, sappia pure e tenga per certo che una critica discreta riporta sempre maggiore applauso e fa riuscita migliore che una critica stiracchiata e indiscreta. Peggio è poi quando il criticante parla spropositatamente male per gelosia di mestiero co’ virtuosi di camera scura,[^75] dalla bocca de’ quali si seminano impropriamente per vere quelle parole false (che furono pronunciate dalla passione di colui) nell’udito dei virtuosi della medesima categoria. La conseguenza di tali parole (sieno vere o no) puossi immaginare da chi che sia che abbia pratica del pubblico. È un affare assai pericoloso per un virtuoso di vaglia il dire il suo parere (benché pregato) sopra un componimento che meriti di dirne plagas. In tal caso il criticante non dirà né bene né male; perché se dice bene adula, se dice male dispiace. Il vero segreto (pregato a parlare) sarà il darsi l’onore di tacere e così dovrebbe quella «gente a cui si fa notte innanzi sera».[^76]",
+   "pdf_page": 211,
+   "edition_page": "180"
+  },
+  {
+   "id": "parte1-c09-polinnia.u134",
+   "type": "para",
+   "it": "Eximia [exigua] est virtus, praestare silentia rebus",
+   "pdf_page": 211,
+   "edition_page": "180"
+  },
+  {
+   "id": "parte1-c09-polinnia.u135",
+   "type": "para",
+   "it": "At contra gravis est culpa tacenda loqui.[^77]",
+   "pdf_page": 211,
+   "edition_page": "180"
+  },
+  {
+   "id": "parte1-c09-polinnia.u136",
+   "type": "para",
+   "it": "Ma con questa sentenza ovidiana noi ci siamo murati in un forno e ci troviamo a pessimo partito, poiché essendo nostro impegno di aprire gli occhi agli studiosi collo scoprire gli abusi che si trovano nei componimenti musicali, come possiamo noi tacere? Anziché volendo sodisfare a quanto occorre siamo necessitati a dover fare il talassometra musicale.[^78] La nostra inclinazione però non è propensa a voler recitare da Zoilo.[^79] Piaccia dunque all’offeso Omero di separare l’aloè e la caloquintida[^80] delle ingiuste parole di quel Amfipolitano[^81] e sparga sulla nostra penna la sapa[^82] e il miele del suo infinito sapere, per addolcire l’amaritudine che porta seco il criticare le opere altrui, il qual mestiero pare che sia quasi impossibile a potersi esercitare con tutta proprietà senza fare delle satire in lode o delle lodi satiriche. «Novus modus inventus est».[^83]",
+   "pdf_page": 211,
+   "edition_page": "180"
+  },
+  {
+   "id": "parte1-c09-polinnia.u137",
+   "type": "item",
+   "it": "91. La maggior forza nella critica musicale consiste nel criticante giusto. Egli debbe saper conoscere e dividere il bene dal male, questo per fuggirlo e anzi detestarlo, quello per seguirlo e farne buon uso. Nel bene esaminerà la finezza e la pulizia del contrappunto e i movimenti buoni del medesimo. Considererà se la modulazione o sia la circolazione del tuono eletta e giusta, cioè non mancante né superflua ne’ suoi periodi e che non rimangi sé stessa ritornando indietro. Osserverà se il buon ordine cioè l’ottimo disegno del componimento, il quale consiste nel maneggio delle regole date di sopra, sia corrispondente a loro.",
+   "pdf_page": 211,
+   "edition_page": "180"
+  },
+  {
+   "id": "parte1-c09-polinnia.u138",
+   "type": "para",
+   "it": "Nel male troverà gli errori del contrappunto e i suoi cattivi movimenti. Troverà la modulazione piena d’omissioni, di superfluità, di retrocessioni o di altri simili vizi che in essa facilmente possono accadere. Troverà le membra mal disegnate, le slogature d’ossa, le rilassazioni o attrazioni dei nervi, le quali cose intendesi che sieno i periodi inequali o troppo lunghi o troppo corti, cioè sproporzionati dalla misura data al capo del componimento, e altri simili vizi appartenenti al buon ordine male osservato.",
+   "pdf_page": 212,
+   "edition_page": "181"
+  },
+  {
+   "id": "parte1-c09-polinnia.u139",
+   "type": "item",
+   "it": "92. Oltre al bene e al male, che il criticante debbe saper conoscere per criticare spassionatamente i suoi proprii o gli altrui componimenti, faccia uso ancora delle seguenti quattro osservazioni.",
+   "pdf_page": 212,
+   "edition_page": "181"
+  },
+  {
+   "id": "parte1-c09-polinnia.u140",
+   "type": "para",
+   "it": "La prima appartiene a tutto quello che riguarda il buon ordine. Vedasi all’Art. I del Cap. IV e al Cap. V e VI.",
+   "pdf_page": 212,
+   "edition_page": "181"
+  },
+  {
+   "id": "parte1-c09-polinnia.u141",
+   "type": "para",
+   "it": "La seconda appartiene al giusto regolamento della circolazione del tuono eletto. Vedasi agl’Art. VII [VIII] e IX del Cap. IV e all’Art. VI del Cap. VI.",
+   "pdf_page": 212,
+   "edition_page": "181"
+  },
+  {
+   "id": "parte1-c09-polinnia.u142",
+   "type": "para",
+   "it": "La terza appartiene ai movimenti delle consonanze accioché non sieno errori nel contrappunto. Vedasi il Cap. II e III e l’Art. V del Cap. VI.",
+   "pdf_page": 212,
+   "edition_page": "181"
+  },
+  {
+   "id": "parte1-c09-polinnia.u143",
+   "type": "para",
+   "it": "La quarta osservazione dividesi in due parti. La prima è l’idea, la seconda è il gusto. Una e l’altra di queste facoltà hanno per maestro la natura, la quale (se a caso) ella manca di dare aiuto ai compositori in così importanti materie, fa d’uopo che egli si sottoponga a Mercurio, ambasciadore degli dei, al quale dagli astronomi vengono appropriati i costumi di essere astuto, mercadante [mercante], desideroso di guadagno, veloce di moto, fraudolento e ladro.",
+   "pdf_page": 212,
+   "edition_page": "181"
+  },
+  {
+   "id": "parte1-c09-polinnia.u144",
+   "type": "para",
+   "it": "I ladri delle sostanze altrui non sono autori del bene ma ingiustissimi usurpatori e finalmente sono impiccati e poi mandati in galera, ma i ladri della musica sono obbligati per volere dell’inchiostro di rendere agl’orecchi quel che rubarono alle penne altrui e ciò fecero per diabolica tentazione. Il diavolo insegna a rubare ma non a nascondere, per la qualcosa chiunque oda e conosca il furto musicale, chiama usurpatore e mentitore per la gola colui che se ne fece autore, ma con tutto ciò non è strozzato come il ladro mercuriale e questa è la ragione perché molti guastamestieri si arrischiano a rubare musichevolissimevolmente.",
+   "pdf_page": 212,
+   "edition_page": "181"
+  },
+  {
+   "id": "parte1-c09-polinnia.u145",
+   "type": "item",
+   "it": "93. Per essere effettivamente in rango di compositore detesteremo in tutto e per tutto la non lodabile surriferita proprietà mercuriale e ci applicheremo agl’apollinei studi, facendo pompa colle nostre proprie fatiche e, se vorremo criticare onoratamente, osserveremo se il componimento che vorremo esaminare sia fornito di tutte le sopraccennate qualità e tengasi pure indelebilmente fissa questa massima: che i componimenti che si producono possono essere fabbricati d’un profondo infinito sapere, d’una nuova idea e d’un isquisitissimo gusto, ma se non piacciono al pubblico buona notte.[^84]",
+   "pdf_page": 212,
+   "edition_page": "181"
+  },
+  {
+   "id": "parte1-c09-polinnia.u146",
+   "type": "para",
+   "it": "Fu domandato al famoso Tiziano da Cadorre [Cadore] chi egli stimasse l’eccellentissimo pittore più di tutti, rispose: Quello che piace più.",
+   "pdf_page": 212,
+   "edition_page": "181"
+  },
+  {
+   "id": "parte1-c09-polinnia.u147",
+   "type": "para",
+   "it": "Fu interrogato un musico, famoso non meno di Tiziano, chi egli stimasse che fosse il primo nell’arte sua: rispose il secondo è Gattamelata, il terzo è Bartolomeo [Colleoni] da Bergamo.[^85]",
+   "pdf_page": 212,
+   "edition_page": "181"
+  },
+  {
+   "id": "parte1-c09-polinnia.u148",
+   "type": "para",
+   "it": "Pare che accostando a questo Articolo tutto quel che dicemmo nel Cap. VI [si] possa abbastanza insegnare agli studiosi il modo di criticare con tutta giustizia i componimenti musicali. Ciò abbiamo fatto con tanta cordialità d’animo, che avrebbamo voluto che fosse stato permesso dal cielo alla nostra penna la virtù che ebbe la mano d’Anania,[^86]uno de’ 72 discepoli di Cristo, il quale battezzato Paolo Apostolo li fece ritornare il vedere. Non pretendiamo nemeno per sogno che queste nostre osservazioni facciano miracoli, ma bensì desideriamo che, oltre al giovamento che possono arrecare ai nostri studiosi, siene trovate giuste dai virtuosi armonici, ai quali se mai paresse che collo scoprirsi da noi quel che stava celato, abbiano fatto errore riducendo la musica a troppa angustia, risponderà graziosamente a loro per noi il padre dell’eloquenza: «Nihil est tam valde vulgare quam nihil sapere»[^87] e se mai, viceversa, paresse al purgatissimo giudizio loro che avessimo coperta la nudità di queste osservazioni con troppo leggieri perizzomati [perizomi], ci difenderà questa medesima ammirabilissima penna con dire: «Summum ius, summa iniuria».[^88] Diciamo di più che la ragione per la quale abbiamo allentato il freno a quella rigorosa critica che pare necessariamente dovuta a un vero compositore, ha avuto per fondamento principale l’esperienza fatta da noi sopra diversi componimenti piacevoli per la loro naturalezza. Ma poi, rimossi e sofisticati a forza d’arte, hanno perduto quel gusto, quel brio e quello spirito che prima avevano (dalle quali cose nasceva un impareggiabile diletto) e restati insipidi e secchi arrabbiati. Chi è obbligato a vivere di musica e vuol cibarsi di criticherie si prepari anche a vestirsi alla moda de’ Ciclopi, fabri di Vulcano, descritta graziosamente da Omero de’ latini: «Brontesque, Steropesque nudaque membra Piracmon».[^89]",
+   "pdf_page": 212,
+   "edition_page": "181"
+  },
+  {
+   "id": "parte1-c09-polinnia.u149",
+   "type": "centered",
+   "it": "Avvertimento importantissimo",
+   "pdf_page": 213,
+   "edition_page": "182"
+  },
+  {
+   "id": "parte1-c09-polinnia.u150",
+   "type": "item",
+   "it": "94. In nessuna cosa è ben fatto a cercare la novità colla stravaganza. L’arte debbe servire alla natura, non la natura all’arte. Refletta lo studioso che la musica buona e bene eseguita, quantunque abbia forza d’incantare solennemente l’animo, non è però magia né negromanzia e tanto meno teurgia, ma una figlia dell’onnipotenza creata col suono delle sfere.[^90] Il far mestiero delle difficoltà, il pregiarsi delle stravaganze, lo strafare fuori d’ogni misura, seguitando più l’arte (molte volte non bene intesa) che la natura maestra del tutto, fa conoscere che chiunque tali strade frequenta riserva nel suo microcosmo un animo disarmonico e si dichiara un vero profanatore della nostra divina professione.",
+   "pdf_page": 213,
+   "edition_page": "182"
+  },
+  {
+   "id": "parte1-c09-polinnia.u151",
+   "type": "para",
+   "it": "E di questo strafar convien che sia",
+   "pdf_page": 213,
+   "edition_page": "182"
+  },
+  {
+   "id": "parte1-c09-polinnia.u152",
+   "type": "para",
+   "it": "cagione, o fraude, o superbia, o pazzia.[^91]",
+   "pdf_page": 213,
+   "edition_page": "182"
+  },
+  {
+   "id": "parte1-c09-polinnia.u153",
+   "type": "heading",
+   "it": "Articolo IV",
+   "pdf_page": 213,
+   "edition_page": "182"
+  },
+  {
+   "id": "parte1-c09-polinnia.u154",
+   "type": "centered",
+   "it": "Notizie e cautele che debbe avere un compositore per sua regola",
+   "pdf_page": 213,
+   "edition_page": "182"
+  },
+  {
+   "id": "parte1-c09-polinnia.u155",
+   "type": "item",
+   "it": "95. Per fare scelta di un cantante o di un sonatore dovrà il compositore osservare principalmente se possieda la giustezza dell’intonazione e del tempo. Osservi nel cantante se ha la voce agile, molta, chiara e buon portamento della medesima. Nel sonatore il tirar buon suono dal suo strumento sia d’arco o da fiato, la vivacità della mano, la gagliardia del polso, già si suppongono. Il trillo, le appoggiature, il forte, il piano usati a tempo e a proposito, sono tutte insieme le doti principali di un cantante e d’un sonatore che musica professa. Sia cura del compositore che l’uno e l’altro di essi, cantando o sonando all’unisono colle altre parti, non aggiunga né muti cosa alcuna, ma canti o suoni come sta, altrimenti guasterebbe la proposizione del tutto insieme e darebbe confusione, disunione e pregiudizio grande all’ideato effetto che far dovrebbero quei componimenti che si eseguissero.",
+   "pdf_page": 213,
+   "edition_page": "182"
+  },
+  {
+   "id": "parte1-c09-polinnia.u156",
+   "type": "para",
+   "it": "Dall’altra parte il compositore, scrivendo musica da cantarsi o da sonarsi asolo, dovrà fare un piano alla sua idea di stile puro, arioso e di gusto intelligibile e chiaro, e si astenga o almeno si moderi grandemente nello scrivere le maniere più fine del cantare o del sonare, le quali oltre al generare difficoltà, spesse volte non si adattano al gruppo di chi canta o di chi suona e chi ode non ci trova il conto suo. E poi l’obbligare il cantore o il sonatore a quasi tutte le minuzie e sottigliezze del canto e del suono, che per sé stesse sono moltissime e ottime (oltre di che ciascuno ha le sue proprie e particolari), è un legame servile e una solenne stiticheria del compositore anzi che no.",
+   "pdf_page": 213,
+   "edition_page": "182"
+  },
+  {
+   "id": "parte1-c09-polinnia.u157",
+   "type": "item",
+   "it": "96. È a carico del compositore di fare in sorte che il cimbalista, organista o violoncellista nell’accompagnare il basso continuo a una voce che canti o a uno strumento che suona a solo, abbia special riguardo (oltre la giustezza del tempo e delle consonanze) a non coprirlo importunamente sonando forte con molti tasti; anzi si astenga prudentemente a non far pompa della velocità della mano e dell’ingegno con aggiungere spesse ripercussioni nel basso e altre sì fatte maniere di diminuzioni, perché chi canta o suona a solo dee fare la prima figura, quantunque (per causa d’essere giovane) avesse poco tempo. In tal caso bisogna sostenerlo e soccorrerlo in tutte l’emergenze che potessero occorrere fino a errar con lui per salvarlo, che così farà il suo ufizio di buono accompagnatore e non di sonatore importuno. Qui occorre passare ancora più avanti e far palese a nostri studiosi che il dare e togliere il tempo musicale e restituirlo senza guastarlo è uno dei grandissimi segreti degl’eccellenti cantanti e di quei sonatori che la sanno lunga davvero. Quest’arte elegantissima debbesi adoprare cantando o sonando a solo con un accompagnatore che ne sappia il metodo e in tale occorrenza l’adopri. Tal maniera di operare, quale chiamasi cantare o sonare a tempo rubato, fa distinguere chiunque si esercita ex professo da quei che cantano o suonano a braccia quadre, cioè con poco gusto e meno grazia. Quando un cantante canta con tutte le altre voci i cori o quando un sonatore suona con tutta l’orchestra insieme, non canti né suoni a tempo rubato, ma uniscasi con tutti gli altri a operare a tempo esattissimo e non aggiunga grazie di sua invenzione, perché in caso tale le sue intempestive grazie diventano disgrazie.",
+   "pdf_page": 214,
+   "edition_page": "183"
+  },
+  {
+   "id": "parte1-c09-polinnia.u158",
+   "type": "para",
+   "it": "[97]. Avendo occasione il nostro studioso di accompagnare chi canta o suona a tempo rubato, dovrà aver cura particolare di non affrettare né ritardare il tempo, come pare che faccia quel cantante o sonatore di riga,[^92] perché poi, quando lo restituisce, l’accompagnatore si troverebbe fuora di tempo e però si guardi di far a tirallenta con chi canta o suona a solo col detto artifizio. Bene è vero che non essendo così frequente la maniera di cantare o sonare a tempo rubato tornerà sempre bene che il cantante o sonatore prima di cominciare ne avverta l’accompagnatore per evitare ogni rabbioso bisticcio, solito quasi sempre a succedere operando senza darne veruno avvertimento.",
+   "pdf_page": 214,
+   "edition_page": "183"
+  },
+  {
+   "id": "parte1-c09-polinnia.u159",
+   "type": "para",
+   "it": "N.B. In occasione di opere teatrali, avvengaché si provino tante volte, il mangiare insegna bere.[^93]",
+   "pdf_page": 214,
+   "edition_page": "183"
+  },
+  {
+   "id": "parte1-c09-polinnia.u160",
+   "type": "item",
+   "it": "98. Narrasi che un cantante forestiero o forse un sonatore famoso, dovendo far pompa della sua somma abilità in un assemblea di dame e cavalieri, presentò le sue carte musicali al sonatore venale e mortale che doveva accompagnarlo secondo il basso continuo e, avvertendolo di esser solito di cantare a tempo rubato, lo pregò a favorirlo. Credendolo già informato del modo con quale dovesse operare si pose a far parata non solo del suo mellifluo canto ma ancora della sua prudente condotta. Avvenisse che l’avvertimento dato all’accompagnatore avesse fatto l’istesso effetto che aver predicato a porci, non avendo quel due volte buon uomo tanta virtuosa malizia di sapere accompagnare chi canta o suona a tempo rubato. E quantunque il virtuoso si vedesse assassinato da colui che non ne sonava nota a tempo mentre ei cantava eccellentemente, volse paparsela con disinvoltura tacendo e non prendendo la tromba (come altri altre volte fecero) per bandire l’impareggiabile asinaggine di quel meschinello che l’accompagnava affatto male ma non lo faceva apposta. Rivoltatasi (senza di essere stata battuta la mula al medico)[^94] si contentò il signore accompagnatore di passeggiare per l’assemblea dicendo a questo e a quello: «Il virtuoso foresto non canta a tempo, perché o bisogna aspettarlo col passo, ovvero correre presto presto per arrivarlo». Ma come nell’universo mondo non mancano soffiatori di professione, pervenne la mellonaggine[^95] detta da quel nescio accompagnatore all’orecchie dell’erudito musical virtuoso, al qual racconto sorridendo disse al referendario: «Se noi fossimo nel paese dove si addottorano gli asini, vorrei pregarvi a far fare al manescalco un paio di guanti a quel magnicrepo[^96] ciucherello che del suo sgraziato modo di accompagnare avea più garbo (senza comparazione) il parlare delle defunta destriera di Balaam».[^97]",
+   "pdf_page": 214,
+   "edition_page": "183"
+  },
+  {
+   "id": "parte1-c09-polinnia.u161",
+   "type": "item",
+   "it": "99. Peripezia poco scordante dalla suddetta accadde in[^98] diverse epoche passate a un cantante, che possedeva buona voce e lieta presenza, ma si dava il caso che, per il poco studio, trovavasi tra il nuvolo e sereno o tra buio e notte, non distingueva che tempo facesse alla marina musicale. Da ciò derivava che cantando in teatro la dolente storia delle sue misere note, uscisse bene spesso fuora di tempo, onde per rimediare a tale inconveniente, un veramente onorato capo d’orchestra (per salvarlo) soccorrevalo fino a errare nel tempo con essolui e, facendo riunire tutti gli altri strumenti suoi confederati, ricopriva la cagione dello sconcerto, prima che le arie del cantante fossero andate di quando in quando a ritrecine.[^99] Non pareva a quel giovane cantante che il caritatevole uffizio che prestavagli quel capo d’orchestra fosse bastante per tenerlo al coperto della sua musical fiaccagione, che volle egli medesimo far credere (con falso inganno) agl’uditori la sua infallibilità, per la qual cosa dava (cantando) impetuose sbacchiate di piedi sulle tavole del teatro, guardando con occhio torvo il capo d’orchestra e il compositore, quasi che volesse significare che quaranta o cinquanta persone, ben guidate e unite a operare sulle parti scritte e con molti lumi accesi, fussero al buio e fuori di strada e che lui solo (coturnato di talari da scena) corresse di giorno la posta a piedi sugli strabalzi con indicibile bravura senza rompersi il collo. Osservatisi dal capo d’orchestra i gesti di colui e interpretatone il cattivo suo fine, fece sua iusdicenza[^100](perché non ne patisse il giusto pel peccatore) il far cenno a tutta l’orchestra di tacere e subito fu obbedito, ed essendo restato solo solo Birignazio[^101] a cantare domandava al compositore perché non si sonasse? il quale prontamente risposeli: «Quando lei canterà a tempo noi soneremo». Andò tanto in lungo il dialogo che, per gl’urli, per gli strilli e le parole improprie che udivansi in teatro, fu calato il sipario non essendo ancora l’opera a mezzo dell’atto secondo.",
+   "pdf_page": 215,
+   "edition_page": "184"
+  },
+  {
+   "id": "parte1-c09-polinnia.u162",
+   "type": "para",
+   "it": "Molti dicevano molte cose, ma finalmente fu data una decisiva uniforme sentenza dal Magistrato degli Intelligenti, dichiarando che si dovesse mandare quello stemporato[^102] cantante in Maremma, alla scola del solfeggio fondata da Giove A[m]mone, a cui piacque di eleggere due maestri perpetui de Solfeggiatori Doremifasollaisti, uno chiamato il Signor Be-fa e l’altro il Signor Be-mi.",
+   "pdf_page": 215,
+   "edition_page": "184"
+  },
+  {
+   "id": "parte1-c09-polinnia.u163",
+   "type": "centered",
+   "it": "Regola e avvertimento importantissimo[^103]",
+   "pdf_page": 215,
+   "edition_page": "184"
+  },
+  {
+   "id": "parte1-c09-polinnia.u164",
+   "type": "para",
+   "it": "[100] Chiunque intraprende di accompagnare col basso continuo uno che canti o suoni a tempo rubato dee stare avvertito di eseguire con esatta severità il tempo preso nel principiare quel tale andamento. Osserverà bene di non lasciarsi in niun modo trasportare dal finto stringere o slargare il tempo, come pare che faccia quell’elegante musical professore. Non facendosi tali osservazioni dall’accompagnatore, guasterebbe l’uova nel panieruzzo a chi cantasse o suonasse a solo col sopradetto modo elegante e tutti non averebbero forse la medesima sofferenza del sopralodato professore di cui parlammo al Paragrafo 94 [recte 96] di questo Articolo IV. Diciamo finalmente che quell’accompagnatore che non servirà chi canta o suona a tempo rubato col metodo che qui insegniamo si farà scorgere per un bel buacciolo.[^104]",
+   "pdf_page": 215,
+   "edition_page": "184"
+  },
+  {
+   "id": "parte1-c09-polinnia.u165",
+   "type": "heading",
+   "it": "Fine degli aforismi abbastanza comentati.",
+   "pdf_page": 216,
+   "edition_page": "185"
+  }
+ ],
+ "footnotes": [
+  {
+   "marker": "1",
+   "text": "Sentenza di Ippocrate. [In Hippocratis Aphorismos ad chirurgiam spectantes, 1, 1, Roma, Typis Rev. Cam. Apost., 1694: «La vita è breve, l’arte è lunga, l’occasione fuggevole, l’esperimento pericoloso e il giudizio difficile».]",
+   "pdf_page": 198,
+   "edition_page": "167"
+  },
+  {
+   "marker": "2",
+   "text": "Come dire: «In medio stat virtus».",
+   "pdf_page": 199,
+   "edition_page": "168"
+  },
+  {
+   "marker": "3",
+   "text": "Osservazione importantissima.",
+   "pdf_page": 199,
+   "edition_page": "168"
+  },
+  {
+   "marker": "4",
+   "text": "Bartolo da Sassoferrato e Baldo degli Ubaldi, giuristi perugini del Quattrocento.",
+   "pdf_page": 199,
+   "edition_page": "168"
+  },
+  {
+   "marker": "5",
+   "text": "Dante. [Appellativo dato da Dante ad Aristotele, Inferno, IV, 131.]",
+   "pdf_page": 199,
+   "edition_page": "168"
+  },
+  {
+   "marker": "6",
+   "text": "Orecchi frigi. Vedi Mida nella II Metamorfosi d’Ovidio. [A Mida Apollo trasformò le orecchie in quelle di un asino. OVIDIO,Metamorfoseos, XI, 161-181.]",
+   "pdf_page": 199,
+   "edition_page": "168"
+  },
+  {
+   "marker": "7",
+   "text": "Citazione del Salmo 112, 5-6: «Quis sicut Dominus Deus noster, qui in altis habitat, / et humilia respicit in caelo et in terra?».",
+   "pdf_page": 199,
+   "edition_page": "168"
+  },
+  {
+   "marker": "8",
+   "text": "Cfr. Cap. II, nota 2 e Parte Seconda, nota 111.",
+   "pdf_page": 199,
+   "edition_page": "168"
+  },
+  {
+   "marker": "9",
+   "text": "Si aggiustano incollandoli alla benemeglio con la saliva.",
+   "pdf_page": 200,
+   "edition_page": "169"
+  },
+  {
+   "marker": "10",
+   "text": "Se ne veda la definizione al Cap. III, Articolo XIII.",
+   "pdf_page": 200,
+   "edition_page": "169"
+  },
+  {
+   "marker": "11",
+   "text": "Riferimento ai compositori ultramontani.",
+   "pdf_page": 200,
+   "edition_page": "169"
+  },
+  {
+   "marker": "12",
+   "text": "Cfr. l’Avvertimento all’inizio del libro.",
+   "pdf_page": 200,
+   "edition_page": "169"
+  },
+  {
+   "marker": "13",
+   "text": "Nella fonte segue il paragrafo 33 cassato e riscritto.",
+   "pdf_page": 201,
+   "edition_page": "170"
+  },
+  {
+   "marker": "14",
+   "text": "Salmo 26 (27), 12: «Contro di me si sono alzati falsi testimoni e l’iniquità ha mentito a sé stessa».",
+   "pdf_page": 201,
+   "edition_page": "170"
+  },
+  {
+   "marker": "15",
+   "text": "A braccia quadre: espressione che può significare: con poca cura, rozzamente e senza grazia. Cfr. n. 96.",
+   "pdf_page": 201,
+   "edition_page": "170"
+  },
+  {
+   "marker": "16",
+   "text": "Espressione non chiara.",
+   "pdf_page": 201,
+   "edition_page": "170"
+  },
+  {
+   "marker": "17",
+   "text": "Periperbole.",
+   "pdf_page": 201,
+   "edition_page": "170"
+  },
+  {
+   "marker": "18",
+   "text": "Virgilio. [Eclogae, VIII, 75: «Dio ama i numeri dispari».]",
+   "pdf_page": 202,
+   "edition_page": "171"
+  },
+  {
+   "marker": "19",
+   "text": "Espressione della quale ci sfugge il senso.",
+   "pdf_page": 202,
+   "edition_page": "171"
+  },
+  {
+   "marker": "20",
+   "text": "Ludimagistro, presso i romani era il maestro di scuola.",
+   "pdf_page": 202,
+   "edition_page": "171"
+  },
+  {
+   "marker": "21",
+   "text": "Nella fonte è ripetuto erroneamente: «quella relazione che».",
+   "pdf_page": 202,
+   "edition_page": "171"
+  },
+  {
+   "marker": "22",
+   "text": "Forse allude maliziosamente all’erba capra che produce un effetto afrodisiaco.",
+   "pdf_page": 203,
+   "edition_page": "172"
+  },
+  {
+   "marker": "23",
+   "text": "Lemme lemme. Leggiermente con poca forza.",
+   "pdf_page": 203,
+   "edition_page": "172"
+  },
+  {
+   "marker": "24",
+   "text": "Prosopopoeia o propospopea è figura rettorica che adoprasi a persuadere, riprendere, lodare.",
+   "pdf_page": 203,
+   "edition_page": "172"
+  },
+  {
+   "marker": "25",
+   "text": "Ossia chi vanta la fretta con la quale compone.",
+   "pdf_page": 203,
+   "edition_page": "172"
+  },
+  {
+   "marker": "26",
+   "text": "Scober scombri Genus Piscis marinus. Plinio. Per metafora = Versi storti deformi ecc. somiglianti al detto pesce, ma per altro buono a mangiare. [«Affermi d’aver scritto duecento versi nella notte, ma non sai quanti ne scrivi per gli sgombri». La nota è in parte cassata e corretta. MICHELE VERINO,Distichorum Liber, Ad versificatorem: «Una, bis, centum componis carmina nocte. / Ah! Nescis scombris tegmina quanta facis».]",
+   "pdf_page": 203,
+   "edition_page": "172"
+  },
+  {
+   "marker": "27",
+   "text": "Riserve di caccia.",
+   "pdf_page": 203,
+   "edition_page": "172"
+  },
+  {
+   "marker": "28",
+   "text": "La Girometta e la Bella Irene sono antiche canzoni popolari diffuse in tutta Italia. La Girometta è citata da GIOSEFFO ZARLINO, Sopplimenti musicali, Venezia, Francesco de’ Franceschi, 1588, Libro VIII, 2, p. 284.",
+   "pdf_page": 203,
+   "edition_page": "172"
+  },
+  {
+   "marker": "29",
+   "text": "Matteo,21,13:«La mia casa è casa di preghiera».",
+   "pdf_page": 203,
+   "edition_page": "172"
+  },
+  {
+   "marker": "30",
+   "text": "ORAZIO, Odae, libro III, I: «Odio il volgo profano e me ne sto lontano».",
+   "pdf_page": 203,
+   "edition_page": "172"
+  },
+  {
+   "marker": "31",
+   "text": "Inno sinagogale di lode a Dio con la triplice ripetizione della parola ‘Santo’ (ISAIA,6,3),passato nelle liturgie cristiane.",
+   "pdf_page": 204,
+   "edition_page": "173"
+  },
+  {
+   "marker": "32",
+   "text": "Se le si desse.",
+   "pdf_page": 204,
+   "edition_page": "173"
+  },
+  {
+   "marker": "33",
+   "text": "Luoghi quasi mitici e fantastici non abitati dai Pigmei.",
+   "pdf_page": 204,
+   "edition_page": "173"
+  },
+  {
+   "marker": "34",
+   "text": "Com’è noto al morso della tarantola si attribuisce il potere di provocare forti dolori che svaniscono al suono della tarantella. Si veda l’antidotum tarantulae di ATHANASIUS KIRCHER, Musurgia Universalis, Roma, Corbelletti, 1650, Lib. IX, Pars II, Capp. IV-V.",
+   "pdf_page": 204,
+   "edition_page": "173"
+  },
+  {
+   "marker": "35",
+   "text": "La statura de’ pimmei non eccede tre palmi. Plin. Lib. 7 Cap. 2.",
+   "pdf_page": 204,
+   "edition_page": "173"
+  },
+  {
+   "marker": "36",
+   "text": "Le Amazzoni erano femmine della Scitia al fiume Tanài che attendevano alla guerra e non toleravano uomini in quel paese. Era regina della Amazzoni Pantasilea. Fu uccisa da Achille nella Guerra Troiana.",
+   "pdf_page": 204,
+   "edition_page": "173"
+  },
+  {
+   "marker": "37",
+   "text": "Sant’Antonio da Padova.",
+   "pdf_page": 204,
+   "edition_page": "173"
+  },
+  {
+   "marker": "38",
+   "text": "Potrebbe trattarsi dell’Arianna e Teseo posto in musica da Giovanni Battista Pescetti (1702-1766) su libretto di Pietro Pariati, Firenze, 1750.",
+   "pdf_page": 204,
+   "edition_page": "173"
+  },
+  {
+   "marker": "39",
+   "text": "I Campi elisi dalla superstiziosa gentilità erano creduti il Paradiso.",
+   "pdf_page": 204,
+   "edition_page": "173"
+  },
+  {
+   "marker": "40",
+   "text": "Petellia vel Petilia. Urbs Brutiorum. Oggi Policâstro in Basilicata.",
+   "pdf_page": 204,
+   "edition_page": "173"
+  },
+  {
+   "marker": "41",
+   "text": "Latinità stoppinesca. [Canti latini in onore della Beata Vergine Maria.]",
+   "pdf_page": 204,
+   "edition_page": "173"
+  },
+  {
+   "marker": "42",
+   "text": "Allude forse, deformandone il nome, al sopra citato Giovanni Battista Pescetti, attivo a Londra negli stessi anni di Veracini.",
+   "pdf_page": 205,
+   "edition_page": "174"
+  },
+  {
+   "marker": "43",
+   "text": "Di stile misto tra l’händeliano e il napoletano.",
+   "pdf_page": 205,
+   "edition_page": "174"
+  },
+  {
+   "marker": "44",
+   "text": "Petellinus, Petellino cioè abitante di Petella.",
+   "pdf_page": 205,
+   "edition_page": "174"
+  },
+  {
+   "marker": "45",
+   "text": "Che purifica l’anima mediante il sacrificio.",
+   "pdf_page": 205,
+   "edition_page": "174"
+  },
+  {
+   "marker": "46",
+   "text": "«Dalla creazione del mondo».",
+   "pdf_page": 206,
+   "edition_page": "175"
+  },
+  {
+   "marker": "47",
+   "text": "Titolo spregiativo affibbiato ad un mediocre medico.",
+   "pdf_page": 206,
+   "edition_page": "175"
+  },
+  {
+   "marker": "48",
+   "text": "Isola che diede i natali ad Ippocrate.",
+   "pdf_page": 206,
+   "edition_page": "175"
+  },
+  {
+   "marker": "49",
+   "text": "Francesco Berni. [Delle rime piacevoli del Berni, In Vicenza, per Barezzo Barezzi, 1603, 1, 9: «Poiché questa è una certa novella, / Una materia astratta, una minestra / Che nolla può capire ogni scodella».]",
+   "pdf_page": 206,
+   "edition_page": "175"
+  },
+  {
+   "marker": "50",
+   "text": "Direttori d’orchestra.",
+   "pdf_page": 206,
+   "edition_page": "175"
+  },
+  {
+   "marker": "51",
+   "text": "Effettuate con un rotolo di carta",
+   "pdf_page": 206,
+   "edition_page": "175"
+  },
+  {
+   "marker": "52",
+   "text": "Fessura anomala di alcune parti del corpo umano; qui per suddivisioni anomale dei gesti del direttore.",
+   "pdf_page": 207,
+   "edition_page": "176"
+  },
+  {
+   "marker": "53",
+   "text": "Cucurbitacee simile al cetriolo: sta per sciocchi.",
+   "pdf_page": 207,
+   "edition_page": "176"
+  },
+  {
+   "marker": "54",
+   "text": "Significa forse: «che i cavalli che corrono il Palio dei barberi a Firenze scappassero».",
+   "pdf_page": 207,
+   "edition_page": "176"
+  },
+  {
+   "marker": "55",
+   "text": "Fedecommesso (lat. fideicommissum): disposizione testamentaria nella quale il testatore istituisce erede un determinato soggetto con obbligo di conservarne i beni fino alle morte.",
+   "pdf_page": 208,
+   "edition_page": "177"
+  },
+  {
+   "marker": "56",
+   "text": "La Veglia del Padella altro non fu che un continuo accordare di chitarre, chitarrini e chitarroni; fecesi giorno e tutti se ne andarono senza aver ballato.",
+   "pdf_page": 208,
+   "edition_page": "177"
+  },
+  {
+   "marker": "57",
+   "text": "Errore badiale, cioè grande quanto una badìa. Per metafora.",
+   "pdf_page": 208,
+   "edition_page": "177"
+  },
+  {
+   "marker": "58",
+   "text": "Citato probabilmente da una lettera di Francesco Redi a Lorenzo Magalotti del 1680, nella quale dice di scrivere una coppia di sonetti ogni giorno e li paragona a una coppia d’uova che getta via lungo la strada che portava da Firenze a Poggio Imperiale, “a beneficio degli abeti”, che evidentemente la fiancheggiavano.",
+   "pdf_page": 208,
+   "edition_page": "177"
+  },
+  {
+   "marker": "59",
+   "text": "In Regule rhytmicae: «Musicorum et cantorum magna est distantia, isti dicunt, illi sciunt, quae componit musica. Nam qui facit, quod non sapit, definitur bestia». «Grande è la differenza tra i musici e i cantori; questi cantano, quelli sanno di cos’è fatta la musica. Ma chi fa senza capire quello che fa si può definire bestia». Cfr. il n. 88.",
+   "pdf_page": 209,
+   "edition_page": "178"
+  },
+  {
+   "marker": "60",
+   "text": "BERNARDO DI CHIARAVALLE, Divi Bernardi Abbatis Clarevallis Ordinis Cistercensis Doctoris disertissimi ac vere melliflui opera omnia, Lugduni, Apud Johannem Mareschal, 1530 (?), Sermo V, 3: «Col tempo passa e col tempo viene meno».",
+   "pdf_page": 209,
+   "edition_page": "178"
+  },
+  {
+   "marker": "61",
+   "text": "Riferimento ai costumi delle maschere dello Zanni e di Arlecchino.",
+   "pdf_page": 209,
+   "edition_page": "178"
+  },
+  {
+   "marker": "62",
+   "text": "«Passano e vengon meno».",
+   "pdf_page": 209,
+   "edition_page": "178"
+  },
+  {
+   "marker": "63",
+   "text": "Stranieri, estranei.",
+   "pdf_page": 209,
+   "edition_page": "178"
+  },
+  {
+   "marker": "64",
+   "text": "Senza essere sottoposti a tortura.",
+   "pdf_page": 209,
+   "edition_page": "178"
+  },
+  {
+   "marker": "65",
+   "text": "Benedetto Mengini. [BENEDETTO MENZINI,SatiraII, in Rime di Benedetto Menzini, tomo quarto, Firenze, Nella Stamperia di Francesco Moücke, 1734, p. 25. La marca tipografica della stamperia reca il cavallo alato copiato da Veracini nel titolo del trattato.]",
+   "pdf_page": 209,
+   "edition_page": "178"
+  },
+  {
+   "marker": "66",
+   "text": "Bonaventura Caporali. [In realtà si tratta non di Bonaventura ma di Giulio Cesare Caporali: CESARE CAPORALI, Rime di Cesare Caporali Perugino diligentemente corrette, colle osservazioni di Carlo Caporali, In Perugia, Nella Stamperia Augusta di Mario Riginaldi, 1770, p. 33. La citazione è nella Parte prima. Un poema con lo stesso titolo e il cui argomento sono le condizioni del letterato,si deve a Giulio Cesare Cortese (1570-1640)].",
+   "pdf_page": 209,
+   "edition_page": "178"
+  },
+  {
+   "marker": "67",
+   "text": "Le legature di portamento.",
+   "pdf_page": 210,
+   "edition_page": "179"
+  },
+  {
+   "marker": "68",
+   "text": "A fanfera, vale a caso. Lat. inconsulto. [A vanvera.]",
+   "pdf_page": 210,
+   "edition_page": "179"
+  },
+  {
+   "marker": "69",
+   "text": "Allusione al possibile plagio.",
+   "pdf_page": 210,
+   "edition_page": "179"
+  },
+  {
+   "marker": "70",
+   "text": "CICERONE, Pro Murena,12, 26: «Satis verbose; cedo quid postea?». «Ecco delle belle parole, vediamo il seguito».",
+   "pdf_page": 210,
+   "edition_page": "179"
+  },
+  {
+   "marker": "71",
+   "text": "Guido d’Arezzo. Cfr. il n. 86.",
+   "pdf_page": 210,
+   "edition_page": "179"
+  },
+  {
+   "marker": "72",
+   "text": "VIRGILIO,Aeneidos, V, 355: «Per merito ottenni la prima corona».",
+   "pdf_page": 210,
+   "edition_page": "179"
+  },
+  {
+   "marker": "73",
+   "text": "Messala M. Valerio Corvino (64 a.C-8 d.C.), statista, generale e oratore romano; sull’esempio di Mecenate protesse i letterati e fu amico di Orazio e Ovidio.",
+   "pdf_page": 210,
+   "edition_page": "179"
+  },
+  {
+   "marker": "74",
+   "text": "Il criterio non è però stato seguito nella sua analisi, puntigliosa e assai critica, della fuga di Geminiani. Vedi Cap. VI, Articoli III-VII.",
+   "pdf_page": 211,
+   "edition_page": "180"
+  },
+  {
+   "marker": "75",
+   "text": "Allusione incomprensibile.",
+   "pdf_page": 211,
+   "edition_page": "180"
+  },
+  {
+   "marker": "76",
+   "text": "Petrarca. [Trionfi,I, 39.]",
+   "pdf_page": 211,
+   "edition_page": "180"
+  },
+  {
+   "marker": "77",
+   "text": "Ovidio. [Ars amatoria, II, 603: «Non è grande virtù mantenere segrete le confidenze mentre è colpa grave svelare ciò che va taciuto».]",
+   "pdf_page": 211,
+   "edition_page": "180"
+  },
+  {
+   "marker": "78",
+   "text": "Talassometra. Il misuratore del mare.",
+   "pdf_page": 211,
+   "edition_page": "180"
+  },
+  {
+   "marker": "79",
+   "text": "Zoilo Sofista Amfipolitano [400-320 a.C.]. Costui scrisse a torto contro i libri di Omero essendo Zoilo costretto dalla povertà a pregare il re Tolomeo che li desse qualcosa per vivere. Risposegli il re: Omero pasce molti, sicché tu che sei più dotto di lui, pasci almeno te stesso.",
+   "pdf_page": 211,
+   "edition_page": "180"
+  },
+  {
+   "marker": "80",
+   "text": "Erbe medicinali velenose.",
+   "pdf_page": 211,
+   "edition_page": "180"
+  },
+  {
+   "marker": "81",
+   "text": "Panfilo Amfipolitano: filosofo greco che scrisse sulla pittura e i pittori del suo tempo.",
+   "pdf_page": 211,
+   "edition_page": "180"
+  },
+  {
+   "marker": "82",
+   "text": "Succo dell’uva evaporato e ristretto usato come dolcificante.",
+   "pdf_page": 211,
+   "edition_page": "180"
+  },
+  {
+   "marker": "83",
+   "text": "«Un nuovo metodo è stato trovato».",
+   "pdf_page": 211,
+   "edition_page": "180"
+  },
+  {
+   "marker": "84",
+   "text": "La misura del valore di una composizione è dunque il consenso del pubblico; si intuisce trattarsi di un pubblico competente.",
+   "pdf_page": 212,
+   "edition_page": "181"
+  },
+  {
+   "marker": "85",
+   "text": "Due statue equestri esposte al pubblico. [Il primo evidentemente è lo stesso musico.]",
+   "pdf_page": 212,
+   "edition_page": "181"
+  },
+  {
+   "marker": "86",
+   "text": "Dante. [Divina Commedia, Paradiso, Canto XXVI, 12.]",
+   "pdf_page": 212,
+   "edition_page": "181"
+  },
+  {
+   "marker": "87",
+   "text": "CICERONE, De divinatione, II, 81: «Quasi vero quicquam sit tam valde quam nihil sapere». «Non c’è niente di così ordinario come la scempiaggine».",
+   "pdf_page": 213,
+   "edition_page": "182"
+  },
+  {
+   "marker": "88",
+   "text": "Motto latino citato da Cicerone (De officiis, I, 10, 33) e altri autori: «Somma giustizia, somma ingiustizia».",
+   "pdf_page": 213,
+   "edition_page": "182"
+  },
+  {
+   "marker": "89",
+   "text": "VIRGILIO, Aeneidos, libro VIII, 425: «Bronte, Sterope e nudo nelle membra Piragmone». Bronte (il tuono), Sterope (il lampo) e Piracmone (l’incudine ardente) erano tre fratelli ciclopi condannati a fabbricare i fulmini nell’officina di Vulcano.",
+   "pdf_page": 213,
+   "edition_page": "182"
+  },
+  {
+   "marker": "90",
+   "text": "Certa cosa è che le sfere si muovono e non si muovono senza suono. Dal suono nasce l’armonia della quale Platone [nel Timeo]arditamente dice che l’armonia è l’anima del mondo.",
+   "pdf_page": 213,
+   "edition_page": "182"
+  },
+  {
+   "marker": "91",
+   "text": "Francesco Berni. [Rime cit., XX, 3.]",
+   "pdf_page": 213,
+   "edition_page": "182"
+  },
+  {
+   "marker": "92",
+   "text": "Forse significa cantante o suonatore di fila o che esegue alla lettera quanto scritto.",
+   "pdf_page": 214,
+   "edition_page": "183"
+  },
+  {
+   "marker": "93",
+   "text": "Proverbio italiano: Come si mangia si beve cioè si fa esperienza.",
+   "pdf_page": 214,
+   "edition_page": "183"
+  },
+  {
+   "marker": "94",
+   "text": "Senza essere stato provocato. I medici del tempo si recavano a visitare i malati a dorso di una mula.",
+   "pdf_page": 214,
+   "edition_page": "183"
+  },
+  {
+   "marker": "95",
+   "text": "Balordaggine.",
+   "pdf_page": 214,
+   "edition_page": "183"
+  },
+  {
+   "marker": "96",
+   "text": "Magnicrepo: che parla sempre, chiacchierone.",
+   "pdf_page": 215,
+   "edition_page": "184"
+  },
+  {
+   "marker": "97",
+   "text": "La mula del profeta Balaam che, come narra il libro dei Numeri, 22, 28-30, parlò, lamentandosi del trattamento del suo padrone. Vedi Cap. X, nota 93.",
+   "pdf_page": 215,
+   "edition_page": "184"
+  },
+  {
+   "marker": "98",
+   "text": "Nel manoscritto sembra mancare una carta, anche se la paginazione, posteriore alla stesura, prosegue regolarmente.",
+   "pdf_page": 215,
+   "edition_page": "184"
+  },
+  {
+   "marker": "99",
+   "text": "Andare a ritrecine vale andare per la mala via.",
+   "pdf_page": 215,
+   "edition_page": "184"
+  },
+  {
+   "marker": "100",
+   "text": "Nel diritto romano è la facoltà del giudice o del magistrato di stabilire i termini giuridici della controversia. Qui significa: ritenne suo diritto.",
+   "pdf_page": 215,
+   "edition_page": "184"
+  },
+  {
+   "marker": "101",
+   "text": "Forse nome coniato da birignao, ossia pronuncia e intonazione enfatica e artificiosa.",
+   "pdf_page": 215,
+   "edition_page": "184"
+  },
+  {
+   "marker": "102",
+   "text": "Che canta fuori tempo.",
+   "pdf_page": 215,
+   "edition_page": "184"
+  },
+  {
+   "marker": "103",
+   "text": "In questo paragrafo Veracini ripete i concetti espressi nel paragrafo precedente.",
+   "pdf_page": 215,
+   "edition_page": "184"
+  },
+  {
+   "marker": "104",
+   "text": "Peggiorativo di bue con significato di uomo ignorante e dappoco.",
+   "pdf_page": 216,
+   "edition_page": "185"
+  }
+ ]
+}

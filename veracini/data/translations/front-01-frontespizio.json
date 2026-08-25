@@ -1,0 +1,22 @@
+{
+ "id": "front-01-frontespizio",
+ "units": {
+  "front-01-frontespizio.u001": {
+   "en": "THE TRIUMPH OF MUSICAL PRACTICE",
+   "notes": [
+    {"type": "musical", "text": "The title announces the treatise's thesis: pratica — the living craft of the working musician — triumphs over speculative theory. The whole book argues that sound practice, not abstract 'science', is the true master of composition."}
+   ]
+  },
+  "front-01-frontespizio.u002": {
+   "en": "OR",
+   "notes": []
+  },
+  "front-01-frontespizio.u003": {
+   "en": "THE MASTER OF THE SCIENTIFIC ART",
+   "notes": [
+    {"type": "esoteric", "text": "'Arte scientifica' fuses the medieval opposition of ars (craft) and scientia (demonstrable knowledge). Veracini's subtitle is a deliberate paradox: practice itself is presented as the 'master' that teaches the so-called scientific art — inverting the traditional rank of musica speculativa over musica practica that descends from Boethius."}
+   ]
+  }
+ },
+ "footnotes": {}
+}

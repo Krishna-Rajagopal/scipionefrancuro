@@ -1,0 +1,29 @@
+{
+ "id": "front-01-frontespizio",
+ "title": "Frontespizio",
+ "part": "front",
+ "units": [
+  {
+   "id": "front-01-frontespizio.u001",
+   "type": "centered",
+   "it": "IL TRIONFO DELLA PRATICA MUSICALE",
+   "pdf_page": 30,
+   "edition_page": null
+  },
+  {
+   "id": "front-01-frontespizio.u002",
+   "type": "centered",
+   "it": "O SIA",
+   "pdf_page": 30,
+   "edition_page": null
+  },
+  {
+   "id": "front-01-frontespizio.u003",
+   "type": "centered",
+   "it": "IL MAESTRO DELL’ARTE SCIENTIFICA",
+   "pdf_page": 30,
+   "edition_page": null
+  }
+ ],
+ "footnotes": []
+}

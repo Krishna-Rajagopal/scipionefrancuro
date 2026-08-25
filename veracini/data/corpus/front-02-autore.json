@@ -1,0 +1,171 @@
+{
+ "id": "front-02-autore",
+ "title": "L'Autore ai giovani studiosi di musica salute",
+ "part": "front",
+ "units": [
+  {
+   "id": "front-02-autore.u001",
+   "type": "centered",
+   "it": "L’Autore ai giovani studiosi di musica salute.",
+   "pdf_page": 32,
+   "edition_page": "1"
+  },
+  {
+   "id": "front-02-autore.u002",
+   "type": "para",
+   "it": "Già sapete o Studiosi Lettori che il nascer fiorentino non è l’istesso del nascer letterato; e però non dovete maravigliarvi, se ponendo il vostro cortese sguardo su questi scritti, troverete che parlano come scrivono appunto coloro che hanno studiato lettere sei o sette anni in una Quaresima;[^1] la ragione si è perché furono dettati da un professore di musica letterato al pari di qualsivoglia eccellentissimo maestro di cappella. Sapienti pauca.[^2]",
+   "pdf_page": 32,
+   "edition_page": "1"
+  },
+  {
+   "id": "front-02-autore.u003",
+   "type": "para",
+   "it": "Noi diciamo questo per farvi gentilmente comprendere che sia a nostra notizia quel nosce te ipsum del savio Milete Talesio,[^3] e tanto basti perché non vi diate a credere che noi pretendiamo di presentare al vostro chiaro intendimento la Commedia del divino Dante, le poesie scientifiche del glorioso Petrarca, le ingegnose e leggiadre prose del gentile e dottissimo Boccaccio, gli scritti greci, latini e toscani in versi e in prosa dell’eccell.mo dottor Lami,[^4] flagello degli ingegni, gli stupendi e dolcissimi drammi dell’abate Metastasio i di cui componimenti d’ogni genere meritano e conseguiscono gli applausi universali. Né lasciamo di avvertirvi ancora a non voler pensare che noi abbiamo creduto di arrecarvi meraviglia con questi nostri sdruccioli di penna, come potrebbe fare la lettura delle ammirabili opere di tanti famosi scrittori che hanno dato norma all’universo di ben pensare, di ben parlare e di soavemente scrivere il toscano idioma. Ben lontani da tali pensieri siamo noi, avvegnaché conoscendo l’inseizia[^5] nostra letteraria abbiamo avuta piuttosto mira di pregare la sofferenza vostra a voler figurarvi di leggere un libro più di erudizione, mancante di eleganze, e ricco di un rozzo favellare: ma (per vero dire) che non trascura di proporre, risolvere e concludere sopra d’ogni qualunque materia, che a comporre in musica occorra. Si soggiugne ancora di conoscere, che sarà vostra mera cortesia, se in percorrere queste nostre (non affatto mal fondate) istruzioni musicali vi contenterete di una rettorica senz’arte, debole e affatto nuda, ricordando la sentenza di Virgilio: «Non omnia possumus omnes»[^6]",
+   "pdf_page": 32,
+   "edition_page": "1"
+  },
+  {
+   "id": "front-02-autore.u004",
+   "type": "para",
+   "it": "Ora fa duopo informare, che mai non sia stata idea nostra il lasciar porre sotto al torchio quest’opera, i principi della quale furono diverse annotazioni musico-pratiche registrate di tempo in tempo in un squarciafoglio[^7] per uso nostro, quando a noi accadeva superare col proprio nostro studio le difficoltà che incontravamo componendo. Avendo poi conferito a diversi amici il detto squarciafoglio, ci hanno persuaso di farne parte al pubblico a fine di giovare ai desiderosi di approfittarsi nell’arte scientifica della musica.[^8] Trasportati finalmente da sì amichevole lusinga, cominciammo a porre per filo e per segno le dette annotazioni, talmente che le abbiamo ridotte, come vedrete, e ora consegnandole alla pubblica luce ci spaventa l’autorità di S. Paolo, che tra tanti suoi oracoli dice: «Debitores facti sumus sapientibus et insipientibus».[^9]",
+   "pdf_page": 32,
+   "edition_page": "1"
+  },
+  {
+   "id": "front-02-autore.u005",
+   "type": "para",
+   "it": "Ma prendiamo coraggio, e diciamo prima che è irreconciliabile la guerra che verte tra i letterati e musici intorno all’essenza della musica; questi la vogliono scienza, e quegli la dichiarano arte. Dalle vertenze incontrovertibili recate da Aristotile e da Cicerone (quali noi registriamo a carte…) [nel Proemio]) ella vien dichiarata scienza e arte insieme, talmente che intitoliamo questa nostra qualsisia opera Arte scientifica.",
+   "pdf_page": 32,
+   "edition_page": "1"
+  },
+  {
+   "id": "front-02-autore.u006",
+   "type": "para",
+   "it": "L’aver poi considerato che le istruzioni di qualunque arte o scienza sieno per sé stesse materie secche e di niuno allettamento a leggersi, ne ha dato impulso a framischiare a questi nostri insegnamenti musicali diverse piacevolezze, per unirci all’opinione del Venusino:",
+   "pdf_page": 33,
+   "edition_page": "2"
+  },
+  {
+   "id": "front-02-autore.u007",
+   "type": "para",
+   "it": "Omne tulit punctum, qui miscuit utile dulci",
+   "pdf_page": 33,
+   "edition_page": "2"
+  },
+  {
+   "id": "front-02-autore.u008",
+   "type": "para",
+   "it": "lectorem delectando pariterque monendo.[^10]",
+   "pdf_page": 33,
+   "edition_page": "2"
+  },
+  {
+   "id": "front-02-autore.u009",
+   "type": "para",
+   "it": "Il metodo che abbiamo scelto di sfuggire una lettura estenuata e seria, come quella delle pure regole, ha avuto per mira l’allettare i giovani principianti a leggere e rileggere queste istituzioni musicali, accioché consultando con ozio virtuoso gli scherzi misti alle regole, formino a sé stessi la memoria locale di tutto quanto occorre intendere per comporre con ragione e avvenga che con la memoria si acquista e si conserva il tesoro della scienza: «Nihil discimus nisi quod memoris mandamus».[^11]",
+   "pdf_page": 33,
+   "edition_page": "2"
+  },
+  {
+   "id": "front-02-autore.u010",
+   "type": "para",
+   "it": "Noi speriamo che questo libro possa dare non poco sollievo a’ seguaci di Madama la Musica, insegnando a loro il modo di non lambiccarci il cervello con le inutili speculazioni del numero nel produrre in atto pratico i loro componimenti. Egli pone in rilucente veduta non solo le occulte e qualificate facoltà della sua Armonica Legislatrice, ma scopre ancora una quantità infinita di velenosi mostri che nel mondo di non pochi componimenti, sì stampati che manoscritti, corrono la loro palestra sul vasto piano dell’ignoranza o per abuso o per infingardia de’ loro autori.",
+   "pdf_page": 33,
+   "edition_page": "2"
+  },
+  {
+   "id": "front-02-autore.u011",
+   "type": "para",
+   "it": "A chiunque siasi che intraprende d’insegnare un arte o una scienza corre strettissimo debito di far distinguere a suoi discepoli il male dal bene che ne’ componimenti può accadere. Ciò non può farsi altrimenti che lodando il bene e vituperando il male; onde non è biasimevole quel maestro che per utile de’ suoi studiosi svelatamente glorifica, o dice plagas[^12] di quegli esempi che al suo esame sottopone. L’adulazione e i rispetti umani non additano la vera e difficile strada che a Corinto conduce: «Non cuivis homini contingit adire Corinthum».[^13]",
+   "pdf_page": 33,
+   "edition_page": "2"
+  },
+  {
+   "id": "front-02-autore.u012",
+   "type": "para",
+   "it": "Chi seriamente musica studia e pretende framischiarla con altre scienze, conoscerà col tempo di aver patito e di patire Freddo Enarmonico. Per rimediare a tale inconveniente dovrà il nostro freddolosetto scaldarsi alla zelante fiamma, che il focolare della verità tramanda; e se mai da quell’innocente calore, sentirà scottargli, ritiri a sé i piedi e si persuada pure che la semplicità è il sigillo della verità. Valete.",
+   "pdf_page": 33,
+   "edition_page": "2"
+  }
+ ],
+ "footnotes": [
+  {
+   "marker": "1",
+   "text": "Ossia in pochissimo tempo, in soli quaranta giorni.",
+   "pdf_page": 32,
+   "edition_page": "1"
+  },
+  {
+   "marker": "2",
+   "text": "Motto latino: «Al sapiente basta poco».",
+   "pdf_page": 32,
+   "edition_page": "1"
+  },
+  {
+   "marker": "3",
+   "text": "«Conosci te stesso». Detto socratico. Milete Talesio è anagramma imperfetto del nome del filosofo Talete di Mileto.",
+   "pdf_page": 32,
+   "edition_page": "1"
+  },
+  {
+   "marker": "4",
+   "text": "Giovanni Lami (1697-1770), dottore della S. Croce in Toscana, autore, tra l’altro, dell’Eruditione Apostolorum, Venezia, Tabacco, 1741.",
+   "pdf_page": 32,
+   "edition_page": "1"
+  },
+  {
+   "marker": "5",
+   "text": "Imperizia.",
+   "pdf_page": 32,
+   "edition_page": "1"
+  },
+  {
+   "marker": "6",
+   "text": "VIRGILIO, Eclogae, VIII, 63: «Non tutti possiamo fare tutto».",
+   "pdf_page": 32,
+   "edition_page": "1"
+  },
+  {
+   "marker": "7",
+   "text": "Quaderno per appunti, brogliaccio.",
+   "pdf_page": 32,
+   "edition_page": "1"
+  },
+  {
+   "marker": "8",
+   "text": "L’affermazione dimostra che il libro, nella presente forma, doveva essere pubblicato, forse in Inghilterra. Per qualche motivo sconosciuto ciò non è avvenuto.",
+   "pdf_page": 32,
+   "edition_page": "1"
+  },
+  {
+   "marker": "9",
+   "text": "Romani, I, 14: «Sapientibus et insipientibus debitor sum». «Sono in debito verso i dotti come verso gli ignoranti».",
+   "pdf_page": 32,
+   "edition_page": "1"
+  },
+  {
+   "marker": "10",
+   "text": "Orazio. [Ars poetica, 343: «È approvato da tutti chi unisce l’utile al dilettevole dilettando e istruendo al contempo il lettore».]",
+   "pdf_page": 33,
+   "edition_page": "2"
+  },
+  {
+   "marker": "11",
+   "text": "Cicerone. [«Tantum scimus quantum memoriae mandamus». «Nulla sappiamo se non quello che mandiamo a memoria».]",
+   "pdf_page": 33,
+   "edition_page": "2"
+  },
+  {
+   "marker": "12",
+   "text": "Dire plagas di qualcuno: parlarne male, screditare.",
+   "pdf_page": 33,
+   "edition_page": "2"
+  },
+  {
+   "marker": "13",
+   "text": "Il Venusino. [ORAZIO, Epistulae, I, 17, 36:«Non a tutti è dato andare a Corinto». La città era ritenuta lussuriosa.]",
+   "pdf_page": 33,
+   "edition_page": "2"
+  }
+ ]
+}

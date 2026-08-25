@@ -1,0 +1,185 @@
+{
+ "id": "parte1-c04-euterpe",
+ "units": {
+  "parte1-c04-euterpe.u001": {"en": "EUTERPE", "notes": [
+   {"type": "esoteric", "text": "Euterpe, Muse of lyric song and of the flute, presides over the chapter of buon ordine: the well-tempered conduct of a composition, as against the speculative rudiments of Clio and the interval-lore of Melpomene."}
+  ]},
+  "parte1-c04-euterpe.u002": {"en": "Chapter Four", "notes": []},
+  "parte1-c04-euterpe.u003": {"en": "Article I", "notes": []},
+  "parte1-c04-euterpe.u004": {"en": "On good musical order, or the true order of composing in music", "notes": [
+   {"type": "musical", "text": "Buon ordine musicale is Veracini's master-concept for the true order of composing: the due conduct of degrees, entries, periods, and cadences. Glossed in full at first occurrence; thereafter 'good order'."}
+  ]},
+  "parte1-c04-euterpe.u005": {"en": "What good order is, and the true way of employing it, is declared scatteredly in this work. But because in the matter of music it appears on the scene as a new personage, let us be permitted to give in this Article the following accounts of it in the form of an epilogue.", "notes": []},
+  "parte1-c04-euterpe.u006": {"en": "1. The good order of composing in music consists in observing that the motions of the consonances be natural and just according to the good rules and without errors of counterpoint.", "notes": []},
+  "parte1-c04-euterpe.u007": {"en": "2. It consists in conducting the subjects, motives, or thoughts undertaken with all imaginable propriety, forming well-measured periods that are not tedious by too much length, nor yet maimed and smothered by too much brevity.", "notes": []},
+  "parte1-c04-euterpe.u008": {"en": "3. It consists in giving the true turn to the modulation of whatever tone one elects.", "notes": [
+   {"type": "musical", "text": "Tuono here is the elected mode, not a modern key. Modulazione (first use in this chapter) is the conduct of the melody through the degrees of that tone — not a Romantic change of key, though the word will also cover moving from tone to tone."}
+  ]},
+  "parte1-c04-euterpe.u009": {"en": "4. It consists in giving the due dose to the proper degrees of the elected tone, lingering more or less at home or abroad according to their merit.", "notes": [
+   {"type": "musical", "text": "'At home or abroad' (in casa o fuora): remaining on the tonic degree versus circulating through related degrees. Dose is the proportionate share of attention each degree receives; Article IX personifies the household."}
+  ]},
+  "parte1-c04-euterpe.u010": {"en": "5. It consists in giving the due correspondences (*rapporti*) to the periods and to the cadences.", "notes": []},
+  "parte1-c04-euterpe.u011": {"en": "6. It consists in employing double counterpoints well, situating them in their proper places.", "notes": []},
+  "parte1-c04-euterpe.u012": {"en": "7. It consists in giving their proper places to the answers, to the re-entries of the fugues, of the ricercars, and of the capriccios.", "notes": []},
+  "parte1-c04-euterpe.u013": {"en": "8. It consists in equalising the stretti and situating them in their proper places.", "notes": [
+   {"type": "musical", "text": "Stretto (retained) is the drawing-together of entries, usually toward the close; Article XI distinguishes it from merely shortening the subject mid-fugue, which Veracini calls monstrous."}
+  ]},
+  "parte1-c04-euterpe.u014": {"en": "9. It consists in placing, at the appointed places, the true mirror inversions (*rovesci veri*) of each tone, whether natural or transposed.", "notes": [
+   {"type": "musical", "text": "Rovescio is melodic mirror inversion, not the inversion of parts (*rivolto*, Art. IV). Natural vs transposed tones: those using the uninflected gamut versus those requiring accidentals at the clef."}
+  ]},
+  "parte1-c04-euterpe.u015": {"en": "10. It consists in fitting the pedal, or musical coda, in the manners described at Art. XII of the present chapter.", "notes": []},
+  "parte1-c04-euterpe.u016": {
+   "en": "From this Article I it is clearly seen that good order and the good modulation of the tone are the father and the mother of all compositions guided by right reason, from which one learns what the principal end of composing in music may be, particularly the fugue. Before beginning this egregious composition one will make a local memorandum upon the following interrogatories (which serve as a general rule to the examining magistrates of the criminal court) in order to niche[^1] the aforesaid solid matters belonging to good order: quis quid? ubi? quibus auxiliis? cur? quomodo? quantum? [quando?].[^2]",
+   "notes": [
+    {"type": "linguistic", "text": "The hexameter of circumstance (who, what, where, by what means, why, how, how much, when) is left in Latin; Zanotelli points to the Ciceronian rhetorical tradition. 'Giusdicenti esaminatori criminali' is mock-forensic: the composer cross-examines his own materials as a magistrate would a case."}
+   ]
+  },
+  "parte1-c04-euterpe.u017": {"en": "If whoever studies music will try (without further philosophising) the documents annotated in this work, and will know how to comply with what we teach in it, he will triumph over envy and may boast with the poet:", "notes": []},
+  "parte1-c04-euterpe.u018": {"en": "I shall put Pluto and Satanasso to flight", "notes": []},
+  "parte1-c04-euterpe.u019": {"en": "and I shall lift the three-throated hound from the pass.[^3]", "notes": [
+   {"type": "esoteric", "text": "Ariosto, Orlando furioso XXXIV.5: the poet's boast of harrowing Hell. Cerberus (can trifauce) and Satanasso stand for the envious who would bar the student's path; Veracini borrows the swagger for the triumph of practice."}
+  ]},
+  "parte1-c04-euterpe.u020": {"en": "Article II", "notes": []},
+  "parte1-c04-euterpe.u021": {"en": "On true and false musical mirror inversions", "notes": []},
+  "parte1-c04-euterpe.u022": {"en": "If in traversing these regulated observations it should seem to our well-beloved students that mirror inversion (*rovescio*), contrary motion, and inversion of the parts (*rivolto*) are of the same category, we warn them that, music being in question, it is not so. The second, third, and fourth Articles of this chapter explain the difference.", "notes": [
+   {"type": "musical", "text": "The triad of terms is binding for the rest of the treatise: rovescio = melodic mirror; moto contrario = contrary motion (imitative answer in opposite direction); rivolto = invertible counterpoint / exchanging the parts. Do not collapse them to the single English word 'inversion'."}
+  ]},
+  "parte1-c04-euterpe.u023": {"en": "True musical mirror inversions add no small worth to musical compositions of whatever style, whether for church, chamber, or theatre, and particularly in fugues, ricercars, and capriccios; but it is needful to employ them in due time and place with the order we indicate at no. 7 placed in Art. II of Chapter V.", "notes": []},
+  "parte1-c04-euterpe.u024": {"en": "It is not true that in the whole harmonic hierarchy the degrees belonging to the tone of Delasolre with the minor third are the only ones privileged and chosen to form the system of the upright-and-reversed scale (*scaletta retto-rovescia*) for use in the true mirror inversions of all the tones of music, both natural and transposed. We maintain absolutely that every right has its reverse, and that therefore every tone one elects ought to have the system belonging to it, composed of its own degrees.", "notes": [
+   {"type": "musical", "text": "Delasolre with the minor third is D minor, the textbook home of invertibility in much 18th-century pedagogy. Veracini refuses the privilege: each tone must furnish its own scaletta retto-rovescia from its own degrees. Alamire, Bemi, Csolfaut etc. stay in gamut names."}
+  ]},
+  "parte1-c04-euterpe.u025": {"en": "A. Examples of the upright-and-reversed scales that demonstrate the degrees of the true mirror inversions of the natural tones. Bemi is not deprived of the upright-and-reversed scale.[^4]", "notes": []},
+  "parte1-c04-euterpe.u026": {"en": "Young students will be able to form at their pleasure the systems of all the transposed tones, adding at the clef the accidentals customarily used by reason of the tone one elects.", "notes": []},
+  "parte1-c04-euterpe.u027": {"en": "The following examples affirm, and are most evident proofs in practical act, of the necessity that the true mirror inversions of all the tones have of being regulated by their own system.", "notes": []},
+  "parte1-c04-euterpe.u028": {"en": "B.  System of the true mirror inversion in Delasolre with the minor third, and it is most good.", "notes": []},
+  "parte1-c04-euterpe.u029": {"en": "C. The following thought (by reason of not shifting the bass a third above) becomes false, and impracticable.", "notes": []},
+  "parte1-c04-euterpe.u030": {"en": "D. The following thought (by not shifting the bass a tone above) becomes likewise false and impracticable.", "notes": []},
+  "parte1-c04-euterpe.u031": {"en": "E. The following thought (by not shifting the bass a semitone above) becomes false and impracticable.", "notes": []},
+  "parte1-c04-euterpe.u032": {
+   "en": "It is necessary to know further that the answers to the propositions of true mirror inversions are qualified in two manners. The first proceeds by reason of the answers according to the tone, as is the custom in fugues. See of this at letter D in Art. IV of Chapter V; and although such a qualification is outside the system of the upright-and-reversed scale, it does not therefore enjoy the right of being a true mirror inversion, because if the mirror inversion belonging to the said scale leads to the fourth of the tone and the mirror inversion according to the tone leads to the fifth, every reason requires that the fifth precede the fourth, inasmuch as first the fifth and then the fourth are respectively the principal parts of the octave of all musico-harmonic tones.",
+   "notes": [
+    {"type": "musical", "text": "Two species of 'true' mirror answer: (1) according to the tone (tonal answer, typically at the fifth), vs (2) according to the scaletta retto-rovescia (which may land at the fourth). Veracini ranks the fifth above the fourth as the principal division of the octave."}
+   ]
+  },
+  "parte1-c04-euterpe.u033": {"en": "F. Example of the true mirror inversion according to the tone.", "notes": []},
+  "parte1-c04-euterpe.u034": {"en": "G. Example of the true mirror inversion in consequence of the above-mentioned system.", "notes": []},
+  "parte1-c04-euterpe.u035": {"en": "H. System and example in the tone of Elami with the major third, according to the strictness of the scale formed with its own degrees, placed here ex abundanti to elucidate the error that Signor Equivoco has brought with the greatest disorder into the house of Madama la Musica.", "notes": [
+   {"type": "esoteric", "text": "Elami with the major third is E major. Signor Equivoco ('Mr Ambiguity/Error') and Madama la Musica are Veracini's standing personae for fashionable false doctrine versus Music herself; first appearance in this chapter. Ex abundanti: 'from abundance', i.e. over and above what was strictly needed."}
+  ]},
+  "parte1-c04-euterpe.u036": {"en": "Having discovered with the utmost ease that the degrees which form the systematic scale of the first tone alone have neither force nor virtue sufficient to unite with the variety that is required by the true mirror inversions of all the other tones, both natural and transposed, has given us impulse to manifest publicly that every degree whatsoever of the seven species of the octave must be regulated by the system of the tone which it represents. We have explained all this in this Article in such a manner that if the students of music will observe the method they ought to hold in making good use of what we say, they will then find in their compositions that everything will stand as it should, both for the eye and for the ear. But if they will follow the equivocation, taken from one who did not yet know that every right has its reverse, they will give occasion to the intelligent to assert that the mirror inversions of their compositions are false, that they form most harsh relations, that they will be irreconcilably forever discordant from their directs, and most cruel enemies of the hearing and of delight.", "notes": []},
+  "parte1-c04-euterpe.u037": {"en": "Article III", "notes": []},
+  "parte1-c04-euterpe.u038": {"en": "On contrary motions", "notes": []},
+  "parte1-c04-euterpe.u039": {"en": "The contrary motions that appear in music serve likewise as ornament to compositions; but because they are situated on the second, the third, the sixth, and the seventh (that is, outside the principal degrees of the tone elected at the outset by the composer) they are considered imitations both of the directs and of the mirror inversions, and are therefore degraded of the name and of the existence of true mirror inversions. Whoever would persist in calling them mirror inversions instead of contrary motions need only give them the attribute of false mirror inversions (*rovesci falsi*), and so he will deceive neither himself nor whoever hears his documents.", "notes": [
+   {"type": "musical", "text": "Contrary motion on non-principal degrees is imitation, not true rovescio. Veracini's coinage rovescifalsi (run together in the Italian) is rendered 'false mirror inversions'."}
+  ]},
+  "parte1-c04-euterpe.u040": {"en": "Examples of contrary motions in the tone of Ffaut which may be transported through all the tones of the major third.", "notes": []},
+  "parte1-c04-euterpe.u041": {"en": "I. a according to the tone; b contrary motions of the second; c contrary motions of the third; d contrary motions of the sixth; e contrary motions of the seventh.", "notes": []},
+  "parte1-c04-euterpe.u042": {"en": "See at no. 6 [recte 16] of Art. IV of Chapter V, where the fugue of imitation is treated, which serves our present purpose.", "notes": []},
+  "parte1-c04-euterpe.u043": {"en": "Some masters pretend that the contrary motions belonging to the movements of the consonances are of two qualities, one of which is called purely contrary motion and the other more contrary motion, and they will have it that simple contrary motion in compositions in 4 parts saves the two fifths and the two octaves by leap.", "notes": [
+   {"type": "musical", "text": "Moto più contrario ('more contrary motion') is Veracini's intensified species: a mirror answering that preserves the placement of tones and semitones. The claim that simple contrary motion 'saves' consecutive fifths/octaves by leap is the school-rule he immediately puts under suspicion."}
+  ]},
+  "parte1-c04-euterpe.u044": {"en": "Other persons repute it an error and, insisting against it, say that only the more contrary motion is a safeguard against such a disorder.", "notes": []},
+  "parte1-c04-euterpe.u045": {"en": "Sundry reflectioners assure us that under the teeth soup and soaked bread are all one.", "notes": [
+   {"type": "linguistic", "text": "Tuscan proverb: sotto ai denti tant'è la zuppa che il pan molle — a distinction without a difference; the two schools of contrary motion taste the same in the mouth."}
+  ]},
+  "parte1-c04-euterpe.u046": {"en": "K. Examples of simple contrary motions.", "notes": []},
+  "parte1-c04-euterpe.u047": {"en": "L. Examples of more contrary motions.", "notes": []},
+  "parte1-c04-euterpe.u048": {"en": "Inasmuch as the two qualities of contrary motions belonging to the consonances and to the movements of counterpoint exist in practice in the compositions of the classical authors, we warn that they are never employed by them by reason of indolence, for a saving of study, but only by extreme necessity, when no place remains for the consonances in a case of straitness.", "notes": []},
+  "parte1-c04-euterpe.u049": {"en": "Article IV", "notes": []},
+  "parte1-c04-euterpe.u050": {"en": "On inversion (*rivolto*)", "notes": []},
+  "parte1-c04-euterpe.u051": {"en": "The examples of the preceding chapter teach that inversion (*rivolto*) is that counterpoint in two parts which, turning and returning one upon the other, above-below and below-above, from grave to acute and from acute to grave, form the double counterpoints.", "notes": [
+   {"type": "musical", "text": "Rivolto is invertible counterpoint: the parts exchange register so that intervals invert (3rd↔6th, etc.). Distinct from rovescio (melodic mirror) in Art. II. Double counterpoint (*contrappunto doppio*) is the period English term."}
+  ]},
+  "parte1-c04-euterpe.u052": {"en": "Article V", "notes": []},
+  "parte1-c04-euterpe.u053": {"en": "On ties and suspensions (*legature*)", "notes": [
+   {"type": "musical", "text": "Legatura covers both the notational tie and the harmonic suspension; Veracini's five 'sorts' mix the two, plus appoggiaturas, beamed groups, and (metaphorically) fugal binding. Render by context: 'syncopation' for consonant ties, 'suspension' for prepared dissonance, 'tie' for the graphic join."}
+  ]},
+  "parte1-c04-euterpe.u054": {"en": "Music has five sorts of ties, of which it is necessary to explain the difference in order to flee every equivocation in writing or speaking.", "notes": []},
+  "parte1-c04-euterpe.u055": {"en": "The first sort of them are the ties of consonances called syncopes. The syncope, or tie in consonance, kisses and does not bite.", "notes": [
+   {"type": "linguistic", "text": "'Kisses and does not bite': the consonant syncope binds without the sting of dissonance — a typical Veracinian personification of technique."}
+  ]},
+  "parte1-c04-euterpe.u056": {"en": "The second sort are the ties of dissonances, of which we have treated sufficiently in Chapter II. The tie in dissonance, employed roughly, stings; corrected by preparation and by resolution, it comforts.", "notes": []},
+  "parte1-c04-euterpe.u057": {"en": "M. The good rule of employing the ties (whether with the consonances or with the dissonances)[^5] is to do so in such a way that the tying notes be of greater value, or of equal value, than the tied. If the tying notes are of lesser value than the tied, they are sung and played awkwardly in time, and in the execution of them (particularly in the quicker metres) they come out without clarity and rather of bad effect than not.[^6]", "notes": []},
+  "parte1-c04-euterpe.u058": {"en": "Speaking of syncopes one is accustomed to say, to compose syncopated, to sing syncopated, to play syncopated; and syncopation may be made with the figures of any value, always observing what we have said above, that the tying notes etc.", "notes": []},
+  "parte1-c04-euterpe.u059": {"en": "The third sort of ties are the appoggiaturas.", "notes": []},
+  "parte1-c04-euterpe.u060": {"en": "Music grants to composers, to singers, and to players two manners of appoggiaturas.", "notes": []},
+  "parte1-c04-euterpe.u061": {"en": "N. The first manner is to make certain little notes beside the principal note that receives the appoggiatura.", "notes": []},
+  "parte1-c04-euterpe.u062": {"en": "O. The second manner is to arrange that the notes themselves be the appoggiaturas of the notes that follow them.", "notes": []},
+  "parte1-c04-euterpe.u063": {"en": "The fourth sort of ties is demonstrated by the quavers, semiquavers, fusae or demisemiquavers, hemidemisemiquavers, etc., joined at their stems to distinguish the value of their time.", "notes": [
+   {"type": "musical", "text": "The 'tie' here is the beam joining short notes (crome, semicrome, fusee/biscrome, semifusee). British period names throughout, matching Clio."}
+  ]},
+  "parte1-c04-euterpe.u064": {"en": "The fifth sort of musical ties is the fugue, the canon, and all compositions bound to subjects and to canti fermi etc., of which things we shall speak in their place and shall give their examples without sparing of labour.", "notes": []},
+  "parte1-c04-euterpe.u065": {"en": "Article VI", "notes": []},
+  "parte1-c04-euterpe.u066": {"en": "On the cadence", "notes": [
+   {"type": "musical", "text": "Cadenza here is the harmonic-melodic close, not a virtuoso cadenza. 'Cadenza coronata' (Art. VII) is a cadence under a fermata (*corona*)."}
+  ]},
+  "parte1-c04-euterpe.u067": {"en": "P. The cadence ennobles the close of musical compositions and of their periods. Replicated at the end of them it satisfies the hearing. Made often in the course of compositions it wearies.", "notes": []},
+  "parte1-c04-euterpe.u068": {"en": "Article VII", "notes": []},
+  "parte1-c04-euterpe.u069": {"en": "On the half cadence", "notes": []},
+  "parte1-c04-euterpe.u070": {"en": "Q. The half cadence is employed for the most part in compositions of the minor third, but not for this does it discredit the cadence from the function she is accustomed to perform in compositions of the major third: inasmuch as the one and the other may agree in the same composition in whatever tone it be. The same half cadence of seventh and sixth is employed on the occasion of the interrogative point.[^7]", "notes": [
+   {"type": "musical", "text": "Mezza cadenza of seventh and sixth: a half close used at a question-mark in sung text (Zanotelli). Major/minor third = compositions in major-third vs minor-third tones, not the interval alone."}
+  ]},
+  "parte1-c04-euterpe.u071": {"en": "R. There is found another half cadence which is vulgarly called the crowned cadence. Such a cadence is employed at the close of ecclesiastical compositions.", "notes": []},
+  "parte1-c04-euterpe.u072": {"en": "Article VIII", "notes": []},
+  "parte1-c04-euterpe.u073": {"en": "On modulation, or the circulation of the degrees of the tone that is elected", "notes": []},
+  "parte1-c04-euterpe.u074": {"en": "The surest guide that can be elected in the production of every musical composition whatsoever is the just modulation of the tone that one elects. This alone knows how to trace for students the high-road and common way to be trodden in order to complete their compositions with prosperous event.", "notes": []},
+  "parte1-c04-euterpe.u075": {"en": "Modulation alone is the general receiver of all the materials that lordlily beflower that estate from which, with magistral order, is ennobled the pleasant course of all the best compositions. Of the many ways, good and bad, that modulation teaches, we indicate only two, to avoid the confusion that the description and demonstration of so many things at a stroke might bring upon whoever studies.", "notes": []},
+  "parte1-c04-euterpe.u076": {"en": "The first way of modulation is that which extends itself amply with the greatest pomp in the spacious streets of the tones of the major third, courted by trumpets, by horns, by timpani, etc., with the utmost din and clangour.", "notes": []},
+  "parte1-c04-euterpe.u077": {"en": "The second way of modulation is that which extends itself deliciously in the most pleasant gardens of the tones of the minor third and enjoys being courted by transverse flutes, by recorders, by oboes and by the other instruments with mutes, by delicate soft pianos, and by the sweetest melodies.", "notes": [
+   {"type": "musical", "text": "Flauti traversieri / flauti a becco: transverse flutes and recorders. Pianini delicati are soft, piano-dynamic passages (not the pianoforte as instrument). Sordine = mutes."}
+  ]},
+  "parte1-c04-euterpe.u078": {"en": "S. Example in compendium of the modulation from tone to tone of the major third.[^8]", "notes": []},
+  "parte1-c04-euterpe.u079": {"en": "T. Another example of the modulation in a tone of the minor third.", "notes": []},
+  "parte1-c04-euterpe.u080": {"en": "Article IX", "notes": []},
+  "parte1-c04-euterpe.u081": {"en": "On the dose that must be given to the degrees of the tone that one elects in modulating them", "notes": []},
+  "parte1-c04-euterpe.u082": {"en": "In musical compositions (particularly in the fugue) the good composer ought to know that the tone undertaken is the master of the house, and therefore he will converse with him rather than with all his other kinsfolk and friends.", "notes": []},
+  "parte1-c04-euterpe.u083": {"en": "The spouse of the tone is Madam the Fifth, who (as mistress of the house) merits from composers almost equal treatment with that which befits her husband, at least for compliment's sake.", "notes": [
+   {"type": "esoteric", "text": "Household allegory of the degrees: tonic as master, fifth as mistress, fourth as sister of the fifth (especially in plagal tones), third and sixth as chambermaids, second and seventh as visiting friends. It encodes the hierarchical 'dose' of Art. I no. 4."}
+  ]},
+  "parte1-c04-euterpe.u084": {"en": "Speaking of modulation, the fourth is sister of the fifth. In fugues she merits great observation, particularly in the plagal tones.", "notes": []},
+  "parte1-c04-euterpe.u085": {"en": "The third and the sixth (called middle degrees) will receive from the composer a brief welcome, considering them as two chambermaids of the mistress, but at the master's wages.", "notes": []},
+  "parte1-c04-euterpe.u086": {"en": "The second and the seventh will be considered as strangers, but friends of the house, to whom it will suffice to be briefly complimented in passing.", "notes": []},
+  "parte1-c04-euterpe.u087": {"en": "Article X", "notes": []},
+  "parte1-c04-euterpe.u088": {"en": "On musical correspondences (*rapporti*)", "notes": []},
+  "parte1-c04-euterpe.u089": {"en": "We already said that modulation is the true and best guide of compositions. In it good order has its residence. Good order is the just correspondence of the rapports. The rapports of a tone are the following: the rapport of the degree of the tone is the fifth; the rapport of the fifth is the second; the rapport of the second is the sixth; the rapport of the third is the sixth; the third easily leads back to the octave; the octave of the tone has for rapport the fourth; the rapport of the fourth is the degree of the tone; the degree of the tone has again for rapport the fifth; the fifth has still for rapport the degree of the tone.", "notes": [
+   {"type": "musical", "text": "Rapporti are the binding correspondences among degrees (not 'reports'). The chain tonic–fifth–second–sixth / third–sixth–octave / octave–fourth–tonic describes how modulation is to circulate without losing the tone."}
+  ]},
+  "parte1-c04-euterpe.u090": {"en": "The modulation being treated as we indicated in the two preceding articles, and the correspondences regulated by good order being observed in it, good composers will be certain of having no need of another guide to pass from one end to the other of the most intricate roads they may meet in their compositions, inasmuch as the circulation of the musical degrees is worth as much as the circulation of the blood in the human body.", "notes": []},
+  "parte1-c04-euterpe.u091": {"en": "Article XI", "notes": []},
+  "parte1-c04-euterpe.u092": {"en": "On the stretto and on the epilogue of compositions", "notes": []},
+  "parte1-c04-euterpe.u093": {
+   "en": "The stretto that is given in musical compositions is neither the Strait of Gibraltar nor the Magellanic Strait, the one difficult to plough, the other far to arrive at, but it is an art to be employed in due time and place, particularly toward the end of fugues, where (after having satisfied the circuit of that sublime composition) one recapitulates in compendium the subjects, motives, or thoughts proposed, in order to crown the close of the work with its own beginnings. Be it noted that the shortening of the propositions of the subjects and of their answers is permitted only on the occasion of the stretto, as if it were an epilogue; but in the course of the fugue it is a monstrous error to abbreviate them, because it deforms the principal conceit.[^9] We warn further that if in the stretto itself there were no room to be able to state the whole subject entire, one must diligently procure to make it close at least with equal measure in all the parts.",
+   "notes": [
+    {"type": "linguistic", "text": "The pun stretto (musical stretto / geographical strait) is kept; Gibraltar and Magellan supply the joke. Zanotelli's note points forward to the 'monstrous fugue' of Geminiani dissected in Chapter V (and again in Erato)."}
+   ]
+  },
+  "parte1-c04-euterpe.u094": {"en": "V. Example of an entire subject.", "notes": []},
+  "parte1-c04-euterpe.u095": {"en": "X. Example of the same subject in stretto.", "notes": []},
+  "parte1-c04-euterpe.u096": {"en": "N.B. The epilogue in unbound compositions (*componimenti sciolti*) admits in its extent every sort of liberty ad libitum of the composer, provided however that he observes what is due to counterpoint and to modulation, mother of good order.", "notes": []},
+  "parte1-c04-euterpe.u097": {"en": "Moderation in the length of the epilogue will bring it about that the indiscreet will not say that the rush pleases more than the meat.[^10]", "notes": [
+   {"type": "linguistic", "text": "Tuscan: piace più il giunco della carne — better a sober dish than one too substantial; do not let the epilogue outstay the piece it crowns."}
+  ]},
+  "parte1-c04-euterpe.u098": {"en": "Article XII", "notes": []},
+  "parte1-c04-euterpe.u099": {"en": "On the musical coda, or pedal", "notes": []},
+  "parte1-c04-euterpe.u100": {"en": "The coda that is employed in musical compositions consists in a note held at length by the organ with a single key at the close of a movement, which is then terminated with a cadence.", "notes": []},
+  "parte1-c04-euterpe.u101": {
+   "en": "N.B. If it is employed in a fugue it must be situated either on the penultimate note or on the last of the subject, and not at the end of a cadence of an insignificant diction. Once the cadence that terminates the said coda has been made, it will be well to replicate another brief and resolute cadence in order to finish the composition spiritedly. During the time that the basso continuo remains on the held note that forms the coda, the vocal bass ought to sing with the other parts the subject or the counterpoints already employed in the course of the composition, instead of himself holding the stationary note as the organ does. One reads that musicians call coda the said note held at length by the organ after the manner of a pedal, because when it pleases the composer to employ it it serves as a train to the fugue; and the fugue being a delicious assemblage of rules and of certain exceptions, yet not fixed and not so easy to understand in their use without a long study, by reason of the diversity of heads that the quantity of motives daily produced by an infinite number of musico-amiable brains brings with it, she is esteemed by Signora Ignoranza a famished and insatiable beast, and by musical expertise is admired as the rigorously just mother of a true knowledge, and by that same is proclaimed, to the sound of timpani and trumpets, governess of the whole university of the scientific art.",
+   "notes": [
+    {"type": "musical", "text": "Coda/pedal: a held organ note (pedal point) as the fugue's train (strascico). The vocal bass must keep the subject moving above it. Signora Ignoranza (Lady Ignorance) personifies those who find fugue a hungry beast; 'university of the scientific art' returns the title's arte scientifica."}
+   ]
+  },
+  "parte1-c04-euterpe.u102": {"en": "Speaking of other compositions called unbound, the composer is accustomed to employ the coda at his caprice, particularly when he does not know how to make the bass to his most solemn musical impostures.", "notes": []}
+ },
+ "footnotes": {
+  "1": "Literally: to place in a niche, to set in their proper place.",
+  "2": "A Latin hexameter summarising the criteria to be observed in drafting a literary composition: Who? what? where? by what means? why? in what manner? when? Cf. Cicero, Rhetoricorum, or De inventione rhetorica.",
+  "3": "Ludovico Ariosto [Orlando furioso, canto XXXIV, 5.]",
+  "4": "The example of the Bemi scale is not given.",
+  "5": "In the manuscript twice: 'or with the consonances'.",
+  "6": "The lower staff of the example is empty, but the effect is intuitable, except in the last two bars.",
+  "7": "Present, of course, in the sung text.",
+  "8": "In the source the two examples are inverted.",
+  "9": "It is the severe critique he makes of F. Geminiani's 'monstrous' fugue in Chapter V.",
+  "10": "A Tuscan saying: better a sober dish than one too substantial."
+ }
+}

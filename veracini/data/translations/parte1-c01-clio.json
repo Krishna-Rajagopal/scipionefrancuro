@@ -1,0 +1,331 @@
+{
+ "id": "parte1-c01-clio",
+ "units": {
+  "parte1-c01-clio.u001": {"en": "CLIO", "notes": [
+   {"type": "esoteric", "text": "Clio, Muse of history, opens the treatise per the Ausonius scheme quoted in the Proem ('Clio gesta canens transactis tempora reddit'): the chapter of first things and received tradition — the rudiments — fittingly stands under the Muse who restores the past."}
+  ]},
+  "parte1-c01-clio.u002": {"en": "Chapter One", "notes": []},
+  "parte1-c01-clio.u003": {"en": "Article I", "notes": []},
+  "parte1-c01-clio.u004": {"en": "On common time", "notes": []},
+  "parte1-c01-clio.u005": {
+   "en": "Common time is signed as the example at letter & demonstrates, and in the examples of this book printed in musical characters.[^40]",
+   "notes": [
+    {"type": "musical", "text": "Throughout Part One, letters (a, b, &, aa…) key the text to the volume of engraved musical examples that circulated (or was to circulate) with the treatise; the facsimile view shows those examples where Zanotelli reproduces them."}
+   ]
+  },
+  "parte1-c01-clio.u006": {
+   "en": "The said time is the foundation of all the other musical times: it is divided into four quarters, two of which are beaten downward ('to the ground') and the other two upward ('in the air'). For now it suffices to understand well the value of common time; in its proper place we shall speak more amply both of it and of the other times belonging to music.",
+   "notes": [
+    {"type": "musical", "text": "'In terra… in aria' preserves the old physical description of the tactus: the hand falls for the first half of the measure and rises for the second. Veracini's conducting chapter (Ch. IX Art. II) returns to this."}
+   ]
+  },
+  "parte1-c01-clio.u007": {"en": "Article II", "notes": []},
+  "parte1-c01-clio.u008": {"en": "On the shapes of the notes and their value in common time", "notes": []},
+  "parte1-c01-clio.u009": {"en": "The shapes of the notes are the following:", "notes": []},
+  "parte1-c01-clio.u010": {"en": "a  The maxima is worth eight measures, and with the dot twelve", "notes": [
+   {"type": "musical", "text": "The list runs through the full ladder of mensural note-values, from the maxima (long obsolete in practice by 1760, kept for completeness) down to the semifusèa (our sixty-fourth note). 'Battuta' here = one measure of common time."}
+  ]},
+  "parte1-c01-clio.u011": {"en": "b  The longa is worth four measures, and with the dot six", "notes": []},
+  "parte1-c01-clio.u012": {"en": "c  The breve is worth two measures, and with the dot three", "notes": []},
+  "parte1-c01-clio.u013": {"en": "d  The semibreve is worth one measure, and with the dot one and a half", "notes": []},
+  "parte1-c01-clio.u014": {"en": "e The minima is worth half a measure, and with the dot three quarters; two of them go to a measure", "notes": []},
+  "parte1-c01-clio.u015": {"en": "f The semiminima is worth a quarter, and with the dot three eighths; four go to a measure", "notes": []},
+  "parte1-c01-clio.u016": {"en": "g The croma is worth an eighth, and with the dot three sixteenths; eight go to a measure", "notes": []},
+  "parte1-c01-clio.u017": {"en": "h The semicroma is worth a sixteenth, and with the dot three thirty-seconds; sixteen go to a measure", "notes": []},
+  "parte1-c01-clio.u018": {"en": "i The fusèa or biscroma is worth a thirty-second; thirty-two go to a measure", "notes": []},
+  "parte1-c01-clio.u019": {"en": "k The semifusèa is worth half the fusèa; sixty-four go to a measure. The same shapes of common time serve also in the other times, but as the time changes their value varies.", "notes": []},
+  "parte1-c01-clio.u020": {"en": "In Article VIII of this chapter we shall declare the difference of value of the above-said shapes from one time to another, and shall demonstrate it in the examples.", "notes": []},
+  "parte1-c01-clio.u021": {"en": "Article III", "notes": []},
+  "parte1-c01-clio.u022": {"en": "On the musical rests", "notes": []},
+  "parte1-c01-clio.u023": {"en": "The musical rests of common time are the following: l. four measures; m. two measures; n. one measure; o. half a measure; p. a quarter; q. an eighth; r. a sixteenth; s. a thirty-second; t. a sixty-fourth.", "notes": []},
+  "parte1-c01-clio.u024": {"en": "LM      N      O       P    Q   R  S    T", "notes": []},
+  "parte1-c01-clio.u025": {"en": "The same rests serve for all the other times of music.", "notes": []},
+  "parte1-c01-clio.u026": {"en": "N.B. As the times vary, the value of the rests varies also; but we shall demonstrate their difference in Article VIII of this chapter.", "notes": []},
+  "parte1-c01-clio.u027": {"en": "Article IV", "notes": []},
+  "parte1-c01-clio.u028": {"en": "The forms of the musical clefs are demonstrated", "notes": []},
+  "parte1-c01-clio.u029": {
+   "en": "v.  The clef of Ffaut on the fourth line serves the bass and the organ. x.  The clef of Ffaut on the third line serves the baritone. y.  The clef of Csolfaut on the first line serves the soprano or canto. z. The clef of Csolfaut on the second line serves the mezzo-soprano. &. The clef of Csolfaut on the third line serves the contralto. aa. The clef of Csolfaut on the fourth line serves the tenor. bb. The clef of Gsolreut on the second line serves the soprano, violin, trumpet, flute, oboe, etc. cc. The clef of Gsolreut on the first line serves the violin and the other high instruments.",
+   "notes": [
+    {"type": "musical", "text": "The clefs are named by the gamut names of their notes — Ffaut (F), Csolfaut (C), Gsolreut (G) — rather than by letter alone: the standard usage of Italian pedagogy, and the same naming that the Indice laconico turns into characters."}
+   ]
+  },
+  "parte1-c01-clio.u030": {"en": "Article V", "notes": []},
+  "parte1-c01-clio.u031": {"en": "An important forewarning", "notes": []},
+  "parte1-c01-clio.u032": {"en": "Before speaking of the musical accidentals, let the straits in which we find ourselves permit us to notify our students that the tone, or step, is divided into five fifths.", "notes": [
+   {"type": "musical", "text": "The 'five fifths' (cinque quinti) divide the whole tone into five commas — the working arithmetic of meantone-era theory, in which the major semitone takes three fifths and the minor two. This little scheme underlies everything Veracini says about sharps, flats, and the enharmonic diesis in the next article."}
+  ]},
+  "parte1-c01-clio.u033": {"en": "These five fifths are parted into two semitones, one of which is major and the other minor.[^41]", "notes": []},
+  "parte1-c01-clio.u034": {"en": "The major semitone consists of three fifths and the minor semitone of two, in such wise that of the said two semitones, of different species and different value, is formed one step, or tone. For now let this suffice for understanding clearly what we say in the present Article; what follows will explain the rest.", "notes": []},
+  "parte1-c01-clio.u035": {"en": "See on this Article I of Chapter II.", "notes": []},
+  "parte1-c01-clio.u036": {"en": "Article VI.", "notes": []},
+  "parte1-c01-clio.u037": {"en": "On the musical accidentals and their effects", "notes": []},
+  "parte1-c01-clio.u038": {
+   "en": "The musical accidentals are the chromatic diesis, the b molle, the b quadro, the enharmonic diesis, and the chromatic b quadro.",
+   "notes": [
+    {"type": "musical", "text": "Five accidentals, not the modern three: the chromatic diesis is our sharp; the b molle our flat; the b quadro our natural; the 'enharmonic diesis' is the extra half-sharp that, added to a sharp, yields (in modern terms) the double sharp (Zanotelli's note); the 'chromatic b quadro' is the sign that undoes only the enharmonic diesis."}
+   ]
+  },
+  "parte1-c01-clio.u039": {"en": "A. The chromatic diesis, placed beside the notes, makes them rise a major semitone.", "notes": []},
+  "parte1-c01-clio.u040": {"en": "N.B. To remove the chromatic diesis from beside the notes one must employ the b quadro and by no means the b molle, and this for two reasons.", "notes": []},
+  "parte1-c01-clio.u041": {"en": "The first is that, in presuming to remove the diesis with the b molle, it would appear that the note in question must descend a whole tone instead of a semitone, and that would be an error of degradation.", "notes": [
+   {"type": "linguistic", "text": "'Error of degradation' (errore di degradazione) is Veracini's coinage for a mis-signaled step: the notation would 'degrade' the note by the wrong amount."}
+  ]},
+  "parte1-c01-clio.u042": {"en": "The second reason is that if the composer, having presumed to remove the diesis with the b molle, should afterwards need to make the same note heard with the b molle, he would have no other accidental sign left to place beside it.", "notes": []},
+  "parte1-c01-clio.u043": {"en": "B.  The b molle, placed beside the notes, makes them descend a minor semitone.", "notes": []},
+  "parte1-c01-clio.u044": {"en": "N.B. To remove the b molle from beside the notes one must employ the b quadro, and by no means the diesis, for the following reasons.", "notes": []},
+  "parte1-c01-clio.u045": {"en": "The first is that, in presuming to remove the b molle with the diesis, it would appear that the note must rise a whole tone instead of a semitone, and that would be an error of degradation.", "notes": []},
+  "parte1-c01-clio.u046": {"en": "The second is that if the composer should afterwards need to make the same note actually heard with the diesis, he would then have no other accidental sign to place beside it.", "notes": []},
+  "parte1-c01-clio.u047": {"en": "C.  The b duro, or b quadro, destroys the diesis and the b molle and restores the notes to their natural position.", "notes": []},
+  "parte1-c01-clio.u048": {"en": "D. The enharmonic diesis[^42] is added to notes that already have the chromatic diesis beside them, and this addition makes the said notes rise a further minor semitone.", "notes": []},
+  "parte1-c01-clio.u049": {"en": "It is necessary to know that the enharmonic diesis is reckoned at two fifths and the chromatic diesis at three; whence if the two dieses, chromatic and enharmonic, are united and placed beside the notes, they make them rise, in practical music, a whole tone from their natural position.", "notes": []},
+  "parte1-c01-clio.u050": {
+   "en": "When the chromatic diesis is signed in the clef and, in the progress of the composition, there arrives a note requiring the enharmonic diesis beside it, the chromatic diesis shall not be repeated, but only the enharmonic diesis shall be placed beside that note; whereas when the chromatic diesis is not signed in the clef, and the case arises of having to place two dieses beside a note, let the chromatic and the enharmonic diesis be placed one beside the other. But let it be well heeded never to sign two chromatic dieses beside one note, for in the whole realm of music there is no tone whatever that exceeds, in practice, the value of five fifths. Such superfluity may be seen employed in the printed works of those who were not informed of the little enharmonic cross, vulgarly called the second diesis and by practitioners the enharmonic diesis.",
+   "notes": [
+    {"type": "musical", "text": "The polemical target is the modern double-sharp notation (𝄪 or ♯♯): to Veracini, writing two chromatic sharps claims a raise of six fifths — more than the whole tone of five — and thus betrays theoretical ignorance. His system (sharp = 3/5 tone, enharmonic diesis = 2/5) makes sharp + enharmonic diesis exactly one tone."}
+   ]
+  },
+  "parte1-c01-clio.u051": {"en": "N.B. If it should ever be necessary to remove the enharmonic diesis from beside the notes, and one presumed to remove it with the chromatic diesis, it would then appear that the said notes were meant to rise a major semitone instead of descending a minor one, and this would confound the singer or the player. Likewise, needing to remove the said enharmonic diesis from beside the notes, if one presumed to remove it with the b quadro, it would appear rather that the notes were meant to descend to their natural position, instead of descending a minor semitone only, and the degradation would be unjust.", "notes": []},
+  "parte1-c01-clio.u052": {"en": "E.  The chromatic b quadro remedies these disorders, since it removes the enharmonic diesis from the note that has it beside it and justly restores the note to the chromatic diesis, making it descend only (as it ought) a minor semitone.", "notes": []},
+  "parte1-c01-clio.u053": {"en": "F. An example of the degradation (both in rising and in descending) of the musical accidentals belonging to the chromatic b quadro.", "notes": []},
+  "parte1-c01-clio.u054": {"en": "And this is as much as need be said concerning the value and the effects of the musical accidentals, as also the manner of placing them beside the notes and of removing them.", "notes": []},
+  "parte1-c01-clio.u055": {"en": "To the said advertisements we add others concerning the use of the musical accidentals.", "notes": []},
+  "parte1-c01-clio.u056": {"en": "Sometimes the enharmonic diesis is found altered into the present form ×; but this is not reputed an error, since practitioners do it solely to render the sign more visible, and it is accepted notwithstanding, as if it were formed in the common fashion, as we said above.", "notes": []},
+  "parte1-c01-clio.u057": {"en": "G. It is excellent counsel, at the turns of the tone, to place either a diesis, or a b molle, or a b quadro (as need be) beside that note on which the turn depends, and this to forewarn the performers, who might let themselves be carried away by their ears.[^43] Let this diligence not be neglected even though, in the composition at hand, the said accidentals have no real place.", "notes": [
+   {"type": "musical", "text": "These are cautionary accidentals; 'the turns of the tone' (voltate di tuono) are shifts of mode/key within the piece — the moments where the ear, left to habit, sings wrong."}
+  ]},
+  "parte1-c01-clio.u058": {"en": "H. The same precaution shall be taken, moreover, when a passage in the major third having ended, another begins that passes to the minor third; and the like shall be done when it passes from the minor third to the major. Let this diligence not be neglected; otherwise the composer will be obliged to cry aloud 'major!', 'minor!', 'diesis!', 'bemolle!' and, as occasion requires, 'piano!', 'forte!' — a thing unpleasant to hear and not pleasing for the bystanding listeners to behold.", "notes": []},
+  "parte1-c01-clio.u059": {"en": "It will be nothing but well to reflect that placing many dieses and b molli in the clef, beyond what is needful, sometimes causes confusion, for they are often forgotten by the singer or player; whence hearing the discord between one who sounds the diesis or b molle and one who omits it makes a most wretched effect. Such disorder would not so easily occur if the many dieses and b mollis not customarily placed in the clef (until a few days ago, as it were)[^44] were placed rather beside the notes, on those few occasions only when they are needed.", "notes": [
+   {"type": "historical", "text": "A conservative's protest against remote key signatures, which were indeed a relatively recent normality: Veracini's training belonged to a world where four or more sharps in the signature still looked newfangled."}
+  ]},
+  "parte1-c01-clio.u060": {"en": "We observe further that placing a diesis or a b molle in the clef beyond need changes the mode, or tone, of the composition to such a degree that the melodic conduct no longer answers to the tone the clef has promised.", "notes": [
+   {"type": "musical", "text": "'Modulazione' here bears its period sense — the melodic conduct within the mode — not the modern 'modulation'; the complaint is that an over-signed clef misrepresents the mode itself."}
+  ]},
+  "parte1-c01-clio.u061": {"en": "But to speak of this at present is vanity, and the reason why is sung loudly enough by the organ, for whoever understands the thundering law and its system.", "notes": [
+   {"type": "esoteric", "text": "'The thundering law' (la legge tonitruante) puns on tuono — at once 'tone/mode' and 'thunder'. The organ, keeper of the church tones, 'thunders' the law of the modes."}
+  ]},
+  "parte1-c01-clio.u062": {"en": "When long recitatives are to be made, with instruments or without, in which one means to run extravagantly astray with the tone, it will serve the composer better not to entangle himself with placing dieses or b mollis in the clef; rather he must place them beside the notes, so as to cut off entirely the road by which the ears might lead astray the voice or the hands of whoever sings or plays.", "notes": []},
+  "parte1-c01-clio.u063": {"en": "So much have we said because we believed so much needed first to be advised and then demonstrated with the examples, to avoid errors of musico-accidental orthography and the danger of partly disconcerting the ears of the hearers.", "notes": []},
+  "parte1-c01-clio.u064": {"en": "Article VII", "notes": []},
+  "parte1-c01-clio.u065": {"en": "Divers signs that occur in musical compositions are demonstrated", "notes": []},
+  "parte1-c01-clio.u066": {"en": "I.  The final is placed at the end of all compositions.", "notes": []},
+  "parte1-c01-clio.u067": {"en": "K. The bar, or little rail (stanghetta), which marks the division from one measure to the next, is an invention of the modern practitioners to make the understanding of the time readier for singer and player, particularly when singing and playing at sight.", "notes": [
+   {"type": "historical", "text": "The barline was indeed a 'modern' device from the standpoint of the stile antico repertory Veracini reveres; his phrasing quietly registers that the treatise's rudiments straddle two notational eras."}
+  ]},
+  "parte1-c01-clio.u068": {"en": "It is commonly called stanghetta because it shuts the little boxes measure by measure, or by two, three, or four measures at a time, according to the composer's convenience.", "notes": []},
+  "parte1-c01-clio.u069": {
+   "en": "N.B. Be it known that when the barlines are found set at a span greater than a single measure, this must not be taken for a change in the value assigned to the figures of the time signed at the head of that composition. We say this to avoid the equivocations of the superficial savants, doctors conceived in butroque,[^45] who would have the professors grown old in the scientific art believe that when, in the time alla breve, the barlines are set every two measures, one must then beat in four beats, making of them a single measure — notwithstanding that the division of the time alla breve is constituted in two beats only, one to the ground and the other in the air. O Apollo! enlighten those who are in the dark; and thou, Silence, shut their mouths: for if such sentences, or others like them, from impostors should ever again reach the ears of the true professors, whoever pronounced them would run the risk of being derided as an urchin of the Quarquonia,[^46] to say the least, did he not recant.",
+   "notes": [
+    {"type": "linguistic", "text": "'Doctors conceived in butroque' mangles the legal title doctor in utroque iure ('in both laws') — Veracini's mock-Latin brands the pedants as fake doctors; the Quarquonia was Florence's hospice for vagabond orphans, so its 'urchin' is the lowest street-boy."},
+    {"type": "esoteric", "text": "The invocation 'O Apollo!… and thou, Silence' pairs the god of the treatise's tenth chapter with Silence personified (Harpocrates, the god of silence, in emblem tradition) — mock-epic machinery deployed against a notational pedantry."}
+   ]
+  },
+  "parte1-c01-clio.u070": {
+   "en": "L. The slurs[^47] placed over the notes signify portamento of the voice or of the bow. Such signs must be copied and placed ad unguem[^48] over the very notes on which the composer marked them — provided, that is, he knows what he is doing — so that the gentlemen players execute them according to his intention, and not at the caprice of themselves or of the gentlemen copyists; seeing that both the one and the other often take it upon themselves to decide, out of a superfluity of knowledge, believing such signs to be for the beauty of the script and not necessary to the expression.",
+   "notes": [
+    {"type": "historical", "text": "A performing composer's complaint from lived experience: Veracini's own sonatas are unusually rich in expressive slurring, and the copyists' habit of 'improving' such markings was a real hazard of manuscript transmission."}
+   ]
+  },
+  "parte1-c01-clio.u071": {"en": "M. These following signs, or others ad libitum of the gentlemen copyists, indicate that one repeats from where they are placed up to the final, or the corona that marks the end.", "notes": []},
+  "parte1-c01-clio.u072": {"en": "M", "notes": []},
+  "parte1-c01-clio.u073": {"en": "The same effect is produced by the famous da capo, a universal author known and obeyed by all.", "notes": [
+   {"type": "linguistic", "text": "The da capo is jokingly styled an 'author' — universally 'known and obeyed' as no human composer is: a wink at the tyranny of the da capo aria over the century's music."}
+  ]},
+  "parte1-c01-clio.u074": {"en": "N. The direct (mostra), which it is customary to set at the end of the staff,[^49] indicates the first note of the following staff.", "notes": []},
+  "parte1-c01-clio.u075": {"en": "O. The trill is signed as may be seen in the examples.", "notes": []},
+  "parte1-c01-clio.u076": {"en": "P. These little marks signify detached or struck notes, each with its own bow-stroke — and by no means a flourish.", "notes": []},
+  "parte1-c01-clio.u077": {"en": "Q. This sign [S] signifies sole: that is, all the notes that follow the said sign are to be played on the organ or harpsichord with a single key, until the figures are found; thereafter accompany them as usual with the consonances.", "notes": [
+   {"type": "musical", "text": "'Sole' = tasto solo in the modern figured-bass vocabulary: the bass alone, unharmonized, until figures resume."}
+  ]},
+  "parte1-c01-clio.u078": {
+   "en": "R.  When this following sign is found over held notes, that is a pedal, it signifies a single note — not to be struck again until all the time of its value has passed; for, to say true, such restriking of the bass out of season greatly disturbs singer, player, and listener alike; and such a manner of accompanying is as much ill-breeding in music as interrupting a speaker is bad form in civil life. This sign serves the harpsichord, theorbo, and lute. The organ, and the other wind and bowed instruments that can, must sustain the said note until the time of its value is ended.",
+   "notes": [
+    {"type": "linguistic", "text": "The comparison of musical to social good manners anticipates the 'Galateo musicale' invoked below (unit X): Della Casa's famous courtesy-book as the standard of musical conduct."}
+   ]
+  },
+  "parte1-c01-clio.u079": {"en": "N.B. If the composer desires that the voices and instruments absolutely sustain a white note that arrives in the midst of semicrome, he must write over it tenuta; otherwise his intention will not be executed, for that note will be touched and straightway released.", "notes": []},
+  "parte1-c01-clio.u080": {"en": "Experto crede Ruberto[^50]", "notes": [
+   {"type": "linguistic", "text": "'Trust Robert, who has tried it' — the medieval proverb of experience; the practitioner-author signs his advice with the badge of the empiric."}
+  ]},
+  "parte1-c01-clio.u081": {"en": "S. The corona, or fermata sign, placed over the rests signifies that everyone is silent. This void is observed a longer or shorter time, as must depend on the order, on the beat, and on the cue the composer will give to singer or player.", "notes": []},
+  "parte1-c01-clio.u082": {"en": "The same sign, called corona, is also placed ad libitum over the last rest or the last note of compositions.", "notes": []},
+  "parte1-c01-clio.u083": {"en": "It serves too in the canons called in aeternum cantabo, to denote that there where the corona stands the canon ends, and that what follows is its residue, serving as simple filling so as not to end dry.", "notes": [
+   {"type": "esoteric", "text": "'In aeternum cantabo' — 'I shall sing forever' (after Psalm 88:2, Misericordias Domini in aeternum cantabo) — is the traditional motto-name of the perpetual canon, whose endlessness mimics eternal praise."}
+  ]},
+  "parte1-c01-clio.u084": {"en": "The said corona, or fermata, when placed over a note sometimes signifies a held note, at other times a pause.", "notes": []},
+  "parte1-c01-clio.u085": {
+   "en": "The occasion, and the notice the composer gives, will make known what treatment this coronal sign is to receive. This too is concerted and settled at the rehearsals of theatrical works, for the convenience and the understanding (such as it may be) of the Signori Virtuosi Cantanti and the Signore Virtuose Cantatrici; since (from what one hears said) when they enjoy the honor of some authoritative protection,[^51] the master composer must unjustly obey them in each and every thing: but if it then falls out that the opera (thanks to suchlike obstinacies) fails to please and comes to ground, all the blame is the composer's and the loss the impresario's, while to the singers (as to their protectors) it matters nothing; and meanwhile no one repairs the composer's discredit nor the impresario's loss.",
+   "notes": [
+    {"type": "historical", "text": "This grievance is the world of Benedetto Marcello's satire Il teatro alla moda (c. 1720), which Zanotelli cites here: protected singers dictating to composers, and impresarios bearing the loss. Veracini knew that world firsthand from his London opera seasons of the 1730s and 1740s."}
+   ]
+  },
+  "parte1-c01-clio.u086": {"en": "T. The mordent is a half-trill beaten upon the written note with another note a semitone below, and is signed as seen in the example.", "notes": []},
+  "parte1-c01-clio.u087": {"en": "V. The following sign N.B. signifies nota bene, that is, an advertisement.", "notes": []},
+  "parte1-c01-clio.u088": {"en": "X. The following sign +, when found in the book of examples of this work, signifies an error — that is, ill-breeding forbidden by the musical Galateo.", "notes": [
+   {"type": "esoteric", "text": "The 'Galateo musicale' transfers Giovanni Della Casa's Galateo (1558), the classic manual of manners, to music: errors of composition are breaches of etiquette. The little cross that brands them will do heavy duty in the dissection of Sgranfione's fugue."}
+  ]},
+  "parte1-c01-clio.u089": {"en": "N.B. Between the diesis and the said little cross + that marks the errors, the difference is that of the oblique to the perpendicular. See that no mistake be made ×.", "notes": []},
+  "parte1-c01-clio.u090": {
+   "en": "We do not omit to mention that it falls to the composer to write his intention — that is, piano, forte, Adagio, Presto, Allegro moderato, Andante moderato, etc. — so that his composition may be executed as near as possible to his desire; the more so if he should be absent when it is to be performed, in which case there spring up more maestri di cappella than there are singers and players, among whom one would have it stewed and another roasted, whereby things go awry and the blame is laid on the composition, because it comes out long, or too fierce, and without light and shade.[^52]",
+   "notes": [
+    {"type": "linguistic", "text": "'In guazzetto… arrosto' ('stewed… roasted') is kitchen Tuscan for rival interpretations; 'chiari scuri' imports the painter's chiaroscuro into performance dynamics — as Veracini's own footnote remarks."}
+   ]
+  },
+  "parte1-c01-clio.u091": {"en": "Y. The figures, or ciphers, placed above or below the basso continuo for accompanying the voices and instruments with harpsichord or organ bear the same names as the consonances and dissonances, and are the following:", "notes": []},
+  "parte1-c01-clio.u092": {"en": "Unison, second, third, fourth, fifth, sixth, seventh, octave, and ninth. The tenth also used to be signed; but since the figure of the third has the same effect, the tenth has been discarded as a useless antiquity.", "notes": []},
+  "parte1-c01-clio.u093": {"en": "It is a most necessary business for a composer to know how to dispose and collocate the figures above or below the basso continuo to be played on harpsichord or organ in accompaniment of voices or instruments; but as such matter requires a book apart, and it is not our institute to give the rules of accompanying the basso continuo on harpsichord or organ, we shall proceed to give the teachings proper to whoever studies the way to learn to compose, as our Triumph promises on the front of this work.", "notes": []},
+  "parte1-c01-clio.u094": {
+   "en": "Having observed that the basso continuo of vernacular compositions (such as cantatas, oratorios, serenatas, theater operas, etc.) is written without figures, because it is played from the score, we therefore warn our young students never to omit the figures in their compositions; seeing that, when someone other than the author accompanies, we have often seen divers harpsichordists who, instead of accompanying the voices and instruments, accompany the mistress to Mass on feast-days or the children to school on weekdays, making the accompaniments and (at times) even the bass at their own caprice, because the player's hands have not time enough to grow tame with the composer's notes. But on this particular one must hold one's tongue and be governed by prudence. Already we fear we have said too much (while having as yet said nothing), speaking of an abuse altogether inveterate, child of the proverb that says: little labor is healthy.",
+   "notes": [
+    {"type": "linguistic", "text": "The jest turns on 'accompany': the harpsichordist who cannot follow the score 'accompanies' the lady to Mass and the children to school instead — social escort in place of musical accompaniment."}
+   ]
+  },
+  "parte1-c01-clio.u095": {"en": "Z.  The following signs signify repeat, and are called ritornellos.", "notes": []},
+  "parte1-c01-clio.u096": {"en": "Article VIII", "notes": []},
+  "parte1-c01-clio.u097": {"en": "On the musical times and their beat", "notes": []},
+  "parte1-c01-clio.u098": {"en": "The musical beat is a raising and a lowering of the hand, by which the times of music are governed. The foundation of all the other musical times is common time.", "notes": []},
+  "parte1-c01-clio.u099": {"en": "A. Common time is beaten in four quarters, two to the ground and two in the air, as we necessarily indicated above.", "notes": []},
+  "parte1-c01-clio.u100": {
+   "en": "B. The time alla breve, otherwise called a cappella, is often written with the barline's division set every two measures, which the composer does to spare himself so many barlines; but for all that it must be beaten in two beats, one to the ground and the other in the air, and its measure does not exceed the value of a semibreve. We write this to advise the ill-informed, and by no means to dispute against obstinacy or, to say it better, against an ignorance lean rather than crass.",
+   "notes": [
+    {"type": "linguistic", "text": "'Ignoranza piuttosto magra che crassa' inverts the scholastic ignorantia crassa (gross ignorance): this ignorance is 'lean' — starved of learning rather than fattened on error."}
+   ]
+  },
+  "parte1-c01-clio.u101": {"en": "C. Dupla. Of those figures of which four went to a measure in common time, in this time two go. Sometimes this said time too is written two measures by two measures, to be spared the tedium of so many barlines; but it is nonetheless beaten in two beats, one to the ground and one in the air.", "notes": []},
+  "parte1-c01-clio.u102": {"en": "D. Dodecupla. Of those figures of which eight went to a measure in common time, in this time twelve go. It is beaten in four quarters like common time.", "notes": [
+   {"type": "musical", "text": "The proportion names — dupla, dodecupla, sestupla, tripla, nonecupla — are the old proportional signatures; in modern terms: 2/2, 12/8, 6/4, 6/8, 3/1 and 3/2 (the proporzioni), 3/4, 3/8, 5/4 (the 'abhorred' one), 9/8."}
+  ]},
+  "parte1-c01-clio.u103": {"en": "E. Sestupla. Of those figures of which four went to a measure in common time, in this time six go. It is beaten in six beats, three to the ground and three in the air.", "notes": []},
+  "parte1-c01-clio.u104": {"en": "F. Sestupletta. Of those figures of which eight went to a measure in common time, in this time six go.", "notes": []},
+  "parte1-c01-clio.u105": {"en": "In slow time, or adagio — as would be a siciliana or other like composition — it is beaten in six beats, three to the ground and three in the air; but in allegro or presto it is beaten in two beats, one to the ground and the other in the air, by reason of the narrowness of the time.", "notes": []},
+  "parte1-c01-clio.u106": {"en": "G. The greater proportion, so called by the moderns, though by those same moderns little or not at all employed. In the a cappella compositions of the better authors this time is often found.", "notes": []},
+  "parte1-c01-clio.u107": {"en": "Of those figures of which one went to a measure in common time, in this time three go. This proportion is beaten in three beats, one to the ground and two in the air. There are also those who divide it in two beats, one to the ground and one in the air. The effect is the same.", "notes": []},
+  "parte1-c01-clio.u108": {"en": "The rests of this time are altered like the figures, for the rest which in common time denotes one measure signifies in this time the value of one third only.", "notes": []},
+  "parte1-c01-clio.u109": {"en": "H. The lesser proportion, so called by the moderns. This proportion too has begun to suffer the injury of having been somewhat reformed, particularly in those compositions where crome and semicrome are practiced by the bushel.[^53]", "notes": []},
+  "parte1-c01-clio.u110": {"en": "Of those figures of which two went to a measure in common time, in this time three go.", "notes": []},
+  "parte1-c01-clio.u111": {"en": "It is beaten in three beats like the greater proportion.", "notes": []},
+  "parte1-c01-clio.u112": {"en": "The rests of this time are altered, as are the figures, for the rest which in common time denotes half a measure denotes in this time a third of a measure.", "notes": []},
+  "parte1-c01-clio.u113": {"en": "Anyone may with little labor find out the value of the remaining rests of this time, and will see the difference from the preceding proportion called greater.", "notes": []},
+  "parte1-c01-clio.u114": {"en": "I. Tripla. Of those figures of which four went to a measure in common time, in this time three go. It is beaten in three beats like the above-said proportions.", "notes": []},
+  "parte1-c01-clio.u115": {"en": "K. Tripletta. Of those figures of which eight went to a measure in common time, in this time three go. It is beaten in three beats like the other proportions.", "notes": []},
+  "parte1-c01-clio.u116": {"en": "L. Of those figures of which four went to a measure in common time, in this time five go. A strange time, abhorred by the pilgrims of Apollo. It is beaten in five beats, two to the ground and three in the air.", "notes": [
+   {"type": "musical", "text": "Quintuple meter, described and dismissed in one breath: 'abhorred by the pilgrims of Apollo' — that is, by all true votaries of music. That Veracini records it at all is a small curiosity of completeness."}
+  ]},
+  "parte1-c01-clio.u117": {"en": "M. Nonecupla. Of those figures of which eight went to a measure in common time, in this time nine go. It is beaten in three beats.", "notes": []},
+  "parte1-c01-clio.u118": {
+   "en": "All these above-said times, with divers others (omitted for brevity), used to be signed preceded by the sign of common time, and it was an excellent thing, meaning to denote that from common time all the other times are governed. Nowadays the regulator of the musical times is considered no more, because with the diminution of theory, practice has greatly grown.",
+   "notes": [
+    {"type": "musical", "text": "A telling concession from the champion of pratica: the loss of the old proportional logic (every meter referred to the tactus of common time) is registered with regret. The triumph of practice has its costs, and Veracini — practitioner and theorist at once — counts them."}
+   ]
+  },
+  "parte1-c01-clio.u119": {
+   "en": "N.B. Whoever should need to know how the ancients signed and named their musical times, and should desire to see the notes bound one to another and situated on divers staves, must have recourse to the excellent Zarlino, by whom not only in this but in matters of greater moment he may be satisfied. We have only touched upon the times and the note-shapes employed in the century of 1700 ab incarnatione and in the new style.",
+   "notes": [
+    {"type": "historical", "text": "The deferral to Zarlino's Istitutioni harmoniche for mensural antiquities is both homage and boundary-marking: the treatise's own subject is the living notation 'of the new style'. 'Ab incarnatione' is the Florentine calendar formula (year reckoned from the Incarnation) — a touch of civic identity."}
+   ]
+  },
+  "parte1-c01-clio.u120": {"en": "Article IX", "notes": []},
+  "parte1-c01-clio.u121": {"en": "[On the names of the notes according to the Gregorian order]", "notes": []},
+  "parte1-c01-clio.u122": {"en": "The names of the notes according to the Gregorian order[^54] are the following: Alamire, Bemi, Csolfaut, Delasolre, Elami, Ffaut, Gsolreut.", "notes": []},
+  "parte1-c01-clio.u123": {"en": "The above-said seven names, which begin with the seven letters of the alphabet, are divided into seven orders; and if they ascend or descend upon their scale they change situation, yet change neither name nor substance, but only gravity and acuteness.", "notes": [
+   {"type": "linguistic", "text": "'Neither name nor substance, but gravity and acuteness' borrows the language of scholastic metaphysics (substance vs. accidents) for octave equivalence: pitch-class is substance, register an accident."}
+  ]},
+  "parte1-c01-clio.u124": {"en": "N. Example: a. sub-grave order; b. grave nature; c. acute nature; d. super-acute nature; e. arch-super-acute nature; f. most-super-acute nature; g. arch-most-super-acute order.", "notes": []},
+  "parte1-c01-clio.u125": {
+   "en": "So far as modesty permits us, we warn our well-beloved students never to entangle themselves in writing notes of the arch-most-super-acute order, such as we table-sweepers[^55] often make heard; seeing that we ourselves judge it will be excellent counsel to shun the occasion — or, if we have a mind to put certain little strings to work, it will be well to employ them Jubilee-fashion, once every twenty-five years. And hold it certain that doing otherwise, besides being reputed of an empirical musical genius, one must also have the patience to hear it said that we flay the ears with that arch-most-super-acute acrimony. Better to avoid difficulties than to overcome them: overcoming them is bravura, avoiding them is wisdom.",
+   "notes": [
+    {"type": "historical", "text": "Self-mockery with teeth: Veracini was celebrated (and criticized) precisely for stratospheric violin writing, and 'we table-sweepers' — Zanotelli reads spazzatavolini as 'we violinists' — owns the vice. The papal Jubilee's 25-year cycle becomes the recommended frequency for altissimo notes."}
+   ]
+  },
+  "parte1-c01-clio.u126": {"en": "We do not now wish to speak of the most horrible out-of-tune singing and playing that most often occurs even in the natural orders; and we will also leave aside the praise deserved by the execution of all those many bravuras done in singing and playing, though most of the time they end in rags.[^56]", "notes": []},
+  "parte1-c01-clio.u127": {
+   "en": "We shall remind whoever practices music, rather, that our most excellent ancient masters saw to it that their compositions did not exceed the staves — both so as not to force the singers to sing outside the natural strings of their voice, and so as not to torment the hearers' ears. So too, if the singers present and future would spare us their caterwauling mewls, and the players of violin and violoncello would keep for some better use their little mouse-squeaks,[^57] the voice of the former would prove more welcome and the sound of the latter more humane to the hearing.",
+   "notes": [
+    {"type": "linguistic", "text": "'Gattillanti gnaulii' and 'stridulette topinace' — cat-yowls and mouselet-squeals — are Veracini's zoological coinages for falsetto excess and squeaky altissimo playing; the translation keeps the barnyard."}
+   ]
+  },
+  "parte1-c01-clio.u128": {"en": "Be ye more devout and less bizarre,", "notes": []},
+  "parte1-c01-clio.u129": {"en": "And travel by the wagon-road.[^58]", "notes": [
+   {"type": "esoteric", "text": "The couplet (from Tassoni's mock-epic La secchia rapita, though Veracini credits Salvator Rosa) counsels the plain highway over eccentric paths — the chapter's moral against extravagance, sealed with a borrowed satirical tag."}
+  ]},
+  "parte1-c01-clio.u130": {"en": "Article X", "notes": []},
+  "parte1-c01-clio.u131": {"en": "On the names of the notes according to the Guidonian order", "notes": []},
+  "parte1-c01-clio.u132": {"en": "The names of the notes employed in reading and solmizing them are Ut, Re, Mi, Fa, Sol, La ascending; la, sol, fa, mi, re, ut descending.", "notes": []},
+  "parte1-c01-clio.u133": {"en": "For this musical reading (necessary to be known by whoever deals in solfa) a separate master must be chosen; wherefore we do not enlarge further upon it, leaving the whole care of it to the abundant quantity of those who exercise ex professo the employment of solmization-master.", "notes": []},
+  "parte1-c01-clio.u134": {"en": "A second manner of solmizing the notes has come into use, with a reading different from the foregoing, saying Ut, Re, Mi, Fa, Sol, La, Si ascending; Si, La, Sol, Fa, Mi, Re, Ut descending. Notwithstanding all the facility that appears in this second manner of reading and solmizing, the master is needed to inform the beginner of the small exceptions it carries with it.", "notes": [
+   {"type": "musical", "text": "The 'second manner' is seven-syllable solmization with si — the modern system that made Guidonian mutation unnecessary; Veracini presents it as a recent convenience with fine print."}
+  ]},
+  "parte1-c01-clio.u135": {"en": "A third manner of solmizing, far shorter than the above-said, has come into use of late; and though it is held a solid secret, we mean to disclose it — precisely for the use of those who would sing and know quickly, but easily know little.[^59]", "notes": []},
+  "parte1-c01-clio.u136": {
+   "en": "He, then, who desires to know quickly how to solmize (so as never to be free of the musical time) shall take a master, from whom he will learn, over one solfeggio, to know the shapes of the notes and their names. After which the master will sing the aforesaid solfeggio several times upon the vowels a a a a, e e e e, o o o o, until the excellent scholar (seconding the master's voice) moos the same himself and learns it by heart. Then by the same method he will learn by heart an entire book of solfeggi — with this compact, however: that while he studies the second solfeggio he always forget the first, by reason of never having learned either to read or to solmize the notes, calling them surely by their names.[^60]",
+   "notes": [
+    {"type": "historical", "text": "The satire of rote vowel-singing without note-names matches Benedetto Marcello's jibe (quoted by Zanotelli) that the modern virtuoso 'must never have solmized, lest he risk singing in tune and in time'. Veracini's 'moos' (mugoli) places the method in the cattle-shed."}
+   ]
+  },
+  "parte1-c01-clio.u137": {"en": "It is not within our knowledge that a master can teach others what he does not know even himself; and this often happens by reason of the dark obscurity.", "notes": []},
+  "parte1-c01-clio.u138": {"en": "Article XI", "notes": []},
+  "parte1-c01-clio.u139": {"en": "On the musical genera and the diversity of the names of compositions", "notes": []},
+  "parte1-c01-clio.u140": {"en": "The musical genera are three: diatonic, chromatic, and enharmonic.", "notes": [
+   {"type": "musical", "text": "The three genera descend from Greek theory (the tetrachord's three tunings); by Veracini's day they name families of melodic/harmonic color rather than actual tetrachord tunings."}
+  ]},
+  "parte1-c01-clio.u141": {
+   "en": "The diatonic genus is born of the natural strings of music. It belongs to the category of the metabolic — that is, transmutative — art; it contains virtually the chromatic genus and the enharmonic genus, and at length produces them in act.",
+   "notes": [
+    {"type": "esoteric", "text": "Pure scholastic metaphysics applied to scales: the diatonic contains the other genera 'virtually' (in potency) and 'produces them in act' — Aristotle's potency/act — while 'metabolic art' borrows the Greek theorists' term for modulation between genera (metabole)."}
+   ]
+  },
+  "parte1-c01-clio.u142": {"en": "The diatonic is nobler than the other two genera, because the generator is nobler than the generated.", "notes": []},
+  "parte1-c01-clio.u143": {"en": "The diatonic genus is transmuted into the chromatic genus by placing before the natural strings either the diesis or the b molle.", "notes": []},
+  "parte1-c01-clio.u144": {"en": "The diatonic genus is likewise transmuted into the enharmonic genus by placing before the natural strings the chromatic diesis and the enharmonic diesis.", "notes": []},
+  "parte1-c01-clio.u145": {"en": "We wish to speak further of the most ample diversity by which the compositions of the moderns are characterized; and if we choose to call them musical genera, we may do so without offense to severe antiquity.", "notes": []},
+  "parte1-c01-clio.u146": {"en": "The manners called fugue, ricercar, and capriccio are the magisterial compositions of music. The method of these three compositions is the same, though they must each be of a style different from the others. In Chapter V we shall give account of the treatment they deserve. For now we continue to dictate, for pleasantness, other names of characterized compositions, upon which song, playing, or dance may be fitted.", "notes": []},
+  "parte1-c01-clio.u147": {
+   "en": "N.B. Not without a considerable error of right thinking was it written, as a malicious observation, that music proceeds from the dance: but the greater number of the examiners of this useless remark judge that its observer, believing he had worked a miracle in promulgating this malice of his, rather made known a fecklessness of his own, covered with too little discernment — since the dance goes according to the music, etc. And the same judges add: 'If we saw this man or that dance or leap without sound, we should judge him mad; and the maidens who heard such a proposition would keep silence to show due modesty — but the greater part of them would sing that little verse of theirs: Chi balla senza suono, non è marito buono' ['Who dances without music makes no good husband'].[^61]",
+   "notes": [
+    {"type": "historical", "text": "The 'malicious observer' who derived music from the dance has not been identified with certainty; the passage shows Veracini engaging (and dismissing) contemporary conjectural histories of music's origins with a Tuscan proverb for a coup de grâce."}
+   ]
+  },
+  "parte1-c01-clio.u148": {
+   "en": "The names promised above and put in use by modern music are: introduction, overture, prelude, allemande, sarabande, gigue, bourrée, minuet, gavotte, passacaglia, chaconne, paesana, forlana, galliard, trescone, horses' ballet, giants' ballet, centaurs' ballet, devils' ballet, contredanse — sometimes with variations of good taste, and at other times (for the most part) mawkish and extravagant, with a basso continuo underneath that curses Pluto and Proserpina by order of the Shade of Orpheus, torn in pieces by the women of Thrace for the fidelity he kept to his lost Eurydice.",
+   "notes": [
+    {"type": "esoteric", "text": "The catalogue of dances collapses into mock-mythology: a bad ground bass 'blasphemes' the rulers of the underworld on orders from Orpheus' ghost — the patron of music, dismembered by the Thracian maenads, here made to avenge himself on unworthy basses."}
+   ]
+  },
+  "parte1-c01-clio.u149": {"en": "The imitation of the little trumpet, the post-horn, the hunting-horn, the piva, the bagpipe, the musette, the pastorale, the drum, the tambourine, the tempest, the sea, the nightingale, etc.", "notes": []},
+  "parte1-c01-clio.u150": {"en": "Arias: the Italian aria, the French aria, the German aria, the Spanish aria, the Follia with variations either virtuosic or fantastic or most difficult and without taste, the English aria, the hornpipe, the Scottish aria, the rondò, the rustic aria, the theater aria, the Venetian aria or barcarole — called at Venice the aria barona[^62] by antonomasia.", "notes": [
+   {"type": "historical", "text": "Veracini set Scottish tunes himself (the Sonate accademiche quote 'Tweedside'), and his London years made hornpipes and Scots songs part of his working stock — the list is a violinist-cosmopolitan's inventory, not book-learning."}
+  ]},
+  "parte1-c01-clio.u151": {
+   "en": "Other names often found written upon compositions are the Wind, the Night, the Wedding, Beauty, the Sun, the Four Seasons, the Earthquake, etc. But if the compositions then fail to come ad rem — neither counterfeiting nor at least imitating what those superimposed titles promise, as often happens — the listeners may say: «Vanitas vanitatum et omnia vanitas».[^63] Falsely spoke and falsely wrote — not Solomon, but the musicking author.",
+   "notes": [
+    {"type": "historical", "text": "'The Four Seasons' can hardly avoid glancing at Vivaldi's Op. 8 (1725), the most famous of all title-pieces; Veracini's scepticism about programmatic titles takes aim at the whole fashion."}
+   ]
+  },
+  "parte1-c01-clio.u152": {"en": "We seriously consider that the description of these names begins to wear the strange physiognomy of a waste of time; and since we suppose that whoever would study the way of composing in music is already a practitioner of all that we have proposed, with brevity (yet not without the necessary remarks) in this chapter, we will not weary our students further with these musical first principles.", "notes": []}
+ },
+ "footnotes": {
+  "40": "Here too Veracini mentions the printing of the examples engraved in copper.",
+  "41": "The major or chromatic semitone, and the minor or diatonic semitone.",
+  "42": "The modern double sharp.",
+  "43": "Cautionary accidentals.",
+  "44": "The use of keys with many sharps or flats in the signature was not frequent in Veracini's day.",
+  "45": "A mangling of the title of doctor in utroque iure — in both laws, that is, civil and canon law.",
+  "46": "Quarquonia or Quarconia: an area of the historic center of Florence where the Hospice of the Quarconia for vagabond orphans was located.",
+  "47": "Portamento slurs.",
+  "48": "Latin expression: 'to the fingernail', i.e. 'to perfection' — from the minute checks sculptors perform with the nail.",
+  "49": "The custos placed at the end of a staff to indicate the first note of the following staff.",
+  "50": "Medieval proverb: 'Trust Robert, who has tried it' — one should believe those with more experience. Cited by Giulio Cesare Croce, Selva di esperienza (Bologna: Bartolomeo Cochi, 1618), and by other authors.",
+  "51": "Cf. Benedetto Marcello, Il Teatro alla moda ([Venice], All'insegna dell'Orso in Peata, n.d.), 'To the Female Singers', pp. 28–38.",
+  "52": "Chiaroscuro: a term of painting, applied to our purpose — well enough understood.",
+  "53": "'A bizzeffe': in abundance.",
+  "54": "From Gregory the Great came Gregorian chant.",
+  "55": "He refers perhaps to the violinists.",
+  "56": "Tommaseo–Bellini, Dizionario della lingua italiana (Turin, 1861–1879), s.v.: 'Dare in cenci' — to come to nothing, to end in rags; a low expression, with citations from Bellini and Magalotti.",
+  "57": "Cat-like mewlings and mouse squeaks.",
+  "58": "Salvator Rosa. [In reality the passage is from Alessandro Tassoni, La secchia rapita, ottava XXXVI, 7–8: an exhortation to proceed by the easier road.]",
+  "59": "An ironic observation.",
+  "60": "A critique of the way solfeggio was taught by mediocre masters. B. Marcello, op. cit., 'To the Musicians', p. 23: 'The modern virtuoso must never have solmized, nor ever solmize, lest he fall into the danger of steadying his voice, singing in tune, keeping time, etc., such things being wholly outside modern custom.'",
+  "61": "A proverb known in several variants: 'Who dances without music… may ride without a stirrup', or '…is mad, or a simpleton', or '…dances like a fool.'",
+  "62": "See the various senses in Giuseppe Boerio, Dizionario del dialetto veneziano (Venice: Andrea Santini e Figlio, 1829), s.v. Baròn, pp. 40–41.",
+  "63": "Ecclesiastes 1:2 and 12:8: 'Vanity of vanities; all is vanity.'"
+ }
+}

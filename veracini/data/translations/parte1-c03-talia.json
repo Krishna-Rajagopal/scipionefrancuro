@@ -1,0 +1,259 @@
+{
+ "id": "parte1-c03-talia",
+ "units": {
+  "parte1-c03-talia.u001": {"en": "TALIA", "notes": [
+   {"type": "esoteric", "text": "Thalia, the comic Muse (Ausonius: 'lascivo gaudet sermone'), presides over the species of counterpoint: the chapter's jokes — Signor Contrappunto Sciolto, the new counterpoint of strung-together notes — are not decoration but the Muse's brief."}
+  ]},
+  "parte1-c03-talia.u002": {"en": "Chapter Three", "notes": []},
+  "parte1-c03-talia.u003": {"en": "On counterpoint", "notes": []},
+  "parte1-c03-talia.u004": {
+   "en": "Counterpoint (of which we mean to treat in the present chapter) is that faculty, that manner, and that way of making which contains in itself an infinite variety of harmonic sound, guided by proportionate distances and by measures of time.",
+   "notes": [
+    {"type": "musical", "text": "The definition is practical, not speculative: counterpoint is a 'way of making' (modo di fare), ordered by interval ('distances') and meter. The rest of the chapter enumerates Veracini's own species, not Fux's five."}
+   ]
+  },
+  "parte1-c03-talia.u005": {
+   "en": "The name of counterpoint has its etymology from the points that composers of music set one against the other, before the excellent philosopher and mathematician Gio. Maria de Maurice, a Frenchman,[^1] invented the shapes of the musical notes, demonstrated by us in Article II of Chapter I.",
+   "notes": [
+    {"type": "historical", "text": "The Italianized 'Gio. Maria de Maurice' is Johannes de Muris; eighteenth-century pedagogy still credited him with inventing mensural note-shapes, a legend already current in Zarlino. Zanotelli identifies the man; the legend is what Veracini is teaching."}
+   ]
+  },
+  "parte1-c03-talia.u006": {
+   "en": "The century of counterpoint and of contrapuntists ought by now to be ended, since present composers, to express their Apollonian musical thoughts, employ instead of points the aforesaid characters. And why then, instead of counterpoint and contrapuntists, should one not say counter-note and counter-notists?[^2]",
+   "notes": [
+    {"type": "linguistic", "text": "'Contrannota' and 'contrannotisti' are Veracini's mock-reforms of the name, playing on nota (note) once the old puncta have become figured notes; the jest is the same as Zarlino's 'contrasuono' cited in the editorial note."}
+   ]
+  },
+  "parte1-c03-talia.u007": {"en": "But since names and surnames are at pleasure, let us leave everyone to say at his talent (by abuse) as he will, and let it suffice us the supreme content we feel in having the field to instruct our students, by producing before their eyes the examples of each and every species of musical counterpoint, annexed to the manner of knowing how to employ them.", "notes": []},
+  "parte1-c03-talia.u008": {"en": "In the present chapter are demonstrated the examples of the diverse species of musical counterpoints.", "notes": []},
+  "parte1-c03-talia.u009": {"en": "Article I", "notes": []},
+  "parte1-c03-talia.u010": {"en": "On note-against-note counterpoint", "notes": [
+   {"type": "musical", "text": "First species: one note against each note of equal value, always in consonance — the old punctus contra punctum from which the art takes its name."}
+  ]},
+  "parte1-c03-talia.u011": {"en": "A. Note-against-note counterpoint is formed by setting one against the other figures of equal value, but always in consonance.", "notes": []},
+  "parte1-c03-talia.u012": {"en": "Article II", "notes": []},
+  "parte1-c03-talia.u013": {"en": "On simple counterpoint", "notes": []},
+  "parte1-c03-talia.u014": {
+   "en": "B.  Simple counterpoint is that which receives into itself every sort of figure and every sort of motion, but does not enjoy the honour of being courted by the formal dissonances — rather by the dissonant notes on the beats in the air, which are considered as passing notes. See the Treatise of the Fourth in Article III of Chapter II, concerning the Notes in the air, that is, in elevation.",
+   "notes": [
+    {"type": "musical", "text": "Simple counterpoint here is mixed values against a given part, but consonance-based: dissonance is admitted only as passing notes on the unaccented upbeats ('tempi in aria', the hand raised 'in the air'). Formal dissonances (prepared suspensions) are reserved for compound counterpoint."}
+   ]
+  },
+  "parte1-c03-talia.u015": {"en": "C. If in the said counterpoint two minims that rise or fall by step meet under or above a semibreve, the first must be consonant and the second may be dissonant, as we said here above.", "notes": []},
+  "parte1-c03-talia.u016": {"en": "D. But if the aforesaid second minim should go by leap, both minims must be consonant.", "notes": []},
+  "parte1-c03-talia.u017": {"en": "E. If then there were four semiminims, above or below a semibreve, the first and the third of them must be consonant, the second and the fourth dissonant, provided they go by step.", "notes": []},
+  "parte1-c03-talia.u018": {"en": "F. But if they should go by leap they must all be consonant.", "notes": []},
+  "parte1-c03-talia.u019": {"en": "Thus far of common time and of the time alla breve.", "notes": []},
+  "parte1-c03-talia.u020": {"en": "G. If in the proportions of three beats three notes of a third each that proceed by step", "notes": []},
+  "parte1-c03-talia.u021": {"en": "meet against a note of a measure, the first and the third must be consonant, but the second of them", "notes": []},
+  "parte1-c03-talia.u022": {"en": "shall be dissonant ad libitum.", "notes": []},
+  "parte1-c03-talia.u023": {"en": "H. But if they go by leap they must all be consonant.", "notes": []},
+  "parte1-c03-talia.u024": {"en": "Article III", "notes": []},
+  "parte1-c03-talia.u025": {"en": "On compound counterpoint", "notes": []},
+  "parte1-c03-talia.u026": {
+   "en": "Compound counterpoint admits not only every sort of figure and every sort of motion in consonance, but also every sort of suspension in dissonance and every sort of syncopation. It may be introduced in every genre of composition, whether church, chamber, or theatre, serious or comic, with instruments or without. Of this counterpoint the world is full of examples.",
+   "notes": [
+    {"type": "musical", "text": "Compound (contrappunto composto) is the florid species: mixed values plus bound dissonances (legature) and syncopation. The simple/compound pair is the eighteenth-century English equivalent, not 'composite' in a modern sense."}
+   ]
+  },
+  "parte1-c03-talia.u027": {"en": "Article IV", "notes": []},
+  "parte1-c03-talia.u028": {"en": "On regular counterpoint", "notes": []},
+  "parte1-c03-talia.u029": {
+   "en": "I. Regular counterpoint is that which proceeds corresponding justly in its re-entries (both natural and transposed), as much with the distances of the tones as of the semitones, without derogating a jot from its selfsame primitive propositions.",
+   "notes": [
+    {"type": "musical", "text": "'Regular' means exact interval-quality in the answers: tones stay tones and semitones stay semitones, whether the re-entry (replica) is at the original pitch ('natural') or transposed ('spostata'). The jot (jota) is the smallest admissible deviation — none."}
+   ]
+  },
+  "parte1-c03-talia.u030": {"en": "Article V", "notes": []},
+  "parte1-c03-talia.u031": {"en": "On irregular counterpoint", "notes": []},
+  "parte1-c03-talia.u032": {
+   "en": "K. Irregular counterpoint is that bad tool which, finding itself in compositions, earns the artificer very little esteem. One sees that it admits irregularity, doing injury with false answers to its first propositions, as much in altering the intervals of the tones and of the semitones as in the changing (which it ought not to do) both of the value and of the situation from one note to another. So that, growing and diminishing (in the figures previously proposed by itself) tone, place, and value, it is called with all justice irregular, or unregulated.",
+   "notes": [
+    {"type": "musical", "text": "The 'false answers' are replies that warp the subject's tones, semitones, note-values, or placement — the contrary of regular counterpoint. 'Arnese' (tool, implement) is contemptuous: irregular counterpoint is a clumsy utensil, not an art."}
+   ]
+  },
+  "parte1-c03-talia.u033": {"en": "Article VI", "notes": []},
+  "parte1-c03-talia.u034": {"en": "On bound counterpoint", "notes": [
+   {"type": "musical", "text": "Bound counterpoint (contrappunto legato, 'bound') is written against a given plainchant and must partake of both fugal and regular counterpoint: ties and suspensions over a cantus firmus, in the Palestrina manner he cites next."}
+  ]},
+  "parte1-c03-talia.u035": {
+   "en": "L.  Bound counterpoint is called that which accommodates itself above or below a plainchant (canto fermo), and it must partake of fugal counterpoint and of the regular. See Palestrina in a thousand places.[^3]",
+   "notes": []
+  },
+  "parte1-c03-talia.u036": {"en": "Article VII", "notes": []},
+  "parte1-c03-talia.u037": {"en": "On free counterpoint", "notes": [
+   {"type": "musical", "text": "Free counterpoint (contrappunto sciolto, 'unbound') is the untied, unfettered manner — no cantus firmus, no just answers. Veracini personifies it as a libertine; the Italian sciolto stays in the persona's title below."}
+  ]},
+  "parte1-c03-talia.u038": {"en": "Free counterpoint may be considered in many ways, but all of them esteemed little. Its example is the reading of this Article.", "notes": []},
+  "parte1-c03-talia.u039": {
+   "en": "It is called free counterpoint because it binds itself neither to plainchants nor to subjects nor to canons nor to just answers etc., but goes wandering through the provinces of the kingdom of Cartavuota to fill the music-sheets with insignificant notes. It has not yet perceived the reason of so much ignorance of its own, but keeps an extreme hatred against those counterpoints which by the intelligent are approved just and, without exception, believing absolutely that their science and good effect derive from the dictates of arithmetic and from the other disciplines her followers, which with terrible imposture were of old mixed in with music; and because it knows not what difference there is from simple arithmetic number to musico-sonorous number, it confounds itself and, instead of studying the way to create the real counterpoints which the rule of musical practice teaches, has burned all those arithmetic books that treat of music, saying it has thrown away the money to buy them and the time to read them, because it has not learned from them what it would pretend to know in order to be placed in the rank of the good counterpoints. It is believed, therefore, by whoever well knows the humour of Signor Contrappunto Sciolto, that it would be a work of charity toward the arithmetical neighbour to shut him in a room and bind his hands and feet in such wise that he cannot loose himself nor come down from the bed, since he has sworn and foresworn by Dioscorides[^4] that if the Devil ever makes him fall in with any octahedronic or dodecahedronic calculator,[^5] he means to split his head omni peiori modo[^6] with a certain […] of his stuffed with contrapuntal blunders, with which his hand and pen are always armed. That duet, terzet, or quartet may likewise be called free counterpoint in which the singing parts skirmish one hither and the other thither, without any concert among them, the soprano being heard to speak Hebrew, the contralto Syriac, the tenor Chaldaic, and the bass Arabic, to such a pitch that the confusion which follows makes one believe it was done expressly, so that the secret of which they treat in singing should not be made plain to the listeners — a secret already projected in the cabinet of ignorance, still lying upon the carpet of metamusical imposture.[^7]",
+   "notes": [
+    {"type": "linguistic", "text": "'Cartavuota' (carta vuota, blank paper) is the empty kingdom whose provinces free counterpoint wanders, filling sheets with notes that mean nothing. Signor Contrappunto Sciolto is the species personified as a libertine who will not be bound — and who, ironically, must be bound hand and foot for the public safety."},
+    {"type": "esoteric", "text": "The four parts speaking Hebrew, Syriac, Chaldaic, and Arabic are a Babel of unconcerted voices: a parody of learned polyglot display, and of 'metamusic' (his coinage, by analogy with metaphysics) — speculation without body, as the author's own note explains."}
+   ]
+  },
+  "parte1-c03-talia.u040": {"en": "Article VIII", "notes": []},
+  "parte1-c03-talia.u041": {"en": "On fugal counterpoint", "notes": []},
+  "parte1-c03-talia.u042": {
+   "en": "M. Fugal counterpoint has a scientific semblance and, to tell the truth, with its promising of seas and worlds it deceives the expectation of the listeners.",
+   "notes": [
+    {"type": "musical", "text": "Fugal counterpoint (contrappunto fugato) is imitation of a subject from part to part — here the verse-by-verse psalm, Te Deum, or brief fugal Credo of church practice, not yet the fully regulated fuga vera of Chapter V. 'Seas and worlds' is the idiom of extravagant promises."}
+   ]
+  },
+  "parte1-c03-talia.u043": {"en": "The use of employing it is to take a psalm, or words in strophes, as a hymn or Te Deum laudamus, and, beginning with one of the four parts to propose a motive, one answers in the manner of a fugue, one at a time, from all the other parts with the same words, continuing with them through the whole verse; except that toward the close of the same there is proposed by one of the said four parts a fugal counterpoint which, with a new motive, sings the words of the second verse, to which, the other parts corresponding, the whole psalm is concatenated with the selfsame artifice of the first verse, until the total extinction of the words, ending for the last verse with a conclusion graciously ornamented with some cadence repeated in the tone of the composition, to amplify the close and satisfy the listeners with much noise and little wool.[^8]", "notes": []},
+  "parte1-c03-talia.u044": {
+   "en": "N.B. Be it noted that in such a genre of compositions one must avoid the cacophony of remaining in one and the same tone with all the verses; but it will be an excellent choice to pay court, verse by verse, to a degree of the tone, going from fifth to fifth, always proposing new fugue-heads[^9] answered with all the parts in the manner of a fugue, so as then, at the close, to end (as we said) in the given tone. This is done to give a gentle variety, modulating fugally and traversing with the modulation through all the degrees belonging to the chosen tone.",
+   "notes": [
+    {"type": "musical", "text": "'Modulation' (modulazione) is here the orderly conduct of the melody through the degrees (corde) of the chosen tone, circling fifth by fifth and returning to the given tone — not modern key-change. 'Fugue-heads' (capifughe) are the new subjects each verse proposes."}
+   ]
+  },
+  "parte1-c03-talia.u045": {
+   "en": "Of these compositions, which it is customary to call psalm, Te Deum, Credo brief and fugal, very great use was made upon the organs and in the choir-lofts of the churches, particularly when there were present those famous singers who did not care to be heard singing a voce sola. It is quite true that for singing such full compositions, such singers were more to the purpose than those singers bejewelled and sublimated more by fortune than by science, to whom it seemed they had been precipitated into dishonour to sing (said they) such frigid stuff: but if ever they had had to sing them by obligation of contract, they always had a cold, because they did not know how to sing them in time; but given the case, and not granted, that some one of them knew enough of it, they sang them with such contempt that that poor maestro di cappella went to the apes,[^10] since (though he well knew) that his compositions were excellent, he saw that the listeners stopped their ears so as not to hear those horrible dog-howlings.[^11]",
+   "notes": [
+    {"type": "linguistic", "text": "The pun is on freddure ('frigid stuff', stale jests) and infreddati ('they had a cold'): the fashionable soloists catch a convenient chill whenever a fugal psalm must be sung in time. 'Went to the apes' (darsi alle bertucce) is low Tuscan for despair."}
+   ]
+  },
+  "parte1-c03-talia.u046": {"en": "Corvos poetas, et poetrias picas", "notes": []},
+  "parte1-c03-talia.u047": {
+   "en": "Cantare credas pegaseium melos.[^12]",
+   "notes": [
+    {"type": "linguistic", "text": "Persius, Satires, Prologue: the Latin is left in the text; Zanotelli's note gives the English. The poet-crows and poetess-magpies who fancy they sing Pegasus's melody are the bejewelled singers of the previous paragraph."}
+   ]
+  },
+  "parte1-c03-talia.u048": {"en": "Article IX", "notes": []},
+  "parte1-c03-talia.u049": {"en": "An account of double (invertible) counterpoint in general", "notes": [
+   {"type": "musical", "text": "Double counterpoint is invertible counterpoint: the parts may change place at a stated interval (octave, twelfth, etc.). Veracini treats it as the purge of empty figuration in fugues — the 'precious tool for fugue' he says has gone out of use."}
+  ]},
+  "parte1-c03-talia.u050": {"en": "Double counterpoint not only serves to render musical compositions just, perfect, and elegant, but is besides of great aid in purging them of the useless janglings[^13] and of a great many falsities that are committed in composing when, instead of putting such counterpoint to use, one fills the fugues with lost notes, that is with oakum and wadding[^14] after the manner of basses.", "notes": []},
+  "parte1-c03-talia.u051": {"en": "One ought always to make good use of double counterpoint in fugues, and if, at times, it were fitted also in every other sort of composition, it would render it more noble and far more worthy, and would do honour to the composer.", "notes": []},
+  "parte1-c03-talia.u052": {"en": "It seems to us that this precious tool for fugue has gone out of use and been altogether left in abandonment, to such a pitch that, naming it to certain composers of that stamp, they are astonished, as if one spoke of an unknown mode, or of a new appendix to the whole of music, not to be made the account of that the duty of the art requires.", "notes": []},
+  "parte1-c03-talia.u053": {"en": "Many are the double counterpoints. The three principal of them are demonstrated in the following Articles in a determined tone, but they may be transposed through any other tone whatever.", "notes": []},
+  "parte1-c03-talia.u054": {"en": "See their examples and their systems here following.", "notes": []},
+  "parte1-c03-talia.u055": {"en": "Article X", "notes": []},
+  "parte1-c03-talia.u056": {"en": "On counterpoint at the octave", "notes": []},
+  "parte1-c03-talia.u057": {
+   "en": "The scientific artifice of double counterpoint at the octave permits (the things to be observed being observed) that the two parts which compose it invert themselves doubly upside-down and downside-up: that is, that the soprano convert itself into bass and the bass transmute itself into soprano, with admirable effect; such a metamorphosis is called musically invertible exchange (rivolto).",
+   "notes": [
+    {"type": "musical", "text": "Invertible exchange (rivolto) is the swapping of upper and lower parts — harmonic inversion — and must not be confused with inversion (rovescio), which is melodic mirroring (Chapter IV). At the octave, each interval maps to its complement to nine (fifth becomes fourth, and so on)."}
+   ]
+  },
+  "parte1-c03-talia.u058": {"en": "N. Here is the system of the degrees that compose counterpoint at the octave.", "notes": []},
+  "parte1-c03-talia.u059": {"en": "All the aforesaid degrees return most well in the invertible exchange of this counterpoint, excepted the fifth, since (as is seen in the given system) it becomes a fourth; whence (in order that in its invertible exchange the counterpoint may return well) one must treat the fifth as the fourth is treated, that is, prepare it, bind it, and resolve it after the manner of the dissonances.", "notes": []},
+  "parte1-c03-talia.u060": {"en": "The ninth also could be invertibly exchanged, but it happening that in the invertible exchange it becomes a second of doubtful effect, students are counselled to think well what the hearing would afterwards judge of it.", "notes": []},
+  "parte1-c03-talia.u061": {"en": "O. The example of counterpoint at the octave is demonstrated.", "notes": []},
+  "parte1-c03-talia.u062": {"en": "N.B. Counterpoint at the unison carries with it the same rules as counterpoint at the octave, with the exception however that at times (by reason of the motions) the fourth and the fifth do not change state.", "notes": []},
+  "parte1-c03-talia.u063": {"en": "Article XI", "notes": []},
+  "parte1-c03-talia.u064": {"en": "On counterpoint at the twelfth", "notes": []},
+  "parte1-c03-talia.u065": {
+   "en": "Counterpoint at the twelfth has the name of double also, because it sounds with the principal subject if the low part or the high is performed only with the middle part situated in the following example Q placed in this Article.",
+   "notes": [
+    {"type": "musical", "text": "Invertible at the twelfth (or fifth): any two of the three written parts still make good counterpoint, which is why it is 'double'. The sixth becomes a seventh and must be prepared and resolved."}
+   ]
+  },
+  "parte1-c03-talia.u066": {"en": "P.  Here is the system of the degrees that compose counterpoint at the twelfth, or at the fifth. All the aforesaid degrees return to the purpose in the invertible exchange of this counterpoint excepted the sixth, because in the invertible exchange it becomes a seventh; but binding the sixth in the upper part, it then does well when it is invertibly exchanged with the resolution of the seventh onto the sixth in the lower part.", "notes": []},
+  "parte1-c03-talia.u067": {"en": "Q. The example of counterpoint at the twelfth is demonstrated.", "notes": []},
+  "parte1-c03-talia.u068": {
+   "en": "This most precious counterpoint has been put in a corner, nor is anyone found any longer who will look it in the face; nay, it has been fled by all as if it were a highway assassin — and yet it has the merit of rendering the greatest diversity to the modulation of compositions, without disarranging them from their first design. It is an excellent secret for not turning back with the modulation along the same road, which defect is unpardonable in the compositions of men of breeding. Such counterpoint must be employed in fugues, in ricercars, and in the aforesaid capriccios, not only for the reasons above said, but also because it increases their merit, elegance, and science; and if ever one wished to insert it even in free compositions, it would bring praise to the author.",
+   "notes": [
+    {"type": "musical", "text": "Double counterpoint at the twelfth lets the composer leave a degree and return by a new path — the 'secret' against retracing the same road of the modulation. Ricercar and capriccio are kept as his generic names for the grave and the enlivened fugal manners."}
+   ]
+  },
+  "parte1-c03-talia.u069": {"en": "Article XII", "notes": []},
+  "parte1-c03-talia.u070": {"en": "On the counterpoints at the 10th, the 13th, the 7th, the 9th, and the 11th", "notes": []},
+  "parte1-c03-talia.u071": {
+   "en": "The same lights which concerning the principal double counterpoints we have abundantly spoken in Articles IX, X, and XI of this chapter are sufficient to make understood the manner of forming also these sorry counterpoints that remain, to whoever should have a mind to satisfy himself in making them, so as to show the lovers of tedium a useless bravura and run the risk of hearing said by whoever has his eyes open: «Haec est siccago magna».[^15]",
+   "notes": [
+    {"type": "linguistic", "text": "'Haec est siccago magna' is joke-Latin from seccaggine (tedium, a bore): 'This is a great dryness.' The tenth, thirteenth, seventh, ninth, and eleventh are the lesser inversion-intervals, formed on middle or foreign degrees."}
+   ]
+  },
+  "parte1-c03-talia.u072": {"en": "Counterpoint at the tenth and at the thirteenth, that is at the third and at the sixth, being formed on the middle degrees, do not merit great esteem, since they cannot be employed save in the case of fugues of imitation, from which the true composer must abstain because they render the composition irregular.", "notes": []},
+  "parte1-c03-talia.u073": {"en": "R. Example of counterpoint at the tenth. For ornament.", "notes": []},
+  "parte1-c03-talia.u074": {
+   "en": "Of the counterpoints formed on the foreign degrees, which are the counterpoints at the seventh and at the ninth, as also of counterpoint at the eleventh, that is at the fourth, which have nothing but a few degrees convertible from low to high and from high to low, there is no occasion to entangle oneself, since they are all counterpoints of imitation and children of insufficiency.",
+   "notes": [
+    {"type": "musical", "text": "Foreign degrees (corde forestiere) are those outside the principal degrees of the tone (final and fifth): second, seventh, and here the inversion-intervals built on them. 'Fugue of imitation' is free imitation not bound to an exact answer — irregular, in his taxonomy."}
+   ]
+  },
+  "parte1-c03-talia.u075": {"en": "Article XIII", "notes": []},
+  "parte1-c03-talia.u076": {"en": "On the new counterpoint", "notes": [
+   {"type": "musical", "text": "The new counterpoint (contrappunto nuovo) is his ironic label for the fashionable modern manner of strung-together notes (note infilzate, lit. 'skewered') — mechanical runs that fill arias and motets without concert among the parts."}
+  ]},
+  "parte1-c03-talia.u077": {
+   "en": "It seems to the good professional musicians approved by the Musical Crusca that there is the closest kinship between free counterpoint and the new counterpoint, vulgarly called strung-together notes. We too are of the same opinion, and find that between this counterpoint and that there is nothing to divide save what compositions for several voices differ from compositions for solo voice. In good compositions for several voices all the parts command and still serve to regulate the motions undertaken; but in compositions for solo voice, vulgar and Latin (as theatre arias or motets), the sung part governs itself, and from it (by abuse) is regulated that whole idle composition. It is called idle because ordinarily it has nothing to do either with the ritornello preventive to the aria or with the accompaniments when the part sings. It is observed that the bass, being the principal of all the parts that accompany the voice, never desists from beating and re-beating so many and so many quavers on the same degree, to such a pitch that one could make a single note at the beginning of the page and write over it 'all of these'; the violins and the mule (called the viola), in accompanying the part that lavishes itself, sing and pound and re-pound the water in the mortar, conforming themselves to the motion of the bass, which is the guide of the pounding and re-pounding.",
+   "notes": [
+    {"type": "historical", "text": "The 'Musical Crusca' parodies Florence's Accademia della Crusca, arbiter of the Tuscan tongue: here the mill of good musical usage. The 'mule called the viola' (violetta) is the inner part as beast of burden, pounding water in a mortar — motion without progress."},
+    {"type": "linguistic", "text": "'Vulgar and Latin' means Italian and Latin texts (theatre arias or motets). 'Scioperato' (idle, out of work) brands a composition whose accompaniment has no employment with the singing part."}
+   ]
+  },
+  "parte1-c03-talia.u078": {
+   "en": "The singing part is courted, therefore, with a manner of composing full of extreme musical poverty, with so many things not belonging one to another, and with the sequel of so many strung-together notes that they lead the listeners astray from the desired understanding of the words uttered by the singer. For which reason it is judged by particular lovers of music that, before having to hear the insolent twittering[^16] of those insignificant strung-together notes, it would be better to bring oneself to let the song be sung in the theatre with the voice naked, as the blind in Piazza Navona sing the stories and the little songs, preceded by the ample ritornello of a beating of guitar and by the introduction of the biobò, of a jew's-harp or piombè,[^17] which then, staying quiet, let the singing be heard and play again at the end of all the strophes, until the little song is finished, without clouding the song of those berrettine voices.[^18] Which is very well done, since the musical aurists take more pleasure in hearing the virtuoso singer's gullet alone[^19] and the virtuosa singer's coquettish warblings alone[^20] than that buzzing of all those accompaniments without air and without taste that would dry the boots of Neptune. With all this, notwithstanding, they are necessary, since without them the opera would turn out too long and there would remain no place and time for the listeners to make the usual hubbub speaking when one sings, and to keep silence for when one dances.",
+   "notes": [
+    {"type": "historical", "text": "Piazza Navona's blind ballad-singers, with guitar and jew's-harp ritornellos that fall silent for the stanza, are the satiric ideal: the fashionable opera accompaniment, by contrast, never stops buzzing. 'Aurists' (orecchisti) are ear-only listeners, deaf to design."}
+   ]
+  },
+  "parte1-c03-talia.u079": {
+   "en": "Let not, then, the recent composers ever abandon the new counterpoint of strung-together notes, nor free counterpoint, for several reasons. The first is that, not delighting themselves in employing in their compositions the studious and scientific counterpoints (as the sublime men of the ancient age did), they preserve their person. The second is that they secure their intellect from all those prejudicial outrages that too severe application brings upon the mind, and in this way they flee the danger that in them be verified that Aristotelian sentence: «Nullam esse magnam scientiam absque mixtura dementiae».[^21] The third reason is then that which renders them certain of always having a living, because, should chapels or theatres fail them or any other ugly mishap whatever arrive, they already know that free counterpoint and strung-together notes have the greatest sale at the fairs and markets that are held continually at Scarica l'Asino,[^22] besides which they carry off the honour of making known to the world that they know by heart all the Gloria Patri.",
+   "notes": [
+    {"type": "linguistic", "text": "The Latin recasts the maxim commonly given as Seneca's (nullum magnum ingenium sine mixtura dementiae) with scientiam for ingenium: no great science without a dash of madness — so the fashionable composer is advised to shun science altogether, lest he go mad. Scarica l'Asino ('Unload-the-Ass') is a real pass on the Bologna road, here a fair for cheap musical goods; knowing 'all the Gloria Patri' is knowing only the most formulaic church tags."}
+   ]
+  },
+  "parte1-c03-talia.u080": {"en": "Article XIV", "notes": []},
+  "parte1-c03-talia.u081": {"en": "On the changed notes", "notes": [
+   {"type": "musical", "text": "Changed notes (note cambiate): licensed exchange of good (accented) and bad or false (unaccented) notes in the counterpoint. The period sense is broader than the modern cambiata figure."}
+  ]},
+  "parte1-c03-talia.u082": {
+   "en": "S. The use of the changed notes (which is made in contrapunting) gives a certain I-know-not-what of elegance to compositions that contents the listeners, whether because at the beginning of their singing they make a kind of deceit with the false note, which then contents the mind with the good note, or whether because with that false note (called bad), which serves as vehicle to the good and to the other that follows, the manner of singing is accommodated, reducing it from crude to sweet, or for other reasons: it matters little to us — because we believe that the reason which resolves this doubt is the answer given by Titian[^23] to an ignorant painter, who, being asked in an air of superiority and of contempt whence came the reverberation of the light existing in a certain picture of his, received in reply: «I know not whence it comes, but I know that it does well».",
+   "notes": [
+    {"type": "historical", "text": "The Titian anecdote (the painter who cannot say whence the light comes, only that it works) licenses a practitioner's empiricism: the changed note is justified by the ear, not by a theory of why the 'bad' note makes the 'good' one sweeter."}
+   ]
+  },
+  "parte1-c03-talia.u083": {"en": "A most important forewarning", "notes": []},
+  "parte1-c03-talia.u084": {
+   "en": "Before making more words we wish to make it well understood that music in practice is not (as is believed) a little rivulet to be passed in a leap with dry feet, but is rather an infinite sea, which to plough as a true captain without shipwreck one must know the thread of the water, the situation of the reefs, the progression of the winds by means of the compass, and know how to handle with the greatest judgment the sails of the ship. By a terrible deceit (to tell the truth) are those young students dazzled who believe that upon the sole knowledge of the consonances and the dissonances depends all that regards the understanding and knowing how to employ simple counterpoint; but by no small blindness, besides, are those assassinated who persuade themselves that to compose in music it suffices to have seen superficially the system of counterpoint of every kind whatsoever.",
+   "notes": [
+    {"type": "musical", "text": "The compass-and-sails image is the treatise's 'musical compass' (bussola musicale): counterpoint alone does not make a composer; the true order of conducting a piece — Chapter IV — is the navigation."}
+   ]
+  },
+  "parte1-c03-talia.u085": {"en": "Many and many, thinking falsely, in this way deceive themselves, because counterpoint alone has not consistence enough to be able to render a composer complete in all that is needful to practise music, but rather has capital enough to make him appear in the face of the whole profession an unhappy musical monster, who will always find himself obliged to live by ill-woven thefts, by paraphrases recognizable and most ornate with more patches than May has leaves. For which things he always runs the risk of hearing said by the virtuosi lettered in music: «Non est de sacco tanta farina tuo».[^24]", "notes": []},
+  "parte1-c03-talia.u086": {
+   "en": "Now since we speak as friends, warning with all confidential secrecy, we make known to whoever truly has a wish to study that, besides understanding well the course and the use of the consonances and dissonances and the counterpoints of every kind, it is needful still to know the true order of conducting one's own compositions to their just course and to shun the poison openly sprinkled in those of others, the false applause of which has oftentimes for its ringleader the ignorant patronage of a passionate and interested party for the name of their composer. Observing this advertisement, anyone may pretend to sit in the Supreme Magistracy of the True Composers; but despising it (as might be) he will content himself to remain in the thick crowd of the down-at-heel of the profession and to wear on his brow the ancient axiom of the sincere school, which (without ceremonies) says: «Purus contrappuntista simplex consonantista: simplex dissonantista purus asinus».[^25]",
+   "notes": [
+    {"type": "musical", "text": "The 'true order' (ordine vero) of conducting a composition is the subject of Chapter IV — the treatise's claim of originality, beyond the mere species of counterpoint. The mock-Latin axiom (already Englished in the editorial note) brands the contrapuntist who knows only consonance and dissonance as a pure ass."}
+   ]
+  },
+  "parte1-c03-talia.u087": {
+   "en": "The true composer must procure that every composition of his have for principal guide the following precept of Horace: «Nec facundia deseret hunc, nec lucidus ordo».[^26]",
+   "notes": [
+    {"type": "linguistic", "text": "Horace, Ars poetica 41: 'Neither eloquence nor lucid order shall desert him.' Lucidus ordo is the literary twin of Veracini's buon ordine musicale, and the bridge into Chapter IV."}
+   ]
+  }
+ },
+ "footnotes": {
+  "1": "Johannes de Muris (ca. 1300–1350), mathematician, astronomer, and music theorist, author of the treatises Musica practica, Musica speculativa secundum Boethium, and others.",
+  "2": "Cf. G. ZARLINO, op. cit., Part Three, ch. I, p. 147: 'It would perhaps have been more reasonable to call it countersound than counterpoint, since one sound is set against the other; but so as not to depart from common usage, I have wished to call it counterpoint, as it were point against point or note against note.'",
+  "3": "Here and elsewhere Veracini, like other musical writers of the time, writes Palestina instead of Palestrina. The manuscript form is retained.",
+  "4": "Pedanius Dioscorides, Greek physician, botanist, and pharmacist who practised at Rome in the time of Nero.",
+  "5": "Stands for a hare-brained mathematician who occupies himself with the complex Platonic solids, the octahedron and the dodecahedron.",
+  "6": "'In the worst of ways.'",
+  "7": "Metamusic instead of metaphysics. The professors of which science dispute ingeniously and virtuously of those things that have no certain principles whether they are or are not, as of those that are not in rerum natura and that are sustained without body and without matter, etc., and finally by force of dialectic and of sophia make appear true what is false, and conversely those arts (in our opinion) more of audacity than of efficacy.",
+  "8": "Proverb: 'Much noise and little substance.'",
+  "9": "That is, new subjects to which one answers with the other parts.",
+  "10": "A low expression for 'to despair'.",
+  "11": "Howlings.",
+  "12": "Persius. [PERSIUS FLACCUS, Saturae, Prologus: 'Corvos poetas, et poetridas picas, / Cantare credas Pegaseium nectar [melos]'. 'You would believe that poet-crows and poetess-magpies were singing a melody of Pegasus.']",
+  "13": "Tintinnaglie. Takes its etymology from tintinno. A word used by Dante that signifies the sound of the harp, of the bell, and of little bells. In Latin tintinnabulum.",
+  "14": "Capecchio: hemp or flax tow used for stuffing; borra: the wad inserted in cartridges between the powder and the ball.",
+  "15": "'This is a great bore.'",
+  "16": "Onomatopoeic word: the chirping of many birds, twittering.",
+  "17": "Jew's harp, a popular instrument called in Tuscany biobò or grillone. Adriano Banchieri in the Festino nella sera del Giovedì grasso avanti Cena, Venice, Ricciardo Amadino, 1608, has a Villanella entro la Lira, & Biobò. Piombè: a metal tongue (rebater) which when plucked emits a sound.",
+  "18": "Term of uncertain meaning: that sounds like a grey pumpkin (zucca berrettina)?",
+  "19": "The gullet, the trachea; here it stands for the vocal organ.",
+  "20": "Coquettish warblings.",
+  "21": "'There is no great genius without a share of madness.'",
+  "22": "Scarica l'Asino [Scaricalasino]: a locality situated between Firenzuola and Bologna.",
+  "23": "Titian Vecellio of Cadore, a most celebrated painter. He died of plague at Venice at the age of 99.",
+  "24": "Latin motto: 'It is not flour from your sack.'",
+  "25": "'The pure contrapuntist is a mere consonantist; the mere dissonantist is a pure ass.'",
+  "26": "HORACE, Ars poetica, Book II, 41: 'Neither elegance nor harmony will be wanting to him.'"
+ }
+}

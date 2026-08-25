@@ -1,0 +1,457 @@
+# parte1-c05-tersicore  TERSICORE — Capitolo Quinto  (123 units, 42 fn)
+
+
+=== parte1-c05-tersicore.u001 [heading] ed.78 pdf.109
+TERSICORE
+
+=== parte1-c05-tersicore.u002 [heading] ed.78 pdf.109
+Capitolo Quinto
+
+=== parte1-c05-tersicore.u003 [centered] ed.78 pdf.109
+Della fuga vera
+
+=== parte1-c05-tersicore.u004 [centered] ed.78 pdf.109
+Discorso preliminare
+
+=== parte1-c05-tersicore.u005 [para] ed.78 pdf.109
+Dovendosi trattare della fuga mostreremo amplamente le sue vie e diremo moltissime cose, le quali non furono mai più scritte, tuttoché vere e necessarie a sapersi e, se saranno bene intese e diligentemente osservate dagli studiosi di musica nel comporre, speriamo che non si pentiranno del tempo impiegato a leggerle, avvengaché elle sieno eruditissimi istituti per dirigere al suo giusto corso il componimento della fuga musicale, essendo egli il più difficile (senza comparazione) di tutti gli altri a distendersi con modesta mediocrità.
+
+=== parte1-c05-tersicore.u006 [para] ed.78 pdf.109
+Beato colui che comprende e sa direttamente valicare il real sentiero della fuga che smaltato scorgesi di gemme preziose di scienza armonica, imperoché, dal mondo disappassionato e intelligente del vero sarebbe condannata la Famadi troppo avara ricompensatrice al merito di un tanto pellegrino musico-armonico (che col suo splendente fasto sa fugare le tenebre della musica) se nol decantasse istancabilmente colle sue trombe d’oro per l’eccellentissimo compositore di tutti gli altri, e sarà alla mente sgridata di troppo pigra la Gloria se tarderà un solo momento a porgere arcivelocemente una sede adamantina a così sublime soggetto, reso degno dal suo studio di esser collocato tra i semidei pindo-tessalici[^1] e, finalmente, se mai l’Invidia volesse esercitare il livido suo furore coll’opporsi all’universale approvazione intorno all’eccellenza dell’opere di quel virtuoso decretato, sarà cura del giusto e magnanimo Apollo di saettare ardentemente quell’Idra di mille redivive teste e la mano istessa, che già scagliò gli ardenti suoi fulmini contro i superbi Giganti nella Valle di Hegra,[^2] saprà circondare le tempie col suo sempre verde alloro a quel povero seguace de’ suoi studi, col mezzo dei quali potrà ascendere ognuno che gli coltivi alla patria degli eroi, che coronati d’immortale serto si ammirano e si ammireranno in ogni secolo.
+
+=== parte1-c05-tersicore.u007 [para] ed.78 pdf.109
+… sertisque recentibus halant.[^3]
+
+=== parte1-c05-tersicore.u008 [para] ed.78 pdf.109
+Tanto e più merita chiunque è possessore delle vie della fuga, il nome della quale trovasi spesso scritto su deboli squarciafogli musicali, ma bene spesso ancora o quasi mai il componimento non corrisponde al titolo di fuga.
+
+=== parte1-c05-tersicore.u009 [para] ed.78 pdf.109
+Titulo tenus, et non rei…[^4]
+
+=== parte1-c05-tersicore.u010 [para] ed.78 pdf.109
+Dovrebbesi (per verità) chiamare questa sapientissima direttrice de’ buoni componimenti la midolla della musica, ma perché si avvisarono gli antichi archimandriti musicali[^5] che i suoi movimenti sieno fuggiaschi, vollero che si chiamasse fuga, concludendosi da quei fonti di scienza che ella prenda la sua etimologia dal verbo fuggire, e ciò non senza ragione poiché, potendosi fare tal composizione a due, a tre, a quattro e a più voci e a più strumenti, osservarono che le parti interessate nella fuga gareggiano tra loro per cantare l’intrapreso soggetto che la compone, procedendo in modo tale come se facessero a fuggi fuggi una dopo all’altra, temendo di essere impedite dalle compagne a ricantarlo molte volte. Notisi bene però che i sopradetti nostri primi maestri intesero di voler dare il nome di fuga a quella composizione che in tal genere abbia tutti i requisiti dovutili, ma non già a quelle fughe fatte senza veruna riflessione né osservazione né regola. Tempo fa, quando alcuni virtuosi lombardi s’incontrarono in una fuga fatta male, o per negligenza o per imperizia del compositore, la chiamarono (per irrisione) col nome di Fugazza.[^6]
+
+=== parte1-c05-tersicore.u011 [para] ed.79 pdf.110
+Dissero ancora che la fuga prende la sua etimologia dal verbo fugare. A sequela di ciò scrive il celebre Buggiaschi[^7] che quando la fuga è buona e ben fatta pone in fuga, cioè scaccia, il demonio, poiché, essendo egli il più fiero nemico della concordia e dell’armonia, si spaventa nel vedere una quantità di regole sì bene unite e sì ben combinate dalle quale ne risulta il più ottimo evento che possa desiderarsi nella musica. E segue poi a dire l’istesso Buggiaschi che se poi la fuga è falsa e mal fatta rimette nuovamente in ballo il demonio e pone in fuga gli ascoltanti, perché nel loro fuggire lo chiamano dicendo: Che diavolo di musica ladra è mai questa? Le fughe fatte coll’asce meritano l’accetta e la sega, o per dir meglio, il fuoco, e per questo ci prendiamo a cuore e vogliamo avere tutta la cura nel presente capitolo d’insinuare il modo di far le fughe e di raffinarle con la più aguzza lima che mai adoprasse Apollo aguzzatorede’ peregrini ingegni,[^8] acciò ché i nostri studiosi non s’impegnino a porre il titolo di fuga sopra di quei componimenti che contrastassero in tutto e per tutto alla seguente opinione de’ rettorici: «Fuga est aversio a malo».[^9]
+
+=== parte1-c05-tersicore.u012 [para] ed.79 pdf.110
+Chiunque abbia genio di far fughe e di condurre ogn’altro suo componimento nel Tempio dell’Applauso debbe darsi la pena di fare osservazione a queste nostre avvertenze, avvengaché nel dettarle ci siamo affidati alla dotta promessa di S. Paolo che dice: «Seminatur quod animale est: et resurget quod spiritale est»,[^10] onde altro non manca che la diligenza di chi studia per colpire nel punto del bersaglio.
+
+=== parte1-c05-tersicore.u013 [heading] ed.79 pdf.110
+Articolo I
+
+=== parte1-c05-tersicore.u014 [centered] ed.79 pdf.110
+In che consiste la fuga e suoi esempi
+
+=== parte1-c05-tersicore.u015 [para] ed.79 pdf.110
+Siaci permesso di rammentare (a chiunque legga e aggradisca questi nostri, quali sieno, scritti) l’insegnamento che ci porge il sommo Aristotile al Primo de’ Primi[^11] dove dice che: si dà il dir tutto e si dà il dir nulla. A noi pare che quel filosofo pieno di alto ingegno[^12] che scrisse maravigliosamente in ogni dottrina, non escludesse dalle sue ammirabili opere il parlare ancora dei componimenti musicali, che però spieghiamo (secondo il suo dire) che nella fuga vera consiste il dir tutto, poi nel seguente capitolo spiegheremo altresì qual sia la fuga falsa, nei maligni sintomi della quale adunasi il dir nulla.
+
+=== parte1-c05-tersicore.u016 [para] ed.79 pdf.110
+La fuga vera riducesi in tre specie, le quali, quantunque abbiano nome e stile diverso, non debbono giamai degenerare dalle buone regole, per conservare la politezza che ricercasi dall’ottimo tra tutti quanti i buoni componimenti che vanta la musica.
+
+=== parte1-c05-tersicore.u017 [para] ed.79 pdf.110
+La prima di queste tre specie chiamasi fuga vera.
+
+=== parte1-c05-tersicore.u018 [para] ed.79 pdf.110
+La fuga vera è un arte di regolatamente modulare e di sottilmente connettere ogni qualunque musico artificio, sopra e sotto i soggetti proposti dal compositore, per fabbricare un sontuoso componimento. In essa non dee trovarsi nota perduta, cioè che non sia a proposito e non corrisponda alle sue indicate promesse. Si può comporre in tutti i tuoni e in tutti i tempi musicali, niuno riservato.
+
+=== parte1-c05-tersicore.u019 [para] ed.80 pdf.111
+A. Esempio della fuga vera con cinque soggetti.
+
+=== parte1-c05-tersicore.u020 [para] ed.87 pdf.118
+La seconda specie della fuga vera chiamasi ricercare.
+
+=== parte1-c05-tersicore.u021 [para] ed.87 pdf.118
+Il ricercare debbe stare a tutto rigore d’ordine e di contrappunto, oltrediché non permettesi in esso svolazzamenti di cantare, ma debbe il buon compositore farlo procedere con seria gravità palestinesca congegnandolo co’ sopraccennati contrappunti doppi. Egli è il componimento che richiede più osservazione nell’uso delle regole di tutti gli altri, onde può chiamarsi (per così dire) componimento d’Ordine Anacoretico[^13] e la Teologia della Musica.
+
+=== parte1-c05-tersicore.u022 [para] ed.87 pdf.118
+Questo sublime componimento[^14]si scrive in tempo alla breve o, vogliamo dire, a cappella. Egli sopporta due sistemi, il primo de’ quali è quel ricercare che conduce seco fino al fine tutti i pensieri, che ha preso dal ben principio e introdotti poi dopo, e con essi vuole costantemente restare. Il suo secondo sistema è quello che prende e poi lascia a suo luogo i pensieri introdotti, passando ad altri di nuovo, secondo l’esigenza delle nuove parole che seguono.
+
+=== parte1-c05-tersicore.u023 [para] ed.87 pdf.118
+B. Esempio del ricercare con cinque soggetti sistema primo.
+
+=== parte1-c05-tersicore.u024 [centered] ed.87 pdf.118
+[segue esempio]
+
+=== parte1-c05-tersicore.u025 [para] ed.92 pdf.123
+N.B. Esempio del ricercare del sistema secondo.[^15]
+
+=== parte1-c05-tersicore.u026 [para] ed.98 pdf.129
+La terza specie della fuga vera chiamasi capriccio concertato.
+
+=== parte1-c05-tersicore.u027 [para] ed.98 pdf.129
+Il capriccio ha le medesime regole della fuga vera e del ricercare: ma si sopporta in esso l’ingresso di diverse bizzarrie innestate dall’invenzione del provido compositore, perché possano confabulare co’ soggetti principali di questo tal componimento. A farlo bene bisogna sapere assai, molta idea e gustosa varietà.
+
+=== parte1-c05-tersicore.u028 [para] ed.99 pdf.130
+C. Esempio del capriccio con quattro soggetti
+
+=== parte1-c05-tersicore.u029 [para] ed.99 pdf.130
+.
+
+=== parte1-c05-tersicore.u030 [para] ed.107 pdf.138
+N.B. Il chiamare con nome di capriccio quei passaggi, arpeggi e sequela di cose una dopo l’altra senza tessitura né conclusione alcuna, che consistono in una quantità di note ammassate senza rima né ragione, altro non è che un abuso tolerato, ma talvolta mal a proposito applaudito da chi giudica in musica senza aver nemeno vedute le coperte delle pandette musicali.[^16] Questa sorte di pretesi capricci sogliono per lo più sonarsi col violino solo, senza basso né veruno altro accompagnamento, per mostrare la bravura del sonatore ma che per altro non hanno che fare né con la sonata né col concerto in cui si introducono.
+
+=== parte1-c05-tersicore.u031 [para] ed.107 pdf.138
+Ciarlatanata tale, che gira (per così dire) l’arrosto e non ha correlazione alcuna col componimento al quale aggiugnesi, merita con più giustizia il nome di Non so che in vece di essere chiamato capriccio. Ma se tal Non so che si facesse con regola e disegno, continuando il pensiero del concerto già sonato, overo si prendesse un nuovo soggetto e si continuasse da galantuomo (cioè senza dir bugie) insino al fine, allora in vece di Non so che potrebbesi chiamare ricercata o fantasia estemporanea, quantunque premeditata fosse. Ma perché il Diavolo fa che si comincia colla predica del Paradiso e si finisce col panegirico dell’Inferno, vien giudicato che il più degno elogio che possa concedersi a tal capriccioso e vano fuoco di paglia sia un grazioso tacere.
+
+=== parte1-c05-tersicore.u032 [heading] ed.107 pdf.138
+Articolo II
+
+=== parte1-c05-tersicore.u033 [centered] ed.107 pdf.138
+Diverse precauzioni che occorrono prendere prima di distendere la fuga
+
+=== parte1-c05-tersicore.u034 [item] ed.107 pdf.138
+1. Per dar principio a proseguire con buon gusto la fuga vera avrà cura il buon compositore di scegliere un soggetto degno d’attenzione, piacevole, nobile, dilettevole, arioso e che canti con proprietà. Egli debbe essere considerato l’oggetto principale di tutto il componimento. Egli medesimo di sé tratta, egli replica sé stesso, egli stesso rispondesi ed è dalle altre parti replicato e risposto molte volte nel corpo del suo trattato, con diletto di chiunque l’ascolta, supposto però che egli possegga le sopraccennate condizioni. Perloché dovrà il compositore rapportarsi in tutto e per tutto alla seguente sentenza dell’ottimo Guarino: «Chi ben comincia ha la metà dell’opera».[^17]
+
+=== parte1-c05-tersicore.u035 [item] ed.107 pdf.138
+2. Il componimento della fuga vera può cominciarsi da ogni qualunque corda del tuono eletto dall’idea del compositore, purché la detta corda sia giustamente corrisposta a dovuti suoi luoghi. Dicesi questo perché alcuni schiavi del rancidume musicale contrastano a tal verità, eseguita con ottimo successo da chi scrive di fondamento non secco ma gustoso. Tali rancidi dicono che bisogna cominciare qualsisia componimento dalla corda fondamentale del tuono o dalla terza o dalla quinta o dall’ottava e non già da altre corde, ma l’esperienza (non a caso chiamata rerum magistra) insegna diversamente.
+
+=== parte1-c05-tersicore.u036 [item] ed.108 pdf.139
+3. Si esanimi e si provi se possa tornar meglio il cominciar la fuga piuttosto da una corda che da un’altra, poiché osservazione tale conduce dove si dee andare e dove non si vorrebbe. Tanto importa il principio buono e cattivo e il conoscere prima bene (come si suol dire) il taglio del rasoio o il filo dell’acqua.
+
+=== parte1-c05-tersicore.u037 [item] ed.108 pdf.139
+4. Dopo la divisione dell’ottava le parti principali debbono barattarsi tra loro il soggetto, cioè:
+
+=== parte1-c05-tersicore.u038 [para] ed.108 pdf.139
+Chi nel tuono cantò, canti alla quinta
+
+=== parte1-c05-tersicore.u039 [para] ed.108 pdf.139
+Chi alla quinta cantò, canti nel tuono.[^18]
+
+=== parte1-c05-tersicore.u040 [item] ed.108 pdf.139
+5. Si disegnino i luoghi de’ rapporti per bilanciare la modulazione.
+
+=== parte1-c05-tersicore.u041 [item] ed.108 pdf.139
+6. I contrappunti all’ottava e alla duodecima possono adoprarsi in ogni qualunque luogo della fuga, dove sia più a proposito al buon ordine del detto componimento.
+
+=== parte1-c05-tersicore.u042 [item] ed.108 pdf.139
+7. I rovesci veri si possono collocare (volendo) dopo che le quattro parti abbiano spiegato il soggetto a diritto, colla divisione dell’ottava.
+
+=== parte1-c05-tersicore.u043 [item] ed.108 pdf.139
+8. Se piacesse dar termine alla fuga con un canone si comincierà col soggetto principale della medesima e, dopo che sia concluso il canone secondo l’arte, si terminerà il componimento con diverse cadenze solenni.
+
+=== parte1-c05-tersicore.u044 [item] ed.108 pdf.139
+9. In altro modo potrebbesi terminare la fuga con la coda facendone uso come dicemmo all’Art. XII del Cap. IV.
+
+=== parte1-c05-tersicore.u045 [item] ed.108 pdf.139
+10. Potrebbesi ancora terminare la fuga con una graziosa conclusione guidata da un brevissimo epilogo, ornato con quel che di meglio si adopra in essa, rammemorando agli uditori i fasti di quella fuga che ha saputo far di sé stessa un nobile trionfo, col dir tutto quanto occorre per sostenere il suo impegno.
+
+=== parte1-c05-tersicore.u046 [item] ed.108 pdf.139
+11. Non conviene per ordinario modulare, o far cadenza nelle corde di mezzo, prima di aver rimesso almeno tutte quattro le parti della fuga dividendo l’ottava. Facendosi diversamente sarebbe come metter l’asino a cavallo.
+
+=== parte1-c05-tersicore.u047 [heading] ed.108 pdf.139
+Articolo III
+
+=== parte1-c05-tersicore.u048 [centered] ed.108 pdf.139
+Dichiarazione da osservarsi
+
+=== parte1-c05-tersicore.u049 [para] ed.108 pdf.139
+Sa ogni vivente del mondo musicale che il nome di fuga dà il carattere a quel genere di componimento che fuga chiamasi. E chi mai non sa di più?: che non solo il soggetto che si propone per costruirla, ma ancora le sue risposte alla quarta alla quinta all’ottava e all’unisono, si chiamano ugualmente (ma per abuso) tutte coll’istesso nome di fuga? Questo abuso è padre di uno sproposito, poiché la parte che comincia la fuga dovrebbe chiamarsi guida: il nome delle sue seguaci, per dir bene, dovrebbe essere risposta o replica del soggettoo pensiero ovvero conseguente, che il Zarlino chiama reditta, e in quella vece deesi dire rimessa della fuga, come appunto dicono i cocchieri che chiamano rimessa quella stanza terrena in cui ripongono le carrozze. Noi ben conoschiamo [sic] che sia un parlare non confaciente ai termini dell’arte scientifica e una non piccola improprietà il chiamar Tizio per Sempronio e Paolo per Giovanni ma, per facilitare l’universale intelligenza, ci troviamo obbligati di accomodare il nostro dire all’abuso comune, che oramai ha fatto legge per sempre e però ancora noi scriviamo i nomi fugherecci a sequela di quel che fa la piazza, chiamando fuga il titolo del componimento, fuga parimente il soggetto che la propone, fuga ancora la sua risposta e finalmente chiamiamo rimessa della fuga tutte le altre sue repliche e risposte. Ed ecco che per tal mezzo abbiamo ristabilito una generosa pace col Signore Abuso ma per altro molto restaci a ridire, lo che rimettiamo al giudizio del benigno lettore.
+
+=== parte1-c05-tersicore.u050 [heading] ed.109 pdf.140
+Articolo IV
+
+=== parte1-c05-tersicore.u051 [para] ed.109 pdf.140
+Del soggetto che propone la fuga e della diversità delle risposte dovute al medesimo
+
+=== parte1-c05-tersicore.u052 [para] ed.109 pdf.140
+Il soggetto che si propone in qualunque componimento dipende dall’idea del compositore ed è l’oggetto principale che regge tutta la macchina.
+
+=== parte1-c05-tersicore.u053 [para] ed.109 pdf.140
+Dalle proposizioni dei soggetti e talvolta dalle risposte mutabili per gl’intervalli, si distingue la differenza che trovasi da una fuga ad un’altra. Distinzione tale riducesi alle sei seguenti qualità.
+
+=== parte1-c05-tersicore.u054 [para] ed.109 pdf.140
+La prima della quali è la fuga secondo il tuono.
+
+=== parte1-c05-tersicore.u055 [para] ed.109 pdf.140
+La seconda è la fuga secondo gl’intervalli.
+
+=== parte1-c05-tersicore.u056 [para] ed.109 pdf.140
+La terza è la fuga reale.
+
+=== parte1-c05-tersicore.u057 [para] ed.109 pdf.140
+La quarta è la fuga più reale.
+
+=== parte1-c05-tersicore.u058 [para] ed.109 pdf.140
+La quinta è la fuga dei rovesci veri.
+
+=== parte1-c05-tersicore.u059 [para] ed.109 pdf.140
+La sesta è la fuga d’imitatione.
+
+=== parte1-c05-tersicore.u060 [para] ed.109 pdf.140
+D. La fuga secondo il tuono è quella che regola sé medesima e le sue risposte passando per le corde del tuono ed è la più adoprata e la più cognita di tutte le altre e, tutto che si scorgono il più delle volte alterate le sue risposte da alcune note che variano le distanze date nel proposto soggetto, non si considera per fuga falsa né irregolare, ma si tiene per giusta e perfetta, perché nutre sé stessa e conforta l’udito altrui colle corde del tuono eletto.
+
+=== parte1-c05-tersicore.u061 [para] ed.109 pdf.140
+N.B. Rimessa secondo il tuono approvata e sta magistralmente bene. Esempio:
+
+=== parte1-c05-tersicore.u062 [item] ed.109 pdf.140
+12. E. La fuga secondo gl’intervalli è quella che risponde naturalmente e senza veruno artifizio alla proposizione del soggetto e, quantunque spostata ella sia alla quarta o alla quinta, il Mi dice sempre Mi, il Fa dice sempre Fa.
+
+=== parte1-c05-tersicore.u063 [para] ed.109 pdf.140
+Sta e starà bene in eterno.
+
+=== parte1-c05-tersicore.u064 [para] ed.109 pdf.140
+F. Vi sono certi motivi che soffrono che la proposizione della fuga cominci colla fuga degl’intervalli. Esempio:
+
+=== parte1-c05-tersicore.u065 [para] ed.109 pdf.140
+N.B. Proposizione secondo il tuono.
+
+=== parte1-c05-tersicore.u066 [para] ed.109 pdf.140
+Dessi ancora qualche motivo o soggetto che soffre la fuga secondo il tuono e la fuga secondo gl’intervalli. In ogni caso sta al puro piacere del compositore l’adoprare tutte due quelle fughe nel medesimo componimento ed è virtù il saperle disporre a suo luogo in grazie della varietà nel modulare, per non far bugiardo il tuono nel quale è istituito il componimento.
+
+=== parte1-c05-tersicore.u067 [para] ed.109 pdf.140
+Dagl’esempi D, E, F vedesi chiaro che tali soggetti possono ricevere la fuga secondo il tuono e la fuga secondo gl’intervalli.
+
+=== parte1-c05-tersicore.u068 [para] ed.109 pdf.140
+Vi sono altri soggetti che non soffrono altra rimessa che la fuga degl’intervalli. Intorno a questo particolare è necessarissimo il narrare che l’Anno del Giubileo 1700 comparve a Roma un virtuoso anonimo spagnolo, quale discorrendo di musica col famoso Pelagatti[^19] gli propose un soggetto da rispondersi a uso di fuga.
+
+=== parte1-c05-tersicore.u069 [para] ed.110 pdf.141
+G. Soggetto proposto dall’Anonimo al Pelagatti.
+
+=== parte1-c05-tersicore.u070 [para] ed.110 pdf.141
+H. Risposta data dal Pelagatti alla proposizione dell’Anonimo.
+
+=== parte1-c05-tersicore.u071 [para] ed.110 pdf.141
+I. Ogni principiante accorda che la risposta del Pelagatti sia la risposta della proposizione che dimostra il presente esempio, ma non già la risposta alla proposizione del soggetto proposto dallo spagnolo. Questo virtuoso restò attonito nel vedere che un uomo di tanta fama come il Pelagatti non sapesse dare la risposta al soggetto da lui proposto a causa di non conoscere qual sia la fuga secondo gl’intervalli. E qual risoluzione prese il detto Virtuoso Anonimo per non fare una inciviltà? Alzò gli occhi al cielo in contrassegno di stupore, non contradisse, non approvò, non decise, tacque; guardò il Pelagatti, poscia sorridendo (senz’altre cerimonie) voltolli l’arista[^20] e andossene altrove.
+
+=== parte1-c05-tersicore.u072 [para] ed.110 pdf.141
+K. Replicasi la proposizione della fuga del Virtuoso Anonimo.
+
+=== parte1-c05-tersicore.u073 [para] ed.110 pdf.141
+L. Si dimostra la vera risposta di detta fuga secondo gl’intervalli colla quale volendosi condurre giustamente nel tuono non puossi rispondere altrimenti.
+
+=== parte1-c05-tersicore.u074 [para] ed.110 pdf.141
+N.B. Altra fuga secondo gl’intervalli che conduce alla quarta del tuono.
+
+=== parte1-c05-tersicore.u075 [para] ed.110 pdf.141
+M. Proposizione di altra fuga importante a intendersi.
+
+=== parte1-c05-tersicore.u076 [para] ed.110 pdf.141
+N. Risposta alla detta fuga secondo il tuono.
+
+=== parte1-c05-tersicore.u077 [para] ed.111 pdf.142
+O. Risposta alla detta proposizione secondo gl’intervalli.
+
+=== parte1-c05-tersicore.u078 [para] ed.111 pdf.142
+Direbbesi quasi assolutamente che la detta fuga secondo gl’intervalli non sia tanto cognita nemmeno in oggi, quanto è cognita comunemente alla turba dei compositori la fuga secondo il tuono, perché la prima volta che incontrasi a vederne l’uso chi non ne sa la regola apre bocca, e spropositando dice: «È un massimo errore il rimettere in tal guisa la fuga. E ciò sia vero; la prima nota di quella rimessa è fuori di tuono».[^21]
+
+=== parte1-c05-tersicore.u079 [para] ed.111 pdf.142
+Uno scioccherello di natura tale che non sa quel che dica (a causa di non sapere ancora tutte le regole) debbe esser fatto caritatevolmente capace da chi le sa. Ma se dopo aver udite le ragioni, e veduti gli esempi e del Palestina e di altri classici, come il Morales, Cifra, Asola, Vittoria, Stefani, volesse non ostante persistere a contradire, a condannare e a sostenere che la fuga degl’intervalli è un errore musicale, sia pur lasciato cuocersi nel suo brodo e paragonisi a quei ciechi che sostener volessero che il sole faccia buio.
+
+=== parte1-c05-tersicore.u080 [para] ed.111 pdf.142
+La quinta della quinta, cioè la nona, non è (come giudica il volgo) corda fuori del tuono, ma solamente remota e nel fugare e modulare è meravigliosa.
+
+=== parte1-c05-tersicore.u081 [para] ed.111 pdf.142
+«Il non creder nulla è errore al pari del credere tutto», che però dice il nostro Lippi[^22] nel suo poema:
+
+=== parte1-c05-tersicore.u082 [para] ed.111 pdf.142
+E sì trova talun, ch’è sì capone,
+
+=== parte1-c05-tersicore.u083 [para] ed.111 pdf.142
+Che ad una cosa che si tocca e vede,
+
+=== parte1-c05-tersicore.u084 [para] ed.111 pdf.142
+E che di più l’afferman le persone,
+
+=== parte1-c05-tersicore.u085 [para] ed.111 pdf.142
+Vuol essere ostinato, e non la crede.
+
+=== parte1-c05-tersicore.u086 [para] ed.111 pdf.142
+Un’altro è poi sì tondo e si minchione,
+
+=== parte1-c05-tersicore.u087 [para] ed.111 pdf.142
+Che se le beve tutte, e a ognun dà fede
+
+=== parte1-c05-tersicore.u088 [para] ed.111 pdf.142
+E ci son uomin tanto babbuassi,
+
+=== parte1-c05-tersicore.u089 [para] ed.111 pdf.142
+Che crederebbon che un asin volassi.
+
+=== parte1-c05-tersicore.u090 [item] ed.111 pdf.142
+13. La fuga reale è quella che risponde replicando all’ottava sopra o all’ottava sotto la proposizione anteriormente udita. Non occorre esempio.
+
+=== parte1-c05-tersicore.u091 [item] ed.111 pdf.142
+14. La fuga più reale è quella che replica esattamente la proposizione già udita nell’istesse corde.[^23] Non occorre esempio.
+
+=== parte1-c05-tersicore.u092 [item] ed.111 pdf.142
+15. La fuga de’ rovesci veri vedesi all’Art. II del Cap. IV.
+
+=== parte1-c05-tersicore.u093 [item] ed.111 pdf.142
+16. La fuga di imitazione è quella che replica il soggetto nelle corde della seconda, della terza, della sesta e della settima del dato tuono. Non occorre esempio, perché il cattivo esempio manda all’Inferno chi lo dà e chi lo seguita.
+
+=== parte1-c05-tersicore.u094 [para] ed.111 pdf.142
+Questa sorte di repliche o sieno rimesse di fughe false si trovano nelle opere di chi compone a orecchio e tale abuso chiamasi un’estrema miseria musicale, degna di essere prodotta in luce solamente da un compositore di poca idea e che in genere di musica sia povero quanto un topo.
+
+=== parte1-c05-tersicore.u095 [para] ed.111 pdf.142
+N.B. Quando la fuga è proposta in tuono di terza maggiore, osservasi che le risposte della quarta e della quinta mantengono i loro intervalli secondo il dato tuono ma, ammettendosi le fughe d’imitazione, cantano in terza minore. Viceversa se le fughe proposte sono in tuono di terza minore, le risposte o repliche delle fughe d’imitazione sono in terza maggiore. Concludiamo però che (essendo queste imitazioni irregolari e non confacienti ai tuoni né ai semituoni proposti nel soggetto principale) la loro medesima inosservanza le dichiara fughe false, cioè da non adoprarsi per riportarne applauso dagl’intelligenti.
+
+=== parte1-c05-tersicore.u096 [centered] ed.112 pdf.143
+Eccezione
+
+=== parte1-c05-tersicore.u097 [para] ed.112 pdf.143
+Nel progresso di un lungo ricercare, dopo aver date le principali risposte al soggetto proposto dalla guida, si può rispondere per tutte le altre corde ordinarie dell’ottava del dato tuono, cioè 1, 2, 3, 4, 5, 6, 7, 8, senza temere di niuna condanna o tassa giudiciaria e meno pecuniaria. Il fatto sta nel preparare e dispor bene loro la strada. Licenza tale concedesi solamente nella bandita ricercaresca,[^24] in grazia della varietà avvenga che il ricercare per sé stesso è mendico di colori e ristretto all’osservanza dei tuoni che hanno corti confini, a differenza degli altri componimenti, ne’ quali il pratico moderno si regola colla divisione essenziale del tuono considerandolo di terza maggiore o minore, e perciò (secondo molti) due sono principalmente i tuoni.
+
+=== parte1-c05-tersicore.u098 [para] ed.112 pdf.143
+Le altre divisioni consistono in differenze accidentali. Per la qualcosa il compositore non si obbliga per ordinario all’esatta e rigorosa osservanza del tuono eletto, ma scorre libero e vaga dove più lo guida il talento, mescolando il diatonico, il cromatico e l’enarmonico. Ma nella fuga vera e nel capriccio concertato (che per sé stessi sono assai ricchi di colori, d’idee e d’entusiasmi) non debbe uscire dalle rimesse buone e regolari, quali sono secondo il tuono, secondo gl’intervalli, all’ottava, alla quinta, alla quarta, all’unisono e sue replicate. Giusto poi al giudizio e il gusto di ciascheduno a chi riesce bene e chi male.
+
+=== parte1-c05-tersicore.u099 [heading] ed.112 pdf.143
+Articolo V
+
+=== parte1-c05-tersicore.u100 [centered] ed.112 pdf.143
+Della fuga vera con un soggetto solo
+
+=== parte1-c05-tersicore.u101 [para] ed.112 pdf.143
+La fuga vera con un soggetto solo richiede tutta l’osservazione, sì del tuono intrapreso, sì del buon ordine nella modulazione, sì intorno alle risposte, sì alle repliche seguendo i precetti precedentemente dati in quest’opera. Procurerassi ancora che i contrappunti che si pongono sopra o sotto al soggetto non sieno insignificanti né note infilzate per solo ripieno ma bensì a proposito di quel che trattasi. L’istesso si osserverà in tutte le altre minuzie che intervengono in detto componimento, a misura de’ precedenti avvertimenti.
+
+=== parte1-c05-tersicore.u102 [para] ed.112 pdf.143
+P. Esempio della fuga vera con un soggetto solo di Gallario Riccoleno.[^25]
+
+=== parte1-c05-tersicore.u103 [para] ed.112 pdf.143
+(24) Nell’ambito del ricercare.
+
+=== parte1-c05-tersicore.u104 [heading] ed.119 pdf.150
+Articolo VI
+
+=== parte1-c05-tersicore.u105 [centered] ed.119 pdf.150
+Della fuga a più soggetti
+
+=== parte1-c05-tersicore.u106 [para] ed.119 pdf.150
+Certi semplicissimi discorritoridi musica vorrebbero dare ad intendere a loro clienti che sia più facile comporre la fuga vera con più soggetti che condurla a fine con un soggetto solo. Problema tale non è da disputarsi, avvengaché sia molto più difficile a saper guidare tre o quattro cavalli che uno solo. Testimone di questa verità siane Fetonte;[^26] egli (se potesse parlare) direbbe che l’inesperta sua mano fu vinta da Piròo, Eòo, Eto e Flegone,[^27] quali fuggendo fuori di strada discesero fino sotto al cielo della Luna, onde approssimato che fu alla Terra il carro del Sole abbruciava ogni qualunque cosa del mondo. Perloché sdegnatosi Giove saettò il temerario figlio del Sole e di Climene ninfa, dal quale, abbandonatisi i freni, cadde in Po e quivi tirò l’aiolo.[^28] Scorgesi dal pensiero falso insinuato da quei deboli discorritori a’ loro clienti che il fato di Fetonte gli spaventa, poiché in vece d’insegnar loro a guidare con maestria l’apollineo cocchio sulle sfere musico-pratiche, gli confortano a cavalcare, senza sferza e senza sproni, il solo cavallaccio spallato dell’infingardia, per andare con esso a visitare il poco illustre e manco reverendo Conservatorio dell’Asinorum Valle,[^29] dove incessantemente cantasi da quegli accidiosi abitatori:
+
+=== parte1-c05-tersicore.u107 [para] ed.120 pdf.151
+O donna infingarda madre de tristi
+
+=== parte1-c05-tersicore.u108 [para] ed.120 pdf.151
+Tu entrasti in questo corpo e mai uscisti.[^30]
+
+=== parte1-c05-tersicore.u109 [para] ed.120 pdf.151
+Corre publica voce e fama che uno de’ sopradetti consiglieri mezzo convertito, allontanatosi da tale strana opinione, conferisse a’ suoi camerati la seguente degradazione: «Solo si sta male, in due bene, in tre meglio, in quattro male, in cinque peggio e in sei pessimamente». Giudicasi però, da diversi cervelli musicalmente ingegnosi, che quel mezzo convertito discorritore (che non ne sapeva ancora tanta per suo consumo) dicesse bene ma non frizzasse, poiché collo studio e coll’ingegno conducesi a fine ogni qualunque impegno ottimamente, pensò chi pronunziò la seguente sentenza:
+
+=== parte1-c05-tersicore.u110 [para] ed.120 pdf.151
+A gloria non si va senza fatica.[^31]
+
+=== parte1-c05-tersicore.u111 [heading] ed.120 pdf.151
+Articolo VII
+
+=== parte1-c05-tersicore.u112 [centered] ed.120 pdf.151
+Altre precauzioni che occorrono prendersi nelle fughe a più soggetti
+
+=== parte1-c05-tersicore.u113 [para] ed.120 pdf.151
+Chiunque saprà e vorrà arricchire le sue fughe con più e diversi soggetti, prima osserverà le medesime precauzioni date all’Art. II del presente Cap. Dovrà poi darsi maggior pena che a farla con un soggetto solo, avvengaché i soggetti minori devono combinare sopra e sotto al soggetto principale della fuga proposto in primo luogo, e questo è un obbligo fisso, poiché, se non occorresse osservare particolarità tale, potrebbesi produrre in una sola fuga centomila soggetti e proseguire con essi in saecula saeculorum, ma vanamente e senza conchiuderne niuno. Tal modo di fare sarebbe un comporre fugato ma non sarebbe mai una fuga vera.
+
+=== parte1-c05-tersicore.u114 [para] ed.120 pdf.151
+Occorre ancora che i detti soggetti abbiano spazio sufficiente per far il loro congresso uno per volta a solo a solo. Oltrediché dovrassi osservare di situargli in modo tale, accioché non si confondano uno coll’altro, procurando che gli uditori abbiano prima inteso distintamente il loro tenore, lo che può facilmente farsi in principio di fuga, quando le parti cantano o a solo, o a due, cioè poche per volta.
+
+=== parte1-c05-tersicore.u115 [para] ed.120 pdf.151
+Si procuri ancora, con tutta la possibile diligenza, di colorire differentemente uno dall’altro ciascuno di quei soggetti che si ponessero in una fuga, poiché a fargli tutti di un colore non sarebbe percettibile agl’ascoltanti la differenza che fosse dall’uno all’altro.
+
+=== parte1-c05-tersicore.u116 [para] ed.120 pdf.151
+N.B. Per colori intendiamo di voler dire non solo della diversità che debbe essere nelle figure musicali, ma ancora della varietà necessaria a ritrovarsi negli andamenti di essi soggetti. Altrimenti facendo sarebbe un comporre simile al dipingere degli imbiancatori da muraglie.
+
+=== parte1-c05-tersicore.u117 [para] ed.120 pdf.151
+È molto pericolosa e facilissima cosa in occasione di far fughe con diversi soggetti che riesca prolisso il componimento, particolarmente se il soggetto principale della fuga fosse largo, nel qual caso dovrassi fare meno accoglienza ai soggetti minori, essendo stimata virtù riservare alle volte qualche strale nella faretra. Qualunque (benché eccellente) oratore che col suo dire trapassi i limiti del dovere corre rischio di stancare infin le panche, nonché gli ascoltatori.
+
+=== parte1-c05-tersicore.u118 [para] ed.120 pdf.151
+Q. Esempio della fuga vera a quattro soggetti di Sgranfione Miniacci.[^32]
+
+=== parte1-c05-tersicore.u119 [centered] ed.132 pdf.163
+Avvertimento importantissimo da osservarsi nel far la fuga vera
+
+=== parte1-c05-tersicore.u120 [para] ed.132 pdf.163
+Abbiamo più volte udito dire da diversi virtuosi musico-pratici, intelligentissimi del procedere della fuga vera, che il di lei modello esser debbe una statua di candido marmo sopraffinemente scolpita rappresentante una persona formata con ottima perfezione,[^33] dissero oltre di ciò d’aver veduto molte fughe, che se si fossero chiamate mostruose Sfingi[^34] si sarebbero lodate, poiché le Sfingi sono regolarmente ben disegnate, ma volendosi fare un giusto parallelo, doveasi in vece di fughe vere chiamarle streghe indiavolate, perché portano un occhio nel sincipite e l’altro nell’occipite,[^35] le gambe a’ luoghi delle braccia e viceversa le braccia a luoghi delle gambe, la faccia senza naso e senza bocca, oppure smisuratamente larga e situata nella collottola o nello stomaco ecc. Talmente che i surriferiti maestri peritissimi nell’arte scientifica e degni di fede, hanno dichiarato gli artefici di simili fughe stroppiate, compositori chimerici,[^36] onde per tale asserzione non debbe ponersi in dubbio quel divulgato proverbio dei peripatetici che dice: «Unicuique perito in arte sua credendum est».[^37]
+
+=== parte1-c05-tersicore.u121 [para] ed.132 pdf.163
+Lo statuario, o per dir meglio il compositore di musica che vuol fare la fuga vera (a seconda degl’avvertimenti de’ virtuosi sublimi), dovrà dunque guardarsi di non cadere in simili traslazioni e procurerà di collocare sul corpo della fuga tutte quelle materie che la compongono, in quella guisa istessa appunto, che furono ammirabilmente collocate sul corpo umano tutte le ben disegnate membra dal grande Architetto dell’Universo.
+
+=== parte1-c05-tersicore.u122 [para] ed.132 pdf.163
+Già pare che abbastanza abbiamo parlato in tal genere, pur nondimeno stimiamo bene (per fare un opera pia musico-armonica) d’arrischiarsi a dire agli osservatori delle belle arti che in musica compongono, di colorire, di scolpire (cioè di dare la debita espressione), d’architettare e musicalmente disegnar bene i loro componimenti, conformandosi più che sia possibile alle pitture, alle statue e all’architetture di Michel Angiolo il Divino, avvengaché elle sieno eterni, inalterabili modelli di un perfetto sapere. Si ricordino pure i predetti osservatori di scrivere fralle annotazioni de’ loro studi, che a quelle statue non occorrono indorature, come a quelle di carta pesta o di cenci ingessati che furono una volta e cento mila e più volte rifritti per far parata a nolo[^38] ne’ funerali sontuosi, o pure (mutandis [mutatis] mutandis) nelle feste baccanalesche e, qualche altra volta, per servire di lucernieri o di candelabri a una quantità di illuminazioni lugubri o festive. E perché si dà il caso che gli statuari cenciaioli o i compositori ferravecchi non intendono tanto da conoscere le stroppiature delle loro befane[^39] e, non sapendo disegnare abbastanza per rassettare, risolvono di ricoprirle con fronzoli e tranelli[^40] inorpellati di ori falsi. Ma (viva Dio) fanno sempre peggio, avvengaché, secondo Catullo, «inaurata statua pallidior».[^41]
+
+=== parte1-c05-tersicore.u123 [para] ed.133 pdf.164
+E Plauto insegna: «Poliri, expoliri, pingi, fingi»,[^42] onde per rendere la dovuta perfezione ai componimenti bisogna studiar e affaticarsi per far del suo e non rubare quel d’altri. In somma (per conclusione di questo capitolo) diciamo che chiunque componga e non sappia fare la fuga vera, con tutti i dommi [dogmi] da noi in quest’opera descritti e dimostrati cogli esempi secondo i decreti de’ nostri suprasublimissimi autori, avrà l’onore di essere considerato dai periti dell’arte scientifica un mostro musicale e resterà escluso dalla setta de’ Compositori Supremi,[^43] quantunque applauditi fossero i suoi deboli entusiasmi da quei giudici che in «umbra musices sedent».[^44]
+
+# FOOTNOTES
+
+[1] Allude ai Centauri, a Castore e Polluce, a Teseo e ad altri semidei.
+
+[2] Antica città del Nord dell’Arabia, gemella di Petra.
+
+[3] Virgilio [Aeneidos, I, 417: «Profumano di fresche ghirlande».]
+
+[4] «Riguardo al titolo e non alla sostanza».
+
+[5] Archimandrita: superiore di un convento o di una congregazione della chiesa orientale.
+
+[6] Fugazzasuona in Toscana favella focaccia o schiacciata di panecrudo e cotta sulla brace.
+
+[7] Sembra essere un nome di fantasia.
+
+[8] Sannazzaro. [IACOPO SANNAZARO,Arcadia di Messer Giacomo Sannazaro, prosa 10, In Vinegia, appresso Gabriel Giolito De Ferrari, 1549 e riedizioni.]
+
+[9] TOMMASO D’AQUINO, Summa Theologica, Dissertazione I, Articolo III. «La fuga è l’avversione dal male».
+
+[10] 1 Corinzi, XV, 44: «Seminatur corpus animale / surget corpus spirituale». «Si semina in corpo animale e risorgerà in corpo spirituale».
+
+[11] ARISTOTELE, Analitici primi, I, 1.
+
+[12] Petrarca parlando di Aristotele.
+
+[13] Nel senso di rigoroso e senza elementi superflui.
+
+[14] Giovanni Marco Rutini (1723-1797), fiorentino, allievo di p. Martini e forse anche di Veracini, in una lettera indirizzata a padre Martini del 28 giugno 1763, scrive: «[...] L’altro giorno essendo andato dal Sig.r Veracini mi fece un lungo discorso di ricercari, dicendomi che chi non gli sa fare, non sa comporre, io rimasi freddo, non accendeva ne pur l’idea, supplico dunque V: R: quando mi onorerà di farmi copia quelle fughe, che ci mescoli qualche ricercare, e m’informi se vi sono regole diferente da quelle della fughe». Bologna, Museo Internazionale e biblioteca della musica (I.8.107). Cfr. ANNE SCHNOEBELEN, Padre Martini’s collection of letters in the Civico Museo Bibliografico in Bologna. An annotated index, New York, Pendragon Press, 1979. Altre lettere a p. Martini che contengono riferimenti a Veracini si trovano ai nn. 3566, 3567, 4529, 5410, 5412, 5414, 5415.
+
+[15] A uno di questi ricercari si riferisce probabilmente Niccolò Valenti fiorentino in due lettere indirizzate a padre Martini rispondendo alla sua richiesta di procurargli delle musiche di Veracini. Cfr. A.SCHNOEBELEN, op. cit., n. 5412 dell’8 luglio 1760: «Includo il Crucifixus del Sig.re Veracini procurando di starli attorno per staccare qualche altra cosa» e n. 5414 del 23 agosto 1760, nella quale menziona anche le Dissertazioni sopra l’Opera V del Corelli: «Questa sera, oppur domani parte da qui il Sig.re Giovanni Manzuoli, quale si porta à codesta volta, a cui hò consegnato le Dissertazioni sopra l’opera quinta del Corelli fatte dal Sig.re Francesco Veracini […]. La prego darmi qualche notizia se abbia ricevuto il Crucifixus del Sig.re Francesco Veracini».
+
+[16] Pandette: raccolte di leggi e sentenze, qui nel senso di trattati musicali.
+
+[17] GIAMBATTISTA GUARINI, Il Pastor fido, atto I, Venezia, Presso G. Battista Bonfadino, 1590.
+
+[18] Sono i rapporti tonali del soggetto e della risposta derivati dalla divisione dell’ottava.
+
+[19] Pelagatti. Nome alterato in ossequio di chi lo porta. [Musicisti non individuati.]
+
+[20] Arista. est quoddam edulium [ossia la schiena].
+
+[21] Passo illeggibile.
+
+[22] Lorenzo Lippi Fiorentino. Celebre pittore e autore del Malmantile riacquistato. L’anagramma del suo nome è Pelone Zipoli: Opera rarissima. [Anagramma imperfetto. LORENZO LIPPI,Il Malmantile racquistato, canto 5, 1-8, Firenze, Stamperia di G. T. Rossi, 1676]. Capone: uomo ostinato.
+
+[23] Ossia all’unisono.
+
+[25] Anagramma puro. [Si tratta dell’anagramma di Arcangiolo Corelli. La fuga in questione è stata scoperta da Mario Fabbri presso il Conservatorio di Firenze nel 1963: MARIO FABBRI, Tredici ignote composizioni attribuite a Corelli in due manoscritti di Firenze e di Assisi, «Accademia musicale chigiana», XX, 1963, pp. 25-42. L’attribuzione è incerta. Il soggetto è simile a quello del penultimo Allegro del Concerto op. VI, n. 1 di Corelli e a quello dell’Hallelujah del Messiah di Haendel. Si veda l’edizione critica in ARCANGELO CORELLI, Gesammtausgabe der musikalische Werke, vol. V, Werke ohne Opuszahl, a cura di Hans Joachim Marx, Köln, Arno Volk Verlag, 1976, pp. 82-85 (Anh. 15). Alcune ipotesi sull’attribuzione e una minuta analisi si trovano in THOMAS WALKER, Due apocrifi corelliani, in Nuovissimi studi corelliani. Atti del congresso internazionale (Fusignano 4-7 settembre 1980), a cura di Sergio Durante e Pierluigi Petrobelli, Firenze, Olschki, 1982, pp. 381-401:390-397. Si vedano anche: RALPH LEAVIS, Three impossible Handel borrowings, «The Musical Times», vol. 123, n. 1673, Jul. 1982, pp. 470-471; JOHN WALTER HILL, The Life and Works of Francesco Maria Veracini, Ann Arbor, UMI Research Press, 1979; LUCA TUTINO,Procedimenti tematici nei fugati delle sonate a tre, in Studi Corelliani, V. Atti del Quarto Congresso Internazionale (Fusignano 4-7 settembre 1986) sotto il patrocinio della Società Italiana di Musicologia, a cura di Pierluigi Petrobelli e Gloria Staffieri, pp. 109- 121:118-120.
+
+[26] Fetonte. Vedi in Ovidio Metamorfosi I, Lib. II.
+
+[27] Nomi de’ cavalli del carro del Sole.
+
+[28] Tirar l’aiolo. Metafora che val morire. [L’aiolo è la rete che viene tesa sull’aia per catturare gli uccelli.]
+
+[29] Asinorum valle. Conservatorio notissimo. [Assonanza con Lachrimarum valle.]
+
+[30] Autore non identificato.
+
+[31] Proverbio popolare italiano.
+
+[32] Sgranfione Miniacci. Anagramma puro. [Si tratta dell’anagramma quasi perfetto di Francesco Geminiani. La fuga, presumibilmente dello stesso Veracini, è basata su tre dei quattro soggetti della ‘fuga mostruosa’ analizzata criticamente nel Cap. VI.]
+
+[33] Vedasi per esempio la statua di Cristo Salvator Nostro accanto all’altar maggiore della Minerva di Roma. [Allude forse alla statua del Redentore di Michelangelo.]
+
+[34] La Sfinge è un mostro appresso i tebani, il di cui capo e le mani sono di ragazza, il corpo di cane le ali di uccello, la voce d’uomo, le unghie di leone, e la coda di drago. Il nome di Sfinge significa ancora enimma o allegoria oscura e difficile a risolvere. Ma nel nostro caso puossi dichiarare componimento malfatto, falso e insignificante. (35) Termini medici indicanti rispettivamente la metà superiore, l’osso frontale e la regione posteriore, media e inferiore del cranio.
+
+[36] Chimera è un monte nella Licia, che vomita fiamme come l’Etna in Sicilia. Nel caso che siamo figurasi che la chimera sia il fumo che fanno quei fogli di musica de’ quali si fabbricano i fuochi di gioia chiamati […] che a forza di polvere vanno alle stelle. Non ascriverassi a gran danno la perdita di quella musica chiamata totalmente moderna, che avrà per giusta legge l’istesso fato della sopradetta musica chimerica, per l’inosservanza del VII precetto [Non rubare.] sia per furto, o per rapina, sia per imperizia o per negligenza.
+
+[37] «Cuilibet in arte sua perito credendum est». «Ogni esperto merita fiducia nella sua arte».
+
+[38] Dare o prendere a nolo: ossia fare imprestanza di qualsivoglia cosa con interesse.
+
+[39] Befane, figure malfatte overo fantocci fatti di cenci che si portano in giro per la città (con granate o fiaccole accese, con rumore di corni di terra, di vetro o di osso, con tamburi e strida della canaglia) la quinta sera di gennaio per contrassegno del principio di Carnevale di Firenze.
+
+[40] Fronzoli o tranelli. Galani nostri e altri ornamenti soliti portarsi dalle donne per farsi credere di buon gusto, poiché belle già sono e apprezzatissime infin dagli orbi, o sien ciechi.
+
+[41] CATULLO,Carmina, Libro III, 81:«inaurata pallidior statua»: «Più pallido di una statua dorata».
+
+[42] PLAUTO,Poenulus, atto I, scena 2, v. 11: «Pulire, ripulire, abbellire, trasformare».
+
+[43] «Sectam eam non appellari, quae dogmata non habet». Laerzio [DIOGENE LAERZIO, Vitae philosophorum, Proemium III:«Non venga definita scuola quella che non possiede principi dottrinali».]
+
+[44] Derivato ironicamente da Luca,1, 79: «In umbra mortis sedent».

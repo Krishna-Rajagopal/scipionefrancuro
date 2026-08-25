@@ -1,0 +1,1476 @@
+# parte2-c11-minerva  MINERVA — Cronichetta  (374 units, 175 fn)
+
+
+=== parte2-c11-minerva.u001 [heading] ed.205 pdf.236
+MINERVA
+
+=== parte2-c11-minerva.u002 [heading] ed.205 pdf.236
+Cronichetta
+
+=== parte2-c11-minerva.u003 [heading] ed.205 pdf.236
+ovvero
+
+=== parte2-c11-minerva.u004 [heading] ed.205 pdf.236
+Memorie musicali.
+
+=== parte2-c11-minerva.u005 [heading] ed.205 pdf.236
+Ragionamento importantissimo,
+
+=== parte2-c11-minerva.u006 [heading] ed.205 pdf.236
+la lettura del quale non debbe
+
+=== parte2-c11-minerva.u007 [heading] ed.205 pdf.236
+trascurarsi da chiunque
+
+=== parte2-c11-minerva.u008 [heading] ed.205 pdf.236
+musica studia
+
+=== parte2-c11-minerva.u009 [para] ed.205 pdf.236
+Abbiamo stimato, se non affatto utile almeno piacevole, il dare qualche breve notizia delle avventure musicali e riferire in qual modo così bella scienza ed arte, dopo essere per lungo tempo vissuta, sia di poi morta, seppellita e posta in oblìo, e quindi poco avanti che a’ nostri giorni resuscitata e ora sta godendo una vita più gloriosa e più gioconda che mai.
+
+=== parte2-c11-minerva.u010 [para] ed.205 pdf.236
+Leggesi che Jubal facendo attenzione al battere de’ martelli sull’incudine di Tubal suo fratello (fabro di mestiero) cominciasse a dare il tempo e la diversità de’ tuoni alla musica, per la qual cosa non è meraviglia se, essendo detti i tuoni figli del ferro e del fuoco, sieno poi stati padri di discordie di dispareri e d’opinioni tanto diverse tra seguaci dell’arte.
+
+=== parte2-c11-minerva.u011 [para] ed.205 pdf.236
+Era talmente applaudito il canto che da Jubal prese il suo corso nel mondo che egli meritò di essere chiamato padre de’ cantanti e, proseguendo un così bel diletto la sua intrapresa carriera che, ora crescendo, ora mantenendosi ed or talvolta scemando, è finalmente giunta dove intenderemo.
+
+=== parte2-c11-minerva.u012 [para] ed.205 pdf.236
+Anco nel Diluvio Universale fu rispettata la musica poiché nell’arca, per somma providenza ordinata e fatta da Noè, si salvò in lui stesso e nella sua famiglia il genere umano, le specie delle bestie e con esse fu preservata la musica nella persona di Cam,[^1] il quale insegnò a cantare a Mesraimo suo figlio. Cessato il diluvio e ricominciata la ricchezza nelle procreazione degl’uomini, Cam e Mefraimo andavano cantarellando per l’Egitto a fine di propagare l’arte del canto (tal quale ella fosse) a loro descendenti.
+
+=== parte2-c11-minerva.u013 [para] ed.205 pdf.236
+Mercurio che fra gli egizi si deliziava, formò uno strumento di quattro corde i di cui suoni intuonavano Do, Re, Mi, Fa e chiamollo testudo, a riverenza della quattro zampe colle quali, con tutta saviezza, si movono le testuggini, animaletti non dispregevoli, anzi accarezzabilissimi il venerdì e il sabato,[^2] amati da Mercurio in occasione di cibarsene in ogni qualunque tempo. Questa testuggine mercuriale pervenuta dall’Egitto in mano de’ greci (savi cultori, augumentatori e raffinatori non solo delle scienze e dell’arti già trovate, ma ancora inventori di molte più) meritò l’attenzione di quei magnanimi ingegni. Esaminatasi per tanto da Pittagora la suddetta testuggine filosofò la ragione del suono, onde si pose a fare un nuovo strumento e nominollo cetra. Strumento tale fu formato colla capacità di maggior distribuzione di corde, affine di riempire quei gradi sonori, che tra una corda e l’altra mancavano alla testuggine. Accordatesi quindi di grado in grado da Pittagora le stesse corde e adattate a quelle gentilmente l’estremità dell’unghie delle mani, udì (fra gli altri suoni) ferirsi le orecchie più che mai dalla dolce perfezione della diapason e, figurandosi che ella fosse il ritratto in piccolo della prima della dette corde, ne aggiunse altre infino al numero di quindici o sedici a degradata proporzione più sottili. Dopo di ciò accordatele a seconda di quel che a lui dettava la perfezione del suo udito, ricavò da ognuna di loro la sopra diapason corrispondente alla serie delle prime otto corde con grandissimo suo piacere e contento. E molto più egli seppe filosofare poiché, oltre al consono e al dissono, trovò il vero luogo de’ tuoni e de’ semituoni sì naturali che accidentali e formò in caratteri greci il diesis e il bimolle, quello chiamollo lemma e questo mennon. Quel massimo filosofo nell’accordare la sua cetra adoprò il giudizio datoli dall’assessore della musica chiamato Messer Orecchio Testa Fresca e, quantunque la sua scola fosse studiosissima di tutto ciò che può cadere sotto la forza delle proporzioni del numero, renunziò alle riflessioni arimmeticali e fece uso solamente di quel tanto che dall’udito gli fu approvato.
+
+=== parte2-c11-minerva.u014 [para] ed.206 pdf.237
+Frutto è dell’onnipotenza divina l’aver disposto il tutto «in mensura numero et pondere»[^3] che, se ciò non fosse, tutto ritornerebbe al kaos, alla confusione. Trovasi però che tralle cognizioni che ella concede al genere umano abbia riservata all’eterna sua mente l’imperscrutabilità di un numero ben grande di cose, tralle quali viene in proposito nostro il dire, che non è stato mai possibile né agli arimmetici né a’ geometri né secondo la natura né secondo l’arte di trovare il rotondo sferico, il quadrato nel circolo, la linea uguale alla costa, la longitudine del mare né il moto perpetuo ecc. E l’istessa impossibilità avrebbesi sempre incontrata nella musica se Pittagora non avesse rinunziato alle misure artifiziali inserite nell’arimmetica, nella geometria, nell’algebra e nella cabala, invece di far ricerca nelle misure sonore naturali inserite fin da principio nella musica «a Patre luminum».[^4]
+
+=== parte2-c11-minerva.u015 [para] ed.206 pdf.237
+E chi potrà mai dubitare che la musica sia scesa a noi di colassù? Lo dice Dio nelle Sacre Carte, a Giob: «Quis enarrabit coelorum rationem, et concentum coeli quis dormire faciet?»[^5]
+
+=== parte2-c11-minerva.u016 [para] ed.206 pdf.237
+Aristosseno musico e filosofo antico e savio, che ha dottamente scritto in musica dice che a due cose spetta il giudizio degl’intervalli musicali: all’udito e all’intelletto. L’udito giudica della loro grandezza e l’intelletto contempla la loro forza. Intorno all’udito basta il giudizio che ne porge Messer Orecchio, ma per contemplare la forza degl’intervalli è necessario fare osservazione intorno quelle cose che in un udir musica muovono i sensi, quali per lo più consistono nell’espressione e nel gusto. Queste due cose sono difficilissime a impararsi da chi non ha indole dalla Madre Natura, le orecchie piccole e bene accordate e che non va cercando stravaganze.
+
+=== parte2-c11-minerva.u017 [para] ed.206 pdf.237
+Ora nel caso che qui siamo, vedesi che la natura creò segretamente le differenze piacevoli o dispiacevoli tra il consono e il dissono. Accordasi che l’arimmetica misurasse quel che ella non poté creare, ma misurò il già creato: lo qual computo non serve a nulla a sapersi dai compositori né da sonatori musicali, essendo per loro una scienza inutile perché molto diversa dalla pratica armonicosonora.
+
+=== parte2-c11-minerva.u018 [para] ed.206 pdf.237
+Sieguono i nomi che Pittagora diede alle corde della sua cetra. Noi non vorrebbamo trascrivergli, primo, perché se ne trovano pieni i libri e poi per timore di non far paura ai bambini, se mai udissero pronunziargli, ma per sodisfare chiunque avesse l’inutile curiosità di udirne il suono in lingua greca, gli registriamo per filo e per segno:
+
+=== parte2-c11-minerva.u019 [item] ed.206 pdf.237
+1. Proslambanomenos. Idest assumpta, addita, acquisita. Alamire.
+
+=== parte2-c11-minerva.u020 [item] ed.206 pdf.237
+2. Hypate hypaton. Seguente delle principali. Bemi.
+
+=== parte2-c11-minerva.u021 [item] ed.206 pdf.237
+3. Parhypate hypaton. Seguente delle principali. Csolfaut.
+
+=== parte2-c11-minerva.u022 [item] ed.206 pdf.237
+4. Licanos hypaton. Disgiunte dalle principali. Delasolre.
+
+=== parte2-c11-minerva.u023 [item] ed.206 pdf.237
+5. Hypatemeson. Principale delle medie. Elami.
+
+=== parte2-c11-minerva.u024 [item] ed.206 pdf.237
+6. Parhypatemeson, Prossima alla prima delle medie. Ffaut.
+
+=== parte2-c11-minerva.u025 [item] ed.206 pdf.237
+7. Lycanosmeson. Disgiunta delle medie. Gsolreut.
+
+=== parte2-c11-minerva.u026 [item] ed.206 pdf.237
+8. Mese. Media. Alamire.
+
+=== parte2-c11-minerva.u027 [item] ed.206 pdf.237
+9. Paramese. Prossima delle medie. Befa.
+
+=== parte2-c11-minerva.u028 [item] ed.206 pdf.237
+10. Tritediezeugmenon. Terza delle disgiunte. Csolfaut.
+
+=== parte2-c11-minerva.u029 [item] ed.206 pdf.237
+11. Paranete diezeugmenon. Appresso l’ultima delle disgiunte. Delasolre.
+
+=== parte2-c11-minerva.u030 [item] ed.207 pdf.238
+12. Netediezeugmenon. Estrema delle disgiunte. Elami.
+
+=== parte2-c11-minerva.u031 [item] ed.207 pdf.238
+13. Trite hyperboleon. Terza dell’eccellenti. Ffaut.
+
+=== parte2-c11-minerva.u032 [item] ed.207 pdf.238
+14. Paranetehyperboleon. Prossima dell’eccellenti. Gsolreut.
+
+=== parte2-c11-minerva.u033 [item] ed.207 pdf.238
+15. Netehyperboleon. Acutissima o pure estrema dell’eccellenti. Alamire.
+
+=== parte2-c11-minerva.u034 [para] ed.207 pdf.238
+Colla pratica della cetra Pittagora e coll’aiuto della geometria furono inventati altri vari strumenti, l’uso de’ quali diede motivo a nuove opinioni intorno alla formazione de’ tuoni. Molti autori scrissero intorno a tal materia tonitruante,[^6] ma con somma discrepanza, e in altro non convennero che in appropriare a tuoni il nome de’ popoli che l’esercitavano, solo per distinguerli. Nomi secondo gli antichi
+
+=== parte2-c11-minerva.u035 [centered] ed.207 pdf.238
+Nomi secondo noi
+
+=== parte2-c11-minerva.u036 [centered] ed.207 pdf.238
+Caratteri delle corde suddette
+
+=== parte2-c11-minerva.u037 [item] ed.207 pdf.238
+1. Dorio o Dorico
+
+=== parte2-c11-minerva.u038 [centered] ed.207 pdf.238
+Csolfaut
+
+=== parte2-c11-minerva.u039 [centered] ed.207 pdf.238
+Trattabile e utile a viver bene
+
+=== parte2-c11-minerva.u040 [item] ed.207 pdf.238
+2. Ipodorio o Ipodorico
+
+=== parte2-c11-minerva.u041 [centered] ed.207 pdf.238
+Csolfaut terza minore
+
+=== parte2-c11-minerva.u042 [centered] ed.207 pdf.238
+Delicato e affettuoso
+
+=== parte2-c11-minerva.u043 [item] ed.207 pdf.238
+3. Frigio
+
+=== parte2-c11-minerva.u044 [centered] ed.207 pdf.238
+Delasolre
+
+=== parte2-c11-minerva.u045 [centered] ed.207 pdf.238
+Nobile e affabile
+
+=== parte2-c11-minerva.u046 [item] ed.207 pdf.238
+4. Ipofrigio
+
+=== parte2-c11-minerva.u047 [centered] ed.207 pdf.238
+Delasore terza maggiore
+
+=== parte2-c11-minerva.u048 [centered] ed.207 pdf.238
+Incoraggiante e guerriero
+
+=== parte2-c11-minerva.u049 [item] ed.207 pdf.238
+5. Lidio
+
+=== parte2-c11-minerva.u050 [centered] ed.207 pdf.238
+Elami
+
+=== parte2-c11-minerva.u051 [centered] ed.207 pdf.238
+Modesto e adulatore
+
+=== parte2-c11-minerva.u052 [item] ed.207 pdf.238
+6. Ipolidio
+
+=== parte2-c11-minerva.u053 [centered] ed.207 pdf.238
+Elami terza maggiore
+
+=== parte2-c11-minerva.u054 [centered] ed.207 pdf.238
+Forte e risentito
+
+=== parte2-c11-minerva.u055 [item] ed.207 pdf.238
+7. Ipermissolidio
+
+=== parte2-c11-minerva.u056 [centered] ed.207 pdf.238
+Elafa
+
+=== parte2-c11-minerva.u057 [centered] ed.207 pdf.238
+Particolare e piacevolissimo
+
+=== parte2-c11-minerva.u058 [item] ed.207 pdf.238
+8. Misolidio
+
+=== parte2-c11-minerva.u059 [centered] ed.207 pdf.238
+Ffaut
+
+=== parte2-c11-minerva.u060 [centered] ed.207 pdf.238
+Amoroso e campestre
+
+=== parte2-c11-minerva.u061 [item] ed.207 pdf.238
+9. Ipomissolidio
+
+=== parte2-c11-minerva.u062 [centered] ed.207 pdf.238
+Ffaut terza minore
+
+=== parte2-c11-minerva.u063 [centered] ed.207 pdf.238
+Tenero e cordiale
+
+=== parte2-c11-minerva.u064 [item] ed.207 pdf.238
+10. Eolio
+
+=== parte2-c11-minerva.u065 [centered] ed.207 pdf.238
+Gsolreut
+
+=== parte2-c11-minerva.u066 [centered] ed.207 pdf.238
+Gagliardo e boschereccio
+
+=== parte2-c11-minerva.u067 [item] ed.207 pdf.238
+11. Ipoeolio
+
+=== parte2-c11-minerva.u068 [centered] ed.207 pdf.238
+Gsolreut terza minore
+
+=== parte2-c11-minerva.u069 [centered] ed.207 pdf.238
+Grave e amoroso
+
+=== parte2-c11-minerva.u070 [item] ed.207 pdf.238
+12. Ionico
+
+=== parte2-c11-minerva.u071 [centered] ed.207 pdf.238
+Alamirè
+
+=== parte2-c11-minerva.u072 [centered] ed.207 pdf.238
+Dolce e compassionevole
+
+=== parte2-c11-minerva.u073 [item] ed.207 pdf.238
+13. Ipoionico
+
+=== parte2-c11-minerva.u074 [centered] ed.207 pdf.238
+Alamirè terza maggiore
+
+=== parte2-c11-minerva.u075 [centered] ed.207 pdf.238
+Allegro e gioioso
+
+=== parte2-c11-minerva.u076 [item] ed.207 pdf.238
+14. Mixolidio
+
+=== parte2-c11-minerva.u077 [centered] ed.207 pdf.238
+Bemi
+
+=== parte2-c11-minerva.u078 [centered] ed.207 pdf.238
+Mesto e acuto
+
+=== parte2-c11-minerva.u079 [item] ed.207 pdf.238
+15. Ipomixolidio
+
+=== parte2-c11-minerva.u080 [centered] ed.207 pdf.238
+Befa
+
+=== parte2-c11-minerva.u081 [centered] ed.207 pdf.238
+Grandioso e risvegliante
+
+=== parte2-c11-minerva.u082 [centered] ed.207 pdf.238
+Registransi gli effetti che faceva la musica coll’uso de’ detti tuoni,
+
+=== parte2-c11-minerva.u083 [centered] ed.207 pdf.238
+secondo che dalle Sacre Carte, dalle storie e dalle favole raccogliesi.[^7]
+
+=== parte2-c11-minerva.u084 [para] ed.207 pdf.238
+Il salmista canta al suono della sua cetra: «Beatus vir qui scit iubilationem»[^8]
+
+=== parte2-c11-minerva.u085 [para] ed.207 pdf.238
+Quando Saulle era tormentato dallo spirito maligno veniva Davidde colla sua cetra e Saulle guariva.
+
+=== parte2-c11-minerva.u086 [para] ed.207 pdf.238
+Quando il profeta Michea fu chiamato dal re Acabbo [Achab] che voleva sapere l’esito della battaglia che destinava dare, comandò il profeta che si sonasse uno strumento musico e a quel suono fu occupato dallo Spirito di Dio e profetizzò.
+
+=== parte2-c11-minerva.u087 [para] ed.207 pdf.238
+Quando Eliseo voleva prepararsi a profetizzare faceva chiamare un musico per elevarsi colla forza del canto a ricevere gl’ordini celesti.
+
+=== parte2-c11-minerva.u088 [para] ed.207 pdf.238
+Empedocle Agrigentino sedò con una canzone l’animo di un giovane che furioso correva colla spada alla mano per far violenza a un ospite creduto suo nemico.
+
+=== parte2-c11-minerva.u089 [para] ed.207 pdf.238
+Vedendo Pittagora un giovane che colmo di vino e d’ira correva, come fuori di sé stesso, a dar fuoco per gelosia alla casa della sua amata, comandò a una sonatrice di tromba di sonare con una misura di spondei e con tal modo ridusse il giovane a un intera sanità di mente.
+
+=== parte2-c11-minerva.u090 [para] ed.208 pdf.239
+Clinia filosofo pittagorico,[^9] uomo estremamente collerico, quando sentiva repertinamente accendersi d’ira accordava la cetra e sonava. Domandato perché ciò facesse rispose: «Per medicina dell’animo».
+
+=== parte2-c11-minerva.u091 [para] ed.208 pdf.239
+Avevano gli ateniesi promulgato una legge per la quale era condannato a morte chiunque avesse parlato della ricuperazione di Salamina. Solone radunò il popolo e cantando con elegia mosse con quella gli animi de’ suoi concittadini a rimover la legge e a procurare di riprender l’isola a forza di armi.
+
+=== parte2-c11-minerva.u092 [para] ed.208 pdf.239
+Teodorico re de’ Goti scrisse a Boezio d’inviargli un sonatore di cetra per mitigare colla dolcezza del suono la ferocia de cuori de’ gentili.
+
+=== parte2-c11-minerva.u093 [para] ed.208 pdf.239
+Gli antichi candiotti[^10] erano incitati alla battaglia dal suono delle cetre e di altri strumenti.
+
+=== parte2-c11-minerva.u094 [para] ed.208 pdf.239
+Terpandro sedò col canto una sollevazione nella citta di Sparta.
+
+=== parte2-c11-minerva.u095 [para] ed.208 pdf.239
+Aristosseno filosofo, dopo aver disputato seco stesso disse che, essendo gli animi nostri perfettamente creati, non possono essere senza somma proporzione, dichiarando che l’anima è un’armonia.
+
+=== parte2-c11-minerva.u096 [para] ed.208 pdf.239
+È così grande la forza della buona musica che il sommo Aristotile insegna a chi è dolente di usarla per diminuire il dolore e a chi è allegro di usarla parimente per accrescere a sé stesso l’allegrezza.
+
+=== parte2-c11-minerva.u097 [para] ed.208 pdf.239
+Zenocrate[^11] liberava i furiosi coll’organo.
+
+=== parte2-c11-minerva.u098 [para] ed.208 pdf.239
+Taleta di Candia[^12] liberò Sparta dalla peste colla musica.
+
+=== parte2-c11-minerva.u099 [para] ed.208 pdf.239
+Teofrasto assicura che l’udir musica è un efficacissimo rimedio a guarire da’ morsi d’una certa sorte di vipere.
+
+=== parte2-c11-minerva.u100 [para] ed.208 pdf.239
+Ismenia tebano[^13] guariva la sciatica co’ flauti. Negl’Iperborei sperimentasi tal rimedio contrario e perché col soffio dei flauti crescono i flati a Lipponesi[^14] e vien la sciatica a chiunque di loro non l’ha mai avuta.
+
+=== parte2-c11-minerva.u101 [para] ed.208 pdf.239
+Narrasi che Alessandro il Grande non era incitato a guerreggiare se prima non avesse udito il canto di Timoteo[^15] o il suono della tromba di Pitoclide.[^16] Ma viceversa poi quanti de’ suoi soldati che trovandosi a fronte del nemico, vicini a guerreggiare avranno tremato o saranno scappati dalla paura nell’udire il tarantara[^17] di quella medesima tromba che incoraggiava alla pugna Alessandro di Filippo? «At tuba terribili sonitu tarantara dixit».[^18]
+
+=== parte2-c11-minerva.u102 [para] ed.208 pdf.239
+Non comandò forse S. Ambrogio che si adoprasse la musica nella chiese per eccitare colla sua attività alla devozione religiosa la mente umana?
+
+=== parte2-c11-minerva.u103 [para] ed.208 pdf.239
+Non insegna forse S. Agostino, col suo giusto e dotto dire, che: «Musica est scientia bene modulandi, bene quidem idest artificiose, aut bene idest honeste».[^19]
+
+=== parte2-c11-minerva.u104 [para] ed.208 pdf.239
+Non seppe forse Anfione colla sua musica tirare a sé le pietre, indi farle accozzare in forma tale che ne restarono edificate le mura di Tebe?
+
+=== parte2-c11-minerva.u105 [para] ed.208 pdf.239
+Non seppe forse Orfeo col suono della sua lira e col canto muovere a compassione Proserpina a trarre fuori dell’Inferno Euridice?
+
+=== parte2-c11-minerva.u106 [para] ed.208 pdf.239
+Non seppe forse Mercuriocol suono della sua cannamella [cennamella] fare addormentare Argo[^20] con tutto che egli avesse cento occhi e un occhio?
+
+=== parte2-c11-minerva.u107 [para] ed.209 pdf.240
+Non seppe forse Marsia col suono della sua piva muover talmente l’ira d’Apollo, che fu da lui scorticato? Se tutti coloro che fanno rabbia colla musica dovessero essere scorticati sarebbe la fortuna degli Antropofaghi.[^21]
+
+=== parte2-c11-minerva.u108 [para] ed.209 pdf.240
+Non seppe forse Arione col suono della sua cetra allettare talmente i delfini che gettatosi in mare, fu preso da uno di loro sul dorso e portato a salvamento sul lido? alla barba dei marinari che volevano ucciderlo per far preda delle sue ricchezze.
+
+=== parte2-c11-minerva.u109 [para] ed.209 pdf.240
+Non seppe forse il tradito Boccarossa[^22] col suono verace del suo violino fare indurare in modo tale l’aria, che fu da lei prodigiosamente portato vivo dall’altezza di quaranta piedi infino al suolo, con rossore estremo degli insidiatori della sua vita?[^23] onde fece loro sapere:
+
+=== parte2-c11-minerva.u110 [para] ed.209 pdf.240
+Che citaredo non è morto unquanco,
+
+=== parte2-c11-minerva.u111 [para] ed.209 pdf.240
+ma mangia, beve, e dorme, e veste i panni.[^24]
+
+=== parte2-c11-minerva.u112 [para] ed.209 pdf.240
+Trovasi ancora scritto che Alessandro Medico sanava i lunatici col suono della lira. Un altro autore conferma che si possa guarire i lunatici per simpatia, col suono di molte lire sonate insieme. Ma noi pensiamo che abbia voluto dire, col suono delle lire sterline, o per meglio dire ghinee, e che colui che debbe essere curato dal morbo lunatico ne divenga il proprietario. In tal guisa ci accomodiamo quasi quasi a credere che tal miracolo musicale potrebbe non solo avere facoltà sopra i lunatici, ma ancora sul male dello spiantato, del qual morbo la musica abonda e per disavventura il più delle volte tocca a fare simile figura a quegli che (per loro peggio) hanno studiato infino al termine di perdere la salute e che, a giudizio del pubblico, superano di gran lunga gli altri in sapere. Uno di questi celeberrimi soggetti (a causa dell’altrui invidia) essendo restato ingiustamente privo di mecenati che lo rallegrassero con suono del liracordo aureo,[^25] così cantò:
+
+=== parte2-c11-minerva.u113 [centered] ed.209 pdf.240
+Tutte le arti liberali
+
+=== parte2-c11-minerva.u114 [centered] ed.209 pdf.240
+Arti son de’ miei stivali
+
+=== parte2-c11-minerva.u115 [centered] ed.209 pdf.240
+La più bella professione
+
+=== parte2-c11-minerva.u116 [centered] ed.209 pdf.240
+L’è poi quella del poltrone[^26]
+
+=== parte2-c11-minerva.u117 [para] ed.209 pdf.240
+Quindi disse addio alla sua Musa e tranquillamente vivendo in piena libertà, con residuo de’ suoi sudati acquisti, diede di punti e frego[^27] alla musica, per far sapere a quella bestiaccia insensata della Fortuna, che egli la tiene (come può credersi) in seno, insieme con quelle figuracce, a maligni disegni delle quali ella ha tante volte acconsentito in danneggiar coloro che ponno vantarsi di aver sempre vissuto con estrema probità, a dispetto delle di lei perversissime bindolerie.[^28]
+
+=== parte2-c11-minerva.u118 [para] ed.209 pdf.240
+Ma, di grazia, non ci dolghiamo di quella (ora calva e ora mal pettinata) strega maledetta! poiché non trovasi al mondo chi al colmo del sapere sia finora giunto quanto Socrate principe dei filosofi e padre di virtù morale! Il quale quantunque imparate avesse da’ fondamenti tutte le scienze e fosse giudicato dall’oracolo d’Apollo il sapientissimo più di tutti gli altri, si maravigliava fra sé medesimo e protestavasi pubblicamente di non sapere ancora nulla, dicendo: «Hoc unum scio me nihil scire».[^29] Epure se considereremo la sua sorte e vedremo che infino ne’ rigori dell’inverno camminava senza scarpe e senza mantello, vivendo in povertà, con una moglie che, abbenché di spirito intolerabile, la soffriva pazientemente considerandola bestia e, finalmente, vedremo che, per invidia di tanta sua virtù, fu calunniato a torto e contro le leggi condannato a terminare immaturamente la vita col veleno.[^30] Egli avrebbe una non piccola vendetta sopra de’ suoi nemici e una grande ma inutile consolazione se egli vedesse e sentisse i grandissimi onori che il mondo gli fa, poiché dopo passato all’altra vita odesi dire per tutto Socrate, leggesi per tutti i libri Socrate, si vedono in ogni luogo medaglie di bronzi, bassorilievi ne’ marmi e ne’ cammei coll’effigie di Socrate: sigilli in topazzi, smeraldi e altre gemme, nelle quali è scolpito Socrate, statue e altre magnifiche onoranze nelle quali si scorge in rilievo la figura di Socrate. Ch’ei ne tenga pur conto ora, poiché è ben dovere che se vivo moriva di fame, ora morto viva di fama. O andate a singolarizzarvi![^31] o vivete onoratamente e intisichitevi la notte e il giorno su’ tavolini a studiare per insegnare agl’altri.
+
+=== parte2-c11-minerva.u119 [para] ed.210 pdf.241
+Omne bonum, si sola bonis Fortuna faveret.[^32]
+
+=== parte2-c11-minerva.u120 [para] ed.210 pdf.241
+Meglio sarà tacere, già ché tutto il mondo vede che la mala fortuna (col girare ingiustamente quella rotaccia villana) ha ricompensato più meritevoli soggetti col privilegio di aver durato fatica per impoverire e, viceversa, ha saputo condurre gli dei terrestri e maritimi dell’uno e dell’altro sesso, i Fareni, i Sabini, le Naiadi e le Diadi [Driadi] a fare applauso a Lampasceni dell’Ellesponto, perché sacrificando col dio degl’orti,[^33] li offrivano in vittima l’asino più grasso e più grosso che fosse in Lampasco.[^34]
+
+=== parte2-c11-minerva.u121 [para] ed.210 pdf.241
+Hellespontiaci servet tutela Priapi.[^35]
+
+=== parte2-c11-minerva.u122 [para] ed.210 pdf.241
+Sacrifizio adattato a sì nota deità è degno dell’applauso di tanti caratterizzati bugiardi.
+
+=== parte2-c11-minerva.u123 [para] ed.210 pdf.241
+Troppo lungo e tedioso potrebbe essere al lettore, tutto che discreto e sofferente, il dover leggere tutte le vicende e tutti i prodigi che la musica antica operava, poiché, se dovessimo credere tutto vero quel che se ne dice, saremmo forzati a confessare, con nostra grandissima confusione, che la musica moderna non abbia tanta forza da fare uscire un ragno da un buco, essendo che una tal dottissima maniera di musica che faceva simiglianti prodigiosi effetti è interamente perduta.
+
+=== parte2-c11-minerva.u124 [para] ed.210 pdf.241
+Passò la musica da’ greci a latini nel qual tempo fioriva Saffo, poetessa autrice del verso saffico, così chiamato in riguardo al di lei nome. Ella inventò l’arco colle setole, o crini di cavallo, poscia, adattatosi al seno un violino, dicesi che fosse la prima a sonarlo. Beato chi l’ascoltava! poiché se sonava con tanta dolcezza il violino quanto sono eccellenti le sue poesie liriche, l’epigrammatiche, l’elegie, gli iambici e le singolari monade (che da sé stessa cantava sul tuono missolidio)[^36] è forza credere che producesse nel cuore degli ascoltanti de’ movimenti maravigliosissimi, come sarebbe piangere di gioia e squazzare nell’allegrezza. Chiunque tratta il violino può vantarsi di avere per fondatrice una magnifica eroina, ripiena di un sapere senza fine né fondo, che ella si sommergesse per disperazione amorosa nelle acque leucadi[^37] che ebbe per cagione il fare la corte ai musici, a’ poeti e ai pittori, i quali virtuosi, se non patiscono di furori come lei, non fanno nulla nell’arte loro che vaglia un zero.
+
+=== parte2-c11-minerva.u125 [para] ed.211 pdf.242
+… saltusque ingressa viriles
+
+=== parte2-c11-minerva.u126 [para] ed.211 pdf.242
+Non formidata temeraria Leucade Sappho.[^38]
+
+=== parte2-c11-minerva.u127 [para] ed.211 pdf.242
+Fu appropriato sul suo violino il seguente enimma: «Dum equus currit per oves, silva canit»,[^39] la di cui dilucidazione è facilissima, figurandosi per sineddoche il cavallo pe’ crini, le pecore per le corde, e per la selva il legno col quale è fabbricato il violino.
+
+=== parte2-c11-minerva.u128 [para] ed.211 pdf.242
+Le SS che sono situate lateralmente al ponticello che posa sul coperchio del violino, furono encomiate col quadruplicarle dicendo che esprimessero «sola silet sociata sonat».[^40]
+
+=== parte2-c11-minerva.u129 [para] ed.211 pdf.242
+È comune opinione che Pittagora nel 3370[^41] osservasse le consonanze prima non conosciute. Aristosseno, Euclide e Didimo, Quintiliano, Alipio, Tolomeo, Gerasereno,[^42] Gaudenzio, Bacchio Seniore, Boezio, ecc. scrissero dottamente in musica.[^43]
+
+=== parte2-c11-minerva.u130 [para] ed.211 pdf.242
+Negli anni del Sig.re 370 S. Ambrogio e nel 600 incirca S. Gregorio, uno e l’altro inventori e restauratori del canto fermo. [Al tempo dei] santi Ilario e Ambrogio e poi Prudenzio, compositore degli inni, era già la musica in grand’uso ma, per l’invasione fatta dell’Italia da’ barbari si perdè colle altre scienze e colle altre arti liberali. Poi negl’anni 1020 per opera di Guido Aretino monaco di S. Benedetto risorse. Questo degnissimo soggetto, versato non solo nella musica ma ancora in altre scienze, avendo ritrovato il sistema greco, lo ampliò con diverse corde. Egli decorò talmente la musica che fu introdotta con pompa maggiore di quel che fosse mai stata nelle chiese per onorare Dio con cantilene adattate alla devozione. Egli diede i sei nomi alle note Ut re mi fa sol la prendendoli dalle sillabe, qui sotto contrassegnate, dell’inno Ut queant laxis resonare fibris, mira gestorum famuli tuorum, solve polluti. Labii reatum. Sancte Ioannes, versi composti dall’abate [Paolo] Diacono in onore di S. Gio. Battista. Il Signore de Lulli fiorentino restaurò nel secolo del 1600 la musica francese. Dalle due prime lettere del nome Sante Ioannes aggiunse alla settima nota della musica il nome Si per comodo di solfeggiare, ond’è che solfeggiando alla francese dicesi Ut re mi fa sol la si.[^44]
+
+=== parte2-c11-minerva.u131 [para] ed.212 pdf.243
+Dice l’istesso Guido, echeggiato e approvato a pieni voti dal collegio universale della musica, che il nome di musico non è nome generico ma solo appartiene ai compositori, avvengaché chi canta debbesi chiamare cantante, chi suona debbesi chiamare sonatore e chi compone chiamar debbesi musico, perché in realtà egli è il vero musico e però egli solo dee portare il nome dell’arte scientifica. «Musicus quis? (dice Bacchio) qui novite ea quae circam modulationem contingunt».[^45] L’istesso Guido, e seco altri autori asseriscono, «che corre tanta differenza tra il musico e il cantante o sonatore, quanta dal podestà al banditore ovvero quanta dall’architetto al muratore».
+
+=== parte2-c11-minerva.u132 [para] ed.212 pdf.243
+Dopo che dal famoso Guido Aretino furono ritrovate le vere Indie musicali[^46] e altre cose notabili, che elevarono la musica a gradi superiori di quel che ella stata mai fosse avanti alla venuta dei barbari in Italia, cominciarono a insorgere tra diversi autori varie controversie, delle quali vogliamo narrarne parte a fine di darne pubblica notizia in questa nostra Cronichetta.
+
+=== parte2-c11-minerva.u133 [para] ed.212 pdf.243
+In tanti secoli che la musica è musica non fu mai chi sciogliesse il tanto disputato problema se ella sia arte o scienza, onde ne segue che tal causa resta tuttavia sotto lite nell’arcimagno tribunale delle dispute inutili.
+
+=== parte2-c11-minerva.u134 [para] ed.212 pdf.243
+Grammatici certant et adhuc sub iudice lis est.[^47]
+
+=== parte2-c11-minerva.u135 [para] ed.212 pdf.243
+Molti autori la vogliono scienza, altri la dichiarano arte e, quantunque poco o nulla importi il denominarla in un modo o in un altro, con tutto ciò non ostante abbiamo voluto sapere da morti[^48] a qual grado di considerazione giunga il suo merito nel mondo e secondo il raziocinio che abbiamo osservato ne’ monumenti loro, concorrono tutti a dire che il senso è la vera origine di ogni scienza, ed essendo ogni scienza ordinata a qualche fine, la musica ancora gode l’istesso privilegio e, se in essa apparisce qualcosa di simile di quel che nelle altre scienze e nelle altre arti ritrovasi, non è caso impossibile né nuovo, avvegnaché (al dire di Anassagora, maestro di Socrate): «L’omiomeria[^49] insegna che i principi delle cose hanno in sé i caratteri delle parti, poiché siccome qualunque cosa è fatta di piccole particelle unite insieme, così tutto il gran mondo è fatto di parti somiglievoli». Già vedesi chiaramente che un’arte dà di mano all’altra, così è delle scienze, onde scorgeremo che la musica abbia coerenza colla cosmografia, colla geografia, coll’ottica, colla fisica, coll’arimmetica, colla geometria, colla pittura, colla scultura, coll’architettura, colla poesia, colla rettorica, colla politica e infin colla guerra. Il tutto dividesi in parti, non le parti costituiscono il tutto.
+
+=== parte2-c11-minerva.u136 [para] ed.212 pdf.243
+Da tutte queste cose però non vien deciso se la musica sia arte o scienza, ma bensì dichiara che ella sia scienza la cognizione che dà di sé per causa dell’udito, che manifesta le sue qualità, la qual cosa non può farsi per altra via.
+
+=== parte2-c11-minerva.u137 [para] ed.212 pdf.243
+Scientia est cognitio rei per causam propter quam ita res est, ut non possit aliter se habere.[^50]
+
+=== parte2-c11-minerva.u138 [para] ed.212 pdf.243
+E avvenga che ella sia fondata sulla retta ragione di regole metodiche, certe e vere, non può negarsi che ella sia arte ancora.
+
+=== parte2-c11-minerva.u139 [para] ed.212 pdf.243
+Ars est illa quae tradit certas quasdam regulas,
+
+=== parte2-c11-minerva.u140 [para] ed.212 pdf.243
+et quaedam praecepta quibus servabis ac non potest.[^51]
+
+=== parte2-c11-minerva.u141 [para] ed.212 pdf.243
+Atteso intanto che la musica costi [consti] di scienza e d’arte insieme la possiamo a tutta ragione chiamare arte scientifica.
+
+=== parte2-c11-minerva.u142 [para] ed.213 pdf.244
+Questa con tutta ragione chiamasi arte scientifica poiché, se trattasi col solo vero metodo musicale, regge sé stessa, quantunque separata da ogni altra scienza o arte. Ella sa conseguire ammirabilmente i suoi fini, quali sono movere, correggere, cangiare, sedare le passioni, rapire con dolce forza l’animo e sorprendere con sì soave piacere i sensi di chi attentamente ascoltane l’esecuzione che diventa un potentissimo incanto entelechiatro.[^52]
+
+=== parte2-c11-minerva.u143 [para] ed.213 pdf.244
+L’istesso effetto non sarebbe da potersi sperare se ci fossero persone tanto incaponite che volessero comporre per via di regole arimmetiche, negando che le regole originali fossero consegnate a Pittagora (come dicemmo) dall’assessore della musica Messer Orecchio Testa Fresca, poiché chiunque siasi uditore che ascoltasse sì stiracchiata e sciocca musica, distesa con mezzo del numero semplice, disporrebbesi immantinente alle operazioni che suol fare l’emetico, e l’ipecacuana, la manna e la cassia,[^53] piuttosto che incantarsi dal piacere e però replicasi avvertendo che il vero ospite della musica è il numero sonoro e non già il numero simplice.
+
+=== parte2-c11-minerva.u144 [para] ed.213 pdf.244
+Furono divise (da chi sa) le facoltà di quest’arte scientifica in due parti, una delle quali fu chiamata musica teorica e l’altra riportò il nome di musica pratica.
+
+=== parte2-c11-minerva.u145 [para] ed.213 pdf.244
+La musica teorica altro non è che investigare le cose musicali, formando di esse il giudizio, non per quel che riguarda il senso ma per rapporto alla ragione e riducendo ciò a oro finissimo di 14 carati; tutta la speculativa della musica, tutta la sua teorica e tutte quante le sue investigazioni servono solo a far conoscere se i componimenti, formati colle regole pratiche, sieno giusti (per così dire) nel peso, nel colore e nel suono, cioè nelle loro fondamentali circostanze, e questo non può giudicarsi da altro che da una sottilissima critica regolata dalla pratica musicale, ma non già dall’arimmetica, non dalla geometria, non dall’algebra e tanto meno dalla cabala. Ciò leggesi più diffusamente in diverse carte di quest’opera.
+
+=== parte2-c11-minerva.u146 [para] ed.213 pdf.244
+La musica pratica consiste nella formazione dei componimenti, distribuendo in essi le consonanze e le dissonanze, cioè ponendole a loro propri luoghi, per ritrarne la vera melodia armonica; consiste ancora nel giustamente regolare la modulazione del tuono intrapreso e, per lo più, consiste nell’impiegare a proposito gli artifizi che mostrammo in quest’opera, nel corso della quale abbiamo insegnato a fuggire tutti quei componimenti di capo, provenienti da altre scienze e dalle altre arti, proposti dalla turba dei filosofanti musicali per inquietare gli studiosi dell’arte scientifica figurandoglieli necessari preliminari allo studio musico-pratico.
+
+=== parte2-c11-minerva.u147 [para] ed.213 pdf.244
+In somma concludiamo che colle consonanze e colle dissonanze formasi il contrappunto e colla modulazione giustamente regolata secondo il tuono che s’intraprende formasi il buon ordine; e questi sono i poli da osservarsi e i veri cardini sopra de’ quali posa tutta la musica buona.
+
+=== parte2-c11-minerva.u148 [para] ed.213 pdf.244
+Pretendesi da diversi abitanti del Ponte di Lagoscuro[^54] che, oltre alle sopradette due parti di musica teorica e pratica, convenga ancora una terza parte di musica chiamata ritmica e metrica. Questa che così chiamasi è la poesia, quale da nostri antichi era chiamata parimente musica, e non senza ragione, poiché ella ancora porta seco suono, misura ed invenzione e fa un ottimo piano[^55] al saper dilettare. Onde, per intelligenza del benigno lettore, diremo che Platone il divino (intendendosi di parlare della poesia) insegna perfettamente bene nel primo delle Leggi[^56] «Che senza l’universale cognizione delle scienze non sia possibile il sodisfare a quanto la musica richiede». E altri autori parimente antichi asseriscono: «che la musica è un arte perfettissima che abbraccia ed è abbracciata da tutte le scienze per lo che gli antichi sapienti la chiamarono Enciclopedia», quasi a dire il mondo delle scienze. Ciò vuol dire, secondo noi, che se i poeti avanti di poetare non saranno grammatici, rettorici, filosofi, politici, legali, intelligenti dell’architettura e del militare ecc., e non avranno buone orecchie per fuggire le durezze nel verseggiare, particolarmente ne’ componimenti da porsi in musica, non faranno mai nulla che vaglia né che stia giustamente a ragione. Udiamo ora in tal proposito la sentenza di Aristosseno musico e filosofo eccellente: «Non parlo (dic’egli) non parlo di quella musica ritmica e metrica appartenente alle finzioni de’ versi, qual è la poesia, che trasporta lo spirito tanto alla speculativa quanto al furore e alla pazzia, ma parlo di quella musica che consiste nella modulazione delle voci e de’ suoni».[^57] Dal qual parlare intendesi chiaramente che per essere ottimo compositore di musica altro non occorre che imparare a comporre colle sole buone regole musicali e, sapendo leggere tanto che basta per distinguere le dizioni e le sillabe lunghe e brevi, si può comporre a chiusocchi alla moda, senza vuotarsi la testa con altre sicumere.[^58] Ciò diciamo in verba magistri.
+
+=== parte2-c11-minerva.u149 [para] ed.214 pdf.245
+Un certo spazio di tempo dopo Guido cominciò una specie di persecuzione contro della musica, causata da diversi sputatondi,[^59]invidi e falsi zelanti, quali non contenti di parlare male a proposito d’ogni genere di musica, furono così malcreati di fare un mazzo di tutti quanti i professori e chiamargli tutti ugualmente la “virtuosa canaglia”, quasi che nella massa della materia della quale fu ordinata la creazione degl’uomini, fossevi un monticello a parte pieno d’opprobrio [obbrobrio] per la sola musica e viceversa ecc. (Tacet). Aggiunsero a tanto disprezzo che altro non è che un inutile passatempo (diciamo ancora noi) ma passatempo virtuoso, nobile, pregievole, dilettevole e piacevole, che ha reso sé stesso degno di essere gradito e ricercato premurosamente non solo da più segnalati maestri delle scienze e delle arti liberali ma d’essere ancora distinto e premiato da signori, da principi e da monarchi, e finalmente d’essere scelto da loro per ricrearsi dalle gravi e assidue cure nelle quali, per procacciare il comun bene all’universo, graziosamente s’immergono. Ora non mentì chi disse: «Musica, velut ludus, animi est, et a curis vexati [est] requies».[^60]
+
+=== parte2-c11-minerva.u150 [para] ed.214 pdf.245
+Leggesi in proposito tale che la musica fu da principio istituita insieme colla poesia a risonare le glorie di Dio e degl’uomini per fortezza e dottrina benemeriti delle republiche e a trattar cose scientifiche, morali e politiche e, finché si contenne dentro questi limiti, fu commendata e esercitata da uomini dotti e santi. Ella non ha propriamente luogo di conversare con ogni qualunque ceto di viventi e non può negarsi che non abbia la sua dignità nelle feste, così sacre che profane, e che non giovi alquanto (usata discretamente) a temprare e addolcire il naturale dell’uomo, non essendo cosa tanto congiunta colle nostre menti quanto il suono e le voci.
+
+=== parte2-c11-minerva.u151 [para] ed.214 pdf.245
+È arte insieme e scienza dicevolissima al cavaliere,[^61] il quale essendo obbligato a impiegare il suo tempo per rendersi idoneo a ben servire il suo principe, non solo nelle incumbenze del pubblico, ma ancora a governar sé stesso e la sua casa, potrà (piacendoli) nell’ore che li avanzano applicarsi per suo sollievo alla musica,[^62] ma poco, cioè tanto quanto basta a fare che ei ne abbia qualche tintura, per rendere colla sua intelligenza la giusta lode a chi la merita e per farli provare gli effetti della sua generosità, non essendo da vergognarsi da chi che sia l’onorare (almeno colla lode) i musici e i poeti, imperoché mai stiede[^63] separato il musico dal poeta. Alessandro il Macedone quando fece spianar Tebe disse agl’inciendiari: «Non abbruciate la casa di Pindaro musico». Nerone, ammaestrato da Seneca nelle scienze e avendo preso diletto alla musica, fu nobilissimo citaredo e cantante de’ migliori del suo secolo e di ciò facevane professione e ambivane talmente, che per avere la voce chiara teneva legata sul petto, notte e giorno, una lastra di piombo, si asteneva da pomi, usava l’emetico e la manna e la cassia e prendevasi sollazzo di cantare e sonare sulla più alta torre di Roma nel tempo stesso che ardentemente era incendiata, ma con estremo biasimo del popolo romano, poiché pubblicamente festeggiava, quando gli altri gemevano.
+
+=== parte2-c11-minerva.u152 [para] ed.215 pdf.246
+Potrà altresì il saggio cavaliere (senza discapito della sua estimazione) onorare la musica imitando i sovrani de’ papati e de’ correnti secoli col prenderne diletto ed amarla, ma dovrà dispensarsi del farne professione publicamente quantunque Roma non arda ma per evitare i ragionamenti degli sfaccendati.
+
+=== parte2-c11-minerva.u153 [para] ed.215 pdf.246
+Dovrebbesi certamente tacere che in progresso di tempo la musica fu avvilita da tanti abusi, cagionati da poco periti e malcostumati, onde per diversi secoli perdè non poco del suo decoro e il nome di musica pareva piuttosto nome di biasimo che di lode. Di così strana metamorfosi ne fu attribuita la causa principale il vedere esercitare poco convenientemente la musica dalla persona ecclesiastica, credendosi comunemente che li desse impedimento d’attendere alle altre scienze spettanti al suo grado. In secondo luogo riducendosi a ridicola e non piccola indecenza la schietta profanazione di quel fondatore, la di cui livrea portava indosso colui che sulle publiche cantorie vedevasi arzigogolare le braccia in qua e in là, in giù e in su, girandole come rote per misurare a braccia quadre la battuta musicale con uno scartoccio, adoprato in modo tale che pareva un giocatore di bussolotti che facesse berlicche berlocche.[^64] Per la qual cosa fu dato un ordine strettissimo che, prescindendo dalla musica piana qual è il canto fermo e il falso bordone, come pure dal rispondere coll’organo ai versetti del coro, fosse tralasciata la cura ai secolari di quanto più occorra sapere per esercitare colla dovuta dignità la musica misurata o sia il canto figurato. Essere ancora pareva un indecenza il vedere il compositore impresario stare al cimbalo con un abito inconveniente al teatro, tanto più che la mattina dopo la prima rappresentanza di un opera da lui raccolta, tramandò il baratro alla superficie della terra una quantità di orribilissimi terremoti, che causarono rovine nelle chiese e nelle case. Fenomeni tali fecero tanto spavento nell’animo de’ buoni viventi che, per ordine supremo, fu serrato subito il teatro e interdetta affatto l’opera e in quella vece furono sostituite prediche, digiuni, processioni di penitenza, a imitazione de’ minoriti, i quali, in udire le minaccianti esclamazioni di Giona, si posero in cinere sacco et ieiunio.[^65] Vedendosi da Dio le loro iniquità cangiate in opere buone ottennero dalla sua misericordia la loro salvezza.
+
+=== parte2-c11-minerva.u154 [para] ed.215 pdf.246
+Le surriferite imprudenze resero opprobriosa [obbobriosa] la musica talmente che, coll’aggiunta ancora de’ susseguenti scangèi,[^66] ne seguì il di lei totale sbandimento dalle chiese. Erano in quel tempo diversi compositori che davano a cantare ai delicati sopranini biondicci, ricciutini e insolentini, diversi mottettini con ariettine carnascialesche (che già sapevano a mente) composte con parole maccheroniche, miste giocosamente di latino smorfioso e di volgare insieme, come per esempio: «Bella, cara, dulcissima, rosae candidae, coronate me»(che poi cantando le suddette parole volgevano (i detti sopranini) dolcemente il guardo per la chiesa sugl’oggetti vicini e lontani, in vece di fissarlo sulle note, onde tanto erano lontani dal risvegliar la devozione negli ascoltanti col loro canto (per quale oggetto è istituita la musica nelle chiese) quanto erano vicini a farla scappare da chi l’avesse avuta.
+
+=== parte2-c11-minerva.u155 [para] ed.215 pdf.246
+Tal divieto causò che molte famiglie di cantanti e sonatori si trovarono sprovviste del loro impiego e, avendo i miseri seriamente considerato che i compositori fossero stati la causa principale della loro sciagura, si unirono a congiurare contro la vita dei medesimi, i quali temendo le furiose scosse della turba affamata, stavano prudentemente ritirati il giorno e stimavano ottimo consiglio di uscir fuori a balsello come le lepri solamente la notte per procacciarsi il vitto, o con pochi quattrini o a credenza, quando i congiurati strillatori dormivano.
+
+=== parte2-c11-minerva.u156 [para] ed.215 pdf.246
+Arrivarono all’undecimo cielo i lamenti di un esercito di gente affamata che altro fare non sapeva in questo mondo che cantare e sonare, ed essendo che non fossero per anco in uso le opere drammatiche teatrali o alcun altra faccenda, non avevano a che si potessero appigliare per sostentarsi in vita. Per la qual cosa minacciavano sanguinosamente che, se dovessero morire dalla fame, volevano essere preceduti da chi ne fosse stata la cagione. Cominciarono a temere della disperazione di una turba tumultuante e per molto tempo digiuna i proibitori della musica, onde fu preso pretesto essere opera pia l’introdurre nuovamente le funzioni ecclesiastiche condecorate del solito apparato musicale. Fu ancora dato ordine che i musici, o sieno i maestri di cappella, dovessero avere esatta cura di non produrre mai più cantilene indecenti ma devote e che non si dovessero mai più cantare mottettini a solo se non fossero composti colle parole della Scrittura Sacra, e che i sopradetti sopranini dovessero portarsi con modestia in occasione di cantare sugli organi e, per assicurarsi che ciò fosse eseguito furono poste certe gratellette di legno sul parapetto delle cantorie, simili a quelle che si vedono di ferro alle finestre dei parlatori delle monache convertite[^67] o di altri conventi più gagliardi.
+
+=== parte2-c11-minerva.u157 [para] ed.216 pdf.247
+A tal ordine di far musiche nelle chiese saltarono fuora più compositori di quel fossero tegoli sopra i tetti delle case. La quantità loro causava che guadagnassero tutti pochissimo, per essere divise le musiche in tante mani e però nessuno di loro si dilettava di studiare, ma ognuno affettava di fare il compositore di musica, la qualcosa non usa presentemente se non di quando in quando.
+
+=== parte2-c11-minerva.u158 [para] ed.216 pdf.247
+Fu osservato per tanto da alcuni uomini d’onore e di finissimo discernimento che i compositori di quel tempo erano ridotti a otto specie.
+
+=== parte2-c11-minerva.u159 [para] ed.216 pdf.247
+La prima specie de’ maestri di musica si distingueva col nome di Veri Compositori.
+
+=== parte2-c11-minerva.u160 [para] ed.216 pdf.247
+I Veri Compositori erano quegli che componevano colle sole regole della musica e che studiavano e si affaticavano a far sempre cose nuove e buone col proprio ingegno, per farsi onore piuttosto che per puro interesse. Non si vedevano mai pe’ giochi né pe’ caffè a leggere sui libri altrui o a sputare talvolta sentenze infamatorie contro Pasquino e Marforio,[^68] ma stavano in quella vece in casa a cercare di far nuove scoperte, per condurre lodevolmente a fine le loro opere già cominciate, ovvero per premeditarne altre degne della fama già da loro acquistata, della qual cosa erano più contenti che se avessero guadagnato un mondo o un Firenze.[^69]
+
+=== parte2-c11-minerva.u161 [para] ed.216 pdf.247
+Le opere loro esistono ancora e sono esempi di scienza e d’arte, ma gli architetti che le fabricano più non esistono e giudicasi che ciò sia per loro maggior bene, conciosiacosa che oggi ancora (come fu sempre) trionfa l’infigardia della diligenza, l’ozio della fabrica, il vizio della virtù e l’arroganza della bravura, a sequela di quella perfida massima che il decoro e il requisito «sunt tituli sine re» ma il guadagno e la poca fatica «sunt res sine titulo»[^70] e conseguentemente di maggior pregio.
+
+=== parte2-c11-minerva.u162 [para] ed.216 pdf.247
+Oh! come bene in proposito nostro dice S. Paolo: «Surgunt indocti et rapiunt coelis et nos cum scientia nostra mergimur in infernum».[^71]
+
+=== parte2-c11-minerva.u163 [centered] ed.216 pdf.247
+La seconda specie de compositori era quella degl’Impostori Musicali.
+
+=== parte2-c11-minerva.u164 [para] ed.216 pdf.247
+Gl’Impostori si ingegnavano di far credere al genere umano di saper comporre e sostenevano la loro impostura col cucire insieme molti pezzetti di musica di uno e d’un altro compositore approvato e facendo con essi diversi vestiti da secondo Zanni, gli davano a nolo il Carnevale in teatro e il rimanente dell’anno in chiesa e in camera.
+
+=== parte2-c11-minerva.u165 [para] ed.216 pdf.247
+Avvenne una volta che si abbattesse un vero compositore a vedere sopra di un cimbalo un suo componimento col nome di un impostore. Che fece il vero autore? Dato di piglio a un toccalapis[^72] disegnò una forca e legando con una cordicella il nome dell’impostore, restava appeso. Vedutosi ciò dagl’abitanti l’interrogavano perché avesse disegnata tale architettura. Rispose il compositore vero: «Questa è roba mia e avendola costui rubata il toccalapis l’ha impiccato».
+
+=== parte2-c11-minerva.u166 [centered] ed.217 pdf.248
+La terza specie era quella de’ Parafrasisti.
+
+=== parte2-c11-minerva.u167 [para] ed.217 pdf.248
+I Parafrasisti, parafrasando le composizioni altrui, pareva che componessero e chi era corto di vista credevale parti dell’autore di cui leggevasi sopra il nome. Tali parafrasi erano il più delle volte un cattivo mosaico di pezzettini mancanti di connessione, di buon gusto e d’espressione, senza seguito e senz’esito delle loro promesse. Le cause principali di tali musichevoli misfatti erano le diverse specie di reumatismi che cadono bene spesso sulle composizioni di coloro che imperitamente compongono, anzi rubano tutto quel che scrivano.
+
+=== parte2-c11-minerva.u168 [centered] ed.217 pdf.248
+La quarta specie era quella de’ Rubenari[^73]o Plagiari.
+
+=== parte2-c11-minerva.u169 [para] ed.217 pdf.248
+I Plagiari,rubando sfacciatamente i motivi e i bassi di buon gusto de’ valorosi ed approvati compositori, si contentavano di copiare ancora l’istesso basso e le altre parti adunguem come stavano ne’ componimenti donde avevano cavate le loro Indie,[^74] e poi avevano avuto tanto coraggio di scrivervi sopra il loro nome senza veruno scrupolo. Si vedevano altresì un numero di violinisti, di soffiatori di flauto e d’oboisti da reggimento (che sonavano quasi passabilmente le marce) perdere il loro merito[^75] con pretendere di voler comporre senza avere studiata l’arte scientifica, che però non udivasi ne’ loro stroppiati componimenti niuna connessione, ma se pure in essi qualche paragrafo buono udivasi, «furaverunt eum».[^76] Non parlasi della quantità infinita di code che i surriferiti soffiatori appiccavano fuor di proposito dove non sapevano fare il vero basso continuo.
+
+=== parte2-c11-minerva.u170 [centered] ed.217 pdf.248
+La quinta specie si chiamò de’ Cuculi.
+
+=== parte2-c11-minerva.u171 [para] ed.217 pdf.248
+I Cuculi erano quei compositori musico-falsi che (come fa il cuculio) entravano nel nido degl’altri uccelli a covar l’uova belle e fatte che in esso trovavano e facevano ciò comprando segretamente a peso d’oro le opere dei compositori poveri e poco cogniti, con patto e condizione che tacessero, ovvero le compravano dagli eredi dei compositori morti, che avevano posseduta grande ed ottima abilità nella musica, o pure le facevano venire per il procaccia di lontan paese, guidandole poi sfacciatamente colla battuta loro, fatta a occhi e croce, onde può credersi piamente che tutta quella povera musica andasse (come suol dirsi) a Babboriveggoli.[^77] Dopo aver continuato così per moltissimi anni facevano la figura de’ Santi del Muro,[^78] i quali siccome hanno sempre il medesimo abito indosso, così essi comparivano forniti sempre delle stesse composizioni, per non poter giamai metter fuora una roba di musica di nuovo, senza almeno far nuova spesa a farla venire dal Perù, insieme col balsamo da ferite per medicare le scorticature degl’orecchi, da musica tale cagionate non tanto ma per la mala condotta del suo cattivello guidone.[^79]
+
+=== parte2-c11-minerva.u172 [centered] ed.217 pdf.248
+La sesta specie fu intitolata de’ Secondanti.
+
+=== parte2-c11-minerva.u173 [para] ed.217 pdf.248
+I Secondanti furono così chiamati perché avevano per loro principio di fare incetta di quanto venisse loro alle mani di componimenti fatti da un uomo di credito, che avesse incontrato con essi l’approvazione del pubblico. In occasione che avessero poi dovuto comporre, secondavano così bene il loro principale, preso da essi per norma, che venivano a farsi come tante copie (quasi) rappresentanti l’istesso modello, impercioché se per l’avanti lo stile dei compositori era differente e le maniere del comporre non si somigliavano, avvenne poi che lo stile era il medesimo in tutti, i quali per non s’imbrogliare col rinnovare le idee copiavano a dirittura quel primo inventore e si copiavano ancora vicendevolmente l’un l’altro fra di loro.
+
+=== parte2-c11-minerva.u174 [centered] ed.218 pdf.249
+La settima specie fu detta de’ Rifriggitori.
+
+=== parte2-c11-minerva.u175 [para] ed.218 pdf.249
+I Rifriggitori furono così chiamati perché in ogni occasione di dover fare nuove composizioni, rifriggevano sempre le medesime, altre volte rifritte, cominciando dagli studi fatti sotto la disciplina del loro maestro (quando andavano a scola da giovanetti) levando spesso e volentieri il buono che avanti era in esse e, in quella vece inserivano nuove addizioni di musica d’altri già piaciuta al pubblico, rifriggendola coll’istesso metodo che avevano rifritte le loro eterne rifriggiturissime. Poscia andando di paese in paese col loro quadragesimalino[^80] rifritto (per così dire) dugentomila volte, facevano esito della loro mercanzia, come fanno appunto coloro che vanno per diversi paesi a mostrare il mondo nuovo, opure un tabernacolo e in tale occasione vendono i diaspri per fermare il sangue dal naso e milla altri rimedi per denti, per gli occhi e per gl’orecchi e, tra le altre cose le fiorelline di Caravacca,[^81] per guarire i bambini dalle convulsioni. Item la pietra stellaria quale, posta in infusione nell’aceto, guarisce da’ vermi chi ne patisce; vendono ancora l’unghia della Gran Bestia[^82] quale portata in dito cura (con virtù simpatica) i giramenti di testa a chi si affatica studiando troppo e troppo poco la riposa.
+
+=== parte2-c11-minerva.u176 [para] ed.218 pdf.249
+Icompositori dell’ottava specie furono chiamati Sballatori o Ciarlatani Musicali.
+
+=== parte2-c11-minerva.u177 [para] ed.218 pdf.249
+Gli Sballatori musicali spacciavano facilmente la loro mercanzia da magazzini del mercato del fieno e della paglia, col vantarsi (senza interporre niun problema) d’essere i soli maestri di musica capaci di poter tenere a scola tutti gli altri compositori, per non esservene ne pur uno fra loro che sappia nulla e in vece di confessarsi ignoranti facevano come Memio, poeta sciocco,[^83] quale era odiato da tutto il mondo, perché colla detrazione delle opere di Virgilio e d’Orazio (ancora viventi) credeva di far gloria a’ suoi propri scritti. Le opere di quegli sussistono e sussisteranno infino al giorno del giudizio, ma le opere del Sig.r Memio sballatore sono andate in fumo come l’acquavite. «Et sic de singulis sballatoribus».[^84] Dice S. Cipriano: «In proprias laudes odiosa iactatio est».[^85]
+
+=== parte2-c11-minerva.u178 [para] ed.218 pdf.249
+Ma lodato sia il cielo, poiché né Impostori né Parafrasisti né Plagiari né Cuculi né Secondanti né Rifriggitori né Sballatori né simili altitonanti minimi compositori hanno luogo nella musica odierna, avvengaché i maestri del tempo corrente studiano a più non posso (e come può credersi) fanno del suo producendo ogni giorno cose nuove, che però possono chiamarsi della specie de’ veri compositori, e vaglia a dire il vero abbiamo osservato che oggi scrive più musica un solo compositore in un giorno di quanta ne potessero scrivere tempo fa due copisti. «Nec Hercules contra duos».[^86] E di più ancora evvi chi si vanta che la sua penna va più velocemente sulla carta componendo di quel che gira una pietra da mulino macinando.
+
+=== parte2-c11-minerva.u179 [centered] ed.218 pdf.249
+Evviva il Piva
+
+=== parte2-c11-minerva.u180 [centered] ed.218 pdf.249
+che in una notte
+
+=== parte2-c11-minerva.u181 [centered] ed.218 pdf.249
+fece tre botte
+
+=== parte2-c11-minerva.u182 [centered] ed.218 pdf.249
+mentre dormiva.
+
+=== parte2-c11-minerva.u183 [para] ed.219 pdf.250
+Essendosi conosciuto in quel tempo dai cantanti e da’ sonatori che la serie de vericompositori riducevasi a un picciol numero, a distinzione della quantità de falsi, quali con fraudolento sapere vivevano d’imposture ma non già di componimenti musicali, onde chiunque viver dovesse subalterno a simili subalternanti si vergognava. Da ciò nasceva che succedessero mille sconcerti e mille disordini nelle pubbliche chiese e udivansi, in vece di musiche decorose e ben regolate, delle cagnolaie e delle temibili orsaie di primo rango, poiché ciascuno di loro voleva far conoscere a circostanti uditori di non esser causa che tali musiche ladre andassero a Ritrecine.[^87] Per la qual cosa tralasciavano di cantare e di sonare e, strappando di mano al supposto maestro di cappella la battuta, si volgevano a dirgli improperi, villanie e cose da chiodi, talmente che deturpavasi il rispetto dovuto al luogo sacro.
+
+=== parte2-c11-minerva.u184 [para] ed.219 pdf.250
+Arrivarono a tanto sconcerto le dissenzioni[^88] musicali che la povera musica era vicina a dare l’ultimo tracollo per l’indecenza colla quale era esercitata. Ella stava già un’altra volta in pericolo d’essere scacciata per sempre dalle chiese, se Gio. Pier Luigi Palestina, che fioriva nel 1550, non l’avesse difesa e stabilita colla sua penna d’oro col produrre per ordine di Marcello II Papa le sue devote, dotte, sublimi e perfettissime musicali composizioni ecclesiastiche, quali essendo sparse per tutto il mondo a noi cognito, si studiano e si cantano oggi ancora continuamente a Roma nella cappella pontificia, per l’Italia, in Germania, in Francia, in Galizia, in Portogallo e in Antigo d’America,[^89] dove (da chi ne conosce il merito e il pregio) sono sempre più ammirate, riportando un giorno più che l’altro maggiore approvazione ed applauso di quel che possa mai dirsi o immaginarsi, come così sempre sarà infinché il mondo sarà mondo, e crediamo per certo che dovendosi far musica in Paradiso, diversa da quella colla quale gli Spiriti Beati lodano Dio, non si canterà mai altra musica che le opere del Palestina. Diremo in fine che non senza ragione egli è chiamato il Difensore, il Restauratore, il Principe della Musica e il Maestro di coloro che scientificamente la sanno, e chi mai volesse dire altrimenti meriterebbe di essere chiamato goffo,[^90] sconoscente, ingrato, ignorante, asino e poi porco, per non dire qualcosa di peggio.
+
+=== parte2-c11-minerva.u185 [para] ed.219 pdf.250
+Consigliamo però i nostri studiosi a unirsi con essonoi a prendere in mano le sue opere (dalle quali hanno profittato nell’arte scientifica i veri suoi seguaci) osservandole sempre con ammirazione e spavento, davanti agl’occhi come modelli d’inarrivabile perfezione, poiché in esse trovasi il fondo della teorica autorizzata dalla pratica. Egli, di profondo giudizio ne’ suoi componimenti, così nelle sue fughe come nelle modulazioni e ne’ suoi movimenti, fa sospettare[^91] i più periti nella professione musicale e, al contrario, cagiona di sé gran meraviglia nei savi, sendo che egli discerne e dispensa bene frapponendo il dolce, il soave, il pieno delle quinte e delle ottave, tra l’amaro delle legature e dissonanze, spargendo quasi di miele l’agro di quei passi che sono magistrali, framischiando fra gli scuri delle legature il chiaro delle consonanze migliori per ricercare e confortare l’udito che ha sentito e ricevuto il dissapore delle moltiplicate e forti legature, spruzzando in un certo modo il genere diatonico, colla grazia e dolcezza del soave cromatico nascosto ed occulto, segregato in maniera che non si può dire che abbia cromatizzate le corde ma «et latet et lucet».[^92]
+
+=== parte2-c11-minerva.u186 [para] ed.219 pdf.250
+Se avanti di avere osservati tali divini componimenti avremo creduto di sapere assai, a vista delle colonne palestinesche, non altrimenti che a vista delle erculee, faremo nel cuor nostro massimississima [sic] tara alla troppa stima che avevamo per avanti concepita del nostro sapere e confesseremo essere veramente le opere di lui il non plus ultra dell’arte e della scienza musicale.
+
+=== parte2-c11-minerva.u187 [para] ed.219 pdf.250
+Ma non bisogna però perdersi di animo, anzi è necessario prender coraggio e procurare con tutto lo sforzo d’imitarlo, poiché come disse colui:
+
+=== parte2-c11-minerva.u188 [para] ed.219 pdf.250
+Dii laboribus omnia vendunt.[^93]
+
+=== parte2-c11-minerva.u189 [para] ed.220 pdf.251
+Ritornata, per ristauratore sì supremo, la musica in sella cominciossi a progettare il modo di fare opere in musica. Fattosene il disegno fu bravamente eseguito con porre in scena un dramma musicale che piacque all’estremo, onde a poco a poco da tutti gli altri paesi principali d’Italia imitavasi quel che nelle gazzette leggevasi che facessero dove il fuoco operistico erasi prima acceso. L’orchestra dell’opera era fornita di non pochi strumenti, cioè violini, violette, violoncelli, contrabassi, fagotti, cimbali, trombe, timpani, corni, cornette, oboè, flauti a becco, flauti traversi, ecc. I personaggi erano sei o sette e pochi più erano i recitanti che pel teatro adattabili fossero. Era grandissima unione fra loro, che però moltiplicarono ben presto per la vera ragione che dice: «Concordia res parvae crescunt».[^94]
+
+=== parte2-c11-minerva.u190 [para] ed.220 pdf.251
+Non usavasi eleggere un compositore pel teatro, perché i cantanti e le cantatrici, d’accordo col poeta, ponevano nell’opera le arie che già sapevano, non già per averle studiate ma per averle udite cantare e, in tal modo imparatele a mente, credendo di non essere necessario cantare a rigore di tempo, giacché vedevano di esser retti dai violini, che sonavano le arie all’unisono e occorrendo errare con loro.
+
+=== parte2-c11-minerva.u191 [para] ed.220 pdf.251
+Ecco il sistema che adopravasi per fare lo spartito. Cominciava l’opera con un overtura (raccapezzata pel mondo musico da copisti) nella quale, dalle sue prime note infino all’ultime, udivasi lo stesso strepito, l’istesso frastuono e l’istesso terribile fracasso che dovrebbesi fare in occasione di un focoso abbattimento di soldati o pure per introduzione di una caccia di tori, orsi e di leoni, in vece di una dilettevole sinfonia preliminare a una festa gioliva, piacevole e galante, com’è l’opera in musica, tanto più che la prima scena era recitata dalla regina Ginevra sedente in un gabinetto con Lancillotto cavaliere errante, quale promettevale nuove giostre per amor suo, ma intanto riempivano vicendevolmente l’aria di teneri sospiri e di tenere svisceratezze, essendo eglino innamoratissimi. Talmente che in vece di quell’orrida overtura averebbesi introdotta più propriamente con un gentil menuetto quella scena, consistente in due cicisbei, che (secondo l’uso dell’opera) reciprocamente ganzavano co’ soliti scherzi poetici.[^95]
+
+=== parte2-c11-minerva.u192 [para] ed.220 pdf.251
+I recitativi si davano a fare a qualche semplice organista quale, non intendendo il significato delle parole e non sapendo fare la necessaria costruzione, seminava i periodi quando tornava comodo alla musica che aveva in mente, senza osservare né le concatenazioni dei versi né l’esclamazioni né le declamazioni né i punti né mezzi punti né ammirativi né interrogativi né virgole né parole accentate, facendo altri simili sciocchi errori.
+
+=== parte2-c11-minerva.u193 [para] ed.220 pdf.251
+Riconosciutosi dagl’intelligenti buongustai che per far opere bisognava un vero compositore e non un semplice consonantista e, come il numero de’ teatri e i cantanti e le cantatrici era moltiplicato, furono forzati i Sig.ri Impresari a prendere i più abili maestri di cappella di quel tempo. Fra questi risplendeva sopra d’ogn’altro Alessandro Stradella allievo d’Ercole Bernardi. Di questo taceremo le dovute lodi per essere egli superiore nel merito a quante mai qualsivoglia panegirista glie ne volesse attribuire e, discorrendo del nostro Stradella diremo che già toccava il vigesimo settimo anno della sua età, nato di buona famiglia, di tratto civile e cortese, coll’aggiunta di essere non solo sonatore di mano sul cimbalo senza eguale, come anche eccellente compositore e il più stimato di quanti altri compositori andassero pel mondo teatrale a comporre. Le sue composizioni, anche a dispetto del tempo non invecchiano, anzi dopo essere state per molti anni in fondo di una cassa, tirandole fuora e facendone uso, si ammirano sempre come parti di raro talento, che se non fossero tanto scientifiche si direbbero produzioni de’ buoni compositori moderni. Esse portano il vanto di accoppiare a una gustosa idea, un profondo sapere e, con tutto ciò di non essere in verun conto secche, avvengaché tanta virtuosa scienza, adoprata da chi sa poco discernere l’occasione per la quale adoprasi, suol essere sempre viziosa madre d’un’estrema seccaggine. La prova di quel che diciamo di Stradella è che, dopo i suoi funerali, non mancarono compositori di grido che si chiamavano fortunati e contenti, qualora capitassero alle loro mani le composizioni del medesimo, non solo per osservarle, come pure per trarre da esse o parafrasi o imitazioni, anzi le imitavano tanto al naturale, che specchiandosi taluno negli originali del nostro Stradella e confrontando le ombre collo specchio, avrebbe potuto dire (senza tema di essere accusato di parlare per qualche secondo fine) che tali imitazioni siano o fossero come la cornacchia d’Esopo, colla differenza però che in vece di essersi rivestita colle penne di tanti uccelli, avesse ricoperta la sua nudità colle penne di un cigno solo.
+
+=== parte2-c11-minerva.u194 [para] ed.221 pdf.252
+Ecco Stradella che arriva e trova in mano del Sig.r Trinche Waine,[^96] maestro di musica le sue composizioni trapiantate in altri fogli e cucite con altre parole col nome del Sigr OloferneFrancatrippe.[^97] E che mai dirà Stradella? A prima vista si stupirà, ma poi li dirà: «Galantuomo mio tutta questa non è erba del tuo orto». Dopo di che ripigliando le sue note a una a una si vedranno i rubaticci[^98] del Sig.r Francatrippe spogliati affatto dalla musica e vestiti (sia lecito dir così) di purissimo vacuo. Potrebbe per certo scusarsi il Sig.a Francatrippe col dire: «Sig.r Alessandro ho rubato per farvi onore e per farvi conoscere che m’intendo del buono». E per vero dire erano tanto buone le composizioni e il compositore che ognuno averebbe voluto averlo a comporre nel suo teatro.
+
+=== parte2-c11-minerva.u195 [para] ed.221 pdf.252
+Cominciò affatto giovane a far opere a Roma e a Venezia con sommo applauso per diversi anni. Fu poi chiamato in altro clima a comporre ma rincontrò per sua disgrazia in chi volea cantare per via di miracoli naturali senza saper musica. Parve a una virtuosa che le arie apprestate per lei fossero troppo difficili, onde (a intuito del di lei protettore) Stradella (che possedeva somma facilità a comporre) condescese volentieri a mutarle fino in tre volte, facendole sempre buone e più che mai facili. Ma siccome quella benedetta virtuosa avesse il dono di saper cucire, ricamare, dipanare e incannare[^99]ma non cantare né potendo però imparar la parte, si ricoprì col dire al protettore che Stradella faceva a bella posta le arie per lei tanto difficili, perché era innamoratissimo della prima donna dell’opera. Tale impostura, non essendo stata esaminata dal protettore, fu causa che spasseggiando un giorno Stradella per la città, fu sacrificato con un pugnale per mano di un sicario, il quale (per non prendere sbaglio) gli trapassò con esse crudelmente il cuore.[^100] Barbarie simile non odesi a questi nostri giorni né trovasi più nel mondo chi sia così poco amico di rendere giustizia alla ragione e di dar luogo alla verità. La più parte degli uomini di quel tempo si lasciavano precipitevolissimevolmente trasportare dalle fiacchissime debolezze di chi veste gonna o dalle storte idee di taluno che, avendo fatta perpetua renunzia della barba, aveva insieme rinunziato alla rettitudine dell’onesto vivere.
+
+=== parte2-c11-minerva.u196 [para] ed.221 pdf.252
+O consideriamo un poco quel che averebbe meritato, chiunque dopo di esso si fosse azzardato di fare apposta dell’arie cattive per opprimere chi canta. Abbiamo parimente veduto in Siface, fra i cantanti il primo di quel tempo,[^101]il quale faceva restare attonito il mondo tutto col suo canto e che godeva l’alto onore della protezione di quasi tutti i principi d’Europa, essere egli (non ostante ciò) stato fatto passare sotto una salva di schioppettate.[^102]
+
+=== parte2-c11-minerva.u197 [para] ed.221 pdf.252
+Il documento esemplare di questo caso è che la protezione dei sovrani dee servire, a chi è inalzato a tale onore, a metter freno alla lingua, a non vantarsi di quel che fa vergogna altrui, a trattare ognuno con tutta quanta l’umanità possibile e a impiegarsi a rendere servizio (quando se ne porta la congiuntura) agli amici per amistà e anco ai nemici (almeno per generosità) in vece di perseguitare gli uni e gl’altri avendo sempre il cuore pieno di somma invidia e di esecrabile gelosia.
+
+=== parte2-c11-minerva.u198 [para] ed.221 pdf.252
+Che diremo noi della lunga prigionia sofferta per più anni dal primo lume dei violinisti Carlo Ambrogio Lainati, detto Lonati Milanese?[^103] Chiamato dal mondo per antonomasia il Gobbo della Regina di Svezia, perché era virtuoso della maestà sua nel tempo della sua dimora in Roma. Non può mettersi in dubbio che le opere di questo insignissimo soggetto hanno servito di norma a’ più famosi compositori di sonate a solo, a tre e a quattro, scorgendosi nelle composizioni altrui delle facciate intere o prese nota per nota o parafrasate sfrontatamente da alcuni millantatori del nome di compositori, i quali le hanno poi date fuora e anco stampate come sue e segnate col loro proprio nome e, quel che fa meraviglia (tali autori falsi) biasimavano con tutto ciò gli originali di Carlo Ambrogio e gli dispregiavano in faccia ai professori e agli amatori e dilettanti di musica, chiamandoli col nome di musica ordinaria e rancidume di antico stile per ricoprire i loro latrocinii colle fette.[^104]
+
+=== parte2-c11-minerva.u199 [para] ed.222 pdf.253
+Le statue greche, le fabbriche romane, le pitture dei passati valentuomini sono tutte cose antiche, e a nostro credere (seguendo l’universale opinione) migliori delle moderne, né v’è pittore né architetto né statuario che non abbia arricchito il suo studio de’ modelli e disegni di esse e se eglino appropriano a’ loro lavori il modiglione[^105] di qualche porta, di qualche finestra antica o l’attitudine di qualche figura (talvolta rubata tutta di pianta), sì dipinta che di rilievo, di autore de’ secoli passati, almeno non biasimano l’originale del quale si sono abbelliti.
+
+=== parte2-c11-minerva.u200 [para] ed.222 pdf.253
+Diverso è il falso delle pitture, sculture e architetture suddette da quello delle composizioni del nostro Lainati perché, per sua propria caponaggine, non ha mai voluto che si stampino, che però diceva: «Non voglio che la mia musica vadi a sotto gl’occhi di chi non sa mai quante ore sono».
+
+=== parte2-c11-minerva.u201 [para] ed.222 pdf.253
+Le opere degli antichi appartenenti al sentimento del vedere sussistono e (dal potere d’Iddio in poi) sussisteranno per eterni modelli, ma le opere del nostro Carl’Ambrogio, appartenenti al sentimento dell’udire, sono perite e in qual modo?: una parte fatta maliziosamente sparire, un’altra parte rifritta e un altra parafrasata. Questa fregiata col nome del suo parafrasista e quella incoronata dall’astuzia del suo rifriggitore, avendole fatte stampare in rame con molti errori, figli della rifriggitura senza intendere il disegno, sono sparse da imo a sommo.
+
+=== parte2-c11-minerva.u202 [para] ed.222 pdf.253
+Ma come si potrà egli mai credere che un sì grand’uomo sia stato tenuto tanto tempo in un indegna prigione in compagnia de’ topi e de ragni? E perché mai? Forse per materia di stato? per qualche enorme tradimento? No! ma per la sola ragione di aver pregata una sua scolara (a cui insegnava gratis a cantare) di non volere essergli tiranna, che però il di lei autorevole protettore lo fece porre in prigione e vi fu trattenuto fino a che, se le vicende del mondo non avessero mutato faccia, egli vi averebbe lasciate le quoia [cuoia]. O poter del mondo! Se fosse stato considerato in quel tempo da certi sublimi protettori, che la nostra republica musicale aveva il suo arsenale sfornito di quest’ancora che chiamasi prudenza, non si sarebbe mai trovato niuno che fosse corso sì facilmente a incontrar biasimo, usando modi tanto severi e atroci contro i maestri, contro i cantanti e contro i sonatori valentissimi, con avergli fatti imprigionare, nerbare, bastonare, sfregiare, ferire, avvelenare e complimentare con salve di schioppettate o in altra fiera guisa accoppare. «Ad quid perditio haec?».[^106]
+
+=== parte2-c11-minerva.u203 [para] ed.222 pdf.253
+Diremo su tal particolare (parlando per esperienza) che noi ancora abbiamo vissuto in grembo alla musica e, benché siamo nati di civile famiglia e abbiamo trattato onestamente con tutti (come a noi convenivasi), non ostante ciò abbiamo corso i nostri rischi, essendoci molte volte innocentemente trovati tra Scilli [Scilla] e Cariddi, e crediamo che se ne siamo esciti a salvamento senza fare naufragio sia stato per miracolo della divina onnipotenza e per carità de’ buoni viventi. Ma siccome fu permesso a S. Agostino di confessarsi publicamente, confesseremo ancora noi, con tutta la sincerità possibile, d’avere alle volte meritato di entrare un po’ poco nel Martirologio de’ musici martirizzati, per abbondanza grandissima di quella droga che si addimanda poco giudizio: per la qualcosa, se abbiamo errato da giovane, ci ritrattiamo da vecchi esortando la nostra posterità musicale a volere imparare all’altrui spese col non lasciarsi sedurre da falsi consigli e dalle ingannevoli lusinghe delle sirene del mare armonico e sonoro, quali sono capaci non solo di fare ribaltare la nave della Prudenza, ma di sconvolgere ancora (sia pur lecito dir così) di sconvolgere l’universo dalla sua antica situazione.[^107]
+
+=== parte2-c11-minerva.u204 [para] ed.223 pdf.254
+Intendasi però sanamente che per sirene del mare armonico e sonoro non pensiamo già di voler dire né d’Afrodisia né di Teti né di Galatea né di Frine né delle cantatrici moderne, le quali (per dir vero) vivono così piene di virtuosa modestia, che possono pretendere di essere comparate a Pallade, a Diana, alle Pleiadi o a Trevia vergine vestale, che essendo stata accusata d’incesto, portò un crivello d’acqua dal Tevere infino al Colosseo, senza spanderne ne pure una gocciola, onde con prodigio tale provò la sua innocenza e convinse di menzogna i suoi accusatori.
+
+=== parte2-c11-minerva.u205 [para] ed.223 pdf.254
+Tanto meno per sirenesconvolgitrici dell’universo cifiguriamo di voler parlare degli Adoni, dei Ganimedi, degli Alcibiadi, de Paridi e ne anco de’ virtuosi cantanti o sonatori, i quali sono in oggi di tratto così proprio, che in comparazione di loro arrossisce la politezza stessa. E credasi pure che sono ornati di tante e tante virtù e di tanti costumi lodevoli gli esercitatori e l’esercitatrici dell’arte scientifica, che ci è stato gioco forza obedire al magno zelo che ci ha comandato di esaltargli, col farne di sopra la dovuta (benché picciola) lode in comparazione de’ loro amplissimi meriti.
+
+=== parte2-c11-minerva.u206 [para] ed.223 pdf.254
+Ma spieghiamo l’enimma mostrando quali sono le lusinghiere sirene, che continuamente cantavano ai giovani primaticci della musica, persuadendoli di avere scienza e merito maggiore di quel che ancora bastantemente non avevano o per acquistarsi credito e per far gran figura ovunque di musica trattavasi. Tutto ciò riducevasi a una schiera infinita di finissimi adulatori, quali, con finta benevolenza e con false lodi, istigavano la gioventù musicale dell’uno e dell’altro sesso (non ancora pratica del vivere del mondo) a insuperbirsi colle seguenti o simili altre formule: «Tu sei l’incanto del mondo. E come vuoi tu mai che senza di te si possa fare da qui avanti un opera buona in musica? Bisognerà bene che ognuno taci lasso e abbia di barbagrazia[^108] di poterti avere a cantare o a sonare o comporre se vorrà far bella la sua festa» e, seguitando a parlare sull’istesso tuono, moltiplicavano e raffinavano quei famosi catarri soliti a nascere sul Doremifasolla, i quali finalmente ascendevano a ricovrarsi sotto la volterella della pia madre[^109]di quei cuccioletti, che non sapevano il modo di ritenergli perché non andassero a zonzo[^110] pel mondo, nel qual caso solevano portar seco in retaggio l’estremo biasimo e il meritato disprezzo del magazzino dal quale provenivano. Ed evvi ancora di peggio, che riducendosi quei famosi catarri a un estrema evaporazione, si framischiavano coll’aria e si condensavano talmente che nel volere ritornare in terra, spaccavano con ammirabile antiparistasi[^111] le nuvole e lasciavano andare, il più delle volte, una scossa di sugo di bosco[^112] addosso a coloro che non avevano saputo tenere abbastanza serrate le dighe della duramadre e del craneo [cranio]. Ma intanto però i confidenti subornatori restavano illesi dalla dolente pioggia e forse anco ridevano di quel tanto che a quei giovani da loro sedotti era avvenuto.
+
+=== parte2-c11-minerva.u207 [para] ed.223 pdf.254
+Da queste e da altre ingannevoli lusinghe, da queste lusinghiere sirene e da questi disarmonici vapori era offuscata la mente dei giovani professori ne primi tempi delle opere teatrali. Vedeansi fortemente impaludati nella presunzione senza merito, nel disprezzo degl’altri, nella trascuraggine allo studio, nella maledicenza, nell’ozio, nel giuoco, nella crapula e nel sonno, onde il Petrarca esclama:
+
+=== parte2-c11-minerva.u208 [para] ed.223 pdf.254
+La gola e ‘l sonno, e l’oziose piume
+
+=== parte2-c11-minerva.u209 [para] ed.223 pdf.254
+hanno del mondo ogni vertù sbandita.[^113]
+
+=== parte2-c11-minerva.u210 [para] ed.223 pdf.254
+Eravi un’altra sorte di velenosa sirena che affogava tutti quei virtuosi quando cominciavano a operare in pubblico e questa era l’ambizione di riportare un sommo applauso e, per ottenerne l’intento, impiegavano alcuni amici (quali tra le altre belle cose non intendevano musica niente affatto) pregandoli a situarsi unitamente con altri loro partitanti nel mezzo della platea del teatro, a sbacchiare[^114] disperatamente le mani e urlare evviva, evviva, evviva,per dar segno a chi fosse dell’istessa accademia del non intendere, di fare un chiassoso applauso al loro canto o al loro suono o a loro componimenti. Le quali cose, non meritando tanta baldoria, erano poi causa che quegli applaudenti, che molte volte urlavano evviva fuori di tempo e soli, fossero stimati come tanti allori, che abbruciando scoppiettassero.
+
+=== parte2-c11-minerva.u211 [para] ed.224 pdf.255
+Quanto bene Tibullo paga tutti!:
+
+=== parte2-c11-minerva.u212 [para] ed.224 pdf.255
+At laurus bona signa dedit: gaudete coloni.[^115]
+
+=== parte2-c11-minerva.u213 [para] ed.224 pdf.255
+Già chiaramente scorgesi che è segno di non meritarsi gli applausi da chiunque abbia bisogno di raccomandazione per risquotergli, per la qual cosa accorgendosi quei cafaggiai[^116] di esser restati in isola a sbacchiar le mani e a strillare evviva, si vergognavano e tralasciavano finalmente di far più quell’inutile rumore e dall’insolito silenzio loro conoscevasi che il primitivo applauso era stato falso e forzato.
+
+=== parte2-c11-minerva.u214 [para] ed.224 pdf.255
+Et iacet extincto laurus adusta foco.[^117]
+
+=== parte2-c11-minerva.u215 [para] ed.224 pdf.255
+Ma se poi il soggetto meritava veramente l’applauso che a lui naturalmente era fatto e che, invece di esserne grato, vivesse gonfio e sprezzante con tutti, conveniva a tanta serpentina superbia quel detto di Lucano:
+
+=== parte2-c11-minerva.u216 [para] ed.224 pdf.255
+Et gravis in geminum vergens caput Amphisiboena.[^118] e meritava ancora che il mondo dicesse: «Questo virtuoso canta, suona e compone bene ma egli è sì superbo sì impertinente e sì malcreato che non rende il saluto a nessuno, a tal segno che è in odio a tutti». Sarebbe dunque stata carità l’aver fatto sapere a costui:
+
+=== parte2-c11-minerva.u217 [para] ed.224 pdf.255
+La morte è minor male / dell’odio universale.[^119]
+
+=== parte2-c11-minerva.u218 [para] ed.224 pdf.255
+Alla descrizione del sistema col quale si facevano gli spartiti dell’opera, essendosi frapposti gli acerbi casi narrati, terminiamo quel che promettemmo col dire, che i cori che si cantavano in teatro si framischiavano collo stile ecclesiastico e, viceversa, ai versetti a voce sola che si cantavano in chiesa framischiavasi lo stile teatrale, onde cantavasi talvolta sulla ciaccona il Miserere.[^120] L’ultimo coro di tutto il componimento era sì piacevole che, alle due o tre misure di esso si calava il sipario e così, per coronar l’opera facevasi una gentilissima malacreanza ai sofferenti uditori. Presentemente cantasi tutto il coro con applauso indicibile e non si spengono i lumicini se prima il teatro non è vuoto per non incensare il popolo col fumo dei lucignoli. Tralasciando di figurare come si facessero gli spartiti ab Urbe condita dell’opere, diciamo che la moltiplicità de’ teatri in poco tempo in Italia faceva sì che ammettevasi nella musica, con orrido miscuglio di tanti lignaggi, schiatte, prosapie, ceppi, stirpi e genealogie, che riducevano gli esercitatori di così bella professione ad aver tra loro più confusione di quel che non sarebbe in un campo di terra nel quale fosse stato seminato grano, panico, miglio, vecce, vena, fagiuoli, piselli, orzo, saggina, fave e altre biade e legumi, senza spartire un seme dall’altro avanti che ei nascesse. La qual cosa dava da fare a un povero compositore più assai che se fosse stato serrato in un sacco di pulci. Avvenisse che a un cantante piacevano più le arie dell’altro e all’altro non piacevano quelle fatte per lui, onde bisognava che il compositore tacitamente osservasse la differenza da’ deboli a mediocri e, con tutta politica, riducesse il merito della sua opera in due arie e un duetto e lo facesse cantare a quei due che a lui sembrassero i manco peggio, assolvendo sé medesimo dal non fare per gli altri se non il meglio che potessero eseguire. Tutto il restante dell’opera (non meritando di essere ascoltata) eccitava li sfaccendati uditori a fare un perpetuo cicaliccio, di modo che il teatro pareva un moscaio[^121] o una canatteria.[^122] Chi andava una volta all’opera o raramente, non era più tentato di ritornarvi, impe-roché non avendo inteso nulla di quel che udito aveva, diceva tra sé medesimo: «Bestia andato e bestia ritornato».
+
+=== parte2-c11-minerva.u219 [para] ed.225 pdf.256
+Narrava il Cantagallina,[^123] musico sobrio e disprezzatore delle bugie, che (ne tempi andati) alcuni virtuosi di ogni genere di musica, avevano stretta, o almeno correlativa, parentela co’ bassi uffiziali ed esecutori degli ordini de’ magistrati, altri praticavano co’ trombetti segreti[^124] e cogli studiosi di sofia[^125] appartenenti al foro criminale. Altri, considerando che la musica non fosse assegnamento bastante a loro per vivere, s’ingerivano di pettinar parrucche, d’acconciar teste e di radere il pelo accidentale di sul viso ecc. Altri, per la medesima ragione, sensaleggiavano sopra i negozi non solo de’ Paesi Bassi in Fiandra, ma tenevano ancora corrispondenza co’ mercadanti de Dafina in Affrica[^126] (paese poco lontano da Adiumento) per informargli de’ prezzi delle marcadanzie, come pure scrivevano lettere a’ mercadanti del Perù, del Cusco e del Cacapoia e del Potosì in America,[^127] ad istanza e spese de’ mercadanti d’Europa, dai quali ricevevano una tacita ricompensa per ragguagliarli segretamente della natura de’ negozi d’Europa.
+
+=== parte2-c11-minerva.u220 [para] ed.225 pdf.256
+Altri si dilettavano di portare indosso (quasi non volendo) un abito adornato da una quantità di galloni di vari colori. Questi virtuosi erano intitolati Cavalieri dell’Arcobaleno,[^128] la maggior parte dei quali, tutto che avessero poca pratica di cantare a tempo (errore quasi universale nella musica) titubando sempre se le note dovessero avere la loro intonazione nel rigo o nello spazio, non ostante ciò ebbero l’onore di recitare e di sonare a Peretola e Petriolo e a Quaracchi.[^129] I predetti arcobalenisti (oltre all’ignoranza musicale) erano forniti di raffinatissima superbia, perché non consideravano che i musici di professione ben nati non averebbero tolerato di lasciargli accostare a cantare o sonare accanto a loro con sì poca abilità e meno creanza, se non fosse stato per l’ossequioso rispetto, dovuto a quella irideggiante livrea della quale era ricoperta l’arrogante villania loro, e il chiaro raggio[^130] che nel venire alla luce seco stessi portarono e col vivere conservarono. La loro storia vuole che dopo il giro di ben pochi teatri fossero fatti riposare e chi, non avendo altro che fare nella musica, ritornassero a vivere a Legnaia[^131] loro patria e, per non morire dall’ozio, si ponessero a far il suo primo mestiero di coltivare eccellentemente il terreno di loro appartenenza. Altri virtuosi, di maggior merito e di più nobile indole, attaccavano sopra gli abiti loro una croce da cavaliere dell’Ordine del Bisogno, congegnata in modo tale da potere, a loro talento e secondo l’occorrenza, fare con essa mi vedete e non mi vedete. Tali virtuosi, incrocicchiati a vento viaggiando per andare a recitare ne’ teatri di Tebe, di Corinto o di Atene,[^132] promovevano il loro fratello al grado di loro cameriere, con ordine di dovere esser sempre chiamato da lui Sig,r Cavaliere e nelle pareti dell’osterie dove si fermavano mattina e sera doveva il finto cameriere scrivere il nome del suo putativo padrone intitolandolo il Sig.r Cavaliere Arsenio Zolfanarello da Castro, ovvero il Cavaliere BaroneSbragliantino dall’Orsaia col suo cameriere. Quando la falsa croce era visibile eccedeva il Sig.r Cavaliere Arsenio in generosità col dar mance e beneandate ai postiglioni e vetturini, ai maestri di stalla e ai camerieri degli osti, ma quando la croce era invisibile litigava con tutti per un baiocco e per ogni minuzia, poi ponendo le mani sulle pistole si faceva rispettare, abbenché diverse volte colle pistole alla mano e la sciabola al fianco ha sopportate le pedate nel Pasqua imperfetto[^133] e tirando innanzi il conto, senza risentimento alcuno, come se nulla fosse stato, diceva: «Chi ha avuto ha avuto, maledetto chi ha perduto», parendogli di aver guadagnato qualcosa nell’aver ricevuto a ufo le pedate nel profumiero virtuoso.
+
+=== parte2-c11-minerva.u221 [para] ed.226 pdf.257
+Da tali cantanti della Croce da Muraglie[^134] spesso si commettevano diverse stravaganzelle e caponeriole,[^135] perché si figuravano nella loro idea di essere veramente il dittatore o il re o il conte o il marchese o il barone che rappresentavano nell’opera, obliando sé stessi senza più pensare che, prima dal poeta e poi dall’impresario, li era stato commesso di rappresentare quel personaggio. Molto più forte ancora faceasi la loro immaginazione dall’essere preceduti da un numeroso stuolo di soldati, di littori, di stendardi e di trofei, per avanguardia, come pure dal vedersi retroguardati da trombe, da timpani, da corni e da altre pompose decorazioni, le quali erano considerate dall’egra e debole fantasia loro come vere e pure testimonianze della loro piccola grandezza. Finite poi che fossero le opere rimaneva lo spirito loro attasanato[^136] dalle stesse idee e, abbenché fossero compatiti in città più di quel che fossero stati ammirati in teatro, non mancava però chi ridendo divertivasi a causa di vedere annidarsi in anime sì basse tanta vana ambizione e tanta ridicolosa superbia. Odasi l’Aquinate:
+
+=== parte2-c11-minerva.u222 [para] ed.226 pdf.257
+Cum omnia vitia fugiant a Deo, sola superbia se Deo opponit.[^137]
+
+=== parte2-c11-minerva.u223 [para] ed.226 pdf.257
+Margherita Salicola,[^138] famosa attrice, cantava eccellentemente in teatro un aria di azione ad Astiage ultimo re de’ Medi,[^139] il quale accorgendosi la prima sera che averebbe maggiore applauso quell’aria sola di quanto averne potessero tutte le arie dell’opera insieme, mosso dall’astio il Sig,r Astiage determinò seco stesso di non fare scena colle azioni mute alla Margherita in occasione che cantava quell’aria. Così fece, e fu causa che quell’aria medesima, che la prima sera andò alle stelle, la seconda sera non faceva più il medesimo spicco, tutto che Margherita la cantasse e la recitasse da sua pari. Che ti fece Margherita? insegnò segretamente le azioni mute a uno di coloro che fanno comparsa di soldato nell’opera e gli promise di bene stiviarlo[^140] se egli facesse bene quei pantomimi da lei insegnatili. Venne la terza sera dell’opera e la grandissima Margheritina cominciò a cantare l’aria al Sig.r Astiage, il quale non le dava retta né punto né poco, anzi stava sull’indietro del teatro guardando in qua e in là come se non dicesse a lui. Per la qualcosa (senza perdere altro tempo) ella prese per mano il soldato e, gettatali via l’alabarda, (senza paura di alcun crimen laesae)[^141] lo condusse vicino ai lumicini e, facendo ricominciare da capo il ritornello all’orchestra, cantò l’aria a quel virtuoso di sei baiocchi per sera, il quale fece tanto bene le azioni mute ed ebbe tanto e tale applauso che a viva voce di tutta l’udienza il Sig. Astiage fu escluso tutte le altre sere dal fare scena in quell’aria alla Sig.ra Margherita. La curiosità del fatto empieva ogni sera il teatro, alla perduta barba del Sig.r Astiage, contro del quale teneva acceso il fuoco maggiore (a suo proprio utile) l’impresario, accioché stesse vivo l’applauso pantomimico della comparsa rilevata sotto la condotta della celebre Margherita Salicola.
+
+=== parte2-c11-minerva.u224 [para] ed.227 pdf.258
+Cantavasi da un virtuoso e da una virtuosa (di forza e di valore uguale) un duo in teatro, all’ultima cadenza del quale facevano unitamente, con universale applauso, un lunghissimo trillo (per così dire) da crepare.[^142] La durata del trillo della virtuosa superò di gran lunga, una sera, il fiato del virtuoso, onde la sera susseguente arrivato il termine di fare il trillo, il buon virtuoso piantò la virtuosa in scena e andossene nel palchetto de’ musici a udirla fare il solito trillo ma a voce sola, al fine del quale, trattosi egli molto in fuori del noto palchetto, si pose a battere furiosamente le mani e a gridare a più non posso: Evviva, evviva, evviva.
+
+=== parte2-c11-minerva.u225 [para] ed.227 pdf.258
+Lasciamo tutta la libertà al lettore d’immaginarsi come si trattarono quei due virtuosi dell’uno e dell’altro sesso e di quali epiteti musicali si regalarono quando fu terminata quella scena.
+
+=== parte2-c11-minerva.u226 [para] ed.227 pdf.258
+Alcuni portavano al fianco una sciabola da panduro,[^143] credendo di farsi temere da’ sonatori, suoi pari, nel pretendere da loro il primo luogo in orchestra (per altro) non dovutoli. Ma tutti veggendo [che] (invece di ferro) la lama era di legno, la qualcosa fu scoperta dai famigli nell’averlo trovato senza licenza di quell’arme, che fumosamente pendeva dal suo fianco eguale in debolezza al suo arco barlume col quale sonava il violino.[^144]
+
+=== parte2-c11-minerva.u227 [para] ed.227 pdf.258
+Altri marciavano per la città senza spada per paura di non essere disfidati, mediante il modo loro di non ben pensare e di maltrattare co’ galantuomini, ma volle il caso che a uno di essi cascasseli in terra uno stiletto e da ciò fu confermata la sua codardia, congiunta alla sua iniquissima natura, solita a danneggiare il prossimo in diversi modi.
+
+=== parte2-c11-minerva.u228 [para] ed.227 pdf.258
+Altri essendosi fatti amici giurati del sordido risparmio per incensare quel denaro che avevano accumulato, solevano portare sul suo corpo la camicia da una domenica all’altra ma colle maniche sì corte che l’abito non ne lasciava vedere il principio.
+
+=== parte2-c11-minerva.u229 [para] ed.227 pdf.258
+La crovatta,[^145] usando in quel tempo grandissima e pendolone sul petto, esser solea ricamata di tabacco caduto dal naso nel cantare il sudicerat.[^146]
+
+=== parte2-c11-minerva.u230 [para] ed.227 pdf.258
+Chi portava il collare soleva lasciare sbottonati gli ultimi quattro o sei bottoni da piè del giubbone, come era l’usanza corrente di quel tempo e stimavasi gala assai scialosa.[^147] Ma pel corso di un ottavario, nel quale quella camicia costantemente corteggiato avea giorno e notte il corpo del suo apportatore, diventava così nera che averebbesi creduto che sotto allo sparato del giubbone egli avesse un grembiale da S. Crespino protettore degli scarpari o sieno calzolari.
+
+=== parte2-c11-minerva.u231 [para] ed.227 pdf.258
+Senza rossore alcuno si compiacevano i cantanti di comparire sugli organi alle funzioni pubbliche con diversi vestiti indosso malamente rattoppezzati, a segno tale che tenendo la parte in mano per cantare, era assai comodo agli astanti di potere ammirare quelle toppoline pulite poste a far parata sulle gomita, poco o nulla importando se fossero state alle volte di colore alquanto vario dall’abito secundum Bergamum.[^148]
+
+=== parte2-c11-minerva.u232 [para] ed.227 pdf.258
+Altri vestendo di nero col collare alla romana[^149] con abito da estate di raso vecchio dicevasi che fossero vestiti d’ebano brasiliano.
+
+=== parte2-c11-minerva.u233 [para] ed.227 pdf.258
+Le perrucche bastava che fossero di riccio sciolto, o fatte a fiume ovvero a barbe di scopa, ma se pure fossero crespate si portavano così avviluppate (perché si pettinavano tanto di rado) che non le avrebbe sciolte un pettine da lino,[^150] senza prima stracciarle.
+
+=== parte2-c11-minerva.u234 [para] ed.228 pdf.259
+Chi portava i propri capelli facevasi vedere l’inverno con trenta berrettini e l’estate con trentun peli in capo. Come fosse ricoperto poi il rimanente della persona economicamente non puossene darsi esatta notizia, perché il parapetto dell’organo impediva il vederne l’apparato.
+
+=== parte2-c11-minerva.u235 [para] ed.228 pdf.259
+Camminando per le strade della città si vedevano scarpe colle suola rammontate e colle mascherine in punta delle medesime adornate di purissimo fango.
+
+=== parte2-c11-minerva.u236 [para] ed.228 pdf.259
+Si vedeva ancora che i musici ignoranti (benché poveri fossero) non mancavano di essere superbi e, poco o nulla stimando i professori veterani accreditati e modesti, che avevano professato di far sempre azioni da uomini d’onore tutto il tempo che vissuto avevano, e a usare un tal disprezzo erano tutti d’accordo o almeno la più parte d’essi.
+
+=== parte2-c11-minerva.u237 [para] ed.228 pdf.259
+Sic asinos videas costas coniungere costis.[^151]
+
+=== parte2-c11-minerva.u238 [para] ed.228 pdf.259
+Si vedeva che i musici ricchi (benché ignoranti fossero) disprezzavano i loro benefattori, facendo appunto come i bovi, cavalli, asini e (con riverenza parlando) muli, quali, quando sono ripieni a sazietà, insolentiscono e tirano de’ calci alla mangiatoia.
+
+=== parte2-c11-minerva.u239 [para] ed.228 pdf.259
+Si vedeva parimente che i musici ricchi ed eccellenti nel canto, nel suono o nel comporre dispregiavano i musici poveri, quantunque virtuosi fossero al pari di loro e talvolta di merito superiore, quasi che per essere stati favoriti dalla fortuna avessero eglino soli rapita la scimia dedicata (secondo i poeti antichi) a Minerva, dea della Sapienza e per loro maestra salariata.
+
+=== parte2-c11-minerva.u240 [para] ed.228 pdf.259
+L’oratore latino dice: «Sapientiam esse rerum divinarum et humanarum scientiarum cognitionemque, quae causa cuiusque rei sit».[^152] Domandasi ora se, dopo avere udita una tal definizione ciceroniana, saremo così stolti di crederci sapienti, noi tutti quanti che zolfa [solfa] trattiamo e non sappiamo alcuna altra cosa che al mondo sia?
+
+=== parte2-c11-minerva.u241 [para] ed.228 pdf.259
+Si vedeva che tanti diversi ceti di virtuosi, dell’uno e dell’altro sesso, erano tutti concordi nel sapere manierosamente obbligare i loro protettori acerrimi, a segno tale che, se alcuno de’ suoi protetti si fosse giamai lamentato di aver sofferto oltraggio dall’Illustrissima Sig.ra Tale, o dall’Illustrissimo Sig.r Cotale, era cosa certissima che, senza esaminare se l’accusa fosse vera o no, correva il detto protettore a furia a far provare al suo protetto i frutti della sua plenipotente protezione con vendicarlo spropositatamente con parole non convenienti a chi le udiva né a chi le pronunziava, onde ne seguivano impegni mortalissimi.
+
+=== parte2-c11-minerva.u242 [para] ed.228 pdf.259
+Si vedeva che i compositori, i cantanti, o i sonatori poco più che principianti, portandosi in paesi non molto lontani dal loro per esercitare la loro abilità, portavano seco un baule di lettere di raccomandazione. Cominciate poi che fossero le recite nel teatro dove operavano riempivano le valigie della posta con un diluvio di lettere che scrivevano al paese, nelle quali leggevasi che l’opera andava alle stelle, con altre bubbole in propria lode loro. Spargendosi tali nuove per la città avveniva che la curiosità movesse dame e cavalieri a fare un viaggio per partecipare di quella arcidecantatissima rappresentanza, nell’udir della quale trovavano che fosse una di quelle opere che insegnano a visitare i morti e seppellire gl’infermi.[^153]
+
+=== parte2-c11-minerva.u243 [para] ed.228 pdf.259
+Chi vorrebbe mai darsi la pena di raccontare a veglia le scritte o contratti da usurai che facevano i maestri di musica per insegnare alla scolarine? Noi per tanto ne daremo un modello copiato da una scrittura fatta nell’anno 1628,[^154] piuttosto per sodisfare ai curiosi che per nostra elezione.
+
+=== parte2-c11-minerva.u244 [para] ed.228 pdf.259
+Si dichiara colla presente privata scritta da valere e tenere come se fosse un publico giurato, e
+
+=== parte2-c11-minerva.u245 [para] ed.228 pdf.259
+guarantigiato istrumento rogato per mano di publico notaio, che essendo richiesto il Sig.r Abate Don
+
+=== parte2-c11-minerva.u246 [para] ed.228 pdf.259
+Gelasio di Pancrazio Suggeri dal Borgo a Buggiano d’insegnare la musica alla Sig.ra Petronilla del
+
+=== parte2-c11-minerva.u247 [para] ed.228 pdf.259
+q[uon]dam Pasquale Squatracchi da Budrio, cominciando da’ fondamenti dell’arte del canto e segui-
+
+=== parte2-c11-minerva.u248 [para] ed.228 pdf.259
+tando fino a che ella sappia tanto da poter recitare in teatro o bene o passabilmente. Per la qual
+
+=== parte2-c11-minerva.u249 [para] ed.229 pdf.260
+dimanda fatta dalla Sig.ra Petronilla Squatracchi il prefato Sig.r Don Gelasio Suggeri assume impegno
+
+=== parte2-c11-minerva.u250 [para] ed.229 pdf.260
+d’insegnare alla Sig.ra dall’A sino alla Zeta tutto quel che riguarda il canto musicale, senza ricevere da
+
+=== parte2-c11-minerva.u251 [para] ed.229 pdf.260
+essa veruna somma di danaro, contentandosi solamente (per ora) di essere suo commensale tutto il
+
+=== parte2-c11-minerva.u252 [para] ed.229 pdf.260
+tempo che ella studierà sotto di lui che così per patto.
+
+=== parte2-c11-minerva.u253 [para] ed.229 pdf.260
+Venuto poi che sarà il tempo che la Sig.ra Petronilla Squatracchi debba montare in teatro, sarà
+
+=== parte2-c11-minerva.u254 [para] ed.229 pdf.260
+obbligato il Sig.r Don Gelasio Suggeri d’andar dietro alla medesima Sig.ra Petronilla dovunque ella
+
+=== parte2-c11-minerva.u255 [para] ed.229 pdf.260
+vadia (franco di spesa di viaggi) per assisterla a imparare a mente la parte, senza però perdersi dal
+
+=== parte2-c11-minerva.u256 [para] ed.229 pdf.260
+medesimo Sig.r Don Gelasio l’ius di convivere al solito con essa. E più dovrà in tale occasione essere
+
+=== parte2-c11-minerva.u257 [para] ed.229 pdf.260
+alloggiato dalla medesima Sig.ra Petronilla in un conveniente quartiere, ammobiliato, con letto, sga-
+
+=== parte2-c11-minerva.u258 [para] ed.229 pdf.260
+belli, tavolino, cappellinaio, lavamani, ecc., non solo per il tempo delle prime quattro recite da
+
+=== parte2-c11-minerva.u259 [para] ed.229 pdf.260
+eseguirsi ovunque ella sia per essere chiamata a recitare in altri paesi, ma ancora negl’intervalli di
+
+=== parte2-c11-minerva.u260 [para] ed.229 pdf.260
+tempo che passeranno fra una recita e l’altra delle predette diverse quattro recite, in caso che elle sieno
+
+=== parte2-c11-minerva.u261 [para] ed.229 pdf.260
+o nell’istesso o in paese diverso, e questo perché così per patto ecc.
+
+=== parte2-c11-minerva.u262 [para] ed.229 pdf.260
+All’incontro la Sig.ra Petronilla Squatracchi per una specie di gratuito pagamento (sine qua non)
+
+=== parte2-c11-minerva.u263 [para] ed.229 pdf.260
+delle somministrazioni musicali che il Sig.r Don Gelasio Suggeri farà ed avrà fatte alla predetta Sig.ra
+
+=== parte2-c11-minerva.u264 [para] ed.229 pdf.260
+Petronilla, si contentò e si contenta, promesse e promette di far passare (per proprio suo ordine) dalle
+
+=== parte2-c11-minerva.u265 [para] ed.229 pdf.260
+mani del Sig.r Impresario pro tempore a quelle del Sig.r Don Gelasio Suggeri tutto il denaro, che per la
+
+=== parte2-c11-minerva.u266 [para] ed.229 pdf.260
+prima recita sarà stato accordato alla somma abilità della Sig.ra Petronilla Squatracchi, e questo perché
+
+=== parte2-c11-minerva.u267 [para] ed.229 pdf.260
+così per patto ecc.
+
+=== parte2-c11-minerva.u268 [para] ed.229 pdf.260
+La seconda volta che la sopradetta Sig.ra Petronilla Squatracchi anderà a recitare si obbligò ed
+
+=== parte2-c11-minerva.u269 [para] ed.229 pdf.260
+obbliga di pagare di sua propria mano al Sig.r Don Gelasio Suggeri la metà della somma di tutta la
+
+=== parte2-c11-minerva.u270 [para] ed.229 pdf.260
+recita. La terza volta la terza parte. La quarta volta la quarta parte e ciò perché così per patto ecc.
+
+=== parte2-c11-minerva.u271 [para] ed.229 pdf.260
+E consumate che sieno le suddette quattro recite, e che il danaro pagato compartitamente dalla
+
+=== parte2-c11-minerva.u272 [para] ed.229 pdf.260
+Sig.ra Petronilla Squatracchi al Sig.r Don Gelasio Suggeri non abbia compita la somna di duemila scudi
+
+=== parte2-c11-minerva.u273 [para] ed.229 pdf.260
+da paoli dieci e un grosso di moneta romana si obbligò e si obbliga la Sig.ra Petronilla Squatracchi di
+
+=== parte2-c11-minerva.u274 [para] ed.229 pdf.260
+seguitare a porgere al Sig.r Don Gelasio Suggeri il solito comodo della sua mensa, fino a tanto che sia
+
+=== parte2-c11-minerva.u275 [para] ed.229 pdf.260
+estinto il suddetto debito di scudi duemila, del quale si obbligò e si obbliga la Sig.ra Petronilla
+
+=== parte2-c11-minerva.u276 [para] ed.229 pdf.260
+Squatracchi di pagare al Sig.r Don Gelasio Suggeri dichiarandosi d’ora fino a quel tempo debitrice, e
+
+=== parte2-c11-minerva.u277 [para] ed.229 pdf.260
+ciò perché così per patto ecc.
+
+=== parte2-c11-minerva.u278 [para] ed.229 pdf.260
+La presente scrittura (essendo fatta di comune consenso) dichiara per l’osservanza di quanto in
+
+=== parte2-c11-minerva.u279 [para] ed.229 pdf.260
+essa si contiene, che l’una e l’altra parte obbligano le loro persone, effetti, beni presenti e futuri, e loro
+
+=== parte2-c11-minerva.u280 [para] ed.229 pdf.260
+eredi ecc. quem ecc. quam ecc. pro quibus obligaverunt ecc. spatia imaginaria ecc. promiserunt de
+
+=== parte2-c11-minerva.u281 [para] ed.229 pdf.260
+rathosalia de nihilo ecc. iuraverunt tactis[^155] ecc.
+
+=== parte2-c11-minerva.u282 [centered] ed.229 pdf.260
+Articolo separato e segreto
+
+=== parte2-c11-minerva.u283 [para] ed.229 pdf.260
+In caso poi che se, per qualche caso fortuito, non fosse permesso alla Sig.ra Petronilla Squatrac-
+
+=== parte2-c11-minerva.u284 [para] ed.229 pdf.260
+chi di tenere strette le sue obligazioni promesse e promette, si obbligò e si obbliga il Sig.r Brogioccolo
+
+=== parte2-c11-minerva.u285 [para] ed.229 pdf.260
+del qdam Teodoretto Cammelloni da Asinalunga,[^156] protettore della Sig.ra Petronilla Squattracchi di
+
+=== parte2-c11-minerva.u286 [para] ed.229 pdf.260
+sborzare per ella, di suo proprio danaro, quanto mancasse a riempire tutto il vuoto arretrato nel paga-
+
+=== parte2-c11-minerva.u287 [para] ed.229 pdf.260
+mento di duemila scudi, che la prefata Signora promesse e promette di pagare al Sig.r Don Gelasio
+
+=== parte2-c11-minerva.u288 [para] ed.229 pdf.260
+Suggeri in ricompensa delle sue onorate fatiche. Altrimenti facendo dovrà il Sig.r Brogioccolo Cam-
+
+=== parte2-c11-minerva.u289 [para] ed.229 pdf.260
+melloni soccombere alla legge quid libet quodlibet Paragrafo Retro tibi Codice ad Legem Iuliam De
+
+=== parte2-c11-minerva.u290 [para] ed.229 pdf.260
+ad ulteriis, et lege in infinitum, Digestis de fundo dotali etc.,dovendosi poter procedere contro il me-
+
+=== parte2-c11-minerva.u291 [para] ed.229 pdf.260
+desimo in qualsivoglia tribunale, come principale debitore del Sig.r Don Gelasio Suggeri, e ciò perché
+
+=== parte2-c11-minerva.u292 [para] ed.229 pdf.260
+così per patto ecc. obbligando il medesimo Sig.r Brogioccolo Cammelloni non solo la sua propria per-
+
+=== parte2-c11-minerva.u293 [para] ed.229 pdf.260
+sona, ma ancora i suoi beni presenti e futuri e suoi eredi ecc. In quorum quarum fide si sottoscrivono
+
+=== parte2-c11-minerva.u294 [para] ed.229 pdf.260
+tutte tre le suddette parti di mano propria alla presenza degl’infrascritti testimoni.
+
+=== parte2-c11-minerva.u295 [para] ed.229 pdf.260
+Io Donno Gelasio del qdam Pancrazio Suggeri dal Borgo a Buggiano affermo quanto sopra
+
+=== parte2-c11-minerva.u296 [para] ed.229 pdf.260
+m[ano] prop[ria].
+
+=== parte2-c11-minerva.u297 [para] ed.229 pdf.260
+Io Petronilla del qdam Pasquale Squatracchi da Budrio affermo quanto sopra mano propria ecc.
+
+=== parte2-c11-minerva.u298 [para] ed.229 pdf.260
+Io Brogioccolo del qdam Teodoretto Cammelloni da Asinalunga, Revisore de’ conti della
+
+=== parte2-c11-minerva.u299 [para] ed.229 pdf.260
+Polvere di lungo le Mura, affermo quanto sopra, e perché disse non sapere scrivere pregò me Tonfano
+
+=== parte2-c11-minerva.u300 [para] ed.230 pdf.261
+di Ruttino Cascappezzi da Cornedo (che sapevo meno di lui) di fare in suo nome la presente firma, ed
+
+=== parte2-c11-minerva.u301 [para] ed.230 pdf.261
+in fede man. propr. ecc.
+
+=== parte2-c11-minerva.u302 [para] ed.230 pdf.261
+Io Zopiro Trappatrà maestro di lingua e magnano[^157] da Mercatale fui presente e testimonio a
+
+=== parte2-c11-minerva.u303 [para] ed.230 pdf.261
+quanto sopra si contiene, ed in fede man. prop.
+
+=== parte2-c11-minerva.u304 [para] ed.230 pdf.261
+Io Sgrisio Barilupi da Meleto maestro di ballo e funaiolo[^158] fui presente e testimonio a quanto
+
+=== parte2-c11-minerva.u305 [para] ed.230 pdf.261
+sopra si contiene, ed in fede man. prop.
+
+=== parte2-c11-minerva.u306 [para] ed.230 pdf.261
+Altri patti e scritte barbare si facevano tra maestri, scolarine e scolarini di musica, ma perché non crediamo che sia pregio dell’opera il farne più lunga narrativa, diremo solamente che moltissime altre figliuole che studiavano a cantare non facevano né patti né scritture co’ maestri di musica, ma, pagando loro un tanto il mese, si finiva (senz’altre dispute) l’obbligo dall’una e dall’altra parte.
+
+=== parte2-c11-minerva.u307 [para] ed.230 pdf.261
+Diverse altre studentine pagavano il maestro in tante chiacchiere e per avventura imparavano più presto di quelle che lo pagavano quanti plurimi.[^159] Arrivate poi che elle fossero a recitare facevano promozione del padre, della madre, de’ fratelli, delle sorelle e del maestro, esaltandoli tutti alla dignità di loro servitori, col patto però di essere servite di tutto punto, e si sono veduti diversi padri tanto teneri per le loro figliole virtuose, che nell’essere portate in sedia da casa al teatro e dal teatro a casa (nel tempo delle prove dell’opera), marciavano di giorno per la città accanto ai sediari in rango di servitore, collo scartoccio in mano della parte da recitarsi dalla sua figliola, solo per la vanità di fare ammirare la gente nel vedere di quanta la gran roba era capace quella buona ragazza di ficcarsi in testa e poi cantarla a mente.
+
+=== parte2-c11-minerva.u308 [para] ed.230 pdf.261
+Ma noi crediamo che sarà meglio rispettare un poco più e trattare con più politezza la severa antichità con dire in compendio tutto il resto di quello che narra il Cantagallina sopra gli affari musicali de’ secoli passati, che ad altro non tendeva che a manifestare che i musici di quel tempo vivevano tra loro come cani e gatti intorno agli ossi, come gatti e gatti intorno alle lische e come lioni e tigri contro la carne esposta a’ loro denti e ai loro artigli. Egli diceva che vedevansi sempre immersi in contese, altercazioni, imposture, accuse, prosunzioni senza meriti, calunnie, contrarietà, scritte d’usura, contratti doppi co’ prezzi falsi, bugie deboli, vanti, persecuzioni, incontri strani, successi funesti, intoppi, trappole che uno tendeva all’altro, livori, invidie, impertinenze, ecc., le quali cose (quasi tutte sono scusate da Orazio dicendo: «Vitiis nemo sine nascitur».[^160]
+
+=== parte2-c11-minerva.u309 [para] ed.230 pdf.261
+Ora per quel che riguardi agli affari musicali dal tempo del Cantagallina infino all’epoca presente vien dichiarato (almeno in parte) da’ seguenti versi:
+
+=== parte2-c11-minerva.u310 [para] ed.230 pdf.261
+Le donne, i cavalier, l’arme, gli amori,
+
+=== parte2-c11-minerva.u311 [para] ed.230 pdf.261
+le cortesie, le audaci imprese io canto.[^161]
+
+=== parte2-c11-minerva.u312 [para] ed.230 pdf.261
+Circa poi alle laudi che meritano i professori di musica d’oggigiorno siane testimone l’Art. II del Cap. X di quest’opera, rappresentandoci a quanto ivi leggesi. Bene è vero che vogliamo pregare la cortesia degl’Amici Lettori a non pensare che il nostro tacere abbia per fondamento il non volere scoprire molte cose degne di eterno silenzio, ma facciamo loro sapere che la ragione, che affatto ne scoraggisce, è la seguente storietta narrataci dal Sig.r Girologo Cavalcalupo, quale egli disse di averla letta nel Supplemento nelle Storie di Chichibio Mondondone.[^162]
+
+=== parte2-c11-minerva.u313 [para] ed.230 pdf.261
+Risolse un giorno Apollo di tralasciare i lunghi e assidui sacri diporti per osservare qual esito
+
+=== parte2-c11-minerva.u314 [para] ed.230 pdf.261
+avesse preso il traffico delle scienze e delle arti da lui medesimo (molto tempo avanti) sì bene incam-
+
+=== parte2-c11-minerva.u315 [para] ed.230 pdf.261
+minate. Facendo ciò poté ben facilmente accorgersi che, per mancanza della sua assistenza, ogni
+
+=== parte2-c11-minerva.u316 [para] ed.230 pdf.261
+giorno più deterioravano le loro condizioni. Per la qual cosa cominciò a esaminare come egli potesse
+
+=== parte2-c11-minerva.u317 [para] ed.230 pdf.261
+liberarsi dalla continua cura di tali faccende, per risedere ne’ suoi sollazzevoli piaceri senza discapito
+
+=== parte2-c11-minerva.u318 [para] ed.231 pdf.262
+di quel commercio. Ne’ medesimi istanti che sospeso e quasi interdetto stavasi apparveli Minerva.
+
+=== parte2-c11-minerva.u319 [para] ed.231 pdf.262
+Immaginatosi Apollo dei rammarichi che spargere ella volea la prevenne dicendole: «Non ti dolere, o
+
+=== parte2-c11-minerva.u320 [para] ed.231 pdf.262
+dea, della mia noncuranza per le arti e per le scienze. Io ti prometto e giuro irrevocabilmente per le
+
+=== parte2-c11-minerva.u321 [para] ed.231 pdf.262
+mie saette e pel tuo trepidabile usbergo di riparare immantinente a tanto disordine». Quindi furiosa-
+
+=== parte2-c11-minerva.u322 [para] ed.231 pdf.262
+mente lanciossi sull’ala destra del cavallo pegaseo, e svelse la prima, la seconda e la terza delle sue
+
+=== parte2-c11-minerva.u323 [para] ed.231 pdf.262
+penne maestre, e temprolle (come se fossero state d’acciaio) nel fonte dell’eternità, pesolle sull’aurea
+
+=== parte2-c11-minerva.u324 [para] ed.231 pdf.262
+sua bilancia e misurolle colla virtù della sua celeste cetra, indi porgendole a Minerva le disse: «Prendi
+
+=== parte2-c11-minerva.u325 [para] ed.231 pdf.262
+sapiente dea, tu parteciperai le tue studiose dottrine a queste penne immortali, poscia le ritornerai a
+
+=== parte2-c11-minerva.u326 [para] ed.231 pdf.262
+me, gravide d’ogni tuo sapere. Sarà poi cura mia di porgere aiuto con esse ai tuoi e ai miei seguaci, in
+
+=== parte2-c11-minerva.u327 [para] ed.231 pdf.262
+guisa tale che mai non periranno i nostri studi».
+
+=== parte2-c11-minerva.u328 [para] ed.231 pdf.262
+Impaziente Minerva dell’esito di così bel proposito d’Apollo le prese e le pose nel suo museo,
+
+=== parte2-c11-minerva.u329 [para] ed.231 pdf.262
+unite alle scienze, alle belle arti, agli strumenti, alle misure, agli scalpelli, ai pennelli, ai disegni, alle
+
+=== parte2-c11-minerva.u330 [para] ed.231 pdf.262
+squadre, ai pensieri, alle immaginazioni, alle fatiche, alle vigilie, ai bisogni mondani, alle necessità e
+
+=== parte2-c11-minerva.u331 [para] ed.231 pdf.262
+ai digiuni non curati dagli uomini di scienza, cagionati loro dalla mancanza delle monete e dalle
+
+=== parte2-c11-minerva.u332 [para] ed.231 pdf.262
+ricompense, onde dice il nostro Petrarca[^163]
+
+=== parte2-c11-minerva.u333 [para] ed.231 pdf.262
+Povera e nuda vai Filosofia.
+
+=== parte2-c11-minerva.u334 [para] ed.231 pdf.262
+Al cenno di Minerva ritornarono le penne in mano di Apollo piene di sapienza. Esse per suo
+
+=== parte2-c11-minerva.u335 [para] ed.231 pdf.262
+comando volano in mano ai preti, agli oratori, agl’istorici e ai seguaci delle scienze e delle arti (senza
+
+=== parte2-c11-minerva.u336 [para] ed.231 pdf.262
+che eglino nepure se ne accorgano) inviandogliele alle volte per una gentile imprestanza, unite a tutto
+
+=== parte2-c11-minerva.u337 [para] ed.231 pdf.262
+quel che dagli studi di Minerva hanno attratto e facendole ritornare a sé quando più a lui piace.
+
+=== parte2-c11-minerva.u338 [para] ed.231 pdf.262
+A più grandi di merito invia la prima, a mediocri la seconda, a minori la terza, onde è che da
+
+=== parte2-c11-minerva.u339 [para] ed.231 pdf.262
+esse scaturiscono fonti di ammirabilissima scienza, secondo la misura del più e del meno, che ha stabi-
+
+=== parte2-c11-minerva.u340 [para] ed.231 pdf.262
+lito di voler dare il medesimo Messere Apollo.
+
+=== parte2-c11-minerva.u341 [para] ed.231 pdf.262
+Vedutasi da Venere la premura di Minerva e l’industriosa tela ordita da Apollo per aiuto degli
+
+=== parte2-c11-minerva.u342 [para] ed.231 pdf.262
+studi de’ loro seguaci, ed essendosi ingelosita pel timore di perdere o diminuire il numero de’ suoi,
+
+=== parte2-c11-minerva.u343 [para] ed.231 pdf.262
+meditò il mezzo d’incoraggiarli a proseguire gli studi a lei dedicati, per la qual cosa, dato di piglio al
+
+=== parte2-c11-minerva.u344 [para] ed.231 pdf.262
+collo del suo cigno, si pose a strapparli tutte le penne maestre dall’ali e della coda.
+
+=== parte2-c11-minerva.u345 [para] ed.231 pdf.262
+Queste tali penne furono temprate per mano delle Parche negli amorosi veleni di Venere, poi da
+
+=== parte2-c11-minerva.u346 [para] ed.231 pdf.262
+Ate figlia di Giove, che (secondo Omero) conturba la mente ai mortali, si trasportarono nell’arsenale
+
+=== parte2-c11-minerva.u347 [para] ed.231 pdf.262
+di Cupido, a stropicciarsi agl’archi, alle frecce, a’ lacci, a’ ricci, a’ ricciolini, a’ nei, ai belletti, agl’o-
+
+=== parte2-c11-minerva.u348 [para] ed.231 pdf.262
+dori, a manigli,[^164] ai vezzi, alle mode vecchie, alle lusinghe, alle adulazioni, agli sguardi dolci e agli
+
+=== parte2-c11-minerva.u349 [para] ed.231 pdf.262
+sdegnosi, ai sospiri veri ed ai falsi, a’ pianti, alle letterine, ai biglietti dolci e anco agli amari, ai sollaz-
+
+=== parte2-c11-minerva.u350 [para] ed.231 pdf.262
+zi, a diporti, ai piaceri, alle gioie, ai conforti, ai giochi, alle allegrie, ai trastulli, agli scherzi, alle feli-
+
+=== parte2-c11-minerva.u351 [para] ed.231 pdf.262
+cità, alle dolcezze, agli zeli, alle gelosie, agli sdegnetti, alle rappacificazioncelle, a’ sogni, alle visioni,
+
+=== parte2-c11-minerva.u352 [para] ed.231 pdf.262
+a’ diletti, alle nausee, alle amarezze, agli specchi e a simili altre galantissime frascherie.
+
+=== parte2-c11-minerva.u353 [para] ed.231 pdf.262
+Elettrificate[^165] ed elasticizzate che furono le prefate penne, ciprigna le ritolse e le porse in
+
+=== parte2-c11-minerva.u354 [para] ed.231 pdf.262
+mano al padre Ozio, accioché le consegnasse d’ordine suo a Morfeo,[^166] al fine di comunicarle, nel
+
+=== parte2-c11-minerva.u355 [para] ed.231 pdf.262
+dormire, a coloro che pongono ogni suo piacere nei perdimenti di tempo, come sono gli innamorati, i
+
+=== parte2-c11-minerva.u356 [para] ed.231 pdf.262
+giocatori, gli scrittori d’inutili fandonie e piantatori di carote ecc., i quali con molto sapere tentano di
+
+=== parte2-c11-minerva.u357 [para] ed.231 pdf.262
+scriverle, non già con intenzione di giovare ai lettori colla produzione di cose sublimi e vere, ma
+
+=== parte2-c11-minerva.u358 [para] ed.231 pdf.262
+perché, per sodisfare alla forza di quelle penne stregate da Ciprigna, sono legati e spronati a consuma-
+
+=== parte2-c11-minerva.u359 [para] ed.231 pdf.262
+re questa sorte d’inchiostro che per la sua vanità fugge dalle carte, come l’ombre allo sparir dei corpi
+
+=== parte2-c11-minerva.u360 [para] ed.231 pdf.262
+che le cagionano.
+
+=== parte2-c11-minerva.u361 [para] ed.231 pdf.262
+Noi dunque temendo fortemente che, nel tempo dei nostri innocenti riposi Morfeo,ce l’abbia sonata, piantandoci in mano una delle più madornali penne del cigno di Citeria, per darci impulso a descrivere con essa la grandissima parte di successi comico-musicastri, che tralasciamo di porre in questa Cronichetta, pensiamo e vogliamo per certo che Morfeo se la ripigli per evitare l’occasione di avvilire l’arte scientifica, essendo la medesima professione che ha dato da vivere civile e onestamente per diversi secoli ai suoi esercitatori.
+
+=== parte2-c11-minerva.u362 [para] ed.232 pdf.263
+Tanto abbiamo pensato e risoluto di voler far palese, perché i benigni Lettori non credano mai che sia stata cagione del nostro silenzio una estrema trascuraggine o una volontaria infingardia, tanto più che a noi pare meglio scelta, in vece di narrare tante altre ciance, di rinviare i giovani studiosi di musica al magno Apollo, acciò che, lasciate le saette, accorra ad assisterli ne’ loro studi colla sua cetra incomparabilmente dilettevole e dilettevolmente incomparabile.
+
+=== parte2-c11-minerva.u363 [para] ed.232 pdf.263
+Condito mitis placidusque telo
+
+=== parte2-c11-minerva.u364 [para] ed.232 pdf.263
+supplices audi pueros, Apollo.[^167]
+
+=== parte2-c11-minerva.u365 [para] ed.232 pdf.263
+Ma perché desideriamo di non lasciare affatto scontenti quei lettori che avessero vaghezza di vedere un ritratto al naturale della catastrofe musicale passata, lo rimettiamo a leggere la Batracomiomachia, o sia la guerra dei ranocchi coi topi, e troverà che quel principe dei poeti di tutti i secoli,[^168] nel prendersi piacere di fare la scherzosa descrizione delle fiere zuffe seguite tra quei cantori aquatici e sonatori di denti sulle cortecce del cacio, profetizò la furiosa e lunga guerra tra i cantanti e sonatori della zolfa, de’ quali il più famoso e solito maestro di cappella è stato sempre il Signore Sconcerto, e ciò non poteva essere altrimenti, poiché i tuoni della musica (come in principio di questa Cronichetta dice il nostro Unicacifra) furono estratti dal battere dei martelli sull’incudine, la zienda[^169] delle quali cose è di furiosamente perquotersi una contro dell’altra con terribilissimi colpi.
+
+=== parte2-c11-minerva.u366 [heading] ed.232 pdf.263
+Fine della Cronichetta
+
+=== parte2-c11-minerva.u367 [centered] ed.233 pdf.264
+Supplemento
+
+=== parte2-c11-minerva.u368 [para] ed.233 pdf.264
+Riflette il Veracino che lo scrittore della sopra registrata Cronichetta non ha voluto essere condannato per uno spianta favole, col narrare le magnifiche e sopranaturali onoranze conferite alla nostra eroina dal padre degli dei, ma (non solo per cagione delle doti della natura assegnatele, ma ancora per la perfettamente sana prudenza che in lei risiede) divenne la gloria del secolo, e la universale trionfatrice de’ cuori e del genio. Ella vedesi platonicamente amata e con innocente diletto applaudita da tutto il mondo, per le quali virtuose facoltà di aggiunte alla quantità di altri suoi decorosi e sublimi meriti, fu per comando di Giove guidata in Parnaso dalla percussione e dalla ripercussione, corteggiata dalle quattro parti del mondo e finalmente dal moto retto posto in trono dall’udito e dal medesimo ammirata, non tanto per la giustissima sua intonazione, come per la dolcezza dell’angelica sua voce, colla quale non ha sconquassato giamai il cervello né assordito niuno de suoi auricolari clienti, come fanno le catadupe[^170] del Nilo collo strepito delle loro precipitose cascate. Volle la tenerezza di padre che Giove esaltasse questa nostra savia, dolce e bella, quanto modesta incantatrice all’uguaglianza di tutte le altre deità sue figlie, col dichiararla Dea de’ Trilli e Protettrice de’ Grilli, quindi coronatala di sua mano in uno smisuratissimo brillante ridotto a diadema reale sulla roba di buona fortuna,[^171] ordinò a Eolo che da’ suoi quattro principali ministri, Levante, Ponente, Mezzogiorno e Tramontano, fosse trasportata sull’ottavo cielo. Quivi, con sommo splendore, rendesi visibile nelle più oscure notti in forma di stella di prima grandezza. Lo spazio dove ella apparisce sullo stellato firmamento è tra l’ala destra del cigno e gl’omeri posteriori del pegaseo destriero in veduta d’Acquario e de Pesci. Il suo colore è candido. Il suo movimento è un continuo trillo brillantissimo. Il suo nome è Veronica.[^172] Tanto volle il sommo Giove, e volle ancora che da Mercurio fosse disteso un diploma, nel quale dichiarasse a tutti gli dei che presiedono alla Terra, all’Acqua, all’Aria e al Fuoco, che sua Altisonante Maestà comandò e comanda, vuole e volle che Veronica, dea de trilli e protettrice dei grilli, sia il quinto elemento necessarissimo a tenere in essere la vivacità de’ loro moti, e colla possanza de’ suoi benigni influssi abbia deifica virtù di conferire prospera salute, eroica prole e perenne felicità a chiunque (non a caso) ama, protegge e glorifica i soavi frutti della vigna de’ veri professori suoi seguaci, e con paterno zelo conforta i falsi compositori (cioè gl’Impostori in musica) a studiare in modo tale da poter diventare anch’essi buoni e veri maestri, per non avere occasione di rifriggere gli altrui componimenti con pretensione di fargli credere loro propri parti infino a chi non è di vista corta.
+
+=== parte2-c11-minerva.u369 [para] ed.233 pdf.264
+Il grazioso preaccennato diploma fu promulgato dall’ambasciatore degli dei[^173] da quella parte del cielo donde tutto il mondo può vedere e udire. Udissi ancora nei Campi Elisi[^174] la lieta e fausta novella della deificazione di Madama Veronica, per la qual cosa i compositori, i cantanti e i sonatori quivi dimoranti eressero (con festa solennissima e giubilo universale) una impareggiabile accademia, il di cui sistema fu una strepitosissima interminabile musica cantata da voci e sonata da mani eccellentissime dalla fama eternizzate e i componimenti, che si eseguiscono ancora, furono scritti dalle tre penne concesse ai veri compositori da Apollo. Gli ascoltatori delle apollinee e minervali produzioni furono e sono i conviventi di quell’orto amenissimo, il nutrimento de’ quali è la sola purissima armonìa proveniente dalla deificata Veronica.
+
+=== parte2-c11-minerva.u370 [para] ed.233 pdf.264
+I poeti, che dagli antichi furono parimente chiamati musici, si posero a scrivere l’apoteosi[^175] della musica, e la intitolarono
+
+=== parte2-c11-minerva.u371 [heading] ed.234 pdf.265
+Il Trionfo della Pratica Musicale
+
+=== parte2-c11-minerva.u372 [heading] ed.234 pdf.265
+che insegna a rendere
+
+=== parte2-c11-minerva.u373 [heading] ed.234 pdf.265
+la Discordia concorde.
+
+=== parte2-c11-minerva.u374 [heading] ed.234 pdf.265
+Il Fine
+
+# FOOTNOTES
+
+[1] Cam uno de’ tre figli di Noè.
+
+[2] Il senso della frase è incomprensibile.
+
+[3] «In misura, numero e peso». Sapienza, 11, 20.
+
+[4] Giacomo,Epistola I,17: «Dal padre della luce».
+
+[5] Giobbe, 38, 37 (Vulgata):«Chi può calcolare con sapienza le nubi e il concerto celeste chi addormenterà?».
+
+[6] Sonora, che produce il rumore del tuono.
+
+[7] Queste osservazioni sugli effetti della musica, descritti peraltro da numerosi trattati, sono tratte quasi alla lettera da A.STEFFANI,op. cit.,pp. 16-21.
+
+[8] Salmo 88, 16: «Beato il popolo che ti sa acclamare».
+
+[9] Clinia di Taranto (?-447 a.C.), filosofo greco di scuola pitagorica amico di Platone.
+
+[10] Abitanti dell’isola di Candia (Creta).
+
+[11] Senocrate, filosofo calcedonio (IV sec. a.C.), discepolo di Platone.
+
+[12] Taleta (IV sec. a.C.), musicista e poeta nato a Gortiana (Creta).
+
+[13] Ismenia (fine V sec.-382 a.C.), uomo politico tebano.
+
+[14] Lipponesi, ossia Lapponi.
+
+[15] Timoteo, auleta della Boezia, IV sec. a.C.
+
+[16] Pitoclite di Ceo, auleta e filosofo pitagorico.
+
+[17] Onomatopea che imita il suono della tromba.
+
+[18] Verso di Ennio poeta benemerito appo i latini. [ENNIO, Annales, 19-21: «La terribile tromba con orribile suono gridò taratantara».]
+
+[19] AGOSTINO, De Musica, 2, 2. La frase è riportata da vari teorici ma nel De Musica figura soltanto come: «Musica est scientia bene modulandi». «La musica è la scienza che insegna a ben modulare, ossia con arte e dignità».
+
+[20] Argo Panoptes, gigante che, secondo alcuni scrittori, aveva un solo occhio o, secondo altri, quattro o cento.
+
+[21] Antropofaghi popoli di Etiopia che vivono di carne umana.
+
+[22] Veracini allude qui a sé stesso.
+
+[23] Dresda informi. [Allusione all’episodio occorsogli a Dresda della caduta dalla finestra con la conseguente grave lesione permanente ad una gamba. Qui allude addirittura a minacce di morte nei suoi confronti rivoltegli da musicisti suoi rivali. Cfr. Introduzione.]
+
+[24] Cavalier Marino. [È una parafrasi dei versi danteschi: Inferno, Canto XXXIII, 140-141: «Ché Branca Doria non morì unquanche, / e mangia e bee e dorme e veste panni». [Giovan Battista Marino (1569-1625), esponente imitatissimo del manierismo.]
+
+[25] Col suono delle lire, cioè delle monete d’oro sonanti.
+
+[26] Probabilmente versi dello stesso Veracini.
+
+[27] Cfr. Cap. X, Articolo II, n. 100.
+
+[28] Bugie, inganni, falsità. Anche qui Veracini parla forse di sé stesso.
+
+[29] «So una cosa sola, di non saper nulla».
+
+[30] Excellens in arte non debet mori. [Proverbio latino: «Chi eccelle in un arte non merita di morire».]
+
+[31] Rendervi distinti dagli altri.
+
+[32] Architrèmo poeta inglese. [Johannes Hautwill, latinamente Johannes de Alta Villa (sec. XIII). AQUILINO BONAVILLA, Dizionario etimologico di tutti i vocaboli usati nelle scienze, arti e mestieri che traggono origine dal greco, tomo I, Milano, Dalla Tipografia di Giacomo Pirola, 1819, ad vocem,«ARCHITRENIO, Architrenius, Archithrenius. (Lett.) Nome, sotto il quale si è nascosto Hantwill, il quale ha composto un poema sopra i disordini e le miserie di questo mondo». Il verso figura alla fine del libro II, cap. 17, verso 493. Pubblicato a Colonia, da Johann Koelhoff der Altere nel 1473 circa. «Tutto andrebbe bene se la Fortuna favorisse solo i buoni».]
+
+[33] Priapo.
+
+[34] Recte: Lampsaco, polis della Misia nell’Asia Minore.
+
+[35] Virgilio nella Georgica. [Georgica, 4, 111: «Le difenda la guardia di Priapo ellespontiaco».]
+
+[36] Intende probabilmente canti solistici, monodie.
+
+[37] Delle isole Leucadi nello Ionio.
+
+[38] Stazio. [Thebais, Libro. V, Lettera I, opp. Silvae, Libro V, vv. 164-165: [«Stesichorusque ferox] saltusque ingressa viriles / non formidata temeraria Chalcide Sappho». «Entrò nelle danze maschili Saffo dalla temeraria Leucade non intimorita».
+
+[39] «Mentre il cavallo corre tra le pecore, la selva canta».
+
+[40] «Da sola tace, insieme suona».
+
+[41] Con approssimazione secondo il calendario ebraico.
+
+[42] Nicomaco di Gerasa (seconda metà I sec. d.C.), autore del Manualetto di armonia, la fonte più antica sulla musica pitagorica.
+
+[43] Veracini elenca qui i principali teorici antichi greci e latini: Aristosseno di Taranto(IV sec. a.C.),filosofo peripatetico greco e compositore. È autore, tra l’altro, del Trattato di armonica, trad. it., L’Armonica, ed. R. De Rios, Roma, 1954. Euclide (IV-III sec. a.C.), matematico greco autore di un trattato sulla divisione del monocordo e gli intervalli Κατατομή κανόνος. Bacchio senior (fine III-inizi IV sec.), seguace delle teorie di Aristosseno e autore dell’Introduzione all’arte musicale.Eisagogè technés musikés, in JOHANN FRIEDRICH BELLERMANN, Anonimi Scriptio de Musica. Bacchii Senioris Introductio artis musicae, Berlino, Albert Foerstner, 1841. Didimo (63 a.C.-?), grammatico e teorico musicale di Alessandria, autore tra l’altro dei libri detti Harmonika. Aristide Quintiliano (ca. 200 d.C.), teorico greco autore del trattato De musica. Alipio (seconda metà IV sec. d.C.), nato forse ad Alessandria è autore dell’Introduzione alla musica che riporta tra l’altro le tavole per la notazione musicale greca. Claudio Tolomeo (ca. 100-ca. 175), astronomo, geografo e teorico musicale greco, autore degli Harmonica elementa. Nicomaco di Gerasa (Gerasereno) (ca. 60-ca. 120), matematico neopitagorico greco autore del Manuale di armonica. Gaudenzio (IV sec. d.C. ?), autore del trattato incompleto Armonikè eisagogé. Anicio Manlio Severino Boezio (ca. 480-524), filosofo romano autore del De institutione musica.
+
+[44] Attribuzione inesatta. L’introduzione del Si è stata attribuita a vari teorici posteriori a Guido.
+
+[45] BACCHIO SENIORE, Introductio artis musicae, in MARCUS MEIBOM, Antiquae musicae auctores septem, Amstelodami, apud Ludovicum Elzevirium, 1652, vol. II, VI, p. 1: «Chi è un musico? Chi conosce le cose che riguardano la modulazione». Si veda anche ZACCARIA TEVO,Il musico testore, Venezia, Antonio Bortoli, 1706, alla fine del cap. XIX, p. 24.
+
+[46] Le nuove scoperte musicali.
+
+[47] Orazio. [Ars poetica, 78: «I grammatici discutono e la contesa non è ancora finita».]
+
+[48] Per morti sottintendesi i libri.
+
+[49] Nel filosofia di Anassagora le omeomerie sono i semi di diversa natura di cui è composta ogni cosa.
+
+[50] Aristotile. [«La scienza è la conoscenza della cosa che avviene attraverso le cause e che non può manifestarsi altrimenti».]
+
+[51] Cicerone. [Passo non identificato. «L’arte è tale se insegna norme sicure e precetti irrinunciabili».]
+
+[52] Entelechia. Vocabolo nuovo d’Aristotile, che vale anima e sue potenze.
+
+[53] Tutte erbe emetiche e purgative.
+
+[54] Piccolo centro in una vallata della provincia di Genova. Un Pontelagoscuro si trova anche in provincia di Ferrara. Il nome è qui usato come esempio di paesino di montagna di poca importanza.
+
+[55] Fondamento, base.
+
+[56] PLATONE,Leggi, 2.
+
+[57] ARISTOSSENO, Elementa rhythmica.
+
+[58] Sicumera. Vale cerimonia, pompa, gala, complimento.
+
+[59] «Dicesi di persona che stia sul grave in checchessia», Dizionario della Crusca, Firenze, Domenico Maria Manni, 6 voll., 1726-1738, 4a ediz., vol. 4, p. 693.
+
+[60] MARCO FABIO QUINTILIANO, De institutione oratoria, I, 10: «Quia musica, velut ludus, animi a curam vexati est requies». «La musica, come un gioco, è il riposo dell’animo, anche di quello tormentato dalle preoccupazioni».
+
+[61] Che si addice al cavaliere, assai confacente, conveniente.
+
+[62] Si veda BALDASSAR CASTIGLIONE, Il libro del Cortegiano, XII, Venezia, Nelle case d’Aldo Romano, & Andrea d’Asola suo suocero, 1528 e riedizioni.
+
+[63] Nell’uso semicolto il passato remoto di stare.
+
+[64] Imbrogliasse.
+
+[65] Tradizionale pratica del Mercoledì delle Ceneri di cospargere il capo con la cenere, vestirsi di sacco e digiunare.
+
+[66] Voce plebea toscana: sconcio, avvenimento sinistro, doloroso e improvviso.
+
+[67] Appartenenti all’ordine benedettino.
+
+[68] Famose statue ‘parlanti’ romane.
+
+[69] Intende forse una città come Firenze o un fiorino d’oro.
+
+[70] «Sono titoli senza ricchezze. Sono ricchezze senza titolo».
+
+[71] Il passo, che riprende una frase di San Paolo, si trova in AGOSTINO,Confessiones, VIII, 19:«Surgunt indocti et caelum rapiunt, et nos cum doctrinis nostris sine corde, ecce ubi volutamur in carne et sanguine». «Alcuni indotti si alzano e rapiscono il cielo, mentre noi con tutta la nostra dottrina insensata, ecco dove ci avvoltoliamo nella carne e nel sangue».
+
+[72] Portamatita, asticciola solitamente di metallo su cui si fissa un pezzo di matita.
+
+[73] Termine non registrato nei lessici, usato per ladri, approfittatori.
+
+[74] Le loro scoperte.
+
+[75] Nel manoscritto: «moro merito».
+
+[76] «Lo avevano rubato».
+
+[77] Andare a Babboriveggoli. luogo desolato tra Monte Malo e l’Uccellatoio. [Ossia andare all’altro mondo a ritrovare i propri antenati.]
+
+[78] Si riferisce forse ai santi dipinti sui muri delle case o sui capitelli.
+
+[79] Di chi la conduce.
+
+[80] Riferito al libro di preghiere quaresimali.
+
+[81] Una sorta di amuleto proveniente forse dalla cittadina spagnola Caravaca de la Cruz.
+
+[82] Così era chiamato l’orso, in quell’epoca molto diffuso in Europa.
+
+[83] Gaio Memmio poeta latino appartenente alla scuola dei poetae novi.
+
+[84] «Così come il singolo anche gli altri sballatori».
+
+[85] TASCIO CECILIO CIPRIANO, Ad Donatum, 3, 4: «È odiosa l’ostentazione dei propri meriti».
+
+[86] Proverbio latino: «Nemmeno Ercole può contro due».
+
+[87] Andare a Ritrecine. Vale andare precipitosamente in rovina.
+
+[88] Dissensi, disparità di vedute.
+
+[89] Si riferisce forse ad Antigua e Barbuda, ora stato insulare caraibico, come luogo remotissimo.
+
+[90] Allocco, ridicolo.
+
+[91] Induce meraviglia e fa dubitare delle proprie capacità.
+
+[92] MARCO VALERIO MARZIALE,Epigrammata,Libro IV, 3: «Et latet et lucet». «Si nasconde e risplende».
+
+[93] «Gli dei vendono tutto a caro prezzo».
+
+[94] GAIO SALLUSTIO CRISPO,Bellum Iugurthinum, 10,6:«Concordia parvae res crescuntm discordia maxime dilabuntur». «Con la concordia le piccole cose crescono, nella discordia le più grandi svaniscono».
+
+[95] B.MARCELLO, op. cit., A compositori di musica, p. 21: «La sinfonia consisterà in un tempo francese o prestissimo di semicrome in tuono con terza maggiore, al quale dovrà succedere al solito un piano del medesimo tuono in terza minore, chiudendo finalmente con minuetto, gavotta o gigha nuovamente in terza maggiore, e sfuggendo in tal forma fughe, legature, soggetti, etc., come cose antiche fuori affatto del moderno costume».
+
+[96] Tedesco: “Drinke Wein”, così è chiamato un ubriacone.
+
+[97] Francatrippa, nome spregiativo dal nome della maschera della commedia dell’arte.
+
+[98] Le musiche rubacchiate.
+
+[99] Svolgere il filo dalla matassa e avvolgerlo sul rocchetto.
+
+[100] Il vero motivo del suo assassinio, in realtà, non fu mai appurato e nessuno venne condannato.
+
+[101] Giovanni Francesco Grossi (1653-1697), famoso sopranista, soprannominato Siface dal nome del personaggio del Scipione l’Africano di Francesco Cavalli da lui interpretato.
+
+[102] Stradella fu assassinato da sicari assoldati dai parenti di una nobildonna con la quale aveva avuto una relazione.
+
+[103] Carlo Ambrogio Lonati (Lainati) (1645-1712?), compositore, violinista e cantante attivo a Napoli, Roma, Genova, Mantova e Londra. Veracini accusò Geminiani di aver plagiato e spacciato per sue alcune composizioni di Lonati.
+
+[104] Rattoppi, pezze.
+
+[105] Mensola scolpita che sostiene elementi architettonici sporgenti.
+
+[106] Matteo,26,8:«At quid perditio est?». «Perché questo spreco?».
+
+[107] In questo paragrafo Veracini fa riferimento alle sue traversie professionali.
+
+[108] Delicatezza, cortesia.
+
+[109] La membrana più interna delle meningi.
+
+[110] Andare a zonzo. Vale spasseggiare in qua e in là per cose di niun rilievo.
+
+[111] Cfr. Cap. II, nota 2 e Cap. IX, nota 8.
+
+[112] Lo sputo.
+
+[113] F. PETRARCA, Canzoniere,Sonetto 7, 1-2.
+
+[114] Battere con forza.
+
+[115] ALBIO TIBULLO, Elegiarum, I, 2, Elegia V, 81: «Buoni indizi ha fornito l’alloro, state allegri contadini».
+
+[116] Cafaggiaio. Vale faccendiere. Voce moderna.
+
+[117] Properzio [Elegiae, II, 28, 35-36: «Consumato dal fuoco giace incenerito l’alloro».]
+
+[118] Amphisibaena. Serpente de’ deserti della Libia con due teste. Salius solinus. [MARCO ANNEO LUCANO, Pharsalia, Libro IX, 719: «Inclinando la doppia testa procede lentamente Amphisiboena».]
+
+[119] TOMMASO CRUDELI, Favola Il lupo men crudele dell’uomo, in Raccolta di poesie, Napoli, s.e., 1746.
+
+[120] Salvador Rosa. [Satira I: «Cantar su la ciaccona il miserere, / e con stili da sfarze e da comedia / e gighe e sarabanda a distesa: / e pure a un tanto mal non si rimedia»].
+
+[121] Nel testo ‘mosaico’.
+
+[122] Branco di cani che abbaiano.
+
+[123] Nome dispregiativo di fantasia.
+
+[124] Forse pubblici ufficiali, banditori.
+
+[125] Sofìa. Metafora intelligibile.
+
+[126] Regione del Marocco.
+
+[127] Città del Perù e della Bolivia.
+
+[128] Cavalieri dell’Arcobaleno. Metafora spiegata abbastanza dall’abito qui sopra annotato.
+
+[129] Sobborghi di Firenze e piccoli paesi toscani, non certo sedi di importanti teatri.
+
+[130] Il chiaro raggio. Vedasi la spiegazione nell’opere di Gio. Batta Fagiuoli. [G. B. Fagiuoli (1660-1742), poeta bernesco e drammaturgo fiorentino. Il riferimento è probabilmente ai seguenti versi: «Ultimo chiaro raggio, onde risorta, / Luce sempre maggior si vide a noi», in GIOVANNI BATTISTA FAGIUOLI,Rime piacevoli di Gio. Battista Fagiuoli. Parte prima, vol. 4, cap. XXXVII, Lucca, Per Salvatore e Giandomenico Marescand, 1733.]
+
+[131] Legnaia. Luogo fuora di Firenze un miglio: dove si coltivano erbaggi squisitissimi per uso della città.
+
+[132] Città prive di teatri d’opera.
+
+[133] Nel didietro.
+
+[134] Allusione incomprensibile.
+
+[135] Stravaganze e testardaggini.
+
+[136] Turbato, travagliato.
+
+[137] AGOSTINO, Summa theologiae,II, II, Quaestio 162: «(Mentre tutti i vizi rifuggono da Dio, solo la superbia si contrappone a Dio».
+
+[138] Margherita Salicola (1660-1717), famosa cantante d’opera attiva nei teatri veneziani e di Dresda.
+
+[139] Personaggio di molti drammi musicali settecenteschi.
+
+[140] Ricompensarlo per bene.
+
+[141] Allusione al giuridico «Crimen laesae maiestatis». «Crimine di lesa maestà».
+
+[142] B.MARCELLO, op. cit., Alle cantatrici, p. 36: «Cantando duetti non si unirà mai col compagno e particolarmente tarderà alla cadenza piccandosi di trillo lungo, e dirà di non voler arie, che morano in scena,desiderando di ricever dal popolo il solito Eviva o Buon viaggio nell’entrar dentro».
+
+[143] Soldato dei reparti speciali di fanteria dell’esercito austriaco dei secoli XVII-XVIII, reclutato tra i contadini serbi e romeni.
+
+[144] Forse per arco di scarsa qualità.
+
+[145] Lo stesso che cravatta.
+
+[146] Storpiatura del Sicut erat.
+
+[147] Tendente allo scialo, all’eleganza sfarzosa e allo spreco.
+
+[148] Allusione al variopinto costume di Arlecchino, maschera bergamasca.
+
+[149] Il collare romano doveva essere indossato da tutti i religiosi ammessi al sacerdozio.
+
+[150] Strumento per cardare e dipanare il lino.
+
+[151] Il Dottor [Giovanni] Lami nelle Menippee.
+
+[152] Cic. 4. Tuscul. quest. [CICERONE, Tusculanae disputationes, Libro IV,XXVI, 57: «Sapientiam esse rerum divinarum et humanarum scientiam cognitionemque, quae cuiusque rei causa sit». «La saggezza è la scienza e la comprensione delle cose divine e umane e della causa di ciascuna cosa».]
+
+[153] Facezie del Fagiuoli nelle sue commedie.
+
+[154] Inventata ovviamente da Veracini.
+
+[155] «Iuraverunt, tactis Sacrosancti Scripturis» ecc. tutte formule legali.
+
+[156] Sinalunga in provincia di Siena.
+
+[157] Stagnino itinerante.
+
+[158] Cordaio, fabbricante o venditore di corde.
+
+[159] Termine giuridico: il massimo del pattuito.
+
+[160] ORAZIO, Saturae, 1, 3, 68:«Nessuno nasce senza difetti».
+
+[161] Ludovico Ariosto. [Orlando furioso, Proemio, 1-2.]
+
+[162] Riferimento al personaggio del Boccaccio.
+
+[163] F.PETRARCA, Canzoniere, La gola e ‘l sonno e l’oziose piume, v. 10.
+
+[164] Elementi del vestiario, manicotti.
+
+[165] Ossia magnetizzate.
+
+[166] Morfeo, dio greco del sonno.
+
+[167] Orazio. [Carmen saeculare: «Placido e mite ora che hai riposto il dardo / ascolta, Apollo, i supplici fanciulli».]
+
+[168] Omero.
+
+[169] Nel senso di scopo, funzione.
+
+[170] Cataratte o cascate. Cfr. G.ZARLINO, Le istitutioni harmoniche cit., cap. VI, p. 12 eA.STEFFANI,op. cit., p. 22.
+
+[171] Non chiaro il senso del passo.
+
+[172] Altro anagramma di Veracini-Veracino.
+
+[173] Mercurio.
+
+[174] I Campi elisi (come dicemmo) furono creduti dalla superstiziosa sensibilità il Paradiso.
+
+[175] Apoteosi. «Apotheosis id est deificatio relatio in numerum deorum». Prudenzio ne versi. Tertull[iano] in Apol[ogeticum, 34.

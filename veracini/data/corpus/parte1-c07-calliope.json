@@ -1,0 +1,486 @@
+{
+ "id": "parte1-c07-calliope",
+ "title": "CALLIOPE — Capitolo Settimo",
+ "part": "parte1",
+ "units": [
+  {
+   "id": "parte1-c07-calliope.u001",
+   "type": "heading",
+   "it": "CALLIOPE",
+   "pdf_page": 186,
+   "edition_page": "155"
+  },
+  {
+   "id": "parte1-c07-calliope.u002",
+   "type": "heading",
+   "it": "Capitolo Settimo",
+   "pdf_page": 186,
+   "edition_page": "155"
+  },
+  {
+   "id": "parte1-c07-calliope.u003",
+   "type": "centered",
+   "it": "Del canone",
+   "pdf_page": 186,
+   "edition_page": "155"
+  },
+  {
+   "id": "parte1-c07-calliope.u004",
+   "type": "para",
+   "it": "Il nome di canone prende la sua etimologia dall’ebraico e dal greco idioma: l’ebraico dice kenonàm, cioè canzona. Il greco dice canôn, cioè regola, onde pronunciandosi insieme kenonàm e canôn può spiegarsi che dica canzona regolata.[^1] Tale in effetto è il componimento di cui debbesi presentemente ragionare.",
+   "pdf_page": 186,
+   "edition_page": "155"
+  },
+  {
+   "id": "parte1-c07-calliope.u005",
+   "type": "para",
+   "it": "Il canone è il vero contrappunto legato che seco conduce diversi contrappunti, cioè il contrappunto doppio, il fugato e il regolare. Ei può chiamarsi il padre della fuga poiché dal di lei procedere scorgesi esser ella sua figlia primogenita.",
+   "pdf_page": 186,
+   "edition_page": "155"
+  },
+  {
+   "id": "parte1-c07-calliope.u006",
+   "type": "para",
+   "it": "La differenza tra questo e quella si è che le parti interessate nel canone sono obbligate a replicare tutta quanta la cantilena intimata dalla parte che lo propone, se ella avesse ancora centomila misure di estensione, ma la fuga proceder debbe ne’ modi che abbiamo dimostrato nel Cap. V e VI.",
+   "pdf_page": 186,
+   "edition_page": "155"
+  },
+  {
+   "id": "parte1-c07-calliope.u007",
+   "type": "heading",
+   "it": "Articolo I",
+   "pdf_page": 186,
+   "edition_page": "155"
+  },
+  {
+   "id": "parte1-c07-calliope.u008",
+   "type": "centered",
+   "it": "Della divisione del canone",
+   "pdf_page": 186,
+   "edition_page": "155"
+  },
+  {
+   "id": "parte1-c07-calliope.u009",
+   "type": "para",
+   "it": "Il canone si divide in due specie, cioè canone finito e canone infinito.",
+   "pdf_page": 186,
+   "edition_page": "155"
+  },
+  {
+   "id": "parte1-c07-calliope.u010",
+   "type": "para",
+   "it": "Il canone finito è quello che termina con tutte le parti insieme, come gli altri componimenti, mediante il ripieno che dassi sul finire della proposizione che ricanta il conseguente.",
+   "pdf_page": 186,
+   "edition_page": "155"
+  },
+  {
+   "id": "parte1-c07-calliope.u011",
+   "type": "para",
+   "it": "Il canone infinito è quello che può replicarsi interminabilmente, che però chiamasi infinito. Componimento tale può compararsi al simbolo dell’eternità, che ha per geroglifico una vipera colla coda in bocca che forma un anello.[^2]",
+   "pdf_page": 186,
+   "edition_page": "155"
+  },
+  {
+   "id": "parte1-c07-calliope.u012",
+   "type": "heading",
+   "it": "Articolo II",
+   "pdf_page": 186,
+   "edition_page": "155"
+  },
+  {
+   "id": "parte1-c07-calliope.u013",
+   "type": "centered",
+   "it": "Della formazione del canone finito",
+   "pdf_page": 186,
+   "edition_page": "155"
+  },
+  {
+   "id": "parte1-c07-calliope.u014",
+   "type": "para",
+   "it": "Prima di fare il canone, sì finito che infinito, bisogna sapere che la parte che propone la cantilena chiamasi guida e l’altra parte che la risponde chiamasi conseguente o resoluzione. Colla guida cominciasi il canone e replicasi col conseguente dopo qualche pausa a uso di fuga. Quando la guida ha terminato di proporre tutta la cantilena che dee formare il canone si pone sull’ultima sua nota la corona per contrassegno, che con essa termina ancora l’impegno canonesco, ma non il componimento, poiché nel tempo che il conseguente proseguisce a replicare la proposizione intimata dalla guida, la guida non dee però tacere, ma deve bensì cantare o sonare un residuo di note a contrappunto semplice o composto, non solo per non lasciare a secco il componimento, che il conseguente è obbligato a terminare (secondando l’impegno della guida per tutto quel tempo che tacque da principio), ma ancora perché le parti terminino il canone colle medesime parole.",
+   "pdf_page": 186,
+   "edition_page": "155"
+  },
+  {
+   "id": "parte1-c07-calliope.u015",
+   "type": "para",
+   "it": "A. Esempio del canone finito.",
+   "pdf_page": 187,
+   "edition_page": "156"
+  },
+  {
+   "id": "parte1-c07-calliope.u016",
+   "type": "heading",
+   "it": "Articolo III",
+   "pdf_page": 188,
+   "edition_page": "157"
+  },
+  {
+   "id": "parte1-c07-calliope.u017",
+   "type": "centered",
+   "it": "Del canone infinito",
+   "pdf_page": 188,
+   "edition_page": "157"
+  },
+  {
+   "id": "parte1-c07-calliope.u018",
+   "type": "para",
+   "it": "Replichiamo ancora che prima di fare il canone, sì finito che infinito, bisogna sapere che la parte che propone il soggetto chiamasi guida e l’altra parte che lo risponde chiamasi conseguente o risoluzione. Colla guida cominciasi il canone e replicasi col conseguente dopo qualche pausa, a uso di fuga.",
+   "pdf_page": 188,
+   "edition_page": "157"
+  },
+  {
+   "id": "parte1-c07-calliope.u019",
+   "type": "para",
+   "it": "Si osservi particolarmente che il termine del soggetto che propone la guida sia corredato del contrappunto doppio, accioché quando la guida ricomincia il canone concateni col fine del conseguente: dopo di ciò ricomincerà da capo il conseguente, come fece già al principio del canone e seguiterà in infinito quanto piacerà a polmoni di chi canterà.",
+   "pdf_page": 188,
+   "edition_page": "157"
+  },
+  {
+   "id": "parte1-c07-calliope.u020",
+   "type": "para",
+   "it": "B. Esempio del canone infinito, l’ultimo de’ quali può cantarsi accompagnato da’ corni.",
+   "pdf_page": 189,
+   "edition_page": "158"
+  },
+  {
+   "id": "parte1-c07-calliope.u021",
+   "type": "heading",
+   "it": "Articolo IV",
+   "pdf_page": 189,
+   "edition_page": "158"
+  },
+  {
+   "id": "parte1-c07-calliope.u022",
+   "type": "centered",
+   "it": "Della diversità de’ nomi de’ canoni",
+   "pdf_page": 189,
+   "edition_page": "158"
+  },
+  {
+   "id": "parte1-c07-calliope.u023",
+   "type": "para",
+   "it": "I nomi delle consonanze si attribuiscono ai canoni ond’è che si chiamano: Canon ad unisonum, seu symphonizabis",
+   "pdf_page": 189,
+   "edition_page": "158"
+  },
+  {
+   "id": "parte1-c07-calliope.u024",
+   "type": "centered",
+   "it": "Canone all’unisono",
+   "pdf_page": 189,
+   "edition_page": "158"
+  },
+  {
+   "id": "parte1-c07-calliope.u025",
+   "type": "para",
+   "it": "Canon ad secundam",
+   "pdf_page": 189,
+   "edition_page": "158"
+  },
+  {
+   "id": "parte1-c07-calliope.u026",
+   "type": "centered",
+   "it": "Canone alla seconda",
+   "pdf_page": 189,
+   "edition_page": "158"
+  },
+  {
+   "id": "parte1-c07-calliope.u027",
+   "type": "para",
+   "it": "Canon ad ditonum",
+   "pdf_page": 189,
+   "edition_page": "158"
+  },
+  {
+   "id": "parte1-c07-calliope.u028",
+   "type": "centered",
+   "it": "Canone alla terza maggiore",
+   "pdf_page": 189,
+   "edition_page": "158"
+  },
+  {
+   "id": "parte1-c07-calliope.u029",
+   "type": "para",
+   "it": "Canon ad semiditonum",
+   "pdf_page": 189,
+   "edition_page": "158"
+  },
+  {
+   "id": "parte1-c07-calliope.u030",
+   "type": "centered",
+   "it": "Canone alla terza minore",
+   "pdf_page": 189,
+   "edition_page": "158"
+  },
+  {
+   "id": "parte1-c07-calliope.u031",
+   "type": "para",
+   "it": "Canon ad diatessaron",
+   "pdf_page": 189,
+   "edition_page": "158"
+  },
+  {
+   "id": "parte1-c07-calliope.u032",
+   "type": "centered",
+   "it": "Canone alla quarta",
+   "pdf_page": 189,
+   "edition_page": "158"
+  },
+  {
+   "id": "parte1-c07-calliope.u033",
+   "type": "para",
+   "it": "Canon ad diapente",
+   "pdf_page": 189,
+   "edition_page": "158"
+  },
+  {
+   "id": "parte1-c07-calliope.u034",
+   "type": "centered",
+   "it": "Canone alla quinta",
+   "pdf_page": 189,
+   "edition_page": "158"
+  },
+  {
+   "id": "parte1-c07-calliope.u035",
+   "type": "para",
+   "it": "Canon ad hexacordon",
+   "pdf_page": 189,
+   "edition_page": "158"
+  },
+  {
+   "id": "parte1-c07-calliope.u036",
+   "type": "centered",
+   "it": "Canone alla sesta",
+   "pdf_page": 189,
+   "edition_page": "158"
+  },
+  {
+   "id": "parte1-c07-calliope.u037",
+   "type": "para",
+   "it": "Canon ad heptacordon",
+   "pdf_page": 189,
+   "edition_page": "158"
+  },
+  {
+   "id": "parte1-c07-calliope.u038",
+   "type": "centered",
+   "it": "Canone alla settima",
+   "pdf_page": 189,
+   "edition_page": "158"
+  },
+  {
+   "id": "parte1-c07-calliope.u039",
+   "type": "para",
+   "it": "Canon ad diapason",
+   "pdf_page": 189,
+   "edition_page": "158"
+  },
+  {
+   "id": "parte1-c07-calliope.u040",
+   "type": "centered",
+   "it": "Canone all’ottava.",
+   "pdf_page": 189,
+   "edition_page": "158"
+  },
+  {
+   "id": "parte1-c07-calliope.u041",
+   "type": "para",
+   "it": "I nomi de’ sopradetti canoni spiegano l’esser loro. Il trattamento che a loro conviene può esser finito o infinito ad libitum del compositore.",
+   "pdf_page": 189,
+   "edition_page": "158"
+  },
+  {
+   "id": "parte1-c07-calliope.u042",
+   "type": "centered",
+   "it": "Canon cancrizans - Canone cancrizzante",
+   "pdf_page": 190,
+   "edition_page": "159"
+  },
+  {
+   "id": "parte1-c07-calliope.u043",
+   "type": "para",
+   "it": "C. L’esempio di questo componimento insegna la regola di farlo.",
+   "pdf_page": 190,
+   "edition_page": "159"
+  },
+  {
+   "id": "parte1-c07-calliope.u044",
+   "type": "para",
+   "it": "L’uso di esso è che, terminata tutta la sua dizione, devesi retrocedere come il granchio, cantando dall’ultima infino alla prima nota, e puossi seguitare coll’istesso andirivieni in infinito quanto piace. Egli segue l’istesso metodo di quel famoso antico verso: «Roma tibi subito motibus ibit amor».[^3]",
+   "pdf_page": 190,
+   "edition_page": "159"
+  },
+  {
+   "id": "parte1-c07-calliope.u045",
+   "type": "para",
+   "it": "Canon Communis est via è il titolo di un’altra sorte di canone, il fondamento del quale è la nota posta nel terzo rigo.",
+   "pdf_page": 191,
+   "edition_page": "160"
+  },
+  {
+   "id": "parte1-c07-calliope.u046",
+   "type": "para",
+   "it": "D. La presente scaletta dimostra il sistema delle corde del canon Communis est via.",
+   "pdf_page": 191,
+   "edition_page": "160"
+  },
+  {
+   "id": "parte1-c07-calliope.u047",
+   "type": "para",
+   "it": "L’istituzione del detto canone è spiegata abbastanza dal seguente esempio.",
+   "pdf_page": 191,
+   "edition_page": "160"
+  },
+  {
+   "id": "parte1-c07-calliope.u048",
+   "type": "centered",
+   "it": "E",
+   "pdf_page": 191,
+   "edition_page": "160"
+  },
+  {
+   "id": "parte1-c07-calliope.u049",
+   "type": "para",
+   "it": "Gli esempi dei canoni che abbiamo dato servono solo per indicare il metodo della specie del canone che si propone. A chi piacesse vedere de’ canoni solidi a 3, a 4, a 5, a 6 e a 7 voci si specchi nei canoni delle messe del Palestina e (intendendogli) vedrà cose da fare incanutiresi i giovani e da far disperare i vecchi, poiché né questi né quegli potranno far meglio di ciò che trovasi in essi: «Uscite di speranza voi ch’entrate».[^4]",
+   "pdf_page": 191,
+   "edition_page": "160"
+  },
+  {
+   "id": "parte1-c07-calliope.u050",
+   "type": "para",
+   "it": "Missa virtute magna, Missa ad Coenam Agni providi, Missa inviolata, Missa sine nomine, Missa ad Fugam.Oltre a detti canoni vedrà de’ casi di contrappunto risoluti da uomo senza pari. L’istesso è in tutte le altre opere del Palestina.",
+   "pdf_page": 192,
+   "edition_page": "161"
+  },
+  {
+   "id": "parte1-c07-calliope.u051",
+   "type": "para",
+   "it": "Molti canoni con diversi artifizi e segreti si trovano nella musica. A chi piacesse trovare la chiave de’ loro segreti vada pure a cercarne dove ella tocca e speri, colla permissione dell’Apocalisse, di aprire i loro sigilli, benché con molta fatica, per poscia pentirsi della poca utilità ritrattando. Meglio saria (per nostro avviso) che invece di tanti segreti si facessero de’ canoni brevi, facili, naturali e ariosi, che sono i più piacevoli e da cantarsi in Gaudeamus cogli amici, nel traboccare nell’esofago i ben colmi calicioni di gentile e possente liquore, premuto da’ grappoli di quella vite trasportata dall’India a Tebe dal figlio di Giove e di Semele. Bacco è un autore degno di lode, non solo pel merito che ha d’essere stato il primo inventore del trionfo ma ancora per avere introdotto in queste nostre bande l’uso del vino e fattolo suo primo ministro. Egli ha forza di rinvigorire e rallegrare il cuore degli uomini. Chi vorrà erudirsi sopra tal materia divina legga attentamente il Bacco in Toscana,ditirambo del conte Francesco Redi, patrizio aretino, eccellentissimo filosofo e medico fisico caritatevole, e ammiri quella sua opera come un parto di raro talento. Noi intanto siamo contenti di aver prestato il modo di fare i canoni, secondo che al nostro inpegno appartiene. Ora per quel che riguarda al modo di fare esperienza e buon uso de’ liquori da sì grand’uomo descritti, l’insegnerà facilmente l’esecuzione col tracannargli.",
+   "pdf_page": 192,
+   "edition_page": "161"
+  },
+  {
+   "id": "parte1-c07-calliope.u052",
+   "type": "centered",
+   "it": "Consiglio amorevole",
+   "pdf_page": 192,
+   "edition_page": "161"
+  },
+  {
+   "id": "parte1-c07-calliope.u053",
+   "type": "para",
+   "it": "Noi vogliamo amorevolmente consigliare d’andarsi a riporre[^5] chi dice che i greci non cantassero in consonanza, ma solamente a voce unisone. Prima di dettare una tale impostura dovea considerare quello scrivente, che i nomi appropriati ai canoni dai greci sono loquaci testimoni che ciò sia tutto al contrario di quel che egli dice.[^6] Il canone non si compone a voce sola, ma bensì a due, a tre, a quattro e più voci, e questa non è tutta quanta la ragione che assegniamo per poter sostenere che i greci cantassero in consonanza, ma vogliamo produrre la sentenza di Aristosseno greco, celebre filosofo, non meno che musico eccellentissimo, il quale dice esser l’anima un’armonia.[^7] La parola armonia spiega unione, onde diremo unione di voci e di suoni. L’unisono non è armonia, ma rumore. Per la qual cosa a noi pare che Aristosseno non averebbe pronunciato sì ottima sentenza senza aver prima seco stesso disputato e poi concluso che l’armonia è figlia delle consonanze, quali sono l’anima di così alta ministra del cielo. Se Aristosseno non avesse conosciute le consonanze come averebbe egli trattato di loro nelle sue opere musico-filosofiche?",
+   "pdf_page": 192,
+   "edition_page": "161"
+  },
+  {
+   "id": "parte1-c07-calliope.u054",
+   "type": "para",
+   "it": "Dunque in quel tempo elle vantavano ancora la loro esistenza. Egli fioriva al tempo de’ greci. Or perché dunque i greci suoi contemporanei non avranno anch’eglino fatto buon uso delle consonanze? O questo sì che è un gran tasto! No di grazia non lo tocchiamo: anzi perché non suoni strappiamoli la corda e, se fosse un basso di organo franghiamo pure le canne di tutti i suoi registri acciò non faccia arrossire i seminatori di zizzanie musicali.",
+   "pdf_page": 192,
+   "edition_page": "161"
+  },
+  {
+   "id": "parte1-c07-calliope.u055",
+   "type": "para",
+   "it": "Polibio istorico, scrittore tanto per sé stesso lodato che non ha bisogno delle altrui commendazioni, comparisce a corroborare la nostra proposizione facendo vedere al Libro VI delle sue Storie, che anche al tempo dei greci cantavasi in consonanza: «È cosa chiara (dic’egli) che appunto gli arcadi[^8] fanciulli, dal principio dell’età loro fino al trentesimo anno, s’avezzavano ne’ canti degli inni e delle canzone, con i quali tutti erano usati secondo il costume della patria a lodare i geni, gli eroi e gli dei. Dopo a questo, ammaestrati dalle discipline di Polisseno e di Timoleo,[^9] facevano ogn’anno i giuochi con canti e con balli al padre Bacco, i fanciulli, che si chiamavano fanciulleschi e i giovani virili. Finalmente tutta la vita loro si spendeva in queste canzoni, non solo perché si dilettavano di udire le consonanze, quanto per esercitarsi cantando insieme.",
+   "pdf_page": 192,
+   "edition_page": "161"
+  },
+  {
+   "id": "parte1-c07-calliope.u056",
+   "type": "para",
+   "it": "O Polisseno, o Timoleo! perché insegnavate agli altri quel che per voi stessi non sapevate!? e voi Aristosseno e Polibio che ne dite? Musica a nobis in iis ponitur, quae summam afferunt voluptatem, sive nuda sit, sive coniugatur concentu.[^10] Qui acuta cum gravibus temperans aequabiliter concentus efficit.[^11] Concentus est ordo, qui in voce acuta, et gravi simul contemperabis apparet.[^12] Consonantia est mixtio duorum sonorum, acuti scilicet et gravis.[^13]",
+   "pdf_page": 193,
+   "edition_page": "162"
+  },
+  {
+   "id": "parte1-c07-calliope.u057",
+   "type": "para",
+   "it": "Abbastanza dal fin qua detto si ravvisa che i greci cantassero in consonanza.",
+   "pdf_page": 193,
+   "edition_page": "162"
+  }
+ ],
+ "footnotes": [
+  {
+   "marker": "1",
+   "text": "L’etimologia dall’ebraico non è registrata nei lessici.",
+   "pdf_page": 186,
+   "edition_page": "155"
+  },
+  {
+   "marker": "2",
+   "text": "Si tratta dell’ouroboros alchemico, simbolo dell’eternità e dell’eterno ritorno, rappresentato da un serpente in forma di cerchio che si morde la coda.",
+   "pdf_page": 186,
+   "edition_page": "155"
+  },
+  {
+   "marker": "3",
+   "text": "«Roma, amore verrà a te con rapido slancio». È un versus recurrens o palindromo attribuito a Sidonio Apollinare e variamente interpretato. Questo e il successivo sono motti che suggeriscono le modalità di risoluzione dei canoni.",
+   "pdf_page": 191,
+   "edition_page": "160"
+  },
+  {
+   "marker": "4",
+   "text": "Dante. [Divina Commedia, Inferno, canto III, 9: «Lasciate ogni speranza, voi ch’entrate».]",
+   "pdf_page": 192,
+   "edition_page": "161"
+  },
+  {
+   "marker": "5",
+   "text": "Cedere, darsi per vinto.",
+   "pdf_page": 192,
+   "edition_page": "161"
+  },
+  {
+   "marker": "6",
+   "text": "Ipotesi sostenuta da vari teorici, tra i quali F. Gaffurio, G. Zarlino, G. B. Doni e Z. Tevo, ma alla quale era contrario G. B. Martini che nel 1757 aveva pubblicato il primo volume della sua Storia della musica (cfr. il cap. V) e al quale si riferisce forse Veracini.",
+   "pdf_page": 192,
+   "edition_page": "161"
+  },
+  {
+   "marker": "7",
+   "text": "ARISTOSSENO, Elementa harmonica.",
+   "pdf_page": 192,
+   "edition_page": "161"
+  },
+  {
+   "marker": "8",
+   "text": "Arcadi. Popoli di Arcadia. «Arcadia Peloponnesi regio Mediterranea undique Mari remota». Petrus Berti in Geografia. [POLIBIO, Historiae,libro IV, cap. LXXVIII.]",
+   "pdf_page": 193,
+   "edition_page": "162"
+  },
+  {
+   "marker": "9",
+   "text": "Polisseno (V-IV sec. a.C.), sofista contemporaneo di Platone. Timoteo di Mileto (V-IV sec. a.C.), musico e poeta, autore di liriche corali.",
+   "pdf_page": 193,
+   "edition_page": "162"
+  },
+  {
+   "marker": "10",
+   "text": "Aristotile. [Res publica,Lib. 8, Cap. 5: «Secondo il nostro parere la musica consiste di quegli elementi che appor- tano il massimo piacere, sia quella semplice, sia quella in concerto».]",
+   "pdf_page": 193,
+   "edition_page": "162"
+  },
+  {
+   "marker": "11",
+   "text": "Cicerone. [Somnium Scipionis, 6, 18: «”Quid hic ? – inquam – quis est, qui complet aures meas tantus et tam dul- cis sonus?”. “Hic est – inquit – ille, qui intervallis coniunctus imparibus, sed tamen pro rata parte ratione distinctis, im- pulsu et motu ipsorum orbium efficitur et acuta cum gravibus temperans varios aequabiliter concentus efficit; nec enim silentio tanti motus incitari possunt, et natura fert, ut extrema ex altera parte graviter, ex altera autem acute sonent”». Ossia: «Chi fonde i suoni acuti con i gravi crea armonia».]",
+   "pdf_page": 193,
+   "edition_page": "162"
+  },
+  {
+   "marker": "12",
+   "text": "Platone. [«L’armonia è l’ordine che risulta dalla simultanea combinazione di suono acuto e di suono acuto».]",
+   "pdf_page": 193,
+   "edition_page": "162"
+  },
+  {
+   "marker": "13",
+   "text": "Euclide. Aristosseno, Timoteo, Polisseno e altri testimoni, quasi tutti greci, affermano che si cantasse in conso- nanza come poc’anzi non abbiamo negato. [«La consonanza è la fusione di due suoni, acuto e grave».]",
+   "pdf_page": 193,
+   "edition_page": "162"
+  }
+ ]
+}

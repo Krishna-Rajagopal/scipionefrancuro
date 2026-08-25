@@ -1,0 +1,95 @@
+{
+ "id": "front-02-autore",
+ "units": {
+  "front-02-autore.u001": {
+   "en": "The Author to the young students of music, greetings.",
+   "notes": [
+    {"type": "linguistic", "text": "'Salute' renders the classical epistolary formula salutem dicit ('sends greetings'), signalling from the first line the mock-classical dress of the whole preface."}
+   ]
+  },
+  "front-02-autore.u002": {
+   "en": "You know already, O studious Readers, that to be born a Florentine is not the same thing as to be born a man of letters; and therefore you must not marvel if, casting your courteous gaze upon these writings, you find that they speak just as those men write who have studied letters for six or seven years in a single Lent;[^1] the reason is that they were dictated by a professional musician as lettered as any most excellent maestro di cappella. Sapienti pauca.[^2]",
+   "notes": [
+    {"type": "linguistic", "text": "The self-deprecation is double-edged: Florence was the very home of the Tuscan literary language, so 'born a Florentine ≠ born lettered' teases his own city; and 'as lettered as any maestro di cappella' is ironic praise, since working chapel-masters were proverbially no scholars."}
+   ]
+  },
+  "front-02-autore.u003": {
+   "en": "We say this to make you gently understand that we are acquainted with that nosce te ipsum of the sage Milete Talesio,[^3] and let that suffice — lest you come to believe that we presume to set before your clear understanding the Comedy of the divine Dante, the learned poems of the glorious Petrarch, the ingenious and graceful prose of the gentle and most learned Boccaccio, the Greek, Latin and Tuscan writings in verse and in prose of the most excellent Doctor Lami,[^4] that scourge of wits, or the stupendous and sweetest dramas of the abate Metastasio, whose compositions of every kind deserve and obtain universal applause. Nor do we omit to warn you, further, not to imagine that we thought to amaze you with these our slips of the pen, as might the reading of the admirable works of so many famous writers who have given the whole world the norm of thinking well, of speaking well, and of sweetly writing the Tuscan tongue. Far from such thoughts are we; seeing that, knowing our own literary inexpertness,[^5] we have rather aimed to beg your forbearance: figure to yourselves that you are reading a book of erudition rather than of elegance, wanting in graces and rich in rough speech — but one which (to tell the truth) does not neglect to propose, resolve, and conclude upon every matter whatsoever that can arise in composing music. We add, moreover, that it will be pure courtesy on your part if, in running through these our (not altogether ill-founded) musical instructions, you content yourselves with a rhetoric without art, feeble and altogether bare, remembering Virgil's sentence: «Non omnia possumus omnes».[^6]",
+   "notes": [
+    {"type": "esoteric", "text": "'Milete Talesio' scrambles Thales of Miletus, one of the Seven Sages — but the maxim nosce te ipsum ('know thyself') belongs to the Delphic oracle. The gamesome anagram rehearses in miniature the book's grand one: 'Marco Serafino Riccanave' for Francesco Maria Veracini."},
+    {"type": "historical", "text": "Pietro Metastasio (1698–1782), imperial court poet in Vienna, was the most celebrated opera librettist of the century; invoking him beside Dante, Petrarch and Boccaccio places the canon of living letters next to the founding Tuscan triad."}
+   ]
+  },
+  "front-02-autore.u004": {
+   "en": "Now it behooves us to declare that it was never our idea to let this work be put under the press: its beginnings were sundry musico-practical annotations, set down from time to time in a rough notebook[^7] for our own use, whenever it fell to us to overcome, by our own study, the difficulties we met with in composing. Having then shown the said notebook to various friends, they persuaded us to share it with the public, so as to profit those desirous of advancing in the scientific art of music.[^8] Carried away at last by so friendly a flattery, we began to set the said annotations in order, point by point, and have reduced them to the form you shall see; and now, in consigning them to the public light, we are affrighted by the authority of St. Paul, who among his many oracles says: «Debitores facti sumus sapientibus et insipientibus».[^9]",
+   "notes": [
+    {"type": "historical", "text": "The modesty topos of the work grown from private notes at friends' urging is conventional — but Zanotelli's note here is substantive: the preface shows the treatise was genuinely prepared for publication, which never took place; the manuscript remained unpublished until the modern edition."}
+   ]
+  },
+  "front-02-autore.u005": {
+   "en": "But let us take courage, and say first of all that the war waged between men of letters and musicians over the essence of music is irreconcilable: these would have her a science, those declare her an art. By the incontrovertible arguments adduced by Aristotle and by Cicero (which we record at page …) [in the Proemio]) she is declared science and art together; wherefore we entitle this work of ours, whatever it be worth, the Scientific Art.",
+   "notes": [
+    {"type": "musical", "text": "The ars-versus-scientia dispute over music is as old as Boethius' distinction between the practical musician and the true musicus who judges by reason. Veracini's compromise — 'science and art together' — licenses his title and lets a proud practitioner claim the honors of theory."},
+    {"type": "linguistic", "text": "The dangling '(which we record at page …)' preserves a blank Veracini left in the manuscript for a cross-reference he never filled in; the bracketed '[in the Proemio]' is Zanotelli's editorial pointer."}
+   ]
+  },
+  "front-02-autore.u006": {
+   "en": "Having then considered that the instructions of any art or science are of themselves dry matter, holding no allurement for the reader, we were moved to intermingle with these our musical teachings divers pleasantries, joining ourselves therein to the opinion of the Venusian:",
+   "notes": [
+    {"type": "esoteric", "text": "'The Venusian' (il Venusino) is Horace, born at Venusia in Apulia — the standard learned antonomasia."}
+   ]
+  },
+  "front-02-autore.u007": {
+   "en": "Omne tulit punctum, qui miscuit utile dulci",
+   "notes": []
+  },
+  "front-02-autore.u008": {
+   "en": "lectorem delectando pariterque monendo.[^10]",
+   "notes": [
+    {"type": "linguistic", "text": "Horace, Ars poetica 343–344: 'He carries every vote who mingles the useful with the sweet, at once delighting and instructing the reader.' This is the program of the whole treatise: rules mixed with jests."}
+   ]
+  },
+  "front-02-autore.u009": {
+   "en": "The method we have chosen — to shun a wearisome and solemn reading, such as that of bare rules — has aimed at alluring young beginners to read and read again these musical institutions, so that, consulting at virtuous leisure the jests mingled with the rules, they may form for themselves a local memory of everything that must be understood in order to compose with reason; for by memory the treasure of knowledge is acquired and preserved: «Nihil discimus nisi quod memoriae mandamus».[^11]",
+   "notes": [
+    {"type": "esoteric", "text": "'Local memory' (memoria locale) is a technical term of the classical art of memory: fixing items to imagined places (loci) for retrieval, as taught in the Rhetorica ad Herennium and cultivated through the Renaissance. Veracini frames his mixture of rules and jokes as a mnemonic architecture for the student."},
+    {"type": "linguistic", "text": "'Istituzioni musicali' ('musical institutions') echoes the titles of the great didactic classics — above all Zarlino's Istitutioni harmoniche — quietly placing this book in their lineage."}
+   ]
+  },
+  "front-02-autore.u010": {
+   "en": "We hope this book may bring no small relief to the followers of Madama la Musica, teaching them how not to rack their brains with useless speculations of number when bringing their compositions into practical act. It sets in shining view not only the occult and qualified faculties of her Harmonic Lawgiver, but discovers besides an infinite quantity of venomous monsters which, in the world of not a few compositions, printed as well as manuscript, run their course over the vast plain of ignorance, whether through the abuse or through the sloth of their authors.",
+   "notes": [
+    {"type": "esoteric", "text": "'Useless speculations of number' aims squarely at the Pythagorean-Boethian tradition of numerical music theory — the musica speculativa the treatise dethrones. Yet Veracini keeps its allegorical furniture: Music is a lady ('Madama la Musica') with occult faculties and a 'Harmonic Lawgiver' — the speculative cosmos retained as theatre."},
+    {"type": "historical", "text": "'Madama la Musica' is the first of the treatise's invented personae; the 'venomous monsters' announce the polemical program that culminates in the dissection of Sgranfione's 'monstrous fugue' in Chapter VI."}
+   ]
+  },
+  "front-02-autore.u011": {
+   "en": "Upon whosoever undertakes to teach an art or a science there lies the strictest obligation to make his disciples distinguish the evil from the good that may occur in compositions. This cannot be done otherwise than by praising the good and reproving the evil; wherefore that master is not to be blamed who, for the profit of his students, openly glorifies the examples he submits to examination — or speaks plagas[^12] of them. Adulation and human respect do not point out the true and difficult road that leads to Corinth: «Non cuivis homini contingit adire Corinthum».[^13]",
+   "notes": [
+    {"type": "historical", "text": "This is Veracini's advance justification for the book's polemics: the public shaming of bad examples (chiefly Geminiani's, under the mask of 'Sgranfione') is dressed as pedagogical duty."}
+   ]
+  },
+  "front-02-autore.u012": {
+   "en": "Whoever seriously studies music and presumes to mingle it with other sciences will come in time to know that he has suffered, and suffers still, an Enharmonic Chill. To remedy this inconvenience our shivering friend must warm himself at the zealous flame which the hearth of truth sends forth; and if ever that innocent heat should scorch him, let him draw back his feet, and persuade himself that simplicity is the seal of truth. Valete.",
+   "notes": [
+    {"type": "musical", "text": "'Enharmonic Chill' (Freddo Enarmonico) is a joke at the expense of speculative refinement: the enharmonic genus of ancient Greek theory, with its microtonal subtleties, was the byword for learned uselessness. Chasing such speculations leaves the practical musician out in the cold."},
+    {"type": "linguistic", "text": "'Simplicity is the seal of truth' renders the maxim simplex sigillum veri; 'Valete' ('farewell', plural) closes the classical epistle begun by the salutation."}
+   ]
+  }
+ },
+ "footnotes": {
+  "1": "That is, in very little time — in a mere forty days.",
+  "2": "Latin motto: 'To the wise, few words suffice.'",
+  "3": "'Know thyself.' A Socratic saying. 'Milete Talesio' is an imperfect anagram of the name of the philosopher Thales of Miletus.",
+  "4": "Giovanni Lami (1697–1770), doctor of Santa Croce in Tuscany, author, among other works, of the Eruditione Apostolorum (Venice: Tabacco, 1741).",
+  "5": "Inexpertness (imperizia).",
+  "6": "Virgil, Eclogues VIII, 63: 'We cannot all do everything.'",
+  "7": "A notebook for jottings; a scratch-book.",
+  "8": "This statement shows that the book, in its present form, was meant to be published — perhaps in England. For some unknown reason this did not happen.",
+  "9": "Romans 1:14: 'Sapientibus et insipientibus debitor sum' — 'I am debtor both to the wise and to the unwise.'",
+  "10": "Horace. [Ars poetica 343: 'He carries every vote who mingles the useful with the sweet, delighting and instructing the reader at once.']",
+  "11": "Cicero. ['Tantum scimus quantum memoriae mandamus' — 'We know only so much as we commit to memory.']",
+  "12": "To 'speak plagas' of someone: to speak ill of him, to disparage.",
+  "13": "The Venusian. [Horace, Epistles I, 17, 36: 'It is not every man's lot to go to Corinth.' The city was reputed a place of luxury.]"
+ }
+}

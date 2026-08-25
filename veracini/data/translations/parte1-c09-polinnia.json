@@ -1,0 +1,1210 @@
+{
+ "id": "parte1-c09-polinnia",
+ "units": {
+  "parte1-c09-polinnia.u001": {
+   "en": "POLINNIA",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Polyhymnia, Muse of sacred hymn and of gesture (Ausonius: 'Signat cuncta manu, loquiturque… gesta'), presides over the centuria of a hundred aphorisms and, in Article II, over directing 'with the beat and without'. The chapter-title stays POLINNIA, as given."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u002": {
+   "en": "Chapter Nine",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u003": {
+   "en": "Article I",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u004": {
+   "en": "A century of musical aphorisms,",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "The hundred aphorisms digest the foregoing rules for composer, singer, and player — the treatise's practical counsel 'for young musicians on how to live their lives in the world of music'. Hill, p. 59."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u005": {
+   "en": "or",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u006": {
+   "en": "Epilogue of the foregoing rules, with sundry additions for the use of whoever",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u007": {
+   "en": "has a gift for composing with all the rigorous reason that belongs to the true musician.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u008": {
+   "en": "Ars longa, vita brevis, occasio praeceps, experimentum periculosum, iudicium difficile.[^1]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Hippocrates' first aphorism, left in Latin: 'Art is long, life short, opportunity fleeting, experiment dangerous, judgment difficult.' Veracini then parcels each clause among composer, over-student, hasty performer, the half-skilled, and the hearing public."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u009": {
+   "en": "Ars longa belongs to the composer. Vita brevis belongs to whoever studies too much. Occasio praeceps belongs to whoever composes in haste, to whoever sings and to whoever plays extempore. Experimentum periculosum belongs to whoever knows little of composing, little of playing, and little of singing. Iudicium difficile belongs to that public which hears with its own ears and knows how to judge with just truth, but it does not belong at all to that part of the public which hears music with the ears of others and then recounts what it heard said in favour or in disfavour of the authors who expose themselves to others' judgment — which comes (most often) dictated by passion and repeated by Indian parrots.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u010": {
+   "en": "1. Before beginning a composition a tone (mode) must be elected as guide of the whole mass. The beginning of the composition suggests the most proper form of the final cadence.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Tuono here is the elected church tone or modal frame, not a modern key. Aphorisms 1–3 require electing the tone and observing its degrees (corde): principal (octave, fifth, fourth), middle (third, sixth), and foreign (second, seventh)."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u011": {
+   "en": "2. One shall observe which are the principal degrees of the elected tone, that is the octave, the fifth, and the fourth.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u012": {
+   "en": "3. One shall observe whether the middle degrees (that is the third and the sixth) be of the major third or of the minor third.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u013": {
+   "en": "4. One shall likewise observe whether the foreign degrees (that is the second and the seventh) must be of the major third or of the minor third, so as not to deceive oneself.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Corde forestiere, 'foreign degrees': the second and seventh, treated in Chapter IV as visiting friends of the tone's household, not as modern leading-tones."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u014": {
+   "en": "5. If the elected tone be of the major third, one may modulate the degree of the tone above, considering it as fifth of the fifth and employing it for the correspondence (rapporto) of the same to the true place that the modulation requires.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Modulazione (first use in this chapter) is the orderly conduct of the melody through the degrees of the elected tone, not a Romantic change of key. 'Fifth of the fifth' is the degree a tone above the final, treated as dominant of the dominant. A tone 'of the major third' is one whose third is major."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u015": {
+   "en": "6. If the elected tone be of the minor third, one may modulate, instead of the sixth, the degree of the tone below, employing it for the correspondence of the third.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u016": {
+   "en": "7. Before beginning the composition one shall make the ground-plan of the situation of all the degrees that the octave of that tone encloses in itself, distributing them in such a way that each of them have the precedence that is its due. One shall assign to them the dose owing to them in modulating, which will be known from the measure of the first period of the composition, and finally one shall design the places for their correspondences.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "The pianta is an architectural ground-plan of the tone's degrees; dose is the proportionate share of attention each degree receives (Chapter IV, Article IX). Rapporti are the binding correspondences among degrees, not 'reports'."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u017": {
+   "en": "8. If one wishes to make extravagances, let the nature of singing and the path of good modulation be observed in them as well. The composer should know that musical extravagance and unregulated balderdash are two different things. The easy is more difficult than any other. If such an axiom be observed in the easy, one runs the manifest danger of diminishing novelty in great part, or of falling into the trivial or the too low; if one flee the difficult, one may in great part hinder delight and surprise; if one employ the most difficult, one runs the danger of falling into the improper and the obscure and into the bad execution of singers and players: «Medium tenuere beati».[^2] One must therefore keep the middle road, which is very narrow between two equally dangerous extremes. To arrive at the natural and the easy one ordinarily passes through their contraries, in which many live and die. N.B. The chromatic style is in the rank of musical difficulties. In a slow tempo it makes a better effect than in a quick.[^3]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Medium tenuere beati: 'Blessed are they who have held the mean' — the Horatian aurea mediocritas. Però here is consecutive ('therefore'), not adversative."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u018": {
+   "en": "9. Modulation is the surest guide of all compositions, when only it is just, and therefore one must understand its procedures well and employ them as we have taught in their place.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u019": {
+   "en": "N.B. In the matter of modulation and in the matter of motions no determined rule can be given.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u020": {
+   "en": "10. The nearer the consonances shall be (particularly in vocal compositions), the greater harmony and the greater pleasure they will bring to the listeners, even though these were weak in the understanding of harmony — which is excusable, provided they would not play the judge without first knowing Bartolo and Baldo.[^4]",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u021": {
+   "en": "11. Mi contra fa is condemned particularly in compositions rigorously conducted and regulated with good order. E.g. in the Palestrina a cappella style.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Mi contra fa (kept in the Latin solmization form) is the forbidden tritone clash of one hexachord's mi against another's fa. Buon ordine, first named in this chapter, is the true order of composing taught under Euterpe."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u022": {
+   "en": "12. It is necessary to know that there is given the Palestrina a cappella style and the Lombard a cappella style. The Palestrina style is that alla breve time which is beaten in two beats, and in which the composer observes good order in disposing the modulation and does not neglect the good rules of counterpoint, not permitting flourishes indecent to that style. There is employed in it a passage of four quavers at most, once only, and there is still granted a syllable under a crotchet or under two quavers. The Palestrina a cappella style has its etymology from its first legislator, Gio. Pier Luigi Palestrina, master of those who know.[^5]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Veracini writes Palestina and palestinesco throughout; we render Palestrina and 'Palestrina style', keeping his adjective's force. 'Master of those who know' is Dante's epithet for Aristotle (Inferno IV, 131), transferred to the legislator of the stile antico."
+    },
+    {
+     "type": "musical",
+     "text": "His definition of the style is practical: alla breve beaten in two, no indecent runs, at most one flourish of four quavers, and a syllable under a crotchet or two quavers — the syllabic gravity of the church a cappella."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u023": {
+   "en": "The Lombard a cappella style gives the composer every liberty to contravene all the good rules, without fear of being taxed by the ignorant as a virtuoso of low alloy; nay rather he sometimes runs the risk of being exalted as a man of the first rank by his partisans, who ascribe to themselves the highest glory of showing the world the true and real Phrygian ears[^6] that shade their twin temples.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Virtuoso di bassa lega: a practitioner of debased metal, 'low alloy'. Anziché is 'nay rather'. The Phrygian ears (Midas's ass-ears) are Zanotelli's note; the twin temples are the forehead that those ears shade."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u024": {
+   "en": "N.B. These three styles, of church, of chamber, and of theatre, are different among themselves.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "The three-styles doctrine — church, chamber, theatre, 'and in the end it is all Music' — is stated in full at aphorism 62. Hill, p. 58."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u025": {
+   "en": "13. The octave on the downbeat is not praised; nevertheless, for all that, when well placed and to the purpose it makes a good effect.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u026": {
+   "en": "14. The unison has the same blame and the same praise as the octave.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u027": {
+   "en": "15. Compositions may be begun from whatever degree of the elected tone the Muse may give, provided that in the whole of the composition account be rendered of it, by making just commerce of it. On this particular opinions are various, but other times, other usages.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u028": {
+   "en": "16. To linger always with the harmony in the low degrees, muttering in the cellar, or conversely to stay always in the dovecote shrieking, is likewise a vice. This might be done expressly on the occasion of expressing in the cellar the De profundis and in the dovecote and in the clouds the qui in altis habitat etc.,[^7] provided that that always be not inconvenient to the singers and ridiculous to hear.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u029": {
+   "en": "17. To go up or down with all the parts at a stroke is against the rules of the world, which is seen harmonized and partitioned into high and low, highest and deepest. There are seen in it the contrary and more contrary motions that sympathy and antipathy and antiperistasis[^8] produce among the elements and the meteors. The composer must employ the same handling in guiding the singing and playing parts for the use of the musical concert. Contrast surely governs machines and buildings.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Contrary motion and more contrary motion are the two species of Chapter IV: the latter preserves the placement of tones and semitones. Antiperistasis (Aristotle: a quality intensified by its contrary) already explained thunder in Chapter II; here it licenses contrast among the parts."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u030": {
+   "en": "18. If the counterpoints of the compositions are without errors and yet sing badly, it will be excellent counsel to change them, depriving oneself at times of some consonance, for the sake of good singing, seeing that to make a good composition it is not enough that the counterpoints agree and be exempt from two fifths and two octaves, which errors are patched with saliva,[^9] but it is necessary that the parts that form the counterpoints imitate one another, sing well with good taste and nobly, projecting one with the other to the purpose and not hare-brainedly after the composer's fashion. Such a manner of treating compositions will be better than would be a mere ripieno of consonances made without reason, with a thicket of notes not belonging to what one had proposed.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u031": {
+   "en": "19. Let both irregular counterpoint and the fugue regulated by irregularity be avoided in every way, since the latter answers the propositions falsely and the former does not speak the truth.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Irregular counterpoint is the deliberately freer species of Chapter III; a fugue 'regulated by irregularity' gives a false answer (risposta) to its proposition (the subject's statement)."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u032": {
+   "en": "Worse than both of them are the strung-together notes (note infilzate),[^10] which say nothing and are on the paper because they have been written there. That will always be able to be called good music which is furnished with good harmony, that which is of noble style and which, joined to a regulated knowledge, is accompanied by good taste; that precisely will be the music that never grows old.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Note infilzate (lit. 'skewered' notes), first named in this chapter: Veracini's mock term for mechanical modern runs, defined in Chapter III, Article XIII, as the idle 'new counterpoint'."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u033": {
+   "en": "20. Employing in compositions irregular counterpoint, fugues likewise irregular, and strung-together notes helps the composer to work quickly but also to have himself judged by those intelligent in music a man rich in little knowledge.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u034": {
+   "en": "21. Making cadence often wearies the listeners in lordly fashion, although she is one of the parts that ennobles music. It is judged by the naturalists that compositions besieged by so many cadences are like mercury, since if it is shaken in a glass flask it makes cadence in large pearls, but vain ones; it then makes cadence in minute pearls and finally makes cadence in atoms and, heated with fire, goes off in smoke that goes to the head, with injury to the brain of whoever smells it or draws it in.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "The pun on cadenza — harmonic close and the mercury's falling into droplets — is kept as 'cadence' throughout. Naturalisti are natural philosophers; attedia signorilmente wearies 'in lordly fashion'."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u035": {
+   "en": "22. Syncopes are a great secret for rendering compositions spirited and alive, but they want to be cut or broken by the other parts; otherwise, if this is not done, it seems that the ground is wanting under the feet of the listeners and of the dancers who dance on the floor.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u036": {
+   "en": "23. To syncopate with all the parts at a stroke in the a cappella style does greatly well, and is called a great secret by divers orators who dwell near rancidness.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "The 'orators who dwell near rancidness' are church rhetoricians living next door to mustiness: the stale stile antico worn as a secret by pedants. The irony is deadpan."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u037": {
+   "en": "24. To continue cutting the syncopes continually with the unison note at the beginning of the measure will make such a motion degenerate into a vice, this being the office of the bass.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u038": {
+   "en": "25. Making leaps is more convenient to instruments than to solo singing parts, excepting the bass, in which part leaps make a good effect; but one must take care not to keep a riding-school, while singing, especially in ecclesiastical compositions, because such a style easily makes the audience laugh. Voices and sounds, the more they move by step, the more they succeed naturally, because harmony is a continuous quantity and not a discrete one.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Far la cavallerizza: to keep a riding-school — vocal athletics, circus leaps in church. 'Continuous quantity and not discrete' is the scholastic pair: melody as a continuum, not skipped points."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u039": {
+   "en": "26. The mortal leaps of a tenth and a twelfth, which are heard employed even by singing sopranos, have a close communication with the hazard of not letting whoever makes them return to earth on both feet, as (unwillingly) sometimes happens.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u040": {
+   "en": "27. Upon I and upon U let musical passages be forever banished from the pen of those composers who compose in whatever language: because the I with the passage would be to the purpose if one had to imitate the neighing of the horse, and the U would be a graceful imitation of the howling of the wolf and the hooting of the barn-owl. Music is not yet entirely exempt from the prejudice of making the passages gurgle upon I and upon U, at least ultra montes.[^11]",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Passaggi are diminutions, coloratura runs. Ultra montes: beyond the Alps — the ultramontane composers of Zanotelli's note. The vowels I and U are acoustically hostile to florid singing."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u041": {
+   "en": "28. To arrange that the music express the word, observing the longs and the shorts, will be nothing but well, because [not to do so] not only makes bad hearing for the ears of whoever knows how to read, but most often the sense is rendered equivocal and occasion is given to the listeners to laugh. For example one says quonìam for quoniâm, factôrem for factòrem, deprecatiônem for deprecatiònem, saecùla for saecûla, etc., as we already hinted concerning the vernacular words.[^12]",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u042": {
+   "en": "29. Everything that must be sung or played as a solo is necessary that it express perfectly and with greater taste than the other compositions for several voices.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u043": {
+   "en": "30. Composing in two parts must be more purged and of better taste than all the other compositions for more than two voices. One must not use surplus in them, that is if one part proposes et, the other part shall not answer et with ron and bus, but let it join in concert to say the same, one part as much as the other, either in the same tone or displaced to the fifth or to the fourth.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "If one voice proposes the syllable et, the other must not reply with nonsense (ron, bus) but sing the same word in concert — either at the same pitch or transposed to the fifth or fourth. Superchieria is surplus, overdoing."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u044": {
+   "en": "31. Composing in three parts succeeds to the preceding two-part composition and one must observe, besides taste and polish, that it be not wanting in the needful consonances, they being the soul of harmony as we already said.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u045": {
+   "en": "32. That composition cannot be called in three parts in which the bass is not engaged with the two principal parts, but serves only as a mere accompaniment or ripieno and full of tails for abundance of the composer's little knowledge.[^13]",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u046": {
+   "en": "33. Besides good order, let it be observed in four-part compositions that the consonances be situated in their places, and this (harmony in general) is a most great secret. Consonances are introduced by nature, dissonances by art. These of themselves offend, those delight, so that etc.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u047": {
+   "en": "34. In compositions for four voices, making the tenor be ridden by the bass and the contralto by the tenor is many times art and makes a good effect, at other times a strange thing to hear. Experience must regulate which party the composer should take.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Cavalcare, 'to ride': voice-crossing, the bass written above the tenor (and tenor above alto). The riding metaphor is kept; aphorism 35 applies it to word-painting."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u048": {
+   "en": "35. The use of making tenors be ridden by basses will make an excellent effect on the occasion of having to express the following or similar other words: «Insurrexerunt in me testes iniqui». Thus far let the basses ride the tenors; then at the words «et mentita est iniquitas sibi»,[^14] let the basses return to lie beneath the tenors. Ex abundanti we give another example for the expression, e.g.: «corpora Sanctorum qui dormierant»; thus far let the basses sing in the deep and held notes, but then at the word surrexerunt let the basses ride above the tenors with spirited notes, and by all the other parts as well let a clamorous joy be made.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "The psalm and the Easter bodies that 'had slept' and 'arose' stay in Latin; English in Zanotelli's note. Ex abundanti: 'from abundance', over and above what was needed. Register-painting: rise of the basses at insurrexerunt / surrexerunt."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u049": {
+   "en": "36. Let it be procured (in four-part compositions) that the fourth part, or the inner part, beg alms as little as possible of the other three parts; which often happens, but no account is made of it by whoever composes with square arms.[^15]",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u050": {
+   "en": "37. In four-part compositions to be played, it is not made so much a case if the inner part begs alms of the other three, as in compositions to be sung. Already two violins, first and second, must sparkle. The bass must correspond and sustain the machine, and the viola (violetta) ordinarily is accustomed to sustain itself on the cabala,[^16] walking like a tortoise. But if the composition were a fugue, the viola too must be furnished with the subjects equally with the other parts, which is rarely observed, and yet etc.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Violetta is the viola, the inner instrumental part. In a fugue it must carry the subjects like the others; the 'etc.' is left hanging, as in the Italian."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u051": {
+   "en": "38. Great esteem is merited by that composer who knows how to regulate his four-part compositions in such a way that one part flatter the other and that none of them ever sing an insignificant ripieno.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u052": {
+   "en": "39. The five-part composition is the most convenient, of greatest effect, and the most brilliant of all the others, particularly in vocal concertos. But to obtain from it the brilliancy it must be scored with two sopranos, contralto, tenor, and bass. It can also be spread with a soprano, contralto, two tenors, and bass, but it turns out dark for the scarcity of the highs.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u053": {
+   "en": "40. Students shall not weary if they meet with greater difficulties in composing neatly in five voices (concerting in a sound manner with all the parts) than in composing vainly for sixteen thousand,[^17] since five-part compositions can be reduced to the last neatness, but compositions for so many voices will always be indispensably full of errors under cover of licences. The number five carries on its brow the favour of all music and, although the fifth is an odd number, it gives by its nature a most pure concord.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u054": {
+   "en": "Numero Deus impare gaudet.[^18]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Virgil, Eclogues VIII, 75: 'God delights in an odd number' — enlisted for the fifth, odd yet the purest concord."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u055": {
+   "en": "41. Whoever composes in six, seven, and eight parts must regulate himself by the occasion and by the situations of the places in which such compositions must be put into practice. Continued octaves in contrary motion and unisons in the basses may be made, and such things are permitted in eight-part compositions that in four and five would be colossal and unpardonable errors.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u056": {
+   "en": "42. Better harmony will be drawn, and better effect still obtained, from an eight-part composition than from another for sixteen voices, seeing that a composition woven with so great a quantity of parts obliges the composer to make mortal leaps with them, so as not to admit errors of counterpoint, and nevertheless, for all that, the composition will be full of blunders of the eighty.[^19]",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u057": {
+   "en": "43. At twelve, at sixteen, and at twenty-four voices, as the parts increase in great number the licences in contrapuntising increase still more, and even the centaur-blunders that are found in such compositions are not even considered errors; nay they are esteemable by the simple schoolmasters (ludimagistri)[^20] as auxiliary errors.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Spropositi da centauri: monstrous hybrid blunders, half one thing and half another. Ludimagistri are Roman schoolmasters, kept with a gloss."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u058": {
+   "en": "44. In compositions for many choirs one shall procure to make the counterpoint fine, noble, and grandiose as much as will be possible in such straits, taking care not to make minced fragments, particularly if such compositions were to be sung at St Peter's in Rome, in the cathedral of Florence, in the cathedral of Milan, or in other places of magnificent distance, one having to have the same regard that a valiant painter would have in making his figures of the proportion convenient to the distance of the station of the place in which they would have to be collocated, seeing that the same relation that[^21] runs between colour and the eye runs likewise between sound and the hearing.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Polychoral writing scaled to the nave: St Peter's, Florence cathedral, Milan cathedral. Veracini knew vast Florentine churches from the inside — San Pancrazio, San Gaetano, Ognissanti (Hill, pp. 53–56) — and the painter's-distance simile is a practitioner's acoustic."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u059": {
+   "en": "45. Should the case ever arise that so many vocal choirs were accompanied by a good thousand other instrumental choirs, the composer may arrange that the instruments make diminutions as much as shall seem good to him, provided such diminutions be made with some design, motive, obstinate gait that signifies or expresses the words pronounced by the singers, making appear to the listeners as much as possible the truth of their meaning. E.g. when the parts should sing conquassabit, iudicabit, impletis ruinas, vivos et mortuos, volate, intrate, manete, or similar words, if the instruments work of the above-said tincture, the composition all together will make a better showing and will still make some sort of impression on the listeners, even though they were deaf, that is that they should not understand (although they heard) what was being sung or played.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Diminuire here is to divide the notes (diminutions), not to play more softly. Andamento ostinato is an obstinate repeating gait; the Latin cues (he shall dash in pieces, he shall judge, fill the ruins, the living and the dead, fly, enter, remain) ask pictorial figuration from the instruments."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u060": {
+   "en": "46. If one wishes to employ the good system of composing for several choirs, care shall be had to make the second choir enter before the first finishes making cadence. The manner of the great men is to make the choir that was not singing begin before the singing choir finishes.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u061": {
+   "en": "47. Although the aforesaid compositions be with so many parts, we warn urgently never to change nor alter the justness due to the modulation from the modes or from the form that we have given above. One must therefore observe its dogmas, no less than in compositions in two, three, four, and five parts, since in whatever part of a composition modulation is mistress and guide of good order, but counterpoint is the servant that must wear her livery, that is must obey her, accompanying her from one place to another to pay the visits to whom she commands, and not to whom it seems good to him, since modulation, the variety of the time, and the fugue are the three principal ministers of music.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "The household allegory of Chapter IV continues: modulation is mistress of good order; counterpoint wears her livery and pays the calls she commands. The three ministers of music are modulation, variety of meter (tempo), and fugue."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u062": {
+   "en": "48. The apparent pomp of a score of twenty-four thousand voices divided (it is said) in a hundred choirs makes one fear that none of them have place to be able to sing reasonably well; nay that, without any doubt, they must all sing indifferently, and, looking quite straight, it is perceived that they are all obliged to sing (most often) quite badly and (not to flatter them) we say unveiledly that they will always sing extremely badly.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u063": {
+   "en": "49. It is to be known that composing in such a guise, that is with so generous a boldness of parts, is judged a temerarious impertinence and a wanting too much of it, and it is believed by whoever has no little practice of the traffics of the musical world that it is the true secret for composers to die rich in lack of esteem and poor in coin.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u064": {
+   "en": "50. When the public functions shall be attended by magnates, by bishops, and by sovereigns, the composer must attentively observe brevity. But when they are feasts for which the priests, friars, or the nuns spend their own money, brevity is not willingly accepted by the saint whose feast is celebrated. Their maestro di cappella too is obliged to keep himself long in order to be solemn. Such a condition is little understood by the musicians who sing, and yet they know by experience that if the function turns out brief, the priests and the friars and the nuns at once hold chapter and give the erba capia[^22] to the maestro di cappella and sometimes send the music packing and in its place make one more dish in the refectory.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "From the mid-1750s Veracini himself served as maestro di cappella at San Pancrazio and San Gaetano, posts that yielded essentially one paid feast a year. Hill, pp. 53–56. Maestro di cappella is retained."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u065": {
+   "en": "51. Boasting of composing speedily makes the incredulous world believe that music sits lightly, lightly[^23] upon the braggart's head, that is that he understands no more than what he has never known, but not indeed so as to make him learn what he will never know. The prosopopoeia[^24] with which Signor Vantafrezza[^25] sermonises is not a figure sufficient to persuade anyone that without sufficient time one can compose with weight and measure and that it be finally permitted to make a good thing. Therefore says Verino.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Signor Vantafrezza ('Brags-haste') is Veracini's invented persona of the speed-composer; the name stays. 'With weight and measure' glances at Wisdom 11:20, in mensura numero et pondere."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u066": {
+   "en": "Discentum carmina, dicis, in nocte fecisti,",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u067": {
+   "en": "Sed nescis scombris carmina quanta facis.[^26]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Michele Verino, left in Veracini's Latin (Discentum for ducentum): 'You say you made two hundred poems in a night, but you do not know how many poems you make for the mackerel' — waste-paper for wrapping fish. Zanotelli prints the corrected Verino text; we do not mend the satire."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u068": {
+   "en": "But if then it is a hunt made in others' preserves,[^27] let there be rendered to Caesar that which is already Caesar's, and let us believe the chips, that is that it has been speedily copied by that same man who says he is the composer of it.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Passing off others' work as one's own is almost the central theme of many parts of the treatise. Hill, p. 60. Credere alle schegge: believe the chips — the tell-tale shavings of a copy."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u069": {
+   "en": "52. In the composition let great regard be had to the meaning and to the expression of the words, procuring to represent the sentiment but above all with artifice used without affectation in place and time. Otherwise one falls into the ridiculous and the puerile.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u070": {
+   "en": "53. In the mass of the dead one shall not make the same music that one would make for the resurrexit tertia die, because a requiem mass, sung with so much gaiety, would suit a birth rather than a funeral, whence the listeners might be moved to exclaim graciously: Long live, long live the dead.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u071": {
+   "en": "54. Not to make the sacred words be sung upon the Aria of the Ghirumetta or of Bella Irene[^28] will be a holy thing, remembering that «Domus mea domus orationis»[^29] and therefore to distinguish the sacred words from the profane: «Odi profanum vulgus, et arces [arceo]».[^30]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Ghirumetta (Girometta) and Bella Irene stay as popular-song titles. The Gospel and Horace stay in Latin, including Zanotelli's editorial [arceo] for Veracini's arces. Però is consecutive: 'therefore distinguish'."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u072": {
+   "en": "55. The composer must take care that ecclesiastical compositions be such as to be able to excite to devotion and to raise the soul of whoever listens to contemplate the glory of Paradise, where among those celestial choirs a divine interminable music is practised, with voices marvellously unison, which all in accord sing incessantly the Trisagion already heard by the prophet Isaiah.[^31] This hymn, then, sung by the most blessed spirits we shall call (if we be permitted) an infinite canon with which is confessed and praised ONE and TRIUNE, that most high monarch who, with inscrutable providence, governs the universe.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Isaiah's Sanctus (Holy, holy, holy) is read as an infinite canon — the perpetual form of Chapter VII turned to the praise of the ONE and TRIUNE. The capitals follow the Italian UNO e TRINO."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u073": {
+   "en": "56. Concerning those compositions that neither correspond nor come ad rem of that character which the titles superimposed upon them express, we refer ourselves to what we said above.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u074": {
+   "en": "57. To that aria entitled gavotte, which must be vigorous and rather of rustic style, if one should give it(32) a sweet and amorous gait, it will be a blunder fit to make the most minute pygmy-men and the most delicate pygmy-women dance, inhabitresses of the Mountains of Serifinnia,[^33] placed between Iceland and the Hyperboreans, but it will not already be able to serve (as it ought) to make the peasants of Apulia jump who have been bitten by the tarantella.[^34] Whence instead of gavotte it may be entitled Dance of the Pygmies.[^35]",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Serifinnia is Veracini's invented northern fairyland, set between Iceland and the Hyperboreans (the mythical people beyond the north wind). Gavotta is rendered gavotte; the mock retitling Ballo de' pimmei is translated. The parenthetical (32) is Zanotelli's gloss-marker, not a [^N] footnote."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u075": {
+   "en": "58. To that aria entitled minuet, which must be of sweet and galant style, to be danced by ladies and gentlemen with gentleness, if we give (in composing it) a fierce and warlike gait, it will be apt rather to be danced by the giants who made war upon the stars in the Valley of Hegra in Thessaly, whence that title minuet will deserve the name of Dance of the Amazons[^36] and of the Giants.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Galante is the galant style, not 'gallant'. The Gigantomachy (war upon the stars) is placed in the Valley of Hegra in Thessaly; Hegra stays as written. Menuetto is rendered minuet."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u076": {
+   "en": "59. To that sinfonia entitled Lament for Good Friday, which must be all of plaintive style, one shall not intermingle the romei, the forlana, the trescone, the fantolini, nor the Ghirumetta.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Sinfonia is retained. The romei, forlana (Venetian), trescone (Tuscan rustic dance), and fantolini are popular or theatrical types unfit for a Good Friday lament, as is the Ghirumetta already named at aphorism 54."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u077": {
+   "en": "60. To that sinfonia entitled Pastorella for Holy Christmas, which must be all of a wholly gay style, one shall not intermingle the Tears of the Magdalen nor the Penitences of Baron Messer St Anthony.[^37]",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u078": {
+   "en": "61. Apropos of the musical expressions not observed by composers, it is told that at the baths of Tritoli, or the Accademia formerly Cicero's Villa, in the theatre of Via dell'Uva there was recited in illo tempore the drama of Teseo e Arianna.[^38] The part of Theseus was represented by a new Orpheus come from the Elysian Fields;[^39] he ended the first act with an aria entitled on the score Aria with trumpet echo. From within the scenes a trumpeter, inhabitant of Petella,[^40] made echo to the voice. The public judged unanimously that that aria did not do the singer the honour he merited, because there were discovered in it three errors of impropriety contradicting the verisimilitude of the title.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u079": {
+   "en": "First error. The natural echo faithfully repeats the same music that the voice proposes, but the trumpet cannot execute the just answer, owing to the imperfections of the instrument, if the singer does not sing things de Comunibus Madonnarum;[^41] really so it was, because the voice and the trumpet made two fires.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "The natural trumpet is confined to the harmonic series and cannot echo an arbitrary vocal line unless the singer keeps to common-stock fanfare (Veracini's dog-Latin de Comunibus Madonnarum). 'Two fires': two different things, at cross purposes. Mediante is 'owing to'."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u080": {
+   "en": "Second error. The echo says again the words just as they have been pronounced by the singer, but the trumpet is not permitted to pronounce them.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u081": {
+   "en": "Third error. The echo must be the shadow of the voice that proposes, but the trumpet that answers with the echo has a more vigorous tone than the voice.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Tuono here is tone-quality and force of sound, not the mode of aphorisms 1–3."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u082": {
+   "en": "The opera having been heard the first evening, Pissenscitti the composer[^42] of the music was advised to change the echo aria absolutely, but, obstinate in his own merit, he despised the counsel, so as not to do wrong (said he) to the Pantomime Minotauro who gestured so well that Hendelliopolitan recitative;[^43] although that aria was then excellently sung, the audience split their jaws with laughter by reason of the improper echo that the Petelline trumpeter[^44] made to the voice. For which reason a physician, an amateur of music (to court the audience), said: «Instead of aria with trumpet echo we shall call it a cathartic aria».[^45]",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Pissenscitti and the Pantomime Minotauro stay as invented names; Zanotelli's identification of the former is in the editorial note. Hendelliopolitano (Handel plus Neapolitan) is kept as 'Hendelliopolitan'."
+    },
+    {
+     "type": "linguistic",
+     "text": "The amateur's aria catartica is a medical joke — a purgative — whatever ritual sense 'cathartic' might later bear: the echo empties the house with laughter. Dilettante is 'amateur' in the period sense, without modern pejorative."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u083": {
+   "en": "62. Three are the styles that music contains within itself, namely church, chamber, and theatre. It is said that these three styles are different from one another, but in the end it is all music. In many places it comes about that the theatrical style, being merrier than the others and more agreeable and more frequented, with its arias more perceptibly measured and shorter and expressed with gestures, to be tasted by all, and draws so much to itself and fills the ear of the people with its species that the other two, and principally the ecclesiastical, being graver and more virile and an imitator of the manners that the church uses in song and in playing, may seem melancholy and insipid to the little skilled, who will not, or (do not know how to) distinguish from instrument to instrument, from place to place, and from function and from sacred and profane words. The chamber style participates (as a mean) in the gravity of the church and the hilarity of the theatre.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Hill quotes this three-styles doctrine as Veracini's own summary: church, chamber and theatre, 'in the end it is all music' (Hill, p. 58). The same late-life practice of directing from the beat rather than the violin is treated in the next article (Hill, p. 56).",
+     "source": "Hill, p. 58"
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u084": {
+   "en": "63. Vocal arias for the use of the theatre require that the singing part express well the meaning of the words, and that the instruments figure with their ritornellos and with their accompaniments the images and the motions suggested by the poetry — a thing little observed and less employed.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u085": {
+   "en": "64. Vocal arias inserted in oratorios or in other dramatic compositions, not to be acted but to be sung with the part in hand, will have to express with the music the meaning of the words far more than the arias to be sung in the theatre. The reason of this is that in oratorios the listeners must be persuaded with the music, the mutations of the face remaining hidden from them, the drying of tears, the looking with a sigh, the movements of the arms, the stampings of the feet, the looking to heaven and to earth in due time, and all the other actions that the theatre requires, which serve as an aid to the expression and to the understanding of whoever listens and looks.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u086": {
+   "en": "65. In composing music one must observe to do everything that contents the hearing and the heart, provided it be directed by a true and just reason, as must be observed in all the arts and in all the sciences, but above all in the manner of knowing how to live, as the use of a civil and right prudence requires.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Politica here is prudence or tact, not statecraft: the composer's art of living among patrons, players and listeners."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u087": {
+   "en": "66. When the composer accepts a thought suggested by his own fancy, he will observe (before laying it out) in how many manners it might be employed, then he will make election of the best, discarding the mediocre and still more the bad.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u088": {
+   "en": "Let it not irk the students of musical practice, nor seem prolix to them, to hear it recalled once more that from the musical intervals united with harmonic proportionality of grave and acute are born the consonances and the dissonances, which must be employed in the manners we have registered in Chapter II. From such union is born that concentus which is called harmony. The difference of the sweetness of the consonances and of the harshness of the dissonances cannot be distinguished nor measured otherwise than by the hearing. Now, if the hearing is the only judge fit to decide of the sweetness of the consone and of the hardness of the disone, and if it is the only way by which compositions executed in song and in playing penetrate, who will ever be able to maintain that so many diversities of passion, of commotions and of agitations that arise in the soul of whoever listens are transmitted to him by the cold and insensate numbers of arithmetic, by the geometric compass? by the knowledge of the unknown quantity of algebra? and by the fictitious little tables of cabala? It seems to us that, to persuade the non-musicians (instead of having recourse to so many sciences), one ought rather to search out the reasons of the natural principles dictated by physics, and that therefore it would be fitting to agree that the hearing has always been and will always be the master of music greater than all the others who (\"ab orbe condito\")[^46] have known how to judge rightly of the sound that the air conveys into it. This is the sole truth; and therefore he can never be called ignorant, nor charged with a superficial knowledge, who, exercising the scientific art, knows its true rules thoroughly and employs them methodically.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The hearing as sole judge, against arithmetic, geometry, algebra and cabala, reprises the monochord article of Chapter II: Madama la Musica refuses those terrestrial mistresses and remains in the harmonic circle of the heaven whence she was born. Ab orbe condito: from the founding of the world."
+    },
+    {
+     "type": "linguistic",
+     "text": "Però here is the settecento 'therefore', not 'however'."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u089": {
+   "en": "To what end, then, so much philosophising with a quantity of baubles? To what end have so many sciences at the fingertips, if they serve for nothing else than to break one's head in order to unbrain oneself? Would it not be better to be born without a head than to fill it with so many follies? The true musician, or composer, who understands the aphorisms scattered in this our labour, will know that he can make his compositions more precautioned than another who does not know how to take account of them. The manner of understanding them is not difficult, they being infallible experiments explained with all clearness. To employ them without first understanding them well is little harm, because ignorance has no occasion to put at risk the skins of so many men of honour who do not deserve it, as indeed used to befall the pulse-takers[^47] of the ancient age, who, reading the aphorisms of Hippocrates and interpreting them ill, killed more of them than they healed. But it is not so in these our days, since those illustrious practitioners, by whom those precious papers from Cos[^48] are handled, study continually upon the ills committed to their care and physic with so much and such attention that in the end he who lives, lives, and he who does not die, survives.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "The illustrious professori of Cos are physicians handling Hippocratic writings, not musicians: rendered 'practitioners' to keep the treatise's ban on 'professor' from leaking into a medical joke. 'He who lives, lives, and he who does not die, survives' is a tautological shrug of a proverb."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u090": {
+   "en": "For this is a certain tale",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u091": {
+   "en": "An abstract matter, a soup",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u092": {
+   "en": "That not every bowl knows how to understand.[^49]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Francesco Berni: a soup too abstract for every bowl — the aphorisms will not go into every head. Zanotelli gives the source."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u093": {
+   "en": "Article II",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u094": {
+   "en": "On the manner of directing one's own and others' compositions with the beat and without",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Guidare colla battuta e senza: to direct by beating time, or without it (leading from the harpsichord or as leader of the orchestra). Battuta is the beaten tactus, never retained in Italian."
+    },
+    {
+     "type": "historical",
+     "text": "Hill notes that both methods — playing first violin versus beating time — are discussed here, and that in his last Florentine years Veracini himself directed by beating time, by choice, since he still soloed at court in 1765–66 (Hill, p. 56).",
+     "source": "Hill, p. 56"
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u095": {
+   "en": "67. In times past there was an infinite number of excellent composers, whose compositions (although they were most excellent) had not the honour of reaping the applauses they deserved. The reason of such an absurdity having therefore been searched out by us, we have found that it derived from the little practice the author had touching the manner of directing them. And this is why we shall labour as much as possible to demonstrate in the present Article the manner of directing not only one's own labours but others' as well, since very often the case arrives, even to good composers, of having to direct, either from prudence (when the master of the feast desires that they be produced in public) or else for lack of sheets, as often happens to the time-beaters[^50] for not knowing how to make them.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Battitori are time-beaters, the sneer for those who direct without composing; never 'conductors'. Fogli are the copied parts."
+    },
+    {
+     "type": "linguistic",
+     "text": "Politica: prudence or tact toward the patron of the feast, not politics."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u096": {
+   "en": "68. When the musician (for such is the true name of the composer) must produce his compositions in church or in theatre or in chamber, he will take care to dispose the voices and the instruments in such a manner that, with a single glance, he may see all those who operate, so that the beat remain not hidden from them.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u097": {
+   "en": "69. Where then it is needful he will give the beat with the hands or with the usual sheet, clear, visible, distinct and marked with neatness in all its times, but with as little noise as possible.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u098": {
+   "en": "70. If the beat is to be given in two times, let it be beaten directly in two times; if in three, likewise in three; if in four, equally in four, without entangling it by re-striking the second time strongly, from which method let the true composer keep far, lest he fall into the imbecile and most feeble musical finances of the innocent time-beaters who regulate their beat with water-jokes, nor hide by means of them the shameful manglings which, out of time, whether to the ground or in the air, would be clearly seen and heard, without doubting whether the fraudulent papery beatings[^51] are just or not.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "'To the ground or in the air' (in terra o in aria) is the old physical tactus: the hand falls for the first half of the measure and rises for the second (Chapter I). The 'papery beatings' are given with a rolled sheet."
+    },
+    {
+     "type": "linguistic",
+     "text": "Scherzi d'acqua are the surprise water-jets of Italian gardens: irregular splashy tricks. 'Musical finances' (finanze musicali) is his comic word for the time-beaters' feeble means."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u099": {
+   "en": "71. To leave off making so many mincings, clefts[^52] and little flourishes with the beat (to show bravura to whoever believes it such) would be nothing but well; and if the true composers wished to keep so entangled a style of beating, they would run the risk that their beat be little understood and less obeyed, whence for such a cause the music (although it were good) would not make the premeditated effect.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u100": {
+   "en": "72. When it is needful to suspend the beat for some note marked above with the corona, or else when one wishes to hold a final cadence longer than the value of the notes that form it, the master must (in order to be obeyed at once) raise both arms and, looking quickly toward those who operate, keep the beat suspended in the air until his intention be fully satisfied, and then resolve.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "The corona is the fermata. To 'resolve' is to give the downbeat that releases the hold."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u101": {
+   "en": "73. Conversely, if in the midst of the course of a psalm or other kind of composition words are found that merit some sort of alteration in the beat, that is of having to regulate it quicker or more adagio, the master at the beginning of that alteration must carry both hands on high and beat strongly with the foot at least two or three times, until all who operate have understood his new intention and are united in obeying him.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u102": {
+   "en": "74. When the composer should sit at the harpsichord to direct any composition whatsoever, after having said 'one' in a loud voice, he must begin according to the beat, visibly with the body and sensibly with the foot, until the orchestra have wholly united itself to the time he desires. But if then he were in the choir-loft he will beat strongly with the sheet and with the foot, so that the orchestra execute at once his intention, it having often happened that one must leave off and begin again from the start by reason of the time not having been well taken at the beginning by the first violin, whence on such an occasion part of the audience has said squashes and little melons[^53] (not seriously but laughing) in praise of the orchestra.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u103": {
+   "en": "75. Although the intention of a movement is sometimes written with the title of Allegro assai or of Presto, the master will not therefore begin at once beating so tight a time, but rather a little easier than it ought to be, because in the progress of the execution the time always naturally tightens. And if ever the master should not use such a method, from wishing to observe the rigorous justness of the time from beginning to end, he would risk that the barberi make an ugly bolt,[^54] whence he will make a better election to begin with a milder time and then press it little by little, to bring himself with the beat to execute the intention he had in composing, remembering that the middle way is the best in everything, and blessed is he who knows how to stay in it.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u104": {
+   "en": "76. Visible and invisible the musical beat may be carried. The visible is that which judiciously measures the time with the agitation of a sheet to the ground and in the air, from which singers and players take their rule.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u105": {
+   "en": "77. The invisible beat is guided by the time that the composer takes standing at the harpsichord, or the leader of the orchestra with his instrument. Both the one and the other of these beats may be employed (according to the occasion) in church and in chamber. In France it is employed visibly and sensibly, even in the theatre, and most disobliging is that hearing the whole opera being cudgelled.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "The battuta invisibile is the felt pulse of the leader at the harpsichord or first violin, as against audible-visible time-beating with a sheet. The French audible stick in the pit is the old opera practice Veracini finds discourteous."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u106": {
+   "en": "78. To hum lallà lallà, beating at the beginning of the times, in order to give the professional musicians to understand the motion of the compositions, is not to be done either in public or in private by the true master, because the lallà lallà is fitting only in the schools of solfeggio for the students of music.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Professori here are working musicians, never 'professors'."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u107": {
+   "en": "79. That composer (if indeed he is such) who at the first rehearsal of his opera wishes to give the orchestra to understand his intention with the above-mentioned lallà lallà lallà, ton ton ton, tin tin tin, makes it known that he does not know how to play with the harpsichord or with other instruments that motive or ritornello which he copied or re-fried (a monstrous thing); certainly that is the bad manner of explaining his intention. But why do we recall the manner of directing used by the rag-washers, instead of pursuing our purpose?",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Rifrisse ('re-fried') glances at the treatise's later species of Rifriggitori. Lavacenci (rag-washers) are hacks, from the low idiom dare in cenci, to end in rags."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u108": {
+   "en": "80. Let the composer be warned never to begin the musical affray, whether in church or in theatre or elsewhere, save after having made a universal sign to all his harmonic soldiers, so that they stand ready to give fire all at once. If he begins of a sudden, without warning, he will risk beginning to a void or with few, particularly the arias. The reason of this is that the usual custom of the players of the opera is to hold most close conference among themselves in the time of the recitatives, or to present tobacco to their neighbours, or to snuff the candles with a nail, or to tune loudly in order to make their virtues heard, or to begin to set their spectacles slowly slowly upon the nose and then play at all their ease after the others, or else to take up from the desk (with a whole rest) the bow, and at the very time when they ought to have begun together with the orchestra — but not already one after another, as the bell-ringers do when they begin to ring solemnly for a feast.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u109": {
+   "en": "81. An excellent thing it will still be for the composer never to give beginning to his music if he shall not first have verified how well his orchestra is tuned. He will begin by matching attentively the horns with the trumpets, but first the trumpets with the organ or with the harpsichord; and if, by chance, the horns should fall a little short and it could not be obtained that they reach the pitch exactly, being too large or too long, he will leave them so, a little flat, since the horns always rise by reason of the heat of the breath in playing them.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Tuono here is pitch, not the mode: the horns are left calanti (a little flat) because breath-heat will bring them up."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u110": {
+   "en": "82. The composer's observing whether all the instruments are tuned will bring it about that the listeners will never more have occasion to howl against the orchestra, reciting the following usual eulogy: 'Tune well, you who play badly.'",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u111": {
+   "en": "83. The tuning of the orchestra must be done quickly, softly and justly, before beginning the overture of the opera, in order to leave off the perfidious fideicommissum[^55] left us by the ancient players, which is to begin out of tune and then make a continual wasp's nest in the time when the interlocutors sing the recitatives; and let it be believed that that most accursed gun gun gun gun which the violins and the violoni make, tuning loudly even unto the last chorus (without ever being in tune), disturbs whoever sings and maltreats horribly whoever listens. For which reason it appears that, instead of the opera, one would rather represent the Veglia del Padella.[^56]",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u112": {
+   "en": "84. Now we say that to direct well the compositions of others one must know enough to recognise what the author's intention was in composing them, and, according to that, guide them with the same documents we have given above, using the greatest diligence and acting as a man of honour as if they were his own issue: Sapienti pauca. We have already seen one another.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Sapienti pauca: a word to the wise is enough. Già ci siamo visti: we have already met — the matter has been covered. Parti are offspring (the composer's issue), not the musical parts."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u113": {
+   "en": "N.B. For him who merely beats time and does not know how to compose, so many warnings are not needed, since they serve rather as confusion than as help.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u114": {
+   "en": "85. If ever a singing part should go out (as often happens), the composer must sing (if he knows how) until the said part be put back and go well. But he must never more (in that stead) close the book of the score and, for knowing no more of it, flee into the room behind the organ and, with an abbatial error,[^57] leave the singers and the players for the benefit of the firs,[^58] and then say: 'He who does nothing does not err.'",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u115": {
+   "en": "86. We therefore cannot conceive in what manner the sundry non-composers of times past knew how to direct with their beat the compositions of others, who, after having barely learned to know on the surface the shapes of the musical notes, without any master and without other previous study of their own, were so temerarious as to produce themselves in the face of the public to direct (so to speak) an entire army among singers and players, with a beat guided by a half-alive head and, in the kind of music, wholly innocent. We can, however, equally believe (according to the relation had of it) that they beat in foul weather, in flood, in hail, in wind, in gale, in whirlwinds and in tempest, flagellating, trilling and destroying and profaning with fierce injustice those poor compositions, fancying they made a show to the public (with the graceless noise of that wretched sheet) of the labours of Hercules, so much so that by dint of beating, re-beating and sinking with it the parapet of the choir-loft, with more and fewer beats than were due, they gave occasion to compare that coming-and-going to the piglet's tail, which all day goes hither and thither and then evening comes and it has done nothing. Whence it is that the so well-deserving Guido of Arezzo says, touching such time-beaters of his time: 'Qui facit quod non sapit definitur bestia'.[^59]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Grandire in the weather-list is almost certainly grandine (hail), kept in the sense the catalogue demands. The piglet's tail is a proverb of busy futility."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u116": {
+   "en": "St Bernard, speaking of the immateriality of the soul of the brutes, says that the soul of beasts 'cum tempore transit, et cum tempore deficit',[^60] whence it is that for those souls there is neither Paradise nor Hell. Precisely such, and even worse, is seen to be the issue of those miserable centos, patched together, re-fried and ill directed by the musico-false sausage-pounders who boast of having composed them ab arte, but since, instead of garments of spun gold, studded with brilliants (as they ought to be), they rather resemble so many most disordered Zanni suits of canvas of tow and oakum, of unequal patches of a thousand colours,[^61] which in the very time of their execution 'transeunt et deficiunt'.[^62] But leaving the allegories we say unveiledly that they are alien centos[^63] of old stuff freshly recopied onto new sheets, which, without the cord,[^64] confess their most solemn robberies; hence it is that the celebrated poet says:",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Plagiarism is 'almost the central theme of many parts of the writing' (Hill, p. 60): centos of old music recopied onto new paper, which confess without torture. Battisalsiccia: sausage-pounders, time-beaters who mash.",
+     "source": "Hill, p. 60"
+    },
+    {
+     "type": "linguistic",
+     "text": "Ab arte is left in Latin: 'by art'. Senza corda: without the cord of torture. Zanni is the patched servant of the commedia."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u117": {
+   "en": "O true beasts of glory!",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u118": {
+   "en": "The illustrious son of Minerva is he",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u119": {
+   "en": "who makes from his own, and who does not sew rags.[^65] And in the Viaggio di Parnaso one reads:",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u120": {
+   "en": "Folk accustomed to steal from the cradle,",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u121": {
+   "en": "who, while one of them is hanged upon the gallows,",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u122": {
+   "en": "another steals the halter from the hangman.[^66]",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u123": {
+   "en": "87. Diligent copying much conduces to the right execution of compositions, and therefore the shrewd composer shall make an accurate choice of copyists and warn them not to make ambiguous notes, but to place them in the lines and in the determined spaces where they ought justly to be. Item to have a care that at the ends of the pages the parts of the instruments do not all turn at once, otherwise, if it were done, one would imitate the poet Caius, who with many lights made darkness appear.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "If all parts turn together the music goes dark despite the many candles of the desks: Caius, with many lights, made it seem night. Però is 'therefore'."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u124": {
+   "en": "Item that they avoid turning in the middle of a ritornello when the instruments play alone. Item let him warn them pressingly to write piano, forte, adagio, allegro, andante, etc., entirely, visible, clear and not abbreviated as pia., fo., ad.o, allo, Ande., and it would be worse if he made p. f., since in playing no notice is taken of it. Item let him warn them that the abbreviations the composer makes upon the score, in the violins and in the basses, must be deciphered by the copyists in the parts they recopy, by writing distinctly all those notes that those modern barbarisms of white notes beamed as semiquavers signify, not well understood nor executed by the players, darkening the true notes. Item they must avoid making any similar cipher in the parts, and, if they were not in the score, still less shall the copyists make them of their own invention, so as not to contradict the author's intention. Item he will warn them to observe that the slurs[^67] of the bow placed over two, three, four or more notes do not serve as a beauty to the script, but must be copied where and as they stand in the original, so that the players employ the bow in such a manner as to give the expression the composer has had in mind; so it is also with the little signs that signify detached notes, unless however the composer have marked the slurs at random.[^68] Item it is of no use to whoever sings or plays to read written in the parts of musical compositions a Mass or Psalm for 400 voices with violins, trumpets, timpani, horns, oboes, flutes, bassoons, violoncellos, double basses, organ and jew's harp. Instead of so ridiculous an inventory the title of the composition will suffice and more than suffice, the name of the vocal or instrumental parts for bow, for wind or for striking [sic], and it will rather avail to write all the notes specifically, because most times (if one writes them in a barbarous cipher) they go into the drain, for which reason the composer and the listeners do not have their account. The author's name ought not to be neglected save with an ulterior motive.[^69]",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Scioli are bow slurs (portamento of the bow); the little signs for notte staccate are plainly note staccate, detached notes. White notes beamed as semiquavers are the modern abbreviation the players misread."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u125": {
+   "en": "Most important warnings",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u126": {
+   "en": "88. Let our students guard with all their power against stopping at the magnificent crowd of the useless and tedious cance [ciancie] of the smoke-sellers of music, whose science is similar to a road without an outlet, so that if a passenger desirous of pursuing his journey should by chance enter upon it, he will be necessitated to turn back to find again the true and straight path that leads back where he destined to go. Fruit of useless words: 'Satis verbose, sed quid postea?'.[^70]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Fumivendoli: smoke-sellers, vendors of fumes. Cance [ciancie]: Zanotelli's correction of chatter, empty talk."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u127": {
+   "en": "Let them guard themselves still from imitating the gatherers-up of others' labours, to beat them afterwards by force of a mere practice, without art or part ('Bestia non cantore, qui non canit arte sed usu')[^71], but let them rather seek to content the public with their own compositions, perfecting them and directing them in such a manner that there be no longer place to be able to desire further, and then say with Virgil and Nefro:",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Senz'arte né parte: without skill or standing, a set idiom. The Latin is Guido of Arezzo (Zanotelli). Nefro is left as Veracini writes it."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u128": {
+   "en": "Primam merui qui laude coronam.[^72]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Virgil, Aeneid V.355: 'I who by desert have earned the first crown.' Zanotelli translates."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u129": {
+   "en": "Article III",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u130": {
+   "en": "How important it is to know how to criticise dispassionately one's own and others' compositions",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u131": {
+   "en": "89. It is not of so light an importance as perhaps it might appear to whoever treats an art or a science, to know how to recognise the defects that occur in the compositions of Titius or of Sempronius, making the just criticism of them and knowing how to correct them with reason in hand, approved by the good rules and corroborated by the examples of grave authors. And since it is an easier thing to see a thin thread of straw in others' eyes than a great beam in one's own, by mirroring oneself in the errors of others one will learn to know and correct those that slip from one's own pen, either by chance or by ignorance.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u132": {
+   "en": "Criticism, or philology, an art as ingenious as it is virtuous, knows for its sole author Messala Corvinus.[^73] She examines the good, the better and the best, and, separating it from the bad, the worse and the worst, cleaves to the true and confutes the false; she teaches how to judge usefully the works of others in order to approach perfection in forming one's own, in whatever art or science be treated. But one must not already believe that the name of criticism would signify that so-fashioned bad action which is called evil-speaking. This wretched little woman studies day and night to find something to cavil at, either upon the works or upon the actions of this one and that, without first examining whether she speaks justly, but provided she speak ill she opens her mouth and lets fly, even though her words might do wrong to whoever lives with all the most commendable probity. Such an improper manner of treating with the world is wont to be generated (for the most part) by a pain of soul in those who grow sad at seeing others' affairs prosper, although they be not harmful to them. Such a vice in the best Italian vernacular is called envy, enemy of virtue and of the good of others.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Filologia is erudite criticism, not modern philology; the glossary prefers 'criticism, or philology' at first use. Maldicenza is personified as a donnucciaccia, a wretched little woman."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u133": {
+   "en": "90. The name of criticism well explained is worth as much as examination, observation, wariness, precaution, etc., and it is the subtlest art of the arts and the shrewdest science of the sciences. With it is refined and led back to the truth all that is obscure, rude, ill understood and worse explained. To explain such a truth an intelligent virtuoso must never criticise the compositions of others without having been asked, because everyone does what he knows and can.[^74] And if ever he should be asked to give his opinion of them, let him know and hold for certain that a discreet criticism always reports greater applause and makes a better success than a stretched and indiscreet criticism. Worse still is it when the criticiser speaks unseasonably ill from jealousy of trade with the virtuosi of the dark chamber,[^75] from whose mouths those false words (which were pronounced by the passion of that man) are improperly sown as true in the hearing of the virtuosi of the same category. The consequence of such words (be they true or not) can be imagined by whoever has practice of the public. It is a most dangerous affair for a virtuoso of worth to give his opinion (though asked) upon a composition that deserves to have plagas said of it. In such a case the criticiser will say neither well nor ill; because if he says well he flatters, if he says ill he displeases. The true secret (when asked to speak) will be to give himself the honour of being silent, and so should that 'folk for whom night falls before evening'.[^76]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Plagas (Latin, blows or wounds) is left as Veracini writes it: a composition worth taking the lash to. Virtuosi di camera scura: Zanotelli finds the dark-chamber allusion opaque; it reads as cabal, the whispering-room of the envious."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u134": {
+   "en": "Eximia [exigua] est virtus, praestare silentia rebus",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u135": {
+   "en": "At contra gravis est culpa tacenda loqui.[^77]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Ovid, Ars amatoria II.603, with Zanotelli's correction exigua for Veracini's eximia: it is a slight virtue to keep silence; a grave fault to speak what should be unspoken."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u136": {
+   "en": "But with this Ovidian sentence we have walled ourselves into an oven and find ourselves in a most evil plight, since, our charge being to open the students' eyes by discovering the abuses that are found in musical compositions, how can we be silent? Nay rather, wishing to satisfy what is needful, we are necessitated to have to play the musical thalassometer.[^78] Our inclination, however, is not disposed to wish to recitate the part of Zoilus.[^79] May it therefore please the offended Homer to separate the aloe and the colocynth[^80] of the unjust words of that Amphipolitan[^81] and sprinkle upon our pen the sapa[^82] and the honey of his infinite knowledge, to sweeten the bitterness that the criticising of others' works brings with it, which trade it seems almost impossible to be able to exercise with all propriety without making satires in praise or satirical praises. 'Novus modus inventus est'.[^83]",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Zoilus of Amphipolis, Homer's proverbial carper, is the mask Veracini refuses even as he measures the sea of abuses. Però here is adversative: 'however'."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u137": {
+   "en": "91. The greatest force in musical criticism consists in the just criticiser. He must know how to recognise and divide the good from the bad, this to flee it and indeed detest it, that to follow it and make good use of it. In the good he will examine the fineness and the neatness of the counterpoint and the good motions of the same. He will consider whether the modulation, that is the circulation of the elected tone, is just, namely neither wanting nor superfluous in its periods, and that it does not eat itself again by returning backward. He will observe whether the good order, that is the most excellent design of the composition, which consists in the handling of the rules given above, be corresponding to them.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Modulazione, first use in this half-chapter: the orderly conduct of the melody through the degrees of the elected tone (mode), not a Romantic change of key. Circolazione del tuono is that touring of the mode's degrees; 'eating itself' is a modulation that doubles back without cadencing abroad."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u138": {
+   "en": "In the bad he will find the errors of counterpoint and its bad motions. He will find the modulation full of omissions, of superfluities, of retrogressions or of other like vices that can easily occur in it. He will find the members ill designed, the dislocations of bones, the relaxations or contractions of the nerves, by which things is understood that the periods are unequal or too long or too short, that is disproportionate from the measure given at the head of the composition, and other like vices belonging to good order badly observed.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u139": {
+   "en": "92. Besides the good and the bad, which the criticiser must know how to recognise in order to criticise dispassionately his own or others' compositions, let him make use still of the following four observations.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u140": {
+   "en": "The first belongs to all that regards good order. See Article I of Chapter IV and Chapters V and VI.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u141": {
+   "en": "The second belongs to the just regulation of the circulation of the elected tone. See Articles VII [VIII] and IX of Chapter IV and Article VI of Chapter VI.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u142": {
+   "en": "The third belongs to the motions of the consonances, so that there be not errors in the counterpoint. See Chapters II and III and Article V of Chapter VI.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u143": {
+   "en": "The fourth observation is divided into two parts. The first is the idea, the second is the taste. Both the one and the other of these faculties have for master Nature, which (if by chance) she fails to give aid to composers in so important matters, it is necessary that he submit himself to Mercury, ambassador of the gods, to whom by the astronomers are appropriated the manners of being astute, a mercadante [merchant], desirous of gain, swift of motion, fraudulent and a thief.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Mercury as patron of thieves is the mask for musical plagiarism: the composer who lacks Nature's gift of idea and taste falls under the planetary thief. Keep mercadante [mercante] as Zanotelli emends it."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u144": {
+   "en": "The thieves of others' substance are not authors of the good but most unjust usurpers, and finally they are hanged and then sent to the galleys; but the thieves of music are obliged by the will of the ink to render to the ears what they stole from others' pens, and this they did by diabolical temptation. The devil teaches to steal but not to hide, for which reason whoever hears and knows the musical theft calls usurper and liar through the throat him who made himself the author of it, but for all that he is not throttled as the Mercurial thief is, and this is the reason why many spoilers of the trade dare to steal music-most-high-and-mightily.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Musichevolissimevolmente is Veracini's piled superlative adverb: steal in the most musical-high-and-mighty manner. Mentitore per la gola: an out-and-out liar."
+    },
+    {
+     "type": "historical",
+     "text": "The thieves of music who sign their names to stolen pens are the treatise's standing polemic; Geminiani is the hardest hit (Hill, p. 60).",
+     "source": "Hill, p. 60"
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u145": {
+   "en": "93. To be effectively in the rank of composer we shall detest in all and through all the above-mentioned unpraiseworthy Mercurial property and shall apply ourselves to the Apollonian studies, making a show with our own labours; and if we wish to criticise honourably, we shall observe whether the composition we wish to examine be furnished with all the above-mentioned qualities; and let this maxim be held indelibly fixed: that the compositions which are produced may be built of a profound infinite knowledge, of a new idea and of a most exquisite taste, but if they do not please the public, good night.[^84]",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u146": {
+   "en": "The famous Titian of Cadorre [Cadore] was asked whom he esteemed the most excellent painter of all; he answered: He who pleases most.",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u147": {
+   "en": "A musician, famous no less than Titian, was asked whom he esteemed to be the first in his art: he answered, the second is Gattamelata, the third is Bartolomeo [Colleoni] of Bergamo.[^85]",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Gattamelata (Donatello, Padua) and Colleoni (Verrocchio, Venice) are equestrian statues. The musician names the second and third, implying that he himself is the first — as Zanotelli notes."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u148": {
+   "en": "It seems that, drawing near to this Article all that we said in Chapter VI, [one] may sufficiently teach the students the manner of criticising with all justice the musical compositions. This we have done with such cordiality of soul that we would have wished it had been permitted by heaven to our pen the virtue that the hand of Ananias had,[^86] one of the 72 disciples of Christ, who, having baptized the Apostle Paul, restored sight to him. We do not pretend even in a dream that these our observations work miracles, but we do desire that, besides the profit they may bring to our students, they be found just by the harmonic virtuosi, to whom if it should ever seem that by our discovering what stood hidden they have made an error, reducing music to too much straitness, the father of eloquence will answer them graciously for us: 'Nihil est tam valde vulgare quam nihil sapere'[^87]; and if ever, conversely, it should seem to their most purged judgment that we have covered the nakedness of these observations with too light perizzomati [perizomi], this same most admirable pen will defend us by saying: 'Summum ius, summa iniuria'.[^88] We say further that the reason for which we have loosened the rein of that rigorous criticism which seems necessarily due to a true composer has had for its principal foundation the experience made by us upon divers compositions pleasing for their naturalness. But then, removed and sophisticated by force of art, they have lost that taste, that brio and that spirit they had before (from which things an incomparable delight was born) and have remained insipid and furiously dry. Whoever is obliged to live by music and wishes to feed on critic-mongerings, let him prepare himself also to dress in the fashion of the Cyclopes, smiths of Vulcan, described graciously by the Homer of the Latins: 'Brontesque, Steropesque nudaque membra Piracmon'.[^89]",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Ananias restoring Paul's sight (Acts 9; Dante, Paradiso XXVI) is the miracle Veracini will not claim for his criticism. 'Homer of the Latins' is Virgil: the Cyclopes line is Aeneid VIII.425, as Zanotelli notes."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u149": {
+   "en": "A most important warning",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u150": {
+   "en": "94. In no thing is it well done to seek novelty by extravagance. Art must serve nature, not nature art. Let the student reflect that good music, well executed, although it have force to enchant the soul solemnly, is not therefore magic nor necromancy and still less theurgy, but a daughter of omnipotence created with the sound of the spheres.[^90] To make a trade of difficulties, to prize oneself upon extravagances, to overdo beyond all measure, following art (many times not well understood) more than nature, mistress of all, makes it known that whoever frequents such roads keeps in his microcosm a disharmonic soul and declares himself a true profaner of our divine profession.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Music as daughter of omnipotence, born with the sound of the spheres, is musica mundana retained as ornament: Veracini denies magic, necromancy and theurgy even as he keeps the Platonic world-soul (Zanotelli's note). Però is 'therefore'."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u151": {
+   "en": "And of this overdoing it must be",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u152": {
+   "en": "that the cause is either fraud, or pride, or madness.[^91]",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u153": {
+   "en": "Article IV",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u154": {
+   "en": "Notices and cautions that a composer ought to have for his rule",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u155": {
+   "en": "95. To make choice of a singer or of a player the composer must observe principally whether he possess the justness of intonation and of time. Let him observe in the singer whether he has the voice agile, ample, clear, and a good carriage of the same. In the player, the drawing of a good sound from his instrument, whether of the bow or of wind, the liveliness of the hand, the vigour of the wrist, are already supposed. The trill, the appoggiaturas, the forte, the piano, used in time and to the purpose, are all together the principal gifts of a singer and of a player who practises music as his profession. Let it be the composer's care that both the one and the other of them, singing or playing in unison with the other parts, add or change nothing, but sing or play as it stands, otherwise he would spoil the proposition of the whole together and would give confusion, disunion and great prejudice to the intended effect that those compositions which should be executed ought to make.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Portamento di voce is the carriage or delivery of the voice, broader than the modern slide. Musica professa: practises music as his profession — never 'professes' in the academic sense."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u156": {
+   "en": "On the other side the composer, writing music to be sung or played a solo, must make a plan for his idea of a pure, arioso style and of an intelligible and clear taste, and let him abstain, or at least moderate himself greatly, in writing the finest manners of singing or of playing, which besides generating difficulty often do not adapt themselves to the stamp of whoever sings or plays, and whoever hears does not find his account in it. And then to oblige the singer or the player to almost all the minutiæ and subtleties of song and of playing, which in themselves are most many and excellent (besides which each has his own particular ones), is a servile bond and a solemn constipation of the composer, if anything.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Stiticheria: constipation — the coarseness is the joke. Asolo is a solo. Gruppo is the singer's or player's particular stamp, not the ornament gruppetto."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u157": {
+   "en": "96. It is the composer's charge to bring it about that the harpsichordist, organist or cellist, in accompanying the basso continuo to a voice that sings or to an instrument that plays a solo, have special regard (besides the justness of the time and of the consonances) not to cover him importunately, playing forte with many keys; nay, let him abstain prudently from making a show of the velocity of the hand and of the wit by adding frequent reiterations in the bass and other such manners of diminutions, because whoever sings or plays a solo must make the first figure, although (by reason of being young) he should have little command of time. In such a case one must sustain him and succour him in all the emergencies that might occur, even to erring with him in order to save him, for so he will do his office of a good accompanist and not of an importunate player. Here it is needful to pass still further and make plain to our students that to give and take musical time and restore it without spoiling it is one of the very greatest secrets of excellent singers and of those players who truly know the long of it. This most elegant art must be employed in singing or playing a solo with an accompanist who knows the method of it and on such an occasion employs it. Such a manner of operating, which is called singing or playing in stolen time (tempo rubato), distinguishes whoever exercises himself ex professo from those who sing or play with square arms, that is with little taste and less grace. When a singer sings the choruses with all the other voices, or when a player plays with the whole orchestra together, let him not sing nor play in tempo rubato, but let him unite himself with all the others to operate in most exact time and add no graces of his own invention, because in such a case his untimely graces become disgraces.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Tempo rubato (stolen time) is the melody's licensed freedom against a steady accompaniment: give, take, and restore the time without spoiling it. Diminutions are ornamental divisions of the bass. A braccia quadre: with square arms, clumsily (Zanotelli, n. 15). Ex professo: as a professional."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u158": {
+   "en": "[97]. Having occasion, our student, to accompany whoever sings or plays in tempo rubato, he must have particular care not to hasten nor retard the time, as that singer or player of the line[^92] seems to do, because then, when he restores it, the accompanist would find himself out of time, and therefore let him beware of dragging with whoever sings or plays a solo with the said artifice. It is quite true that, the manner of singing or playing in tempo rubato not being so frequent, it will always be well that the singer or player, before beginning, warn the accompanist of it, to avoid every rabid squabble, which is almost always wont to succeed when one operates without giving any warning.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Però is 'therefore'. Far a tirallenta: to drag, to play at a crawl. Di riga: of the line — one who appears to follow the written values while the soloist steals time."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u159": {
+   "en": "N.B. On the occasion of theatrical operas, since they are rehearsed so many times, eating teaches drinking.[^93]",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u160": {
+   "en": "98. It is told that a foreign singer, or perhaps a famous player, having to make a show of his supreme ability in an assembly of ladies and gentlemen, presented his musical papers to the venal and mortal player who was to accompany him according to the basso continuo and, warning him that he was accustomed to sing in tempo rubato, prayed him to favour him. Believing him already informed of the manner in which he must operate, he set himself to make a parade not only of his mellifluous song but also of his prudent conduct. It happened that the warning given to the accompanist had made the same effect as having preached to swine, that twice-good man not having so much virtuous cunning as to know how to accompany whoever sings or plays in tempo rubato. And although the virtuoso saw himself assassinated by him who played not a note in time while he sang excellently, he chose to swallow it with ease, keeping silent and not taking the trumpet (as others at other times have done) to proclaim the incomparable asininity of that wretch who accompanied him altogether ill, but did not do it on purpose. The thing having turned (without the doctor's mule having been beaten)[^94], the signor accompanist contented himself with walking through the assembly saying to this one and that: 'The foreign virtuoso does not sing in time, because one must either wait for him with the step, or else run very quickly to catch him.' But as in the universe world professional whisperers are not wanting, the melon-foolishness[^95] said by that nescio accompanist came to the ears of the erudite musical virtuoso, who, smiling at that tale, said to the reporter: 'If we were in the country where asses are given doctorates, I would pray you to have the farrier make a pair of gloves for that magnicrepo[^96] little donkey, than whose ungraceful manner of accompanying the speech of Balaam's deceased steed had more grace (without comparison).'[^97]",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Balaam's speaking ass (Numbers 22:28–30) is the patient beast who had more courtesy than the accompanist; the farrier's 'gloves' are horseshoes for a doctorated donkey. Magnicrepo and ciucherello stay as coinages."
+    },
+    {
+     "type": "linguistic",
+     "text": "Venale e mortale: hireling and mortal. Due volte buon uomo: twice a simpleton. Forestò/foresto: the foreigner, clipped. Soffiatori: whisperers, tale-bearers."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u161": {
+   "en": "99. A peripeteia little out of tune with the aforesaid happened in[^98] divers past epochs to a singer, who possessed a good voice and a cheerful presence, but it was the case that, for little study, he found himself between cloud and fair or between dark and night, and did not distinguish what weather it was making upon the musical seacoast. From this it derived that, singing in the theatre the doleful history of his miserable notes, he went out of time very often; whence, to remedy such an inconvenience, a truly honourable leader of the orchestra (to save him) succoured him even to erring in the time with him and, making all the other instruments his confederates reunite, covered the cause of the disorder, before the singer's arias had gone from time to time to the bad.[^99] It did not seem to that young singer that the charitable office the leader of the orchestra lent him was enough to keep him covered as to his musical feebleness, so that he himself wished to make the listeners believe (with false deceit) his infallibility, for which reason he gave (while singing) impetuous stamps of the feet upon the boards of the theatre, looking with a grim eye at the leader of the orchestra and the composer, as if he would signify that forty or fifty persons, well directed and united in operating upon the written parts and with many lights kindled, were in the dark and off the road, and that he alone (buskined with theatrical talaria) ran the post by day on foot over the jolts with unspeakable bravura without breaking his neck. The leader of the orchestra having observed that fellow's gestures and interpreted his bad end, made it his iusdicenza[^100] (so that the just should not suffer for the sinner) to make a sign to the whole orchestra to be silent, and at once he was obeyed, and Birignazio[^101] being left all alone to sing, he asked the composer why they did not play? who promptly answered him: 'When you, sir, shall sing in time, we shall play.' The dialogue went on so long that, for the howls, the shrieks and the improper words that were heard in the theatre, the curtain was lowered, the opera not being yet at the middle of the second act.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Poco scordante: little out of tune, a musical pun on the foregoing tale. Coturnato di talari da scena: buskined (tragic) yet wearing Mercury's winged sandals — mixed costume, mixed claim. Birignazio is coined from birignao, affected theatrical delivery."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u162": {
+   "en": "Many said many things, but at last a decisive uniform sentence was given by the Magistrate of the Intelligent, declaring that that out-of-time[^102] singer should be sent into the Maremma, to the school of solfeggio founded by Jupiter A[m]mon, whom it pleased to elect two perpetual masters of the Solfeggio-teachers Doremifasollaisti, one called Signor Be-fa and the other Signor Be-mi.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Signor Be-fa and Signor Be-mi are the gamut names befà (B flat) and bemi (B natural), personified as perpetual masters of solfeggio. Doremifasollaisti is Veracini's coinage for do-re-mi-fa-sol-la-ists."
+    },
+    {
+     "type": "esoteric",
+     "text": "Jupiter Ammon (the editorial [m] restores the Egyptian oracle-Zeus) founds a mock school in the Maremma, Tuscany's malarial back-country, for those who cannot keep time."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u163": {
+   "en": "A most important rule and warning[^103]",
+   "notes": []
+  },
+  "parte1-c09-polinnia.u164": {
+   "en": "[100] Whoever undertakes to accompany with the basso continuo one who sings or plays in tempo rubato must stand warned to execute with exact severity the time taken in beginning that given movement. He will observe well not to let himself in any way be carried away by the feigned tightening or broadening of the time, as that elegant professional musician seems to do. If such observations are not made by the accompanist, he would smash the eggs in the little basket of whoever should sing or play a solo in the above-said elegant manner, and all would not perhaps have the same sufferance as the above-praised professional musician of whom we spoke at Paragraph 94 [recte 96] of this Article IV. We say finally that that accompanist who will not serve whoever sings or plays in tempo rubato with the method we teach here will let himself be perceived for a fine ox-blockhead.[^104]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Musical professore is a professional musician, never a professor. Guasterebbe l'uova nel panieruzzo: smash the eggs in the little basket. Buacciolo: a pejorative of bue, ox — an ignorant good-for-nothing (Zanotelli)."
+    }
+   ]
+  },
+  "parte1-c09-polinnia.u165": {
+   "en": "End of the aphorisms sufficiently commented.",
+   "notes": []
+  }
+ },
+ "footnotes": {
+  "1": "Aphorism of Hippocrates. [In Hippocratis Aphorismos ad chirurgiam spectantes, 1, 1, Rome, Typis Rev. Cam. Apost., 1694: 'Life is short, art is long, opportunity fleeting, experiment dangerous, and judgment difficult.']",
+  "2": "As much as to say: «In medio stat virtus».",
+  "3": "A most important observation.",
+  "4": "Bartolo da Sassoferrato and Baldo degli Ubaldi, Perugian jurists of the fifteenth century.",
+  "5": "Dante. [Epithet given by Dante to Aristotle, Inferno IV, 131.]",
+  "6": "Phrygian ears. See Midas in the II Metamorphosis of Ovid. [Apollo transformed Midas's ears into those of an ass. OVID, Metamorphoses XI, 161–181.]",
+  "7": "Citation of Psalm 112:5–6: «Quis sicut Dominus Deus noster, qui in altis habitat, / et humilia respicit in caelo et in terra?».",
+  "8": "Cf. Chapter II, note 2, and Part Two, note 111.",
+  "9": "They are mended by gluing them as best one can with saliva.",
+  "10": "See the definition in Chapter III, Article XIII.",
+  "11": "A reference to ultramontane composers.",
+  "12": "Cf. the Avvertimento at the beginning of the book.",
+  "13": "In the source there follows paragraph 33, cancelled and rewritten.",
+  "14": "Psalm 26 (27):12: 'False witnesses have risen up against me, and iniquity hath lied to itself.'",
+  "15": "A braccia quadre: an expression that can mean: with little care, roughly and without grace. Cf. n. 96.",
+  "16": "An unclear expression.",
+  "17": "Hyperbole.",
+  "18": "Virgil. [Eclogues VIII, 75: 'God delights in odd numbers.']",
+  "19": "An expression whose sense escapes us.",
+  "20": "Ludimagister, among the Romans, was the schoolmaster.",
+  "21": "In the source is erroneously repeated: «quella relazione che».",
+  "22": "Perhaps he alludes maliciously to goat's herb, which produces an aphrodisiac effect.",
+  "23": "Lemme lemme. Lightly, with little force.",
+  "24": "Prosopopoeia is a rhetorical figure employed to persuade, rebuke, praise.",
+  "25": "That is, one who boasts of the haste with which he composes.",
+  "26": "Scober scombri Genus Piscis marinus. Pliny. By metaphor = crooked, deformed verses etc. resembling the said fish, but otherwise good to eat. ['You claim to have written two hundred verses in the night, but you do not know how many you write for the mackerel.' The note is in part cancelled and corrected. MICHELE VERINO, Distichorum Liber, Ad versificatorem: «Una, bis, centum componis carmina nocte. / Ah! Nescis scombris tegmina quanta facis».]",
+  "27": "Hunting preserves.",
+  "28": "The Girometta and Bella Irene are old popular songs widespread throughout Italy. The Girometta is cited by GIOSEFFO ZARLINO, Sopplimenti musicali, Venice, Francesco de' Franceschi, 1588, Book VIII, 2, p. 284.",
+  "29": "Matthew 21:13: 'My house is the house of prayer.'",
+  "30": "HORACE, Odes, Book III, I: 'I hate the profane crowd and keep it at a distance.'",
+  "31": "Synagogal hymn of praise to God with the triple repetition of the word 'Holy' (ISAIAH 6:3), passed into the Christian liturgies.",
+  "32": "If it were given to her.",
+  "33": "Almost mythical and fantastic places not inhabited by the Pygmies.",
+  "34": "As is well known, the tarantula's bite is attributed the power of provoking strong pains that vanish at the sound of the tarantella. See the antidotum tarantulae of ATHANASIUS KIRCHER, Musurgia Universalis, Rome, Corbelletti, 1650, Book IX, Part II, Chapters IV–V.",
+  "35": "The stature of the pygmies does not exceed three palms. Pliny, Book 7, Chapter 2.",
+  "36": "The Amazons were women of Scythia on the river Tanais who attended to war and did not tolerate men in that country. Queen of the Amazons was Penthesilea. She was killed by Achilles in the Trojan War.",
+  "37": "St Anthony of Padua.",
+  "38": "It could be the Arianna e Teseo set to music by Giovanni Battista Pescetti (1702–1766) on a libretto by Pietro Pariati, Florence, 1750.",
+  "39": "The Elysian Fields were believed by superstitious paganism to be Paradise.",
+  "40": "Petellia vel Petilia. Urbs Brutiorum. Today Policastro in Basilicata.",
+  "41": "Dog-Latin. [Latin chants in honour of the Blessed Virgin Mary.]",
+  "42": "He perhaps alludes, deforming the name, to the above-cited Giovanni Battista Pescetti, active in London in the same years as Veracini.",
+  "43": "Of a style mixed between the Handelian and the Neapolitan.",
+  "44": "Petellinus, Petellino, that is an inhabitant of Petella.",
+  "45": "Which purifies the soul by means of sacrifice.",
+  "46": "\"From the creation of the world.\"",
+  "47": "A contemptuous title affixed to a mediocre physician.",
+  "48": "The island that gave birth to Hippocrates.",
+  "49": "Francesco Berni. [Delle rime piacevoli del Berni, In Vicenza, per Barezzo Barezzi, 1603, 1, 9: \"For this is a certain tale, / An abstract matter, a soup / That not every bowl can understand.\"]",
+  "50": "Leaders of the orchestra.",
+  "51": "Effected with a roll of paper.",
+  "52": "An anomalous fissure of certain parts of the human body; here, for anomalous subdivisions of the time-beater's gestures.",
+  "53": "A cucurbit similar to the cucumber: it stands for fools.",
+  "54": "It perhaps means: \"that the horses that run the Palio dei barberi in Florence should bolt.\"",
+  "55": "Fideicommissum (Lat. fideicommissum): a testamentary disposition in which the testator institutes a given person as heir with the obligation to preserve the goods until death.",
+  "56": "The Veglia del Padella was nothing but a continuous tuning of guitars, little guitars and chitarroni; day broke and everyone went away without having danced.",
+  "57": "An abbatial error, that is, as great as an abbey. Metaphorically.",
+  "58": "Probably cited from a letter of Francesco Redi to Lorenzo Magalotti of 1680, in which he says he writes a pair of sonnets every day and compares them to a pair of eggs that he throws away along the road that led from Florence to Poggio Imperiale, \"for the benefit of the firs,\" which evidently lined it.",
+  "59": "In Regule rhytmicae: \"Musicorum et cantorum magna est distantia, isti dicunt, illi sciunt, quae componit musica. Nam qui facit, quod non sapit, definitur bestia\". \"Great is the difference between musicians and singers; these sing, those know of what music is made. But whoever does what he does not understand may be defined a beast.\" See no. 88.",
+  "60": "BERNARD OF CLAIRVAUX, Divi Bernardi Abbatis Clarevallis Ordinis Cistercensis Doctoris disertissimi ac vere melliflui opera omnia, Lugduni, Apud Johannem Mareschal, 1530 (?), Sermo V, 3: \"With time it passes, and with time it fails.\"",
+  "61": "A reference to the costumes of the Zanni and Arlecchino masks.",
+  "62": "\"They pass away and fail.\"",
+  "63": "Foreign, extraneous.",
+  "64": "Without being subjected to torture.",
+  "65": "Benedetto Mengini. [BENEDETTO MENZINI, Satira II, in Rime di Benedetto Menzini, tomo quarto, Firenze, Nella Stamperia di Francesco Moücke, 1734, p. 25. The printer's device of that press bears the winged horse copied by Veracini on the title of the treatise.]",
+  "66": "Bonaventura Caporali. [In reality it is not Bonaventura but Giulio Cesare Caporali: CESARE CAPORALI, Rime di Cesare Caporali Perugino diligentemente corrette, colle osservazioni di Carlo Caporali, In Perugia, Nella Stamperia Augusta di Mario Riginaldi, 1770, p. 33. The citation is in Parte prima. A poem with the same title, whose subject is the condition of the man of letters, is due to Giulio Cesare Cortese (1570–1640).]",
+  "67": "The portamento slurs.",
+  "68": "A fanfera: at random. Lat. inconsulto. [Haphazardly.]",
+  "69": "An allusion to possible plagiarism.",
+  "70": "CICERO, Pro Murena, 12, 26: \"Satis verbose; cedo quid postea?\". \"Here are fine words; let us see what follows.\"",
+  "71": "Guido d'Arezzo. See no. 86.",
+  "72": "VIRGIL, Aeneidos, V, 355: \"By merit I obtained the first crown.\"",
+  "73": "Messala M. Valerius Corvinus (64 B.C.–A.D. 8), Roman statesman, general and orator; on the example of Maecenas he protected men of letters and was a friend of Horace and Ovid.",
+  "74": "The criterion was not, however, followed in his punctilious and highly critical analysis of Geminiani's fugue. See Chapter VI, Articles III–VII.",
+  "75": "An incomprehensible allusion.",
+  "76": "Petrarch. [Trionfi, I, 39.]",
+  "77": "Ovid. [Ars amatoria, II, 603: \"It is no great virtue to keep confidences secret, while it is a grave fault to reveal what should be left unspoken.\"]",
+  "78": "Thalassometer. The measurer of the sea.",
+  "79": "Zoilus the Sophist of Amphipolis [400–320 B.C.]. He wrote wrongly against the books of Homer, being compelled by poverty to pray King Ptolemy that he give him something to live on. The king answered him: Homer feeds many, so that you who are more learned than he, feed at least yourself.",
+  "80": "Poisonous medicinal herbs.",
+  "81": "Pamphilus of Amphipolis: a Greek philosopher who wrote on painting and the painters of his time.",
+  "82": "Grape juice evaporated and reduced, used as a sweetener.",
+  "83": "\"A new method has been found.\"",
+  "84": "The measure of a composition's worth is therefore the public's consent; one gathers that a competent public is meant.",
+  "85": "Two equestrian statues displayed in public. [The first is evidently the musician himself.]",
+  "86": "Dante. [Divine Comedy, Paradiso, Canto XXVI, 12.]",
+  "87": "CICERO, De divinatione, II, 81: \"Quasi vero quicquam sit tam valde quam nihil sapere\". \"There is nothing so ordinary as foolishness.\"",
+  "88": "Latin motto cited by Cicero (De officiis, I, 10, 33) and other authors: \"Extreme justice, extreme injustice.\"",
+  "89": "VIRGIL, Aeneidos, book VIII, 425: \"Brontes and Steropes and Piracmone with naked limbs\". Brontes (the thunder), Steropes (the lightning) and Piracmone (the burning anvil) were three Cyclops brothers condemned to forge the thunderbolts in Vulcan's workshop.",
+  "90": "It is certain that the spheres move and do not move without sound. From the sound is born the harmony of which Plato [in the Timaeus] boldly says that harmony is the soul of the world.",
+  "91": "Francesco Berni. [Rime cit., XX, 3.]",
+  "92": "Perhaps it means a singer or player of the rank-and-file, or one who executes literally what is written.",
+  "93": "Italian proverb: As one eats, so one drinks — that is, one learns by experience.",
+  "94": "Without having been provoked. The physicians of the time went to visit the sick on the back of a mule.",
+  "95": "Stupidity, addlepatedness.",
+  "96": "Magnicrepo: one who always talks, a chatterbox.",
+  "97": "The mule of the prophet Balaam who, as Numbers 22:28–30 narrates, spoke, complaining of her master's treatment. See Chapter X, note 93.",
+  "98": "In the manuscript a leaf seems to be missing, even though the pagination, later than the drafting, continues regularly.",
+  "99": "Andare a ritrecine means to go the bad way.",
+  "100": "In Roman law it is the faculty of the judge or magistrate to establish the legal terms of the controversy. Here it means: he held it his right.",
+  "101": "Perhaps a name coined from birignao, that is, an emphatic and artificial pronunciation and intonation.",
+  "102": "Who sings out of time.",
+  "103": "In this paragraph Veracini repeats the concepts expressed in the preceding paragraph.",
+  "104": "A pejorative of ox, meaning an ignorant and worthless man."
+ }
+}

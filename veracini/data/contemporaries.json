@@ -1,0 +1,576 @@
+{
+  "intro": "Witnesses who heard Veracini play, or who wrote about his manner and character while he lived or shortly after (Burney’s History, 1776–89, is the latest source admitted here; Cramer’s Magazin der Musik, 1785, falls inside that window). Quotations are taken from John Walter Hill, The Life and Works of Francesco Maria Veracini (1979), who in turn quotes the originals. Hill’s printed page is given so the English reader can check the monograph; Burney’s own volume and page are given when Hill supplies them.",
+  "quotes": [
+    {
+      "id": "casini-heart",
+      "author": "Giovanni Maria Casini",
+      "author_dates": "1652–1719",
+      "text": "[The two Veracinis were heard] together playing their violins: the one old and satiated with honors, the other young and desirous of demonstrating the facility with which he overcame, with aplomb, every difficult obstacle of notes. It was marvelous for all to hear them, because the heart, rather than cleverness, guided and accompanied the finger and bow of these virtuosi.",
+      "source": "Casini, on Antonio Veracini and the young Francesco Maria playing together in Florence (Hill’s translation)",
+      "source_date": "c. 1710",
+      "hill": "Hill, p. 9",
+      "about_year": 1710,
+      "place": "Florence",
+      "topics": [
+        "playing",
+        "character"
+      ]
+    },
+    {
+      "id": "del-teglia",
+      "author": "Francesco del Teglia",
+      "author_dates": "",
+      "text": "Canzonetta improvised by the Author on the occasion of hearing the celebrated sig. Francesco Veracini of Florence play the Violin admirably, together with sig. Antonio Veracini his Uncle, and his first director and master in such a delightful and applauded performance.",
+      "source": "Index description of a poem in a collection published in 1717 (as given by Hill)",
+      "source_date": "1717",
+      "hill": "Hill, pp. 9–10",
+      "about_year": 1717,
+      "place": "Florence",
+      "topics": [
+        "playing"
+      ]
+    },
+    {
+      "id": "daily-courant-1714",
+      "author": "The Daily Courant",
+      "author_dates": "",
+      "text": "At the Queen’s Theatre in the Haymarket this present Saturday, being the 23d of January, will be presented an Opera call’d Dorinda. With Symphonies play’d by the famous Signor Veracini, lately arriv’d from Italy.",
+      "source": "The Daily Courant, no. 3822, 23 January 1714",
+      "source_date": "1714",
+      "hill": "Hill, p. 15",
+      "about_year": 1714,
+      "place": "London",
+      "topics": [
+        "playing"
+      ]
+    },
+    {
+      "id": "burney-greatest-violinist",
+      "author": "Charles Burney",
+      "author_dates": "1726–1814",
+      "text": "VERACINI, who was now [1714] regarded as the greatest violinist in Europe, performed symphonies between the acts, at the opera, immediately after his arrival, and in April had a benefit concert at Hickford’s room.",
+      "source": "Burney, A General History of Music, IV, 640",
+      "source_date": "1789",
+      "hill": "Hill, p. 104",
+      "about_year": 1714,
+      "place": "London",
+      "topics": [
+        "playing"
+      ]
+    },
+    {
+      "id": "burney-1714-wild",
+      "author": "Charles Burney",
+      "author_dates": "1726–1814",
+      "text": "His compositions, however, were too wild and flighty for the taste of the English at this time, when they regarded the sonatas of Corelli as the models of simplicity, grace, and elegance in melody, and of correctness and purity in harmony.",
+      "source": "Burney, A General History of Music (London, 1776–89), on the 1714 London solos",
+      "source_date": "1789",
+      "hill": "Hill, p. 16",
+      "about_year": 1714,
+      "place": "London",
+      "topics": [
+        "composition",
+        "playing"
+      ]
+    },
+    {
+      "id": "burney-mad-prophetic",
+      "author": "Charles Burney",
+      "author_dates": "1726–1814",
+      "text": "Veracini and Vivaldi had the honour of being thought mad for attempting in their works and performance what many a sober gentleman has since done uncensured: but both these musicians happening to be gifted with more fancy and more hand than their neighbours, were thought insane: as friar Bacon, for superior science, was thought a magician, and Galileo a heretic.",
+      "source": "Burney, A General History of Music, III, 568–569",
+      "source_date": "1789",
+      "hill": "Hill, p. 16",
+      "about_year": 1714,
+      "place": "London",
+      "topics": [
+        "playing",
+        "composition",
+        "character"
+      ]
+    },
+    {
+      "id": "vandini-tartini",
+      "author": "Antonio Vandini",
+      "author_dates": "c. 1690–1778",
+      "text": "He [Tartini] came to Venice, thence to Padova, and returned together with his wife to Venice. The Elector of Saxony was there, and he [Tartini] was called to an Accademia in the house of Her Excellency Pisana Mocenigo, put on expressly to honor His Highness. There was to be found Veracini, the famous Professor di Violino, native of Florence, who was heard by Tartini to play, and he [Tartini] recognizing a manner [of playing] completely new to him was mortified in such a way that the next day he fled Venice together with his wife, whom he left with his brother in Pirano, [and] continued on desperately to Ancona where he went expressly to study the better use of the bow and thus to bring himself up to an equal level with the above-said Veracini. It was in 1718 or thereabouts.",
+      "source": "Antonio Vandini, manuscript account of Tartini (Hill’s translation). Vandini’s date “1718 or thereabouts” is wrong; Hill places the encounter(s) in 1712 and/or 1716.",
+      "source_date": "c. 1770",
+      "hill": "Hill, pp. 13–14",
+      "about_year": 1716,
+      "place": "Venice",
+      "topics": [
+        "playing",
+        "anecdote"
+      ]
+    },
+    {
+      "id": "burney-style-forming",
+      "author": "Charles Burney",
+      "author_dates": "1726–1814",
+      "text": "They [Pergolesi’s sonatas] are composed in a style that was worn out when Pergolesi began to write; at which time another [style] was forming by Tartini, Veracini, and Martini [Sammartini] of Milan, which has been since polished, refined, and enriched with new melodies, harmonies, and modulation, and effects.",
+      "source": "Burney, A General History of Music, IV, 557",
+      "source_date": "1789",
+      "hill": "Hill, p. 16",
+      "about_year": 1730,
+      "place": "",
+      "topics": [
+        "composition"
+      ]
+    },
+    {
+      "id": "august-ii-orchestra",
+      "author": "August II, King of Poland and Elector of Saxony",
+      "author_dates": "1670–1733",
+      "text": "His Majesty approves the engagement of the famous violinist Veracini, on the condition that the latter shall disarrange nothing in the orchestra.",
+      "source": "Memoir of 30 January 1717 from the King to Prince Friedrich August (Hill’s translation)",
+      "source_date": "1717",
+      "hill": "Hill, p. 19",
+      "about_year": 1717,
+      "place": "Dresden",
+      "topics": [
+        "playing",
+        "character"
+      ]
+    },
+    {
+      "id": "mattheson-window",
+      "author": "Johann Mattheson",
+      "author_dates": "1681–1764",
+      "text": "Moreover here in Dresden a distressing incident has happened to one of our great virtuosos a short while ago. It is, namely, Mr. Veracini, our world-famous violinist [who] suddenly became mad and so delirious that he threw himself out of a second-story window on August 13, 1722, and broke his foot in two places and [also] his hip, and is given little hope for regaining his good sense as well as for the healing of his body. The blame for such derangement of his understanding is due partly to his all-too-great application to music, partly to the reading of chemical [alchemical] writings in which he let himself get so involved that he finally could no longer sleep.",
+      "source": "Johann Mattheson, printed a month after the event (September 1722)",
+      "source_date": "1722",
+      "hill": "Hill, p. 24",
+      "about_year": 1722,
+      "place": "Dresden",
+      "topics": [
+        "character",
+        "anecdote"
+      ]
+    },
+    {
+      "id": "cramer-pisendel",
+      "author": "Carl Friedrich Cramer",
+      "author_dates": "1752–1807",
+      "text": "Veracini, who could not imagine that the Germans were able to accompany him, much less to actually play an Italian concerto, gave one [concerto] out composed by someone else, but [which] he had claimed to be his [own] composition. When, in the Royal Presence, the concerto was finally performed… Veracini excused himself to the king without blushing… with the unabashed additional remark: When Germans accompany, it cannot come out better. … The braggart [Veracini] fell into such a rage over this that he did not come out of his room for several days, and out of shame and despair finally publicly threw himself out of a window onto the street in Dresden.",
+      "source": "C. F. Cramer, Magazin der Musik, II (1785), 373–375 (Hill’s translation). Hill prefers Mattheson’s 1722 report to this later Pisendel anecdote.",
+      "source_date": "1785",
+      "hill": "Hill, pp. 24–25",
+      "about_year": 1722,
+      "place": "Dresden",
+      "topics": [
+        "playing",
+        "character",
+        "anecdote"
+      ]
+    },
+    {
+      "id": "veracini-boccarossa",
+      "author": "Francesco Maria Veracini",
+      "author_dates": "1690–1768",
+      "text": "Did not the betrayed Boccarossa know how with the true [Verace] sound of his violin, to make the air hard enough that he could be miraculously carried alive from a height of forty feet to the ground with [or, to the] extreme dismay of the plotters on his life?",
+      "source": "Il trionfo della pratica musicale — Veracini’s own allegorical account of the Dresden window (Hill’s translation). Footnote in the treatise: “May Dresden instruct.”",
+      "source_date": "c. 1760",
+      "hill": "Hill, p. 25",
+      "about_year": 1722,
+      "place": "Dresden",
+      "topics": [
+        "character",
+        "anecdote",
+        "playing"
+      ]
+    },
+    {
+      "id": "mattheson-sanae-mentis",
+      "author": "Johann Mattheson",
+      "author_dates": "1681–1764",
+      "text": "Mr. Veracini has traveled from here to Italy via Prague in the hope that his illness, which returned various times (after he was already sanae mentis for whole weeks), would leave him because of the climate in that country.",
+      "source": "Report from Dresden in Mattheson’s magazine, February 1723",
+      "source_date": "1723",
+      "hill": "Hill, p. 25",
+      "about_year": 1723,
+      "place": "Dresden",
+      "topics": [
+        "character"
+      ]
+    },
+    {
+      "id": "burney-lucca",
+      "author": "Charles Burney",
+      "author_dates": "1726–1814",
+      "text": "Being at Lucca at the time of la Festa della Croce… Veracini entered his name for a solo concerto; but when he went into the choir, in order to take possession of the principal place, he found it already occupied by Padre Girolamo Laurenti, of Bologna… Veracini, with great contempt and indignation, turned his back on him, and went to the lowest place in the orchestra… being called upon, would not play a concerto, but desired the hoary old father would let him play a solo at the bottom of the choir, desiring Lanzetti, the violoncellist of Turin, to accompany him; when he played in such a manner as to extort an e viva! in the public church. And whenever he was about to make a close, he turned to Laurenti, and called out: Così si suona per fare il primo violino; “this is the way to play the first fiddle.” Many silly stories of this kind are handed about Italy concerning the caprice and arrogance of this performer, who was usually qualified with the title of Capo pazzo.",
+      "source": "Burney, A General History of Music, III, 567–568, the Lucca Festa della Croce anecdote",
+      "source_date": "1789",
+      "hill": "Hill, p. 29",
+      "about_year": 1723,
+      "place": "Lucca",
+      "topics": [
+        "playing",
+        "character",
+        "anecdote"
+      ]
+    },
+    {
+      "id": "settimani-marvelously",
+      "author": "Francesco Settimani",
+      "author_dates": "",
+      "text": "After the [religious] celebration, the Highnesses separated, the Grand Princess returned to the Pitti Palace, and the Elector [of Cologne] went to the house of Sign. Bali Suarez, where there was a private academy of music at which some Ladies and Gentlemen, Dilettantes of Music, sang, and the celebrated Francesco Veracini played marvelously well.",
+      "source": "Settimani, Memorie Fiorentine, 31 October 1727 (Hill’s translation)",
+      "source_date": "1727",
+      "hill": "Hill, p. 34",
+      "about_year": 1727,
+      "place": "Florence",
+      "topics": [
+        "playing"
+      ]
+    },
+    {
+      "id": "joaz-sinfonia",
+      "author": "Compagnia di San Jacopo del Nicchio",
+      "author_dates": "",
+      "text": "At the second aria of the first part Sig. Franc[esc]o Veracini, celebrated Violin Player, played a most beautiful sinfonia a solo which caused a great applause.",
+      "source": "Libro grande of the Compagnia di San Jacopo del Nicchio, record of Benedetto Marcello’s Joaz, 17 April 1729 (Hill’s translation)",
+      "source_date": "1729",
+      "hill": "Hill, p. 32",
+      "about_year": 1729,
+      "place": "Florence",
+      "topics": [
+        "playing"
+      ]
+    },
+    {
+      "id": "palafuti-locatelli",
+      "author": "Domenico Palafuti",
+      "author_dates": "",
+      "text": "The third is Signor Pietro Locatelli from Bergamo. He came from the celebrated school of the most divine Corelli and was with Veracini of Florence (who is still living), the most excellent player and composer for the violin.",
+      "source": "Letter of 7 October 1764 from Domenico Palafuti, Florentine theorbist, to G. B. Martini",
+      "source_date": "1764",
+      "hill": "Hill, pp. 34–35",
+      "about_year": 1729,
+      "place": "Florence",
+      "topics": [
+        "playing",
+        "composition"
+      ]
+    },
+    {
+      "id": "diary-dagger",
+      "author": "Anonymous Florentine diarist",
+      "author_dates": "",
+      "text": "Having, during these evenings, come into disagreement with his own wife, the virtuoso Sig. Francesco Veracini took up a dagger against her. She fled to another adjoining house and sent word of the incident to the Most Serene Electress Palatine with a request to return to Saxony. At this Her Most Serene Electoral Highness had her taken in a carriage to the convent of San Francesco di Sales.",
+      "source": "A contemporary Florentine diary, 27 July 1726 (Hill’s translation)",
+      "source_date": "1726",
+      "hill": "Hill, p. 35",
+      "about_year": 1726,
+      "place": "Florence",
+      "topics": [
+        "character",
+        "anecdote"
+      ]
+    },
+    {
+      "id": "settimani-paris",
+      "author": "Francesco Settimani",
+      "author_dates": "",
+      "text": "Francesco Veracini, celebrated Composer and Violinist, returned from Paris where he went a short while earlier to be heard by the King of France, Louis XV. … His majesty did not want to give him an Audience, but responded … that in his [the King’s] place he [the Nunzio] might present him [Veracini] and have him heard by Her Majesty the Queen; But Veracini, who was as much a wit as an excellent player, … took a hasty leave of Paris by the Post—saying, “If the King did not want to listen, so much the less will the Queen hear me.”",
+      "source": "Settimani, Memorie Fiorentine, 5 November 1728 (Hill’s translation)",
+      "source_date": "1728",
+      "hill": "Hill, p. 35",
+      "about_year": 1728,
+      "place": "Paris",
+      "topics": [
+        "character",
+        "anecdote",
+        "playing"
+      ]
+    },
+    {
+      "id": "fagioli-carmine",
+      "author": "G. B. Fagioli",
+      "author_dates": "",
+      "text": "In the church of the Carmine the body of S. And[rea] Corsini was exposed … with [a] Sinfonia of Veracini and an excellent Te Deum in music, composition of the same [Veracini].",
+      "source": "Diary of G. B. Fagioli, 20 July 1730 (Hill’s translation)",
+      "source_date": "1730",
+      "hill": "Hill, p. 33",
+      "about_year": 1730,
+      "place": "Florence",
+      "topics": [
+        "composition"
+      ]
+    },
+    {
+      "id": "settimani-ognissanti",
+      "author": "Francesco Settimani",
+      "author_dates": "",
+      "text": "The Franciscan brothers Osservanti Minori of Ognissanti, having wanted to celebrate the exaltation to the Pontificate of Clement XII, sang on the said morning a solemn Mass of the Holy Spirit [set], for several choirs, in good music, [being a] new Composition of the celebrated Francesco Veracini, in which [mass] the Best Performers sang to the accompaniment of all sorts of instruments.",
+      "source": "Settimani, Memorie Fiorentine, 21 July 1730 (Hill’s translation)",
+      "source_date": "1730",
+      "hill": "Hill, p. 33",
+      "about_year": 1730,
+      "place": "Florence",
+      "topics": [
+        "composition"
+      ]
+    },
+    {
+      "id": "daily-advertiser-adriano",
+      "author": "The Daily Advertiser",
+      "author_dates": "",
+      "text": "Last Night their Majesties, his Royal Highness, and the Princess, were at the King’s Theatre in the Hay-Market, to see the new Opera of Adriano, compos’d by the famous Signior Veracini, who perform’d the first Fiddle: And the same was receiv’d with Great Applause, by a very numerous Audience.",
+      "source": "The Daily Advertiser (London), 26 November 1735",
+      "source_date": "1735",
+      "hill": "Hill, p. 38",
+      "about_year": 1735,
+      "place": "London",
+      "topics": [
+        "playing",
+        "composition"
+      ]
+    },
+    {
+      "id": "hervey-adriano",
+      "author": "John, Lord Hervey",
+      "author_dates": "1696–1743",
+      "text": "I am this moment returned with the King from yawning four hours at the longest and dullest Opera that ever the enobled ignorance of our present musical Governors ever inflicted on the ignorance of an English audience… the drama being composed by an anonymous fool, and the music by one Veracini, a madman, who to show his consummate skill in this Opera has, among half a dozen very bad parts, given Cuzzoni and Farinelli the two worst.",
+      "source": "Lord Hervey to Mrs Charlotte Digby, St James, 25 November 1735, after Adriano in Siria",
+      "source_date": "1735",
+      "hill": "Hill, p. 39",
+      "about_year": 1735,
+      "place": "London",
+      "topics": [
+        "composition",
+        "character"
+      ]
+    },
+    {
+      "id": "hervey-handel-pit",
+      "author": "John, Lord Hervey",
+      "author_dates": "1696–1743",
+      "text": "Handel sat in great eminence and great pride in the middle of the pit, and seemed in silent triumph to insult this poor dying Opera in its agonies, without finding out that he was as great a fool for refusing to compose, as Veracini had shown himself by composing, nobody feeling their own folly, though they never overlook other people’s.",
+      "source": "Lord Hervey to Mrs Charlotte Digby, St James, 25 November 1735",
+      "source_date": "1735",
+      "hill": "Hill, p. 39",
+      "about_year": 1735,
+      "place": "London",
+      "topics": [
+        "composition",
+        "anecdote"
+      ]
+    },
+    {
+      "id": "debrosses-1739",
+      "author": "Charles de Brosses",
+      "author_dates": "1709–1777",
+      "text": "The other is Veracini, the first, or at least one of the first violinists of Europe; his playing is just, noble, knowledgeable and precise, but a little lacking in grace.",
+      "source": "Charles de Brosses to M. de Blancey, Florence, 3 October 1739 (Hill’s translation)",
+      "source_date": "1739",
+      "hill": "Hill, p. 43",
+      "about_year": 1739,
+      "place": "Florence",
+      "topics": [
+        "playing"
+      ]
+    },
+    {
+      "id": "debrosses-somis",
+      "author": "Charles de Brosses",
+      "author_dates": "1709–1777",
+      "text": "Inferior to Tartini, Veracini, Pasqualini, Sammartini and still others.",
+      "source": "De Brosses, letter of 3 April 1740 from Turin, ranking G. B. Somis",
+      "source_date": "1740",
+      "hill": "Hill, p. 43",
+      "about_year": 1740,
+      "place": "Turin",
+      "topics": [
+        "playing"
+      ]
+    },
+    {
+      "id": "burney-rosalinda",
+      "author": "Charles Burney",
+      "author_dates": "1726–1814",
+      "text": "Veracini’s own Music in this opera is wild, aukward, and unpleasant; manifestly produced by a man unaccustomed to write for the voice, and one possessed of a capo pazzo.",
+      "source": "Burney, A General History of Music, on Rosalinda (King’s Theatre, 31 January 1744). Hill notes that at least half of Veracini’s known output is vocal music, and that Burney’s Handel-reverence must be borne in mind.",
+      "source_date": "1789",
+      "hill": "Hill, p. 46",
+      "about_year": 1744,
+      "place": "London",
+      "topics": [
+        "composition",
+        "character"
+      ]
+    },
+    {
+      "id": "burney-freaks",
+      "author": "Charles Burney",
+      "author_dates": "1726–1814",
+      "text": "As a composer he had certainly a great share of whim and caprice, but he built his freaks on a good foundation, being an excellent contrapuntist.",
+      "source": "Burney, A General History of Music, on the Sonate accademiche, Op. II (1744)",
+      "source_date": "1789",
+      "hill": "Hill, p. 47",
+      "about_year": 1744,
+      "place": "London",
+      "topics": [
+        "composition"
+      ]
+    },
+    {
+      "id": "burney-1745-hickford",
+      "author": "Charles Burney",
+      "author_dates": "1726–1814",
+      "text": "I saw and heard him perform in the year 1745, at Hickford’s room, where, though in years, he led the band at a benefit concert for Jozzi, the second singer at the opera, in such a bold and masterly manner as I had never heard before.",
+      "source": "Burney, A General History of Music — Burney’s own memory of hearing Veracini lead",
+      "source_date": "1789",
+      "hill": "Hill, p. 49",
+      "about_year": 1745,
+      "place": "London",
+      "topics": [
+        "playing"
+      ]
+    },
+    {
+      "id": "burney-stainer",
+      "author": "Charles Burney",
+      "author_dates": "1726–1814",
+      "text": "Soon after this, Veracini was shipwrecked, and lost his two famous Steiner violins, thought to have been the best in the world, and all his effects.",
+      "source": "Burney, A General History of Music (Hill: Stainer, not Steiner)",
+      "source_date": "1789",
+      "hill": "Hill, p. 49",
+      "about_year": 1745,
+      "place": "English Channel",
+      "topics": [
+        "anecdote",
+        "playing"
+      ]
+    },
+    {
+      "id": "burney-bow-hand",
+      "author": "Charles Burney",
+      "author_dates": "1726–1814",
+      "text": "The peculiarities of his performance were his bow-hand, his shake, his learned arpeggios, and a tone so loud and clear, that it could be distinctly heard through the most numerous band of a church or theatre.",
+      "source": "Burney, A General History of Music, III, 568–569 / IV, 569 (Hill cites both)",
+      "source_date": "1789",
+      "hill": "Hill, p. 49 n. 318; p. 503 n. 764",
+      "about_year": 1745,
+      "place": "London",
+      "topics": [
+        "playing"
+      ]
+    },
+    {
+      "id": "mann-tweeds-side",
+      "author": "Horace Mann",
+      "author_dates": "1706–1786",
+      "text": "The first there was an elegant concert at which Veracini shone much, and particularly in a sonata in which he brings in Tweed’s side, which he always plays when I am present.",
+      "source": "Horace Mann to Horace Walpole, 8 May 1750, on Count Richecourt’s concert for the Margrave of Baden-Durlach",
+      "source_date": "1750",
+      "hill": "Hill, p. 51",
+      "about_year": 1750,
+      "place": "Florence",
+      "topics": [
+        "playing"
+      ]
+    },
+    {
+      "id": "dorbessan-turin",
+      "author": "Marquis d’Orbessan",
+      "author_dates": "",
+      "text": "The principal members of the orchestra, made up of the best symphonists, were Veracini, the [brothers] Sommis [Somis], the brothers Bezuzzi and Lancetti.",
+      "source": "Published travel account of the Marquis d’Orbessan, on the Teatro Regio orchestra at the royal wedding in Turin, 1750 (Hill’s translation)",
+      "source_date": "1750",
+      "hill": "Hill, pp. 51–53",
+      "about_year": 1750,
+      "place": "Turin",
+      "topics": [
+        "playing"
+      ]
+    },
+    {
+      "id": "susier-san-pancrazio",
+      "author": "Niccolò Susier",
+      "author_dates": "",
+      "text": "On May 12, Monday, at San Pancrazio there was a most solemn festival at the titular church of the Vallombrosian Monks, since the said monks have reconstructed the said church and modernized it with plaster and other embellishments and for that reason, in this year, they presented a grand [concert of] Music, morning and daytime, newly composed by Francesco Veracini, violinist, who was the Maestro di Cappella, and there was a large crowd of People gathered to hear it.",
+      "source": "Diary of Niccolò Susier, 12 May 1755 (Hill’s translation)",
+      "source_date": "1755",
+      "hill": "Hill, p. 54",
+      "about_year": 1755,
+      "place": "Florence",
+      "topics": [
+        "composition",
+        "playing"
+      ]
+    },
+    {
+      "id": "fiaschi-old-veracini",
+      "author": "Casimiro Fiaschi",
+      "author_dates": "",
+      "text": "Sunday October 6 [1765] There was on this evening a private concert [accademia] where Sig[no]ra Branchi, dilettante of Music, and the great Manzuoli, Professore di Musica, sang, and where the Old Veracini, gran Professore di Violino, played several concertos, all three [were] Florentines.",
+      "source": "Diary of Casimiro Fiaschi, 6 October 1765 (Hill’s translation)",
+      "source_date": "1765",
+      "hill": "Hill, p. 57",
+      "about_year": 1765,
+      "place": "Florence",
+      "topics": [
+        "playing"
+      ]
+    },
+    {
+      "id": "gazette-spirited-concerto",
+      "author": "Gazzetta Toscana",
+      "author_dates": "",
+      "text": "Sig. Francesco Veracini, so noted for his marvelous assurance in playing the violin, performed a spirited Concerto.",
+      "source": "Official court newspaper, on the name-day feast of Grand Duke Pietro Leopoldo, 15 November 1766 (Hill’s translation)",
+      "source_date": "1766",
+      "hill": "Hill, p. 57",
+      "about_year": 1766,
+      "place": "Florence",
+      "topics": [
+        "playing"
+      ]
+    },
+    {
+      "id": "san-pancrazio-beating-time",
+      "author": "Vallombrosan Fathers of San Pancrazio",
+      "author_dates": "",
+      "text": "On May 12, 1766, the feast of our glorious Titular San Pancrazio Martyr was solemnized with a Mass, and solemn Vespers set to Music, beating time in it [was] the most celebrated Sig: Francesco Veracini … there was a large crowd there of Nobility and Citizenry.",
+      "source": "Records of the church of San Pancrazio, 12 May 1766 (Hill’s translation)",
+      "source_date": "1766",
+      "hill": "Hill, p. 56",
+      "about_year": 1766,
+      "place": "Florence",
+      "topics": [
+        "composition"
+      ]
+    },
+    {
+      "id": "ognissanti-philosophy",
+      "author": "Archivist of Ognissanti",
+      "author_dates": "",
+      "text": "He had been in the service of the King of England and of other sovereign Courts, and would have been able to accumulate much wealth if his Philosophy had not induced him to scorn it and to free himself of the bonds in which the salaries would have held him. He returned, consequently, to his Homeland, and lived honorably in a mediocre condition.",
+      "source": "Summary by the archivist of Veracini’s home parish of Ognissanti (Hill’s translation)",
+      "source_date": "c. 1768",
+      "hill": "Hill, p. 61",
+      "about_year": 1768,
+      "place": "Florence",
+      "topics": [
+        "character"
+      ]
+    },
+    {
+      "id": "gazzetta-1768",
+      "author": "Gazzetta Toscana",
+      "author_dates": "",
+      "text": "Sig. Francesco Veracini, Florentine Citizen, famous throughout Europe for his astonishing manner of playing the violin and of composing music, lived 79 [78] years and died on the 31st [of the] past [month] with Catholic sentiments, having made a pious and generous testament: he acquired, beyond the mountains, a reputation as a player that no one, perhaps, has equaled: distinctions [were awarded him] attesting that he was esteemed everywhere the voice of his instrument was heard: in England he was applauded extraordinarily and he acquired not a little wealth in Dresden and in other parts of Europe until, [having] returned to his Homeland, he dedicated himself to writing various Treatises, which showed, in his old age, those talents which were his in his youth.",
+      "source": "Gazzetta Toscana, 4 November 1768 (four days after the death; Hill’s translation)",
+      "source_date": "1768",
+      "hill": "Hill, pp. 62–63",
+      "about_year": 1768,
+      "place": "Florence",
+      "topics": [
+        "playing",
+        "composition",
+        "character"
+      ]
+    }
+  ]
+}

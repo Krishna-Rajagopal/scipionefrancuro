@@ -1,0 +1,346 @@
+{
+  "id": "parte1-c06-erato",
+  "units": {
+    "parte1-c06-erato.u001": {"en": "ERATO", "notes": [
+      {"type": "esoteric", "text": "Erato, Muse of lyric and love-poetry, presides over the satirical demolition of false fugue — palliative, prolix, and monstrous. The Ausonian dancer-Muse is here the mocking anatomist of Sgranfione's showpiece."}
+    ]},
+    "parte1-c06-erato.u002": {"en": "Chapter Six", "notes": []},
+    "parte1-c06-erato.u003": {"en": "On the false fugue", "notes": [
+      {"type": "musical", "text": "Fuga falsa is the defective counterpart of the fuga vera of Chapter V: a fugue that betrays its subject. The three species that follow (palliative, prolix, monstrous) are Veracini's own taxonomy, not the later fuga sciolta/legata distinction."}
+    ]},
+    "parte1-c06-erato.u004": {
+      "en": "Having thus far treated of the true fugue, we have explained the manner that must be held in its production in order to say everything. Now we wish to speak of the false fugue and of the manner in which she presents to students her saying nothing, so that whoever should wish to pass through her dark regions may take care not to let himself be led by ambition into the flames of Sicilian Etna[^1] for the sole end of imposing upon chi non ghe ne magna[^2] but, taking counsel from the preceding chapter, rather let himself be precipitated by study into the Roman chasm[^3] for love of the Musurgical Fatherland.",
+      "notes": [
+        {"type": "linguistic", "text": "The Venetian chi non ghe ne magna ('those who don't know so much') is left in dialect. Dir tutto / dir nulla — to say everything / to say nothing — frames the chapter and returns as the Aristotelian emblem at the close."},
+        {"type": "esoteric", "text": "Patria Musurgica fuses the patria for which Curtius leapt with Kircher's Musurgia: the fatherland is Music herself. Ambition's Etna (false glory) is set against study's Roman chasm (patriotic self-sacrifice for the art)."}
+      ]
+    },
+    "parte1-c06-erato.u005": {"en": "Palliative fugue, prolix fugue, monstrous fugue", "notes": [
+      {"type": "musical", "text": "Three coinages, italicized at first occurrence in running prose: fuga palliativa papers over its faults; fuga prolissa rambles by endless restatement; fuga mostruosa is the deformed showpiece dissected below — Geminiani's Op. VII/1/ii under the mask of Sgranfione."}
+    ]},
+    "parte1-c06-erato.u006": {"en": "Such species of fugues may be called (without scruple) musical paradoxes of affected false knowledge, since, not according with the good rules, they depart wholly from the due observance of the true fugue. For all that, the title of fugue is found written time and time again upon the sheets of music. Poh! How many fugues! but, observing in the execution of them their transfigured physiognomy, one knows that their artificer has at times brought forth those wretched compositions with the craving for a fugue.", "notes": [
+      {"type": "linguistic", "text": "Poh! Quante fughe! is kept as a shrug. Con la voglia della fuga: the artificer has given birth not to a fugue but to the mere craving for one."}
+    ]},
+    "parte1-c06-erato.u007": {"en": "Article I", "notes": []},
+    "parte1-c06-erato.u008": {"en": "On the palliative fugue", "notes": []},
+    "parte1-c06-erato.u009": {"en": "The palliative fugue is a composition which (although in itself most imperfect) has given a respectable living to more than one composer, but only in that time when the Devil was asleep. So happy a lot is not enjoyed by the composers of these our days, who, although they know how to make the true fugue and, in consequence, understand all that belongs to composing in music, do not draw from it the profit they deserve. The reason is that «incidimus in tempora mala».[^4]", "notes": [
+      {"type": "linguistic", "text": "Onestamente is a respectable living, not 'honestly'. Ma però here is adversative ('but only'). The Latin tag stays in the text."}
+    ]},
+    "parte1-c06-erato.u010": {"en": "The number of the palliative fugue is reduced to the plural and, because among so many fugues of that kind there is given some (albeit small) diversity, we take occasion to speak of them, in order to explain more or less what their character may be.", "notes": []},
+    "parte1-c06-erato.u011": {"en": "They are called palliative fugues because they cover their mangled figure with the cloak[^5] of the consonances and of the dissonances, without any observation due to the design of so great a composition; wherefore their cloak may be likened to those remedies called palliatives, which, being prescribed by the physician, seem at first trial to benefit the sick man exquisitely well but, because it is not the true curative remedy, the day after we are back at the beginning, shrieking oi, oi, oi.", "notes": [
+      {"type": "linguistic", "text": "Oi, oi, oi is kept. Che però = wherefore (settecento 'therefore'). Stroppiata figura: a mangled, crippled figure of a fugue."}
+    ]},
+    "parte1-c06-erato.u012": {
+      "en": "Some of them begin from the proposition of a dry, dry little subject, answered few times in the course of the fugue, but accompanied (for the most part) below and above by the ripieno of simple counterpoint, or else courted by strung-together notes (note infilzate). Others begin with the proposition of two subjects. Then in the course of that composition little account is made of them, the due business of each of them being neglected, both by itself and by reuniting them several times in diverse manners with the principal subject.",
+      "notes": [
+        {"type": "musical", "text": "Soggettino secco secco: a dry, dry little subject — the diminutive is the sneer. Note infilzate (lit. 'skewered' notes) is Veracini's mock term for mechanical modern runs; first use in this chapter."}
+      ]
+    },
+    "parte1-c06-erato.u013": {"en": "It is not to be praised to truncate the subjects of fugues or to alter them from the proposition given them at the beginning, as by ordinary custom is seen in those fugues covered with the cloak of Liombruno.[^6] The repudiation of more or less the half of those poor subjects makes their examiners believe that they have come into hatred with the very composer who produced them, by reason of his having then bewitched them one and all.", "notes": [
+      {"type": "esoteric", "text": "Liombruno, the chapbook hero, received a fairy-cloak that rendered him invisible: the palliative fugue's mantello hides a crippled subject as that cloak hid the hero. Stregati: the composer has 'bewitched' (mangled) his own subjects."}
+    ]},
+    "parte1-c06-erato.u014": {
+      "en": "Such fugues are perceived to be mean and fearful of not departing from the tone (mode), lingering always in it. In the case then of having modulated the cadences of the third and of the sixth, they return at once in haste to the tone; and if, at times, they linger a little while on those middle degrees, it is for no other end than to make a breach with fugues of imitation, not however received by whoever measures the true in studious compositions.",
+      "notes": [
+        {"type": "musical", "text": "Tuono (first use in this chapter) is the elected mode, not a modern key. Modulazione is the conduct of the melody through the degrees of that tone. The third and sixth are the 'middle degrees' of Euterpe's household allegory; fuga d'imitazione = fugue of imitation."}
+      ]
+    },
+    "parte1-c06-erato.u015": {"en": "The correspondences (rapporti) do not matter, since they appear in none of the places assigned to them by the good rules, according to what we said in Article X of Chapter IV, and yet if one wishes to compose with reason it is necessary to observe them.", "notes": []},
+    "parte1-c06-erato.u016": {
+      "en": "The double counterpoints (according to the observations of the examiners) are by misadventure banished from those compositions cloaked in dismantlings, and it is quite true that in that by no means small number of fugues, counterpoint at the octave[^7] is seen to appear two or three times at most; but it is held that they are productions of chance, it being said as a common axiom that: 'The good in music is little, and it is rather chance than knowledge or art to hit upon it for him who does not know.'",
+      "notes": [
+        {"type": "linguistic", "text": "Ammantate di smantellamenti — cloaked in dismantlings — a pun on the palliative cloak (ammanto) and smantellamento (taking the cloak, or the walls, down). The compositions wear a cloak made of their own undoing."}
+      ]
+    },
+    "parte1-c06-erato.u017": {
+      "en": "Other examiners, more subtle and practised in astronomy, say that the exile of counterpoint at the twelfth from those many fugues is not by fault of their authors, but rather of fate, since having examined the musical ephemerides, they saw in the horoscope of the said counterpoint that Jupiter in the house of the Sun in trine to Venus conciliated him to rest until there should come into the world one who would know and newly put in operation so noble and scientific an artifice.[^8]",
+      "notes": [
+        {"type": "esoteric", "text": "Mock nativity: double counterpoint at the twelfth is 'exiled' until a worthy practitioner is born — Veracini himself, thinly veiled. Jupiter in the Sun's house, in trine to Venus, is a comic horoscope for a contrapuntal device."}
+      ]
+    },
+    "parte1-c06-erato.u018": {"en": "They likewise saw that most often, in order to make a consonance, some part is left to sing insignificantly, without remembering that the rules of good taste teach one rather to deprive oneself of the consonances than to make the parts sing limping.", "notes": []},
+    "parte1-c06-erato.u019": {"en": "They saw still inserted with a long train in those staves sundry paragraphs, which oftentimes serve rather as an appendix than as substance, and they said that they ought to have been reserved for a better need and that in their stead it would have been better to have continued the career undertaken with the subjects already proposed. Near the close of said fugues, where one ought to epilogue either with the stretto or in other manners above-noted, all that has been brought into the field in them, all the parts are instead suspended at a stroke with a common rest: then beginning again all together on a minor seventh, a poor cadence is made in adagio and most of the aforesaid palliative fugues are terminated in so wretched a manner.", "notes": []},
+    "parte1-c06-erato.u020": {"en": "Article II", "notes": []},
+    "parte1-c06-erato.u021": {"en": "On the prolix fugue", "notes": []},
+    "parte1-c06-erato.u022": {"en": "The prolix fugue bears such a name, not by reason of the number of its measures, which at times render it long, but because the many and frequent re-entries of the motive leave no place for being able to say anything else than always the same old ditty.", "notes": []},
+    "parte1-c06-erato.u023": {
+      "en": "The fugue begins with the proposition of the subject on the degree of the elected tone: the answer of the fifth follows. Then is heard the fugue of the octave, the answer of the twelfth follows still: afterwards the subject re-enters at the fifteenth; the fugue begins again from the fifth, at once the fugue of the tone re-enters and makes a cadence in the sixth, fugue of the sixth and fugue of the third and fugue of the seventh and fugue of the second. Then for late fugues[^9] the fugues of the tone and of the fifth are re-entered (God knows how many times), without ever observing that there be design either around the correspondences or around the precedences due to the degrees of the tone, but wherever it goes it goes and St Peter bless it.[^10] There is never any speaking either of mirror inversions, or of inversions of the parts, or of contrary motions but, whether feast-day or ferial, the mere motive of the fugue is always alone on duty, so that, in the whole extent of the composition, we have heard nothing else than fugue, fugue and fugue and as long as it goes it is alive. Such a composition would dry up a lake and might be compared to a banquet consisting of only bread, bread and bread: «Non in solo pane vivit homo». (Matt. Cap. IV).",
+      "notes": [
+        {"type": "linguistic", "text": "The piled fuga, fuga e fuga is the joke; the proverb dove la va la va e S. Pier la benedica shrugs off all design. The Gospel tag (Matt. 4:4, Douay-Rheims: 'Not in bread alone doth man live') turns the bread-only banquet into a theological rebuke."},
+        {"type": "musical", "text": "Entries catalogued by answering interval (fifth, octave, twelfth, fifteenth) without the due dose of degrees from Chapter IV: prolixity is a failure of good musical order, not mere length. Rovescio / rivolto / moto contrario stay distinct: mirror inversion / inversion of the parts / contrary motion."}
+      ]
+    },
+    "parte1-c06-erato.u024": {"en": "A composer of prolix fugues was asked: 'Why do you never put anything else in your fugues than a world of re-entries of the subject you take from the beginning, and then (worse still) you shift it onto all the degrees of the octave of that tone and go on always with that same hit, parry, touch, beat and hammer?' To which question the good composer replied: 'When one writes the life of St Francis one must always speak of St Francis.'[^11]", "notes": [
+      {"type": "linguistic", "text": "Dagli, para, tocca, picchia e martella: a fencing-and-smithy pile of verbs for the same blow struck over and over. The hagiographic excuse is Veracini's own, reused in Chapter X."}
+    ]},
+    "parte1-c06-erato.u025": {"en": "Article III", "notes": []},
+    "parte1-c06-erato.u026": {"en": "On the monstrous fugue", "notes": [
+      {"type": "musical", "text": "Fuga mostruosa (monstrous fugue), first occurrence as article title: the deformed showpiece. The 'original' produced below is Geminiani's, under the anagram Sgranfione Miniacci."}
+    ]},
+    "parte1-c06-erato.u027": {"en": "It is as difficult to distinguish the portrait of the monstrous fugue as it is easy to make a composition that merits such a name.", "notes": []},
+    "parte1-c06-erato.u028": {"en": "We produce an original of it so that, from the annotations that uncover its defects, students may be informed of the pertinacious infirmities that nest in her, in order to know how to flee them, detest them, and correct them both in their own and in others' compositions.", "notes": []},
+    "parte1-c06-erato.u029": {"en": "This poor and maltreated fugue is called by the epithet of monstrous for being nothing other than a sophism or else a species of syllogism of reason and of fallacious argument, which seems true, since touching every one of her notes on the strings of whatever musical instrument she sounds and resounds in the ears even of the deaf, who if they do not distinguish the good from the evil it is not by fault of the strings that buzz in the thick air that dams their hearing, but etc.", "notes": [
+      {"type": "linguistic", "text": "Ma ecc. is left hanging as etc. — the aposiopesis is the punch line. Corde here are the instrument's strings, not scale-degrees. Avvengaché = since."}
+    ]},
+    "parte1-c06-erato.u030": {
+      "en": "Her enigmatic aspect does not declare her positively man nor woman nor a foreign thing. Considering then the remainder of her transfigured members and of her dislocated joints one will say that she is a mosaic of discords, so that, instead of a fugue, she may with reason be called half-man, half-woman and all beast. In the description of the many extravagances of this creature it is no easy enterprise to know how to unite brevity with clarity. Hear the Venusian: «Brevis esse laboro, obscurus fio».[^12] We have therefore thought to wish to employ a brief and clear method for teaching with it students to know how to distinguish the bread from the stone even in the midst of so many dense shadows that cover the quantity of the faults and the monstrosities of a fugue to be fled.",
+      "notes": [
+        {"type": "linguistic", "text": "Mezz'uomo, mezza donna e tutta bestia — half-man, half-woman and all beast — the chapter's emblem of the monstrous fugue; the proverb-shape is kept. Il Venusino is Horace of Venosa. Che però = therefore. The bread/stone glance returns to Matt. 4."}
+      ]
+    },
+    "parte1-c06-erato.u031": {
+      "en": "The method that to this end we have chosen is the production of a fugue full of blunders printed on purpose by Sgranfione Miniacci[^13] to illuminate the darkness that is found in so many wrongly applauded fugues.",
+      "notes": [
+        {"type": "historical", "text": "Sgranfione Miniacci is Veracini's anagram for Francesco Geminiani (sgranfio = claw, alluding to alleged plagiarisms). The fuga mostruosa is the second movement of Geminiani's Concerto grosso Op. VII no. 1 (London, 1748). 'Printed on purpose' to instruct is deadpan: as if Geminiani meant the errors as a cautionary example. Hill, p. 297."}
+      ]
+    },
+    "parte1-c06-erato.u032": {"en": "We divide the annotations belonging to said fugue into the following Articles for the sake of brevity and of clarity.", "notes": []},
+    "parte1-c06-erato.u033": {"en": "Article IV", "notes": []},
+    "parte1-c06-erato.u034": {"en": "Annotations concerning good musical order badly observed as regards", "notes": [
+      {"type": "musical", "text": "Buon ordine musicale (good musical order), first use in this chapter: Veracini's master-concept for the true order of composing, against which Sgranfione's fugue is measured. Thereafter 'good order'."}
+    ]},
+    "parte1-c06-erato.u035": {"en": "the four subjects of the fugue of Sgranfione, entitled by himself:", "notes": []},
+    "parte1-c06-erato.u036": {"en": "L'Arte della fuga a quattro parte reale, that is, in four real parts.[^14]", "notes": [
+      {"type": "musical", "text": "The Italian title is kept as Geminiani printed it. Parti reali: independent concertino parts, as against ripieno doublings. No Bach reference is intended by Arte della fuga."}
+    ]},
+    "parte1-c06-erato.u037": {"en": "For comparison of what we have said, see the example at the sign ☞ copied ad unguem from his print.[^15]", "notes": [
+      {"type": "linguistic", "text": "Ad unguem: 'to the fingernail', i.e. to the last exactness. The manicule ☞ keys the text to the example volume."}
+    ]},
+    "parte1-c06-erato.u038": {"en": "Description of the principal subject of the said fugue.", "notes": []},
+    "parte1-c06-erato.u039": {"en": "The proposition of the principal subject of this fugue has eleven measures of extent, beginning from the first measure of the composition and continuing until the cadence of the eleventh measure.", "notes": []},
+    "parte1-c06-erato.u040": {"en": "Bass: at measure 9 answers the principal subject docked of 5 measures and a half.[^16]", "notes": [
+      {"type": "musical", "text": "Decimato (first use) is Veracini's idiosyncratic 'docked/cut short', not 'decimated'. The bar-by-bar tally that follows is the dissection Hill groups as inconsistent partial quotation of the subjects. Hill, pp. 297–298."}
+    ]},
+    "parte1-c06-erato.u041": {"en": "Second violin: at measure 18 re-enters the principal subject docked of 7 measures.", "notes": []},
+    "parte1-c06-erato.u042": {"en": "Bass: at measure 23 re-enters the principal subject docked of 7 measures and a half.", "notes": []},
+    "parte1-c06-erato.u043": {"en": "Viola: at measure 26 answers the principal subject docked of 5 measures and a half.", "notes": [
+      {"type": "musical", "text": "Violetta throughout this chapter is the viola, the inner concertino part."}
+    ]},
+    "parte1-c06-erato.u044": {"en": "Bass: at measure 28 answers the principal subject docked of 7 measures and a half.", "notes": []},
+    "parte1-c06-erato.u045": {"en": "Bass: at measure 36 re-enters the principal subject docked of 4 measures and a half.", "notes": []},
+    "parte1-c06-erato.u046": {"en": "Second violin: at measure 44 answers the principal subject docked of 9 measures and a half.", "notes": []},
+    "parte1-c06-erato.u047": {"en": "First violin: at measure 49 re-enters the principal subject docked of 7 measures and a half.", "notes": []},
+    "parte1-c06-erato.u048": {"en": "Viola: at measure 51 re-enters the principal subject docked of 6 measures and a half.", "notes": []},
+    "parte1-c06-erato.u049": {"en": "Bass: at measure 60 re-enters the principal subject (in altered note-values) for 4 notes only.", "notes": []},
+    "parte1-c06-erato.u050": {"en": "Bass: at measure 98 answers the principal subject docked of 6 measures and a half.", "notes": []},
+    "parte1-c06-erato.u051": {"en": "First violin: at measure 101 re-enters the principal subject docked of 7 measures and a half.", "notes": []},
+    "parte1-c06-erato.u052": {"en": "Second violin: at measure 106 re-enters the principal subject docked of 5 measures and a half.", "notes": []},
+    "parte1-c06-erato.u053": {"en": "Viola: at measure 113 re-enters the principal subject docked of 4 measures and a half.", "notes": []},
+    "parte1-c06-erato.u054": {"en": "Bass: at measure 116 re-enters the principal subject docked of 7 measures.", "notes": []},
+    "parte1-c06-erato.u055": {"en": "Second violin: at measure 118 re-enters the principal subject docked of 7 measures and a half.", "notes": []},
+    "parte1-c06-erato.u056": {"en": "From measures 138 to measures 174 are found sundry hintings of the principal subject of few notes and those (by chance) altered and diminished from the value of their first propositions and answers.", "notes": []},
+    "parte1-c06-erato.u057": {"en": "N.B. This principal subject has never finished making his confession in all his life, save the first time.[^17] A most great error.", "notes": [
+      {"type": "linguistic", "text": "The confession metaphor is kept: the subject has never come clean — never stated himself entire — except at his first proposition."}
+    ]},
+    "parte1-c06-erato.u058": {"en": "Description of the second subject", "notes": []},
+    "parte1-c06-erato.u059": {"en": "Viola: at the first measure proposes the second subject of 4 measures of extent.", "notes": []},
+    "parte1-c06-erato.u060": {"en": "Bass: at measure 49 re-enters the second subject, entire indeed, but too far from the proposition.", "notes": []},
+    "parte1-c06-erato.u061": {"en": "Of this second subject the head is made to appear some 11 times, but it is never again completed in the manner in which it is proposed and re-entered the first two times, and those at a distance of 49 measures.", "notes": []},
+    "parte1-c06-erato.u062": {"en": "Description of the third subject", "notes": []},
+    "parte1-c06-erato.u063": {"en": "Second violin: at measure 4 proposes the third subject of 4 measures of extent.", "notes": []},
+    "parte1-c06-erato.u064": {"en": "First violin: at measure 12 re-enters the third subject a tone above. Error because too soon out of the tone.", "notes": [
+      {"type": "musical", "text": "Un tuono sopra is a whole tone (interval) above; fuori di tuono is out of the tone (mode). The two senses of tuono meet in one sentence."}
+    ]},
+    "parte1-c06-erato.u065": {"en": "Viola: at measure 14 re-enters the said subject mangled at the close and, by error, a tone above the proposition.", "notes": []},
+    "parte1-c06-erato.u066": {"en": "Bass: at measure 21 re-enters the first proposition mangled at the close.", "notes": []},
+    "parte1-c06-erato.u067": {"en": "Second violin: at measure 76 imitation of the third subject mangled through and through.", "notes": []},
+    "parte1-c06-erato.u068": {"en": "This is as much as the third subject says in all this fugue.", "notes": []},
+    "parte1-c06-erato.u069": {"en": "Description of the fourth subject", "notes": []},
+    "parte1-c06-erato.u070": {"en": "Viola: at measure 6 proposes the fourth subject of four measures.", "notes": []},
+    "parte1-c06-erato.u071": {"en": "First violin: at measure 21 re-enters the fourth subject incomplete.", "notes": []},
+    "parte1-c06-erato.u072": {"en": "Second violin: at measure 52[^18] answers the fourth subject concluded licentiously out of time.", "notes": []},
+    "parte1-c06-erato.u073": {"en": "First violin: at measure 78 answers docking it somewhat.", "notes": []},
+    "parte1-c06-erato.u074": {"en": "First violin[^19] at measure 89 answers docking it somewhat.", "notes": []},
+    "parte1-c06-erato.u075": {"en": "Viola: at measure 102 proposes docking it.", "notes": []},
+    "parte1-c06-erato.u076": {"en": "First violin: at measure 109 answers docking it.", "notes": []},
+    "parte1-c06-erato.u077": {"en": "First violin: at measure 118 proposes perfectly well.", "notes": []},
+    "parte1-c06-erato.u078": {"en": "Viola: at measure 121 proposes docking it.", "notes": []},
+    "parte1-c06-erato.u079": {"en": "Bass: at measure 123 proposes docking it.", "notes": []},
+    "parte1-c06-erato.u080": {"en": "Viola: at measure 169 answers docking it, 46 measures later, on an island far from the continent.", "notes": [
+      {"type": "linguistic", "text": "In isola lontana dal continente: the late entry as a geographic joke — the subject has emigrated."}
+    ]},
+    "parte1-c06-erato.u081": {"en": "It appears that the above-stated four subjects have been to the war, exposed in the first rank to receive the honour of a continual salvo of musket-shots and, since they are seen so battered, nibbled, torn, mangled and counterfeited from their first form, they would rather deserve to be committed to the hospital of invalids to finish their days honourably, instead of being seen to live, making so sad a figure in this most wretched fugue.", "notes": [
+      {"type": "linguistic", "text": "Spedale degli invalidi glances at Les Invalides: veterans pensioned off after being shot to pieces. Bocconcelli / sbocconcellati (nibbled morsels) will return as the little scraps of subject."}
+    ]},
+    "parte1-c06-erato.u082": {"en": "Article V", "notes": []},
+    "parte1-c06-erato.u083": {"en": "Other inadvertences concerning good musical order badly observed in the said fugue of Sgranfione", "notes": []},
+    "parte1-c06-erato.u084": {
+      "en": "It is observed particularly that in the course of this fugue of an extent of 197 measures the above-mentioned principal subject proposed at the beginning never appears again entire either re-entered or answered by any of the four parts, but is seen instead to peep[^20] at the window of the fugue some twenty-two or twenty-three times, diminishing always and reducing itself in consumption, down to a measure and a half, so that by scattering its relics here and there without any design and without why or how, this maltreated subject may be likened to a badly swept chamber, in which might be seen all the unpraiseworthy brush-strokes of the broom impressed in the dust left to make a show of themselves on the pavement of that floor; and it appears justly that those little morsels of fugue would signify that there ought to be the answer or the re-entry of the subject, but that the composer promises it meanwhile for another time at more leisure. A like error is permitted by no school, since the rules of the men who know how to make the fugue well and who have good taste teach to let the parts sing the subjects entire, but not halved, nibbled, nor yet altered from their first text, as regards still the value of the figures. Like errors, as many others that are found in this composition, are made by boys who have not yet well understood the principles. There has been no famine of composers who, having been rebuked concerning like errors, have answered that they know the errors perfectly well themselves but that they wished to make them on purpose.",
+      "notes": [
+        {"type": "linguistic", "text": "Bocconcelli di fuga: little morsels of fugue. The badly swept chamber, with the broom's brush-strokes left as a show in the dust, is the image of a subject scattered into relics. Niuna scola: no school whatever permits it."}
+      ]
+    },
+    "parte1-c06-erato.u085": {"en": "To know the evil and to wish to do it on purpose", "notes": []},
+    "parte1-c06-erato.u086": {"en": "at my house is called obstinacy.[^21]", "notes": []},
+    "parte1-c06-erato.u087": {"en": "And if ever by the length of the subjects the composer were necessitated to truncate them so as not to render the whole composition tediously prolix, he must first satisfy all the parts interested in the fugue by making each of them speak the entire melodic strain (cantilena) before making cuttings.", "notes": []},
+    "parte1-c06-erato.u088": {"en": "Be it noted, however, that said cuttings and truncations of the subjects must not be one long and the other short but of the same length in all the parts that operate. In that very guise of a colonnade set upon the same plane, to which it is fitting to have all the pedestals of the columns of the same height, but not one low and the other high nor yet one large and the other small; whence it is most praiseworthy to make account of the truncations of the subjects on the sole occasion of the stretti of the fugue, in the manners and with the rules proposed in Article XI of Chapter IV.", "notes": []},
+    "parte1-c06-erato.u089": {"en": "It is observed still that from the first measure until the eleventh, in which course the first violin proposes the principal subject of the fugue, the other three parts propose at the same time, with very great haste, three other subjects and, for greater confusion, the bass enters at measure nine with a fragment of the first subject docked of five measures and a half. A most grave error against the good order of composing as it ought to be.", "notes": []},
+    "parte1-c06-erato.u090": {"en": "Such a botched manner of beginning a fugue with four subjects crowded together is the cause that, of four that there are, not one of them is understood. And it is a most likely thing, nay natural, since if four persons should begin to speak upon a pulpit, and each of them should propose a discourse of diverse matter, the listeners could comprehend nothing at all of what they said in the whole time of their reasoning. So that it was needful to have taken more delay of time, more distance of place, to give the listeners field to savour and distinctly comprehend what those four subjects say in their first proposition.", "notes": [
+      {"type": "linguistic", "text": "Impasticciato: botched, jumbled into a pasticcio. Delazione di tempo is delay of time (parallel with distanza di luogo), not legal denunciation."}
+    ]},
+    "parte1-c06-erato.u091": {"en": "At measure 41 the second violin loses his breath.", "notes": []},
+    "parte1-c06-erato.u092": {"en": "From measure 42 to measure 46 the bass is silent and then begins again without any of the four subjects of the fugue. Such a manner of treating fugues is a mortal sin against good order, forbidden by the fugal laws. In a cappella time a rest of half a measure is suffered and in common time of a quarter, but which then re-enters with some purpose.", "notes": [
+      {"type": "musical", "text": "Leggi fugherecce: 'fugal laws', a coinage in the mock-legal register. Tempo a cappella is alla breve (two beats); tempo ordinario is common time."}
+    ]},
+    "parte1-c06-erato.u093": {"en": "Bass at measure 60. In that fugal head of four notes that makes its solemn entry preceded by two rests and a half of silence, is perceived the etiquette of certain schools, which approve the diminution of the value of the figures that proposed the subject from the beginning of the fugue. But for what reason is there attached to that pretended subject hinted with four notes a scamper of crotchets? Such a progression belongs to none of the four subjects proposed from the beginning of this composition and has no correspondence whatever in the whole fugue with any other of the four parts that act in it.", "notes": [
+      {"type": "musical", "text": "Capofuga: the 'fugal head', a truncated incipit of the subject. Scoribandata di semiminime: a raid or scamper of crotchets, belonging to none of the four subjects."}
+    ]},
+    "parte1-c06-erato.u094": {"en": "A rigmarole of crotchets (though of a song dissimilar to the aforesaid) is found still in the bass at measure 140. This sequence is more excusable, because after having rested it begins again at least with the hinting of the second subject.", "notes": []},
+    "parte1-c06-erato.u095": {"en": "From measure 56 until measure 98 are seen such inadvertences concerning good musical order badly observed that we dare to say that it appears a gathering of masks playing at the dark.[^22]", "notes": []},
+    "parte1-c06-erato.u096": {
+      "en": "From measure 158 to measure 169 sundry stretti of the principal subject, deformed in the value of the figures, despise in all and for all the proprieties due to the good order of composing in music. The bass from the 156th to the 191st measure makes three degrees outside the rules advised in Article XII of Chapter IV. The four subjects, which ought to lean upon the said degrees, have already gone to sleep, and the counterpoints belonging to the fugue, which ought to sport upon them, are still in the embroideress's hands.",
+      "notes": [
+        {"type": "musical", "text": "The three degrees outside the rules are pedal/coda degrees (Art. XII of Ch. IV). Subjects asleep and counterpoints still with the embroideress: the coda has no fugal work left to do."}
+      ]
+    },
+    "parte1-c06-erato.u097": {
+      "en": "From measure 175 to measure 192 too attenuated and unbelonging a manner is judged of terminating a composition that has for title L'Arte della fuga etc. A Stoppiano Latinist[^23] intelligent in music, seeing this most shoulder-wracked fugue finish so discordantly, said of her in jest: Talis vixit, talis morsit.",
+      "notes": [
+        {"type": "linguistic", "text": "Talis vixit, talis morsit is mock-Latin ('as he lived, so he died/bit'); morsit is not a Latin verb (for mortuus est or momordit). Correcting it would destroy the satire of the church-haunting pedant. Spallatissima: utterly shoulder-wracked, dislocated."}
+      ]
+    },
+    "parte1-c06-erato.u098": {"en": "From the lights that Sgranfione has thus far given, diligent students may see the magnificent inobservances that are in this fugue concerning the good order of composing in music. Many others remain for us to annotate, but they are omitted so as not to weary further ourselves in writing them and the students in reading them.[^24]", "notes": [
+      {"type": "linguistic", "text": "Magnifiche inosservanze: magnificent inobservances — the oxymoron is the irony. Da vantaggio = further, in addition."}
+    ]},
+    "parte1-c06-erato.u099": {"en": "Article VI", "notes": []},
+    "parte1-c06-erato.u100": {"en": "Annotations concerning the modulation of the monstrous fugue of Sgranfione.", "notes": [
+      {"type": "musical", "text": "Modulazione (first use as article topic): the orderly conduct of the melody through the degrees of the elected tone — not a Romantic change of key, though the Italy/America leap below is precisely a wild harmonic jump."}
+    ]},
+    "parte1-c06-erato.u101": {"en": "It is certainly believed that we have already said enough concerning how much accurate diligence is necessary to be had for modulation in forming musical compositions. Much thus far we have truly said in general, but we find that it is needful to say still not a little in particular, since modulation being the true form that receives into itself and guides all the materials that are required to make the fugue, it is not to be neglected by us to demonstrate the errors that in the example of Sgranfione are sown to hinder the making use of them by whoever would compose correctly.", "notes": []},
+    "parte1-c06-erato.u102": {"en": "Unjust modulation may make us lose the good road of the fugue, since going and returning, going back and coming back from the tone into the fifth, from fifth into octave, from octave into twelfth etc. we might perhaps seem to have made a most great journey and to be at St James of Galicia[^25] pilgrimaging, but we should have deceived ourselves, since, observing those many comings-and-goings and making good reflection, we should find that we had been always standing on the same steps about the house and we should see that without making the due tour of the world, we should have returned (as the saying is) to see uncle again.[^26]", "notes": []},
+    "parte1-c06-erato.u103": {
+      "en": "In another manner we may deceive ourselves in the use of modulation, that is if before making the division of the octave (elsewhere described by us)[^27] the middle degrees were modulated, and worse still the foreign degrees, with solemn cadences outside the degrees of the elected tone, entering (so to speak) without manners or by force into others' houses either by the windows, or breaking through the walls, or throwing down the doors, whence the due correspondences being dislocated and the natural course of the modulation, the poor fugue or whatever other composition would be reduced, battered, torn and loaded to damnation from head to foot with most extravagant irregularities, for which things she would run the risk of being taken by the lictors and put in domo Petri[^28] as a thief,[^29] then condemned by Messer Anfione[^30] to perpetual exile, with order not to approach Thebes, so that those walls, first constructed by the sweetness of his lyre, might not then be destroyed by the harsh iniquity of that fugue. Such modulations if ever they should be found in compositions printed in copper, one might with all reason say that their authors were arch-worthiest of being hymned with the trumpets of silence.",
+      "notes": [
+        {"type": "esoteric", "text": "Messer Anfione (Amphion) built Thebes' walls by the lyre; a thief-fugue that entered by windows and broken doors is sentenced never to approach those walls, lest it undo them. In domo Petri: in Peter's house, i.e. in prison. Arcidegnissimi d'esser decantati colle trombe del silenzio: arch-worthiest of being hymned with the trumpets of silence."}
+      ]
+    },
+    "parte1-c06-erato.u104": {
+      "en": "To make ourselves understood with the greatest brevity possible by these annotations, adapted to the usual original of Sgranfione marked ☞ we say that, from the beginning of the fugue until measure 16, the modulation would walk as it ought, since it promises to make a cadence in Alamire but, as at measure 17 she turns her steps and returns backward anew to make a cadence in the elected tone, she errs against all the good precepts of the fugue because she leaves off dividing the octave regularly.",
+      "notes": [
+        {"type": "musical", "text": "Alamire = A. Geminiani's Op. VII/1 is in D major: a cadence on A would divide the octave properly (tonic/fifth); returning to the elected tone without completing that division is the 'apparent modulation that returns without cadencing' Hill notes. Hill, pp. 297–298."}
+      ]
+    },
+    "parte1-c06-erato.u105": {"en": "From measure 23 until measure 35 is found a useless patch, which then is left by what is said anew from measure 36 to measure 39. Let this be observed from the bass that returns to make the same train.", "notes": []},
+    "parte1-c06-erato.u106": {"en": "At measure 54 it is hinted to modulate the sixth but instead of concluding the cadence, one returns backward with the modulation the bass re-entering the principal fugue mangled by means of the alteration of the figures.", "notes": []},
+    "parte1-c06-erato.u107": {"en": "To return backward with the modulation, particularly in well-regulated compositions, is not approved nor used by good authors. This is said because we see such a proceeding made ordinary use of.", "notes": []},
+    "parte1-c06-erato.u108": {"en": "At measure 75 the third is modulated with better success than the sixth modulated a little before. From measure 78 until measure 127 one goes from the fifth to the tone and from the tone to the fifth sundry times with little juice.", "notes": []},
+    "parte1-c06-erato.u109": {
+      "en": "From measure 127 to measure 129 the modulation makes a leap from Italy to America and from measure 135 to measure 137 leaps anew from America into Italy, so that one would say she is furnished with wings but, flying, she carries with her treacherous false relations truly worthy of an everlasting plunging into the abyss.",
+      "notes": [
+        {"type": "historical", "text": "Hill cites this Italy–America jump as Veracini's mock of passages that seem to modulate only to return without a cadence in the new tone. Relazioni here are false relations (cattive relazioni). Hill, pp. 297–298."}
+      ]
+    },
+    "parte1-c06-erato.u110": {"en": "Whoever studies will observe that from measure 125 to measure 197 there is no need to speak further concerning the modulation of this composition, since she declares herself guilty[^31] and does not deny she is wicked.", "notes": []},
+    "parte1-c06-erato.u111": {"en": "Article VII", "notes": []},
+    "parte1-c06-erato.u112": {"en": "Annotations concerning the motions of the consonances and of the dissonances", "notes": []},
+    "parte1-c06-erato.u113": {"en": "badly ordered that are found in the fugue of Sgranfione", "notes": []},
+    "parte1-c06-erato.u114": {"en": "Already we have written in the treatises of the fifth and of the octave, placed in Article III of Chapter II of this work, that in the time alla breve, that is in time of two beats, called a cappella, a note of half a measure, or else other diminished notes that consume the time of the value of said note, do not save the two fifths nor the two octaves that should begin at the beginning of a new measure.", "notes": [
+      {"type": "musical", "text": "'Save the two fifths nor the two octaves': a rest or filling-note of half a measure does not prevent consecutive fifths or octaves from counting as such when they fall on successive downbeats — the rule of Chapter II applied to Sgranfione."}
+    ]},
+    "parte1-c06-erato.u115": {"en": "The same defect is carried by a rest of the same value of half a measure, not saving the two fifths nor the two octaves. Concerning this particular see also the examples at the Treatise of the Fifth at the N.B. anterior to Ee. As also at the Treatise of the Octave at the N.B. anterior to Ss. in Chapter II aforesaid.", "notes": []},
+    "parte1-c06-erato.u116": {
+      "en": "In common time also a quarter of a measure of notes or of rest does not save either the two fifths or the two octaves. We likewise demonstrated the forbidden motions of the consonances and of the dissonances, as also the false relations, that are accustomed to occur in the compositions of those who do not care for the rules, nay observing their method of composing one may with every reason say that they despise them, if indeed we do not wish to suppose that the evil comes from not knowing them. But be it as it may it must matter little to us, it being at present our sole institute to speak concerning the errors of counterpoint that are found in the fugue of Sgranfione, laid out by him on purpose in such form to open the eyes of whoever studies willingly. An example truly worthy of praise and of supreme benefit to the public, by which our Sgranfione has rendered himself well-deserving of the whole musical world. But as the aforesaid author has set before the eyes of students in this wretched fugue all the errors that are not found in the compositions of the classical authors, we shall speak in this Article of the most remarkable blunders that in the kind of counterpoint can occur and shall leave the care of discovering and of correcting the rest of them to those desirous of understanding ever more what belongs to the musical business.",
+      "notes": [
+        {"type": "historical", "text": "The praise is deadpan: Sgranfione has laid the errors out 'on purpose' as a public benefit. Hill groups the criticisms under inconsistent quotation of subjects, apparent modulations that return without cadencing, and flagrant parallelisms both exposed and hidden. Hill, pp. 297–298."}
+      ]
+    },
+    "parte1-c06-erato.u117": {"en": "See the example at the sign ☞.", "notes": []},
+    "parte1-c06-erato.u118": {"en": "At measures 56 and 57 we observe that the first and second violin begin and continue in octave at every beginning of the measure. The school of ancient and just music calls them three octaves, because the notes that fill those measures do not save them.", "notes": []},
+    "parte1-c06-erato.u119": {"en": "At measures 9 and 10 viola. The use of leaping from the fifth to the octave of the same motion is not received by the ancients and the good moderns flee it.", "notes": []},
+    "parte1-c06-erato.u120": {"en": "At measures 13 and 14. The first violin and the bass begin and continue in fifth at every beginning of the measure. The good schools whether ancient or indeed modern judge them deservedly two fifths.", "notes": []},
+    "parte1-c06-erato.u121": {"en": "At measures 13 and 14 viola and bass make two octaves.", "notes": []},
+    "parte1-c06-erato.u122": {"en": "At measures 15 and 16 the second violin and the viola begin and continue in octave at every beginning of the measure. The ancients and the moderns condemn them for two octaves and grant no place to the apology.", "notes": []},
+    "parte1-c06-erato.u123": {"en": "At measures 22 and 23. The second violin and the bass begin and continue in octave at every beginning of the measure. The ancients and the moderns sentence them for two octaves etc.", "notes": []},
+    "parte1-c06-erato.u124": {"en": "At measures 37 and 38. The first violin and the bass are accomplices of the same error and by the tribunal of the ancients and of the moderns they are judged two octaves etc.", "notes": []},
+    "parte1-c06-erato.u125": {"en": "At measure 40 between the second violin and bass it is called a false relation, but transeat since no account is made of it by the moderns.", "notes": [
+      {"type": "linguistic", "text": "Transeat: 'let it pass'. Giaché = since."}
+    ]},
+    "parte1-c06-erato.u126": {"en": "From measures 53, 54 and 56. First violin with bass in octave at every beginning of the measure, they are three most uncovered octaves. The ancients speak plagas of them and the good moderns have exiled them for their too impertinent sweetness, with a ban of hanging and quartering if ever they should return into the country.", "notes": [
+      {"type": "linguistic", "text": "Dire plagas: to speak ill of, to disparage (period legal-scholastic slang). The bando di forca e squarto treats consecutive octaves as bandits sentenced to hanging and quartering."}
+    ]},
+    "parte1-c06-erato.u127": {"en": "From measure 62 to measure 63. The motion from the sixth to the octave that is seen between the first violin and the viola is not received, but what is worse continues three times the same lamentable but true story. Its name is a species of several vicious octaves.", "notes": []},
+    "parte1-c06-erato.u128": {"en": "From measure 68 to measure 73. Viola and bass go six times continuously from the octave to the unison. Such a manner of proceeding is suffered for a single time in compositions in four parts in cases of constraint. It is quite true that in compositions in 8, in 12 and in 16 parts the same rules grant composers an ample passport to make use of like motions among tenors and among basses, even though they were all octaves, but N.B. they must be by leap and of contrary motions. The said passport does not extend in compositions in four parts, save in a case of necessity for a single time, since the ancient and the modern authors judge them, and they are in effect, errors.", "notes": []},
+    "parte1-c06-erato.u129": {"en": "At measures 77 and 78. First and second violin in octave at the beginning of the measure. They are two octaves without excuses.", "notes": []},
+    "parte1-c06-erato.u130": {"en": "At measures 95 and 96. It is a shame to speak of the indignities that the first and the second violin do between them. It is well known that they are things done on purpose and with the idea of being of use, otherwise they might be called things for nails and for hooks.", "notes": [
+      {"type": "linguistic", "text": "Cose da chiodi e da arpioni: things fit for nails and crampons — junk to be hung up, not music to be heard."}
+    ]},
+    "parte1-c06-erato.u131": {
+      "en": "At measure 136. Elami in the viola and Alamire in the bass constitute a fifth and at measure 137 Alamire in the viola and Delasore in the bass constitute another fifth, both at the beginning of the measure and of the same motion, wherefore they are judged two wretched fifths without appeal, not being defended by those three crotchets that accompany the viola to the gallows.",
+      "notes": [
+        {"type": "musical", "text": "Elami = E, Alamire = A, Delasore = D (Veracini's spelling for Delasolre). Quintacce: wretched fifths. Che però = wherefore. The three crotchets escort the viola to the scaffold without saving the consecutives."}
+      ]
+    },
+    "parte1-c06-erato.u132": {"en": "At measure 143 the second violin and the viola go from the third to the octave of the same motion. A species of two octaves disapproved by correct writing.", "notes": []},
+    "parte1-c06-erato.u133": {"en": "At measures 146, 147 and 149 the second violin and the viola go from the sixth to the octave three times of the same motion. This is not received by any school but particularly not by the ancient.", "notes": []},
+    "parte1-c06-erato.u134": {"en": "From measure 167 to measure 168 the viola and the bass make two fifths of the same motion and they are inexcusable by the ancients and by the moderns.", "notes": []},
+    "parte1-c06-erato.u135": {"en": "At measure 160. Let the effect be seen and judged that that Alamire in the viola can make, striking in a second with the second violin. The coda of the bass defends it in part but, being by leap, the ancients would not have it.", "notes": []},
+    "parte1-c06-erato.u136": {
+      "en": "We leave off speaking further concerning the motions of this fugue and of all her other ill-founded experiences, since we already suppose that students are capable of knowing how to judge by themselves that she has not that which she lacks, and has much more than she needs to make known to the world that she is a compound of ira Dei and of insidious diabolical things dyed in crimson.[^32]",
+      "notes": [
+        {"type": "esoteric", "text": "Ira Dei glances at Lactantius, De ira Dei (cited in the next unit's editorial note for fatti a mano); crimson is the colour of sin. The fugue is a compound of the wrath of God and of devil's dye."}
+      ]
+    },
+    "parte1-c06-erato.u137": {
+      "en": "Not but that we must thank the goodness of our affectionate Sgranfione who has wished to take upon himself so laborious a pigheaded effort[^33] in undertaking a fugue decorated with so many blunders made by hand,[^34] just as many as were needed to make distinguishable what the differences are in the proposed Aristotelian emblem, which separately declare what speaking ill is and what saying nothing, in such wise that, the road that leads the fugue to its end being openly seen, we are sure of not running the danger of breaking our necks on the jolts of the Pindaric Monsenis or of losing ourselves in the tangled ways of the Heliconian Sampione.[^35]",
+      "notes": [
+        {"type": "esoteric", "text": "The Pindaric Mont Cenis and Heliconian Simplon are Veracini's alpine-Muse coinages for the two passes: Pindar's height and Helicon's maze. The Aristotelian emblem returns the chapter's opening dir tutto / dir nulla. 'Our affectionate Sgranfione' is deadpan."},
+        {"type": "historical", "text": "Geminiani is the treatise's hardest-hit disguised target; the 'fuga mostruosa' pages owe their acrimony to the London rivalry. Hill, pp. 60, 297."}
+      ]
+    },
+    "parte1-c06-erato.u138": {"en": "Claudite iam rivos, pueri, sat prata biberunt.[^36]", "notes": [
+      {"type": "linguistic", "text": "Virgil, Eclogues III.111: 'Shut off the streams now, lads; the meadows have drunk enough.' The tag closes the flood of annotation."}
+    ]},
+    "parte1-c06-erato.u139": {"en": "A most important advertisement", "notes": []},
+    "parte1-c06-erato.u140": {"en": "Many are those who say that the manner of composing in music is quite easy. This is not denied by us either, nay we give our disciples field to possess themselves readily of such a faculty: but we shall never let it slip from our pen that it stands in the hand of every spirited lad in music, somewhat initiated, to produce every composition whatever, be it fugue, ricercar or capriccio, even without study and without any master. «Fatuus nulla faciens experientia? negat ab aliis experta».[^37]", "notes": []},
+    "parte1-c06-erato.u141": {
+      "en": "Appealing against the false sentence of those carrot-planters,[^38] given as teaching to studious youth, we say that to compose well in music one must first compose ill, and to this dignity many arrived easily and happily, there they halted, putting the roof on their fabric, before assuring themselves whether its foundations were robust enough to resist the force of the meteors. The little pleasure that, by the feebleness of the compositions of those false students, the public showed ought to have resolved them to study the manner of composing well, which would not have been impossible if instead of studying they had not presumed to fortify the weakness of their fabric with the stretched barbican[^39] either of composing for a small price, or with the ardour of a passionate faction for some other established end. So that to lean upon so ill-founded a foundation they took for their pleasure with their compositions the worst habit of pasting onto the famous originals of Paolo and Giovanni some little morsels of others' music, re-pasted a good thousand times by the Musico-Pilfering genus.[^40] Those most solemn pastiches being finally recognised even by whoever was not in the fact of music, he did not fail to say frankly that the ingredient drugs in those pasted-up works had been bought with gold stolen from others' gazophylacia.[^41]",
+      "notes": [
+        {"type": "linguistic", "text": "Piantacarote ('carrot-planters') are fib-tellers; barbacane is the medieval barbican, here a stretched-out prop. Musico-Sgraffignante (the Musico-Pilfering genus) fuses sgraffignare (to filch) with Sgranfione. The apothecary 'ingredient drugs' bought with stolen gold glance at gazophylacia, the Temple treasuries."},
+        {"type": "historical", "text": "Paolo e Giovanni names the canonical sacred originals onto which morsels are pasted — the plagiarism theme Hill calls nearly central to the treatise; Geminiani is the hardest hit. The druggist's metaphor is biographical colour: Veracini's father Agostino was a Florentine druggist. Hill, pp. 7, 60."}
+      ]
+    }
+  },
+  "footnotes": {
+    "1": "Empedocles the Sicilian, of the city of Agrigento, disciple of Pythagoras. He was poet, orator, philosopher, physician, and musician, surnamed Universal. From greed of glory he cast himself one night into the mouth of Mount Etna, which was sending forth flames, so that the peoples might believe he had been carried to heaven; but having been thrown back by the force of the fire, his iron shoes manifested his vanity. See Aristotle, Satyrus, Gorgias of Leontini, etc. Others however write of his death differently, and it will be more credible.",
+    "2": "Non ghe ne magna. An Adriatic phrase meaning: not to know so much of it.",
+    "3": "The chasm that infested Rome closed as soon as Curtius, girt with most rich arms, guiding a generous steed, precipitated himself with it into the flames of that pit. This he did for love of his country, since the gods to be placated demanded (by oracle) as victim a noble Roman powerful in arms.",
+    "4": "'We have fallen upon evil times.'",
+    "5": "Precisely the pallium, the woollen cloak of the ancient Romans.",
+    "6": "Liombruno, for his beauties, was gifted by a fairy with a cloak by which he was rendered invisible every time he wore it. A fable.",
+    "7": "Counterpoint at the octave in Article X of Chapter III.",
+    "8": "Counterpoint at the twelfth in Article XI of Chapter III.",
+    "9": "In the sense of concluding fugues.",
+    "10": "Another popular expression.",
+    "11": "An expression used also in Chapter X, Article II, no. 68.",
+    "12": "Horace. [Ars poetica, 25: 'I labour to be brief, I become obscure.']",
+    "13": "Anagram. [An imperfect anagram of Francesco Geminiani. The derogatory term derives from 'sgranfio', that is a claw, with probable allusion to the plagiarisms attributed to Geminiani].",
+    "14": "This is the fugue that constitutes the second movement of the Concerto grosso no. 1 in D major, op. VII, H.115,1, entitled L'arte della fuga a 4 parte reale, in Concerti Grossi composti a 3. 4. 5. 6. 7. 8. parti reali, per essere eseguiti da due violini, viola e violoncello di concertino, e due altri violini, viola e basso di ripieno, a quali vi sono annessi due flauti traversieri, e bassone da F. Geminiani dedicati alla celebre Accademia della buona ed antica musica Op.a VII, London, printed for the Author by J. Johnson in Cheapside, 1748. See it in modern critical edition in 6 Concerti Op. 7 (H. 115-120), in Opera Omnia, vol. 6, ed. Christopher Hogwood, Bologna, Ut Orpheus, 2011, which in an appendix also reproduces the fugue transcribed by Veracini. Except for some small detail the transcription of the fugue is conducted faithfully upon the concertino parts.",
+    "15": "In the example the cue in the form of a manicule is present only once at the beginning of the fugue.",
+    "16": "In the following descriptions the original abbreviations are expanded. In the example the measures are numbered one by one.",
+    "17": "That is, it had been exposed in full only the first time.",
+    "18": "In the manuscript erroneously: 56.",
+    "19": "In the manuscript erroneously: sccondo.",
+    "20": "Far capolino. Means to show oneself only just, to peep.",
+    "21": "Francesco Berni. [Orlando innamorato, canto XXVIII, 4, 5-6: 'To know, and to wish to do evil on purpose, / At my house is called obstinacy.']",
+    "22": "Giocare alla buia. Means to play primiera. It is a metaphor.",
+    "23": "A frequenter of churches and who therefore knows Latin. Perhaps he alludes to himself.",
+    "24": "He dilates instead for the two chapters that follow.",
+    "25": "The well-known sanctuary of Santiago de Compostela.",
+    "26": "Not to have gone far from home.",
+    "27": "Chapter IV, Article II.",
+    "28": "In the house of Peter, that is in prison.",
+    "29": "It is called thief meaning metaphorically bad.",
+    "30": "Amphion with his sweet music drew the stones to himself, and made them come together in such form that they built the walls of Thebes. A fable.",
+    "31": "Rea and ria denote the same. Lat. malus mala malum. By way of confirmatory wordplay.",
+    "32": "The colour crimson symbolises evil and sin.",
+    "33": "Commitment and obstinate effort.",
+    "34": "'Destructilia sunt omnia, quae manu fiunt'. Lactantius, De ira Dei. [24, 14. 'All things made by hand are destructible.']",
+    "35": "He refers to the two Alpine passes of Mont Cenis (Pindaric) and the Simplon (Heliconian, that is of the Muses).",
+    "36": "Virgil. [VIRGIL, Eclogae, III, 111: 'Shut off the streams, O lads, the meadows have drunk enough.']",
+    "37": "Santorio in the Staticomastica. [SANTORIO SANTORIO, De statica medicina et de responsione ad Staticomasticem, Venice, N. Polus, 1614, several times reprinted: 'He who having no experience works clumsily takes value from the works accomplished by others.']",
+    "38": "One who tells tall tales.",
+    "39": "A defensive structure and support of the walls of the medieval castle.",
+    "40": "That is, of Sgranfione.",
+    "41": "Gazzofilaceus. The treasury-chest. Gaza treasure. [Gazophylacium: part of the Temple of Jerusalem where the offerings were collected and the treasure kept.]"
+  }
+}

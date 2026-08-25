@@ -1,0 +1,654 @@
+{
+ "id": "front-06-proemio",
+ "title": "Proemio",
+ "part": "front",
+ "units": [
+  {
+   "id": "front-06-proemio.u001",
+   "type": "heading",
+   "it": "Proemio",
+   "pdf_page": 40,
+   "edition_page": "9"
+  },
+  {
+   "id": "front-06-proemio.u002",
+   "type": "para",
+   "it": "Noi intendiamo di voler procedere nel corso di queste nostre istruzioni musicalicon ordine più breve e più chiaro che sia possibile, seguitando quel che insegna Orazio:",
+   "pdf_page": 40,
+   "edition_page": "9"
+  },
+  {
+   "id": "front-06-proemio.u003",
+   "type": "para",
+   "it": "Quidquid praecipies, esto brevis, ut cito dicta",
+   "pdf_page": 40,
+   "edition_page": "9"
+  },
+  {
+   "id": "front-06-proemio.u004",
+   "type": "para",
+   "it": "percipiant animi dociles teneantque fideles.[^20]",
+   "pdf_page": 40,
+   "edition_page": "9"
+  },
+  {
+   "id": "front-06-proemio.u005",
+   "type": "para",
+   "it": "Il maggior pregio che elle portano in fronte si è la verità smascherata da ogni doppiezza per profitto di chi studia, onde ci crediamo esclusi dall’odio che ella suol partorire. Noi la poniamo in questi fogli all’istesso punto di prospettiva che la pone il padre della romana eloquenza: «Veritas, per quam immutata ea quae sunt, aut ante fuerunt aut futura sunt dicuntur».[^21]",
+   "pdf_page": 40,
+   "edition_page": "9"
+  },
+  {
+   "id": "front-06-proemio.u006",
+   "type": "para",
+   "it": "La materia da trattarsi è assai faraginosa, ma non ostante ciò promettiamo di voler dimostrare in quest’opera, in genere di musica, tanto quanto è fama che disputasse e conchiudesse (in genere di botanica), nel già noto libro il re Salomone, il quale benché perduto fosse pur nondimeno tutta via il mondo sa che egli cominciava dall’issopo e descrivendo di mano a mano a una per una le facultà dell’erbe e delle piante, terminava poi nel cedro del Monte Libano. Così cominciamo noi da far vedere, a chi non ne fosse informato, i caratteri e ogn’altra sorte di arnesi musicali necessari a conoscersi e saperne il nome col modo di adoprargli correttamente.",
+   "pdf_page": 40,
+   "edition_page": "9"
+  },
+  {
+   "id": "front-06-proemio.u007",
+   "type": "para",
+   "it": "Potrebbe darsi il caso che fossevi alcuno che volesse condannare di troppo deboli insegnamenti, l’avere annoverato tralle cose più essenziali della musica anco le più ordinarie e le reputasse piuttosto degne de’ principianti che de’ maestri. Ma prima di parlare ritiri pure a sé il fiato un così debole zelante, e se ha già parlato si disdica e oda da noi perché abbiamo trovato buono il metodo che qui prendemmo.",
+   "pdf_page": 40,
+   "edition_page": "9"
+  },
+  {
+   "id": "front-06-proemio.u008",
+   "type": "para",
+   "it": "I maestri provetti nell’arte non hanno bisogno di essere istruiti e già abbiamo la debita stima del merito che possiedono. Questa nostra fatica non è stata ideata da noi pei maestri, ma bensì per uso di coloro che vogliono imparare quel che non sanno; ed ecco perché doveansi annettere alle più magistrali istruzioni, anche i più ordinari principi. Niuno nasce dottore, sicché bisogna tacere, o contradire a quel che dice Aristotele: «Omnis scientia et cognitio fit ex cognitione principiorum».[^22]",
+   "pdf_page": 40,
+   "edition_page": "9"
+  },
+  {
+   "id": "front-06-proemio.u009",
+   "type": "para",
+   "it": "Si proseguisce poi a istruire con breve sincerità da’ più ordinari infino a più raffinati lavori di contrappunto né si tralascia d’insinuare anche il modo di connettergli pulitamente nel formare qualsivoglia componimento musicale, scopriamo da cima a fondo tutte le regole di musica, unite all’acutezze delle nostre osservazioni, ai veraci insegnamenti d’una gran parte delle quali non manca l’autorità de’ seguenti scrittori, tanto teorici come pratici.",
+   "pdf_page": 40,
+   "edition_page": "9"
+  },
+  {
+   "id": "front-06-proemio.u010",
+   "type": "para",
+   "it": "TEORICI",
+   "pdf_page": 40,
+   "edition_page": "9"
+  },
+  {
+   "id": "front-06-proemio.u011",
+   "type": "centered",
+   "it": "PRATICI",
+   "pdf_page": 40,
+   "edition_page": "9"
+  },
+  {
+   "id": "front-06-proemio.u012",
+   "type": "para",
+   "it": "S. Agostino",
+   "pdf_page": 40,
+   "edition_page": "9"
+  },
+  {
+   "id": "front-06-proemio.u013",
+   "type": "centered",
+   "it": "Asola N. N. [Giovanni Matteo]",
+   "pdf_page": 40,
+   "edition_page": "9"
+  },
+  {
+   "id": "front-06-proemio.u014",
+   "type": "centered",
+   "it": "Bernabei Ercole padre de[^23]",
+   "pdf_page": 40,
+   "edition_page": "9"
+  },
+  {
+   "id": "front-06-proemio.u015",
+   "type": "para",
+   "it": "S. Ambrogio",
+   "pdf_page": 40,
+   "edition_page": "9"
+  },
+  {
+   "id": "front-06-proemio.u016",
+   "type": "centered",
+   "it": "Bernabei Gio: Giuse Mro dell’autore[^24]",
+   "pdf_page": 40,
+   "edition_page": "9"
+  },
+  {
+   "id": "front-06-proemio.u017",
+   "type": "para",
+   "it": "Aristotile",
+   "pdf_page": 40,
+   "edition_page": "9"
+  },
+  {
+   "id": "front-06-proemio.u018",
+   "type": "centered",
+   "it": "Beccatelli Francesco[^25]",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u019",
+   "type": "para",
+   "it": "Aristosseno",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u020",
+   "type": "centered",
+   "it": "Cifra Antonio[^26]",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u021",
+   "type": "para",
+   "it": "Apuleio Lucio",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u022",
+   "type": "centered",
+   "it": "Casini Gio. M.a Maestro dell’autore[^27]",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u023",
+   "type": "para",
+   "it": "Aretino Guido teorico e pratico Bacchio seniore",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u024",
+   "type": "centered",
+   "it": "Frescobaldi Girolamo",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u025",
+   "type": "centered",
+   "it": "Feroci Franco. M.ro dell’autore[^28]",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u026",
+   "type": "para",
+   "it": "Boezio Severino Cicerone",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u027",
+   "type": "centered",
+   "it": "Gasparini Francesco",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u028",
+   "type": "para",
+   "it": "Euclide",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u029",
+   "type": "centered",
+   "it": "da Gagliano Marco",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u030",
+   "type": "centered",
+   "it": "Morales Cristofano Mro del Palestina[^29]",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u031",
+   "type": "para",
+   "it": "Kircher Atanasio Marziale",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u032",
+   "type": "centered",
+   "it": "Melani Alessandro",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u033",
+   "type": "para",
+   "it": "Orazio",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u034",
+   "type": "centered",
+   "it": "Martini Gio. Batta",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u035",
+   "type": "centered",
+   "it": "Nigetti Franco teorico e pratico[^30]",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u036",
+   "type": "para",
+   "it": "Ovidio Pittagora",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u037",
+   "type": "centered",
+   "it": "Palestina Gio. Pier Luigi. M.ro di […]",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u038",
+   "type": "centered",
+   "it": "Stefani [Steffani] Agostino amico dell’autore[^31]",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u039",
+   "type": "para",
+   "it": "Platone Salomone",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u040",
+   "type": "centered",
+   "it": "Stradella Alessandro",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u041",
+   "type": "centered",
+   "it": "Vittoria Lodovico[^32]",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u042",
+   "type": "para",
+   "it": "Tolomeo Virgilio",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u043",
+   "type": "centered",
+   "it": "Zarlino Giuseppe teorico e pratico",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u044",
+   "type": "para",
+   "it": "Vitruvio",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u045",
+   "type": "para",
+   "it": "N.B. Si tralascia una foltissima selva di alberi fruttiferi, cioè di autori sì teorici che pratici: non già perché non abbiamo di essi la debita venerazione, ma a solo fine di evitare la confusione che, suol generare la moltitudine.",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u046",
+   "type": "para",
+   "it": "Parliamo altresì di molte esperienze non volgari occorse ne’ nostri propri studi sommersi nel mare. Di queste tali esperienze (essendo restata a noi la rimembranza) ne registriamo buona parte, unite a tutti gli altri documenti musicali in quest’opera proposti, per utile de’ nostri posteri.",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u047",
+   "type": "para",
+   "it": "Tutto ciò che insegniamo con le parole il dimostriamo ancora in figure o caratteri musicali, con gli esempi osservabili dagli studiosi, accioché non abbiano occasione di scrupoleggiare nel comporre se sia bene o male il contenersi in un modo, o in un altro, e serviranno ancora per far loro conoscere se le composizioni che avranno già prodotte stiano a ragione o no.",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u048",
+   "type": "para",
+   "it": "Tralle moltissime altre materie musicali non mai più avvertite né mai più trattate da niuno esponiamo con piena chiarezza e senza invidia[^33]l’ordine vero di comporre e decidiamo d’un kaos intero di processi e dispute di contrappunto, mille e mille volte seminate, vangate e rivangate e lasciate sempre irresolute, senza frutto niuno, sopra i campi dell’agricoltura musicale per causa della diversità de’ pareri di tante scole de’ nostri predecessori. Ma perché la verità è una sola potrebbe anch’essere che stratagemma tale fosse stato adoprato talvolta dall’invidia, a solo fine di oscurare e indebolire la mente di chi studia, e promettere buona riuscita, col fare apparire mari tempestosi, difficili a solcarsi e monti arciscoscesi impossibili a salirsi quelle cose che, per sé stesse, non sono tanto scabrose a intendersi. Ma se mai con tutte queste diligenze usate da noi per disgombrare le maliziose tenebre da gelosi di professione tramandate, fossevi poi chi volesse ancora disputare e (per peggio disputare di cose inutili) avvertiamo i nostri studiosi di non ascoltar cabale né calunnie, che però avanti di lasciarsi persuadere, vadano pure in faccia alla responsiva Eco e domandino ad alta voce: «Il Veracino dic’egli la verità?» che subito udiranno rispondersi: «Verità».",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "id": "front-06-proemio.u049",
+   "type": "para",
+   "it": "Insegniamo finalmente con metodo sistematico il modo e il vero disegno di comporre in musica (con buon principio, con miglior mezzo e con ottimo fine) a chiunque adopri queste istruzioni non pedantesche, conformandosi al nostro istituto; e lo rendiamo certo (senza vanità parlando) che i suoi legittimi componimenti, cioè non raccolti per mendicata suffragia,[^34] ma dal suo proprio Marte conceputi [sic], non mancheranno di umido radicale, né di calor naturale[^35] mediante la scienza in essi infusa, talmente che avranno vita e robustezza bastante da far pervenire la fama del loro autore «oltre i confini ancor del mondo nostro».[^36]",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u050",
+   "type": "para",
+   "it": "Tutte quante le materie che in quest’opera si contengono sono spiegate da noi in dieci capitoli sotto i nomi di Apollo e delle nove Muse coll’ordine istesso, che le dispone Ausonio ne’ seguenti versi[^37]",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u051",
+   "type": "para",
+   "it": "I",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u052",
+   "type": "para",
+   "it": "Clio gesta canens transactis tempora reddit",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u053",
+   "type": "para",
+   "it": "II",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u054",
+   "type": "para",
+   "it": "Melpomene tragico proclamabat mesta boata",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u055",
+   "type": "para",
+   "it": "III",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u056",
+   "type": "para",
+   "it": "Comica lascivo gaudet sermone Thalia",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u057",
+   "type": "para",
+   "it": "IV",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u058",
+   "type": "para",
+   "it": "Dulci loquis calamos Euterpe flatibus urget",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u059",
+   "type": "para",
+   "it": "V",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u060",
+   "type": "para",
+   "it": "Terpsicore affectus Cytheris movet, imperat, auget",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u061",
+   "type": "para",
+   "it": "VI",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u062",
+   "type": "para",
+   "it": "Plectra gerens Erato saltat pede, carmine vulto",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u063",
+   "type": "para",
+   "it": "VII",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u064",
+   "type": "para",
+   "it": "Carmina Calliope libris heroica mandat",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u065",
+   "type": "para",
+   "it": "VIII Uraniae Caeli motus scrutatur et astra",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u066",
+   "type": "para",
+   "it": "IX",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u067",
+   "type": "para",
+   "it": "Signat cuncta manu, loquitur Polymnia gesta",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u068",
+   "type": "para",
+   "it": "X",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u069",
+   "type": "para",
+   "it": "Mentis Apollinae vis has movet unduque Musys. In medio residens complectitur omnia Phaebus.",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u070",
+   "type": "para",
+   "it": "XI",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u071",
+   "type": "para",
+   "it": "Sotto il nome di Minerva si aggiugne una Cronichetta Musicale per far conto di quel che dice",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u072",
+   "type": "para",
+   "it": "l’ottimo poeta:",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u073",
+   "type": "para",
+   "it": "Foliis tantum ne carmina manda, / ne turbata volent rapidis ludibria ventis.[^38]",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u074",
+   "type": "centered",
+   "it": "Notizia",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "id": "front-06-proemio.u075",
+   "type": "para",
+   "it": "Gli Elami [note] impressi in caratteri musicali (incisi propriamente in rame) sono spiegati dalle proposizioni sparse nei capitoli di questo libro.[^39]",
+   "pdf_page": 42,
+   "edition_page": "11"
+  }
+ ],
+ "footnotes": [
+  {
+   "marker": "20",
+   "text": "ORAZIO, Ars poetica, 336-338: «Qualunque cosa insegnerai, rammenta d’essere conciso affinché le anime docili apprendano in fretta le cose dette e le conservino fedelmente».",
+   "pdf_page": 40,
+   "edition_page": "9"
+  },
+  {
+   "marker": "21",
+   "text": "CICERONE, Rhetoricorum, Liber secundus, De inventione rhetorica, LIII: «Sono definite verità le cose che risultano immutabili nel presente, nel passato e nel futuro».",
+   "pdf_page": 40,
+   "edition_page": "9"
+  },
+  {
+   "marker": "22",
+   "text": "ARISTOTELE, Posteriorum Analyticorum libri II: «Ogni scienza e conoscenza dipende dalla cognizione dei principi».",
+   "pdf_page": 40,
+   "edition_page": "9"
+  },
+  {
+   "marker": "23",
+   "text": "Ercole Bernabei (1622-1687), compositore e organista attivo a Roma e a Monaco. È autore di alcuni drammi per musica, musica sacra e profana. Tra i suoi allievi ebbe Agostino Steffani.",
+   "pdf_page": 40,
+   "edition_page": "9"
+  },
+  {
+   "marker": "24",
+   "text": "Si riferisce forse a Giuseppe Antonio Bernabei (1649-1732), figlio di Ercole, maestro di cappella attivo a Monaco di Baviera.",
+   "pdf_page": 40,
+   "edition_page": "9"
+  },
+  {
+   "marker": "25",
+   "text": "Giovan Francesco Beccatelli (1679-1734), compositore, teorico, maestro di cappella e organista della cattedrale di Prato. È autore di dissertazioni sulla musica, alcune inedite e altre pubblicate sul «Giornale de’ letterati d’Italia».",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "marker": "26",
+   "text": "Antonio Cifra (ca. 1584-1629), compositore e cantore attivo a Roma e a Loreto, pubblicò vari libri di musica sacra, profana e strumentale.",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "marker": "27",
+   "text": "Giovanni Casini (1652-1719), compositore e organista a S. Maria in Fiore a Firenze. Ideò e fece costruire un cembalo enarmonico.",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "marker": "28",
+   "text": "Francesco Feroci (1673-1750), sacerdote, compositore e organista. Con lui Veracini studiò tra il 1702 e il 1710.",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "marker": "29",
+   "text": "Qui e in tutta l’opera Veracini usa la forma Palestina invece di quella corretta Palestrina.",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "marker": "30",
+   "text": "Francesco Nigetti (1603-1681), organista e maestro di cappella, allievo di Marco da Gagliano e di Girolamo Fresco- baldi, attivo a Prato e in S. Maria del Fiore a Firenze.",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "marker": "31",
+   "text": "Agostino Steffani (1655-1728), vescovo e compositore, autore di opere, oratori, musica sacra e strumentale.",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "marker": "32",
+   "text": "Tomás Luis de Victoria (1548-1611).",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "marker": "33",
+   "text": "«Sine fictione didici, et sine invidia comunico, et honestatem illius non abscondo. Infinitus enim thesaurus est homi- nibus: quo qui usi sunt, participes facti sunt amicitiae Dei, propter disciplinae dona commendati». Dal Libro della Sapienza, Cap. VII, [versetti 13-14: «L’ho imparato correttamente e senza malanimo lo condivido, e non nascondo i suoi pregi. Infatti è per gli uomini un tesoro inesauribile e quanti se ne avvalsero sono diventati partecipi dell’amicizia di Dio, raccomandabili per i doni del suo insegnamento».]",
+   "pdf_page": 41,
+   "edition_page": "10"
+  },
+  {
+   "marker": "34",
+   "text": "«Mendicati suffragi».",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "marker": "35",
+   "text": "Termini medici applicati al nostro proposito. [Sono due delle quattro qualità fondamentali: caldo-freddo, secco- umido.]",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "marker": "36",
+   "text": "Verso che esiste nel diploma degl’Accademici Apatisti tra’ i quali l’autore del presente trattato gode l’honore (tutto che immeritevole) d’essere ascritto. [TORQUATO TASSO, La Gerusalemme liberata, canto XIV, 35. L’Accademia degli Apatisti fu fondata a Firenze nel 1635 per riunire ‘in virtuosa conversazione’ una comunità di raffinati dilettanti o professionisti delle arti liberali interessati alla scienza, alla letteratura e all’arte. Tra i suoi fondatori vi fu il letterato Agostino Coltellini. Si dedicò allo studio e alla diffusione della lingua toscana come lingua del sapere che era iniziato con l’Accademia Fiorentina fondata nel 1540 e proseguito poi con l’Accademia della Crusca dal 1583. Tra gli apatisti: Ferdi- nando II de’ Medici, Niccolò Stenone, Francesco Redi, Lorenzo Magalotti e Vincenzo Viviani].",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "marker": "37",
+   "text": "AUSONIO DECIMO MAGNO,Idilli, XX: «I. Cantando le imprese di chi non è più Clio restituisce gli eventi vissuti. II. Le sciagure proclamava Melpomene con tragiche grida. III. Con linguaggio scherzoso si diverte Talìa la comica. IV. Con soffi dal dolce suono sforza Euterpe le canne. V. Gli affetti smuove, comanda e diffonde Tersicore con le sue cetre. VI. Danza, canta, recita Erato con le sue poesie. VII. Eroici versi ai libri affida Calliope. VIII. I moti del cielo e le stelle scruta Urania. IX. Tutto designa con la mano, parla col gesto Polimnia. X. D’ogni dove queste Muse dirige la forza della mente di Apollo, tutto abbraccia Febo stando nel mezzo».",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "marker": "38",
+   "text": "VIRGILIO, Aeneidos, III, 445-447: «Soltanto ai fogli affida la poesia; volino come zimbelli sconvolti dalle folate del vento».",
+   "pdf_page": 42,
+   "edition_page": "11"
+  },
+  {
+   "marker": "39",
+   "text": "Non sappiamo se gli esempi, come Veracini afferma anche poco più avanti, siano stati effettivamente incisi in rame.",
+   "pdf_page": 42,
+   "edition_page": "11"
+  }
+ ]
+}

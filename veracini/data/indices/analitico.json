@@ -1,0 +1,5626 @@
+[
+ {
+  "entry": "abuso/i",
+  "sub": null,
+  "refs": [
+   "2",
+   "23",
+   "64",
+   "107",
+   "108",
+   "111",
+   "180",
+   "215"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "accidenti musicali",
+  "sub": null,
+  "refs": [
+   "4",
+   "16-19",
+   "35",
+   "68",
+   "112",
+   "164",
+   "206"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "accompagnamento o ripieno",
+  "sub": null,
+  "refs": [
+   "22",
+   "23",
+   "32",
+   "33",
+   "36",
+   "64",
+   "107",
+   "170",
+   "174",
+   "196"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "accompagnare",
+  "sub": null,
+  "refs": [
+   "21",
+   "22",
+   "64",
+   "183",
+   "184",
+   "194"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "acccompagnatore",
+  "sub": null,
+  "refs": [
+   "183-185",
+   "191"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "accordatura dell’orchestra",
+  "sub": null,
+  "refs": [
+   "177"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "alamire",
+  "sub": null,
+  "refs": [
+   "4",
+   "24",
+   "152",
+   "153",
+   "164",
+   "166",
+   "188",
+   "197",
+   "206",
+   "207"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "alla breve",
+  "sub": null,
+  "refs": [
+   "20",
+   "23",
+   "39",
+   "46",
+   "56",
+   "87",
+   "152",
+   "168"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "allemanda",
+  "sub": null,
+  "refs": [
+   "26"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "andamento",
+  "sub": null,
+  "refs": [
+   "18",
+   "26",
+   "55",
+   "57",
+   "64",
+   "76",
+   "120",
+   "150",
+   "163",
+   "171",
+   "173",
+   "176",
+   "184",
+   "196"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "anima del mondo",
+  "sub": null,
+  "refs": [
+   "182"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "anima dell’armonia",
+  "sub": null,
+  "refs": [
+   "29",
+   "50",
+   "170"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "appoggiatura",
+  "sub": null,
+  "refs": [
+   "72",
+   "73",
+   "182"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "arcata",
+  "sub": null,
+  "refs": [
+   "20"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "aria (forma)",
+  "sub": null,
+  "refs": [
+   "27",
+   "64",
+   "174-176",
+   "184",
+   "188",
+   "189",
+   "191-",
+   "193",
+   "196-199",
+   "209",
+   "220",
+   "221",
+   "224-227"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "aria (forma)",
+  "sub": "barona",
+  "refs": [
+   "27"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "aria (forma)",
+  "sub": "catartica",
+  "refs": [
+   "174"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "aria (forma)",
+  "sub": "con eco di tromba",
+  "refs": [
+   "173"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "aria (forma)",
+  "sub": "d’azione",
+  "refs": [
+   "198",
+   "226"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "aria (forma)",
+  "sub": "da teatro",
+  "refs": [
+   "27"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "aria (forma)",
+  "sub": "dell’eco",
+  "refs": [
+   "174"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "aria (forma)",
+  "sub": "della Bella Irene",
+  "refs": [
+   "172"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "aria (forma)",
+  "sub": "della Ghirumetta",
+  "refs": [
+   "172"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "aria (forma)",
+  "sub": "fantastica",
+  "refs": [
+   "27"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "aria (forma)",
+  "sub": "francese",
+  "refs": [
+   "27"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "aria (forma)",
+  "sub": "inglese",
+  "refs": [
+   "27"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "aria (forma)",
+  "sub": "italiana",
+  "refs": [
+   "27"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "aria (forma)",
+  "sub": "rustica",
+  "refs": [
+   "27"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "aria (forma)",
+  "sub": "scambiettata",
+  "refs": [
+   "27"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "aria (forma)",
+  "sub": "scozzese",
+  "refs": [
+   "27"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "aria (forma)",
+  "sub": "spagnola",
+  "refs": [
+   "27"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "aria (forma)",
+  "sub": "tedesca",
+  "refs": [
+   "27"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "aria (forma)",
+  "sub": "veneziana o barcariola",
+  "refs": [
+   "27"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "aria (forma)",
+  "sub": "virtuosa",
+  "refs": [
+   "27"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ariettine carnascialesche",
+  "sub": null,
+  "refs": [
+   "215"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "armonia",
+  "sub": null,
+  "refs": [
+   "29",
+   "30",
+   "32",
+   "33",
+   "41",
+   "44",
+   "50",
+   "51",
+   "66",
+   "79",
+   "161",
+   "162",
+   "165",
+   "168-171",
+   "174",
+   "182",
+   "199",
+   "208",
+   "211",
+   "233"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "armonica proporzionalità",
+  "sub": null,
+  "refs": [
+   "174"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "armonico cerchio del cielo",
+  "sub": null,
+  "refs": [
+   "53"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "arnesi musicali",
+  "sub": null,
+  "refs": [
+   "4",
+   "9"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ars longa",
+  "sub": null,
+  "refs": [
+   "167"
+  ],
+  "italic": true
+ },
+ {
+  "entry": "arte",
+  "sub": null,
+  "refs": [
+   "1",
+   "2",
+   "7",
+   "9",
+   "11",
+   "39",
+   "52",
+   "53",
+   "61",
+   "76",
+   "79",
+   "108",
+   "134",
+   "135",
+   "163",
+   "166",
+   "167",
+   "170",
+   "178-183",
+   "186-188",
+   "193",
+   "197",
+   "198",
+   "205",
+   "206",
+   "208",
+   "210-214",
+   "216",
+   "219",
+   "221",
+   "228"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "arte scientifica",
+  "sub": null,
+  "refs": [
+   "1",
+   "7",
+   "20",
+   "53",
+   "77",
+   "108",
+   "132",
+   "133",
+   "163",
+   "175",
+   "200",
+   "212",
+   "213",
+   "217",
+   "219",
+   "223",
+   "231"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "Arte della fuga",
+  "sub": null,
+  "refs": [
+   "148",
+   "151"
+  ],
+  "italic": true
+ },
+ {
+  "entry": "arte metabolica",
+  "sub": null,
+  "refs": [
+   "26"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "arti liberali",
+  "sub": null,
+  "refs": [
+   "11",
+   "209",
+   "211",
+   "214"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "artifizio/i",
+  "sub": null,
+  "refs": [
+   "59",
+   "61",
+   "79",
+   "109",
+   "135",
+   "161",
+   "172",
+   "183",
+   "190",
+   "206",
+   "213"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ballo",
+  "sub": null,
+  "refs": [
+   "26",
+   "79",
+   "162",
+   "191",
+   "192",
+   "195",
+   "198-200"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ballo",
+  "sub": "de’ Cavalli",
+  "refs": [
+   "26"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ballo",
+  "sub": "de’ Centauri",
+  "refs": [
+   "26"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ballo",
+  "sub": "de’ Diavoli",
+  "refs": [
+   "26"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ballo",
+  "sub": "de’ Giganti",
+  "refs": [
+   "173"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ballo",
+  "sub": "de’ Pimmei",
+  "refs": [
+   "173"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ballo",
+  "sub": "delle Amazzoni",
+  "refs": [
+   "173"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "baritono",
+  "sub": null,
+  "refs": [
+   "16"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "basso",
+  "sub": null,
+  "refs": [
+   "16",
+   "21",
+   "23",
+   "31",
+   "34",
+   "37",
+   "48",
+   "61",
+   "64",
+   "69",
+   "77",
+   "107",
+   "148-153",
+   "161",
+   "1644",
+   "167-170",
+   "183",
+   "191",
+   "196",
+   "217"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "basso continuo",
+  "sub": null,
+  "refs": [
+   "22",
+   "26",
+   "76",
+   "183",
+   "184",
+   "217"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "basso cromatico o di crome",
+  "sub": null,
+  "refs": [
+   "188",
+   "197"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "basso vocale",
+  "sub": null,
+  "refs": [
+   "76"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "battuta",
+  "sub": null,
+  "refs": [
+   "15",
+   "16",
+   "19",
+   "20",
+   "21",
+   "23",
+   "24",
+   "31",
+   "46",
+   "57",
+   "72",
+   "148-153",
+   "169",
+   "174-177",
+   "183",
+   "196",
+   "215",
+   "217",
+   "219"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "battuta",
+  "sub": "con le mani",
+  "refs": [
+   "175"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "battuta",
+  "sub": "invisibile",
+  "refs": [
+   "176"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "befà",
+  "sub": null,
+  "refs": [
+   "4",
+   "132",
+   "176",
+   "188",
+   "197",
+   "206",
+   "207",
+   "234"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "bemi",
+  "sub": null,
+  "refs": [
+   "4",
+   "24",
+   "68",
+   "163",
+   "188",
+   "197",
+   "206",
+   "207"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "boré (bourrée)",
+  "sub": null,
+  "refs": [
+   "26"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "buon gusto musicale",
+  "sub": null,
+  "refs": [
+   "26",
+   "33",
+   "50",
+   "53",
+   "107",
+   "132",
+   "135",
+   "150",
+   "169",
+   "170",
+   "217"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "buon ordine musicale",
+  "sub": null,
+  "refs": [
+   "67",
+   "75",
+   "76",
+   "108",
+   "112",
+   "148-",
+   "151",
+   "168",
+   "170",
+   "171",
+   "180",
+   "181",
+   "213"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "bussola musicale",
+  "sub": null,
+  "refs": [
+   "187"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "cadenza",
+  "sub": null,
+  "refs": [
+   "5",
+   "33",
+   "67",
+   "73",
+   "76",
+   "108",
+   "135",
+   "136",
+   "148",
+   "151",
+   "152",
+   "169",
+   "171",
+   "192",
+   "227"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "cadenza",
+  "sub": "cadenza coronata",
+  "refs": [
+   "74"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "cadenza",
+  "sub": "cadenza finale",
+  "refs": [
+   "167",
+   "176"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "cadenza",
+  "sub": "replicata",
+  "refs": [
+   "60"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "canone",
+  "sub": null,
+  "refs": [
+   "5",
+   "21",
+   "59",
+   "73",
+   "108",
+   "155-161"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "canone",
+  "sub": "cancrizzante",
+  "refs": [
+   "159",
+   "160"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "canone",
+  "sub": "communis es via",
+  "refs": [
+   "160"
+  ],
+  "italic": true
+ },
+ {
+  "entry": "canone",
+  "sub": "diversità dei canoni",
+  "refs": [
+   "155",
+   "158"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "canone",
+  "sub": "finito",
+  "refs": [
+   "155"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "canone",
+  "sub": "infinito",
+  "refs": [
+   "155",
+   "157",
+   "158",
+   "173"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "cantante",
+  "sub": null,
+  "refs": [
+   "18",
+   "21",
+   "22",
+   "25",
+   "40",
+   "46",
+   "51",
+   "59",
+   "60",
+   "64",
+   "72",
+   "168",
+   "169",
+   "171",
+   "173",
+   "174",
+   "176",
+   "177",
+   "182-184",
+   "189-194",
+   "196-199",
+   "205",
+   "212",
+   "214",
+   "215",
+   "219-",
+   "224",
+   "226-228",
+   "212",
+   "233"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "cantate",
+  "sub": null,
+  "refs": [
+   "22"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "canto fermo",
+  "sub": null,
+  "refs": [
+   "5",
+   "58",
+   "163",
+   "165",
+   "166",
+   "211",
+   "215"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "canto figurato",
+  "sub": null,
+  "refs": [
+   "163",
+   "165",
+   "215"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "canzona regolata",
+  "sub": null,
+  "refs": [
+   "155"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "capo d’orchestra",
+  "sub": null,
+  "refs": [
+   "184",
+   "190"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "capriccio",
+  "sub": null,
+  "refs": [
+   "5",
+   "30",
+   "26",
+   "62",
+   "67",
+   "68",
+   "107",
+   "154",
+   "192"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "caratteri dei sette pianeti",
+  "sub": null,
+  "refs": [
+   "30"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "caratteri musicali",
+  "sub": null,
+  "refs": [
+   "10",
+   "11",
+   "15"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "caselle di misura",
+  "sub": null,
+  "refs": [
+   "19"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "categoria dell’arte metabolica",
+  "sub": null,
+  "refs": [
+   "26"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "cattive relazioni",
+  "sub": null,
+  "refs": [
+   "33",
+   "152",
+   "153"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ciaccona",
+  "sub": null,
+  "refs": [
+   "26",
+   "224"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "cimbalo",
+  "sub": null,
+  "refs": [
+   "21",
+   "22",
+   "49",
+   "176",
+   "177",
+   "188",
+   "191",
+   "192",
+   "198",
+   "215",
+   "216",
+   "220"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "circolazione del tuono",
+  "sub": null,
+  "refs": [
+   "74",
+   "180",
+   "181"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "circolazione delle consonanze e delle dissonanze",
+  "sub": null,
+  "refs": [
+   "53",
+   "75"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "circonferenza musicale",
+  "sub": null,
+  "refs": [
+   "31"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "cisolfaut",
+  "sub": null,
+  "refs": [
+   "188"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "coda",
+  "sub": null,
+  "refs": [
+   "67",
+   "76",
+   "77",
+   "108",
+   "153"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "comma",
+  "sub": null,
+  "refs": [
+   "28",
+   "49"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "componimento",
+  "sub": null,
+  "refs": [
+   "1",
+   "2",
+   "9",
+   "11",
+   "21-23",
+   "25-27",
+   "29",
+   "33",
+   "38-40",
+   "45",
+   "47",
+   "49",
+   "50",
+   "53",
+   "57",
+   "58",
+   "60-68",
+   "71-79",
+   "87",
+   "98",
+   "107-109",
+   "112",
+   "120",
+   "132-136",
+   "148",
+   "150-",
+   "155",
+   "159",
+   "163-165",
+   "167-182",
+   "186",
+   "188",
+   "189",
+   "196",
+   "199",
+   "200",
+   "213",
+   "216",
+   "217",
+   "219",
+   "224",
+   "233"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "compositore",
+  "sub": null,
+  "refs": [
+   "9",
+   "10",
+   "17-23",
+   "29",
+   "31",
+   "32",
+   "37",
+   "38",
+   "40-",
+   "43",
+   "45-47",
+   "50",
+   "51",
+   "53",
+   "55",
+   "61",
+   "63",
+   "66",
+   "71",
+   "72",
+   "75-79",
+   "87",
+   "98",
+   "107",
+   "109",
+   "111",
+   "112",
+   "132-136",
+   "149-150",
+   "153",
+   "158",
+   "163",
+   "165-179",
+   "181-184",
+   "186-193",
+   "197-200",
+   "206",
+   "211",
+   "212",
+   "214-222",
+   "224",
+   "228",
+   "233"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "composizione/i",
+  "sub": null,
+  "refs": [
+   "10",
+   "17-19",
+   "23",
+   "31",
+   "39",
+   "45",
+   "46",
+   "61",
+   "67",
+   "78",
+   "79",
+   "134-136",
+   "151",
+   "154",
+   "168-172",
+   "175-",
+   "177",
+   "179",
+   "181",
+   "186-188",
+   "191-193",
+   "196",
+   "198",
+   "217-222"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "composizione/i",
+  "sub": "da camera",
+  "refs": [
+   "53",
+   "57",
+   "68",
+   "168",
+   "174"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "composizione/i",
+  "sub": "da teatro",
+  "refs": [
+   "22",
+   "27",
+   "53",
+   "57",
+   "68",
+   "191"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "composizione/i",
+  "sub": "ecclesiastiche",
+  "refs": [
+   "23",
+   "53",
+   "74",
+   "165",
+   "169",
+   "172",
+   "219"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "consonanze",
+  "sub": null,
+  "refs": [
+   "4",
+   "21",
+   "22",
+   "29-37",
+   "39-41",
+   "43-45",
+   "48-57",
+   "65-67",
+   "71",
+   "72",
+   "134",
+   "135",
+   "152",
+   "158",
+   "161",
+   "162",
+   "168-171",
+   "181",
+   "183",
+   "194",
+   "211",
+   "213",
+   "219",
+   "220"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "consonanze",
+  "sub": "continuate",
+  "refs": [
+   "29"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "consonanze",
+  "sub": "superficiali",
+  "refs": [
+   "37"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "contralto",
+  "sub": null,
+  "refs": [
+   "16",
+   "59",
+   "170"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "contraddanza",
+  "sub": null,
+  "refs": [
+   "26"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "contrappunto",
+  "sub": null,
+  "refs": [
+   "5",
+   "7",
+   "9",
+   "10",
+   "29",
+   "31",
+   "38",
+   "49",
+   "55-67",
+   "72",
+   "76",
+   "87",
+   "112",
+   "134",
+   "135",
+   "151",
+   "152",
+   "155",
+   "161",
+   "168",
+   "169",
+   "171",
+   "180",
+   "181",
+   "187",
+   "189",
+   "213"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "contrappunto",
+  "sub": "composto",
+  "refs": [
+   "57",
+   "155"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "contrappunto",
+  "sub": "di nota contro nota",
+  "refs": [
+   "55"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "contrappunto",
+  "sub": "fugato",
+  "refs": [
+   "59",
+   "155"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "contrappunto",
+  "sub": "irregolare",
+  "refs": [
+   "58",
+   "169"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "contrappunto",
+  "sub": "legato",
+  "refs": [
+   "58",
+   "155"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "contrappunto",
+  "sub": "nuovo",
+  "refs": [
+   "49",
+   "64"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "contrappunto",
+  "sub": "regolare",
+  "refs": [
+   "57",
+   "155"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "contrappunto",
+  "sub": "sciolto",
+  "refs": [
+   "49",
+   "59",
+   "64"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "contrappunto",
+  "sub": "semplice",
+  "refs": [
+   "55",
+   "65",
+   "155"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "contrappunto doppio",
+  "sub": null,
+  "refs": [
+   "61",
+   "67",
+   "72",
+   "87",
+   "135",
+   "155",
+   "157"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "contrappunto doppio",
+  "sub": "all’ottava",
+  "refs": [
+   "61",
+   "62",
+   "108",
+   "135"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "contrappunto doppio",
+  "sub": "all’unisono",
+  "refs": [
+   "62"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "contrappunto doppio",
+  "sub": "alla decima",
+  "refs": [
+   "63"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "contrappunto doppio",
+  "sub": "alla duodecima o alla quinta",
+  "refs": [
+   "62",
+   "63",
+   "108",
+   "135"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "contrappunto doppio",
+  "sub": "alla nona",
+  "refs": [
+   "63"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "contrappunto doppio",
+  "sub": "alla settima",
+  "refs": [
+   "63"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "contrappunto doppio",
+  "sub": "alla tredicesima",
+  "refs": [
+   "63"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "contrappunto doppio",
+  "sub": "alla undicesima",
+  "refs": [
+   "63"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "contrasto",
+  "sub": null,
+  "refs": [
+   "34",
+   "168"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "controreplica",
+  "sub": null,
+  "refs": [
+   "166"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "copisti",
+  "sub": null,
+  "refs": [
+   "20",
+   "178",
+   "218",
+   "220"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "corda/e",
+  "sub": null,
+  "refs": [
+   "25",
+   "26",
+   "29-31",
+   "40",
+   "43",
+   "45",
+   "50",
+   "51",
+   "60-64",
+   "68",
+   "70",
+   "71",
+   "75",
+   "108",
+   "111",
+   "112",
+   "135",
+   "136",
+   "161",
+   "163",
+   "166-168",
+   "188",
+   "205-207",
+   "211",
+   "219"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "corda/e",
+  "sub": "del tuono",
+  "refs": [
+   "60",
+   "67",
+   "68",
+   "74",
+   "75",
+   "107",
+   "109",
+   "135",
+   "136",
+   "151",
+   "160",
+   "166-168"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "corda/e",
+  "sub": "fondamentale",
+  "refs": [
+   "45",
+   "51",
+   "107",
+   "164"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "corda/e",
+  "sub": "forestiera",
+  "refs": [
+   "151",
+   "167"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "corda/e",
+  "sub": "media",
+  "refs": [
+   "75",
+   "135",
+   "151",
+   "167",
+   "206"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "corda/e",
+  "sub": "naturale",
+  "refs": [
+   "25",
+   "26"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "corda/e",
+  "sub": "principale del tuono",
+  "refs": [
+   "71",
+   "167"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "corona o comune",
+  "sub": null,
+  "refs": [
+   "20",
+   "21",
+   "155",
+   "176"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "critica ovvero filologia",
+  "sub": null,
+  "refs": [
+   "179",
+   "180",
+   "182",
+   "186",
+   "213"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "criticante",
+  "sub": null,
+  "refs": [
+   "180",
+   "181"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "crocellina enarmonica",
+  "sub": null,
+  "refs": [
+   "18",
+   "22"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "csolfaut",
+  "sub": null,
+  "refs": [
+   "4",
+   "16",
+   "24",
+   "164",
+   "166",
+   "197",
+   "206",
+   "207"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "degradazione",
+  "sub": null,
+  "refs": [
+   "17",
+   "18",
+   "120"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "delafa",
+  "sub": null,
+  "refs": [
+   "4"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "delasolre",
+  "sub": null,
+  "refs": [
+   "4",
+   "24",
+   "68",
+   "164",
+   "166",
+   "188",
+   "194",
+   "197",
+   "206",
+   "207"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "diesis",
+  "sub": null,
+  "refs": [
+   "4",
+   "17",
+   "18",
+   "22",
+   "26",
+   "163",
+   "188",
+   "197",
+   "206"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "diesis",
+  "sub": "cromatico ed enarmonico",
+  "refs": [
+   "4",
+   "17",
+   "18",
+   "26"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "diminuire il basso",
+  "sub": null,
+  "refs": [
+   "191"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "diminuzioni",
+  "sub": null,
+  "refs": [
+   "171",
+   "183"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "dipartenza dei dodici tuoni",
+  "sub": null,
+  "refs": [
+   "5"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "dissonanza/e",
+  "sub": null,
+  "refs": [
+   "4",
+   "22",
+   "29-31",
+   "33-35",
+   "37",
+   "39-42",
+   "44",
+   "45",
+   "47-53",
+   "55-57",
+   "61",
+   "65",
+   "66",
+   "72",
+   "134",
+   "152",
+   "170",
+   "174",
+   "213",
+   "219"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "dissono",
+  "sub": null,
+  "refs": [
+   "34",
+   "35",
+   "50",
+   "54",
+   "174",
+   "206"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "divisione del canone",
+  "sub": null,
+  "refs": [
+   "155"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "divisione del canone",
+  "sub": "del tempo",
+  "refs": [
+   "20"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "divisione del canone",
+  "sub": "della quantità",
+  "refs": [
+   "52"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "divisione del canone",
+  "sub": "dell’ottava",
+  "refs": [
+   "108",
+   "151"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "divisione del canone",
+  "sub": "del monocordo",
+  "refs": [
+   "211"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "duplicazioni",
+  "sub": null,
+  "refs": [
+   "29"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "durezze delle dissonanze",
+  "sub": null,
+  "refs": [
+   "41",
+   "174"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "effemeridi astronomiche",
+  "sub": null,
+  "refs": [
+   "29",
+   "135"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "elafa",
+  "sub": null,
+  "refs": [
+   "4",
+   "207"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "elami",
+  "sub": null,
+  "refs": [
+   "4",
+   "11",
+   "24",
+   "70",
+   "153",
+   "164",
+   "166",
+   "206",
+   "207"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "epilogo dei componimenti",
+  "sub": null,
+  "refs": [
+   "76",
+   "108"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "falso bordone",
+  "sub": null,
+  "refs": [
+   "215"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "fermata",
+  "sub": null,
+  "refs": [
+   "21"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "fefaut",
+  "sub": null,
+  "refs": [
+   "4"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "figure delle note",
+  "sub": null,
+  "refs": [
+   "4",
+   "10",
+   "15",
+   "19",
+   "23-25",
+   "46",
+   "51",
+   "52",
+   "55",
+   "57",
+   "58",
+   "72",
+   "120",
+   "148",
+   "150-152",
+   "171",
+   "177"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "finale",
+  "sub": null,
+  "refs": [
+   "19",
+   "20",
+   "167",
+   "176"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "flauto",
+  "sub": null,
+  "refs": [
+   "16",
+   "74",
+   "179",
+   "208",
+   "217",
+   "220"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "follia con variazioni",
+  "sub": null,
+  "refs": [
+   "27"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "fondamento/-ale",
+  "sub": null,
+  "refs": [
+   "15",
+   "23",
+   "32",
+   "33",
+   "35-37",
+   "39",
+   "41",
+   "43",
+   "45",
+   "47",
+   "48",
+   "51",
+   "107",
+   "154",
+   "160",
+   "164",
+   "166"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "forlana",
+  "sub": null,
+  "refs": [
+   "26",
+   "173"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "freddo enarmonico",
+  "sub": null,
+  "refs": [
+   "2"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "fuga",
+  "sub": null,
+  "refs": [
+   "5",
+   "26",
+   "53",
+   "60-62",
+   "67",
+   "68",
+   "70",
+   "73",
+   "75-155",
+   "157",
+   "161",
+   "169-171",
+   "180",
+   "196",
+   "219",
+   "220"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "fuga",
+  "sub": "a più soggetti",
+  "refs": [
+   "119"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "fuga",
+  "sub": "d’imitatione",
+  "refs": [
+   "63",
+   "71",
+   "111",
+   "135"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "fuga",
+  "sub": "dei rovesci veri",
+  "refs": [
+   "109",
+   "111"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "fuga",
+  "sub": "del tuono, alla seconda, ecc.",
+  "refs": [
+   "135",
+   "136"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "fuga",
+  "sub": "falsa",
+  "refs": [
+   "79",
+   "111",
+   "134"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "fuga",
+  "sub": "irregolare",
+  "refs": [
+   "109"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "fuga",
+  "sub": "mostruosa",
+  "refs": [
+   "134",
+   "136-154"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "fuga",
+  "sub": "palliativa",
+  "refs": [
+   "134",
+   "135"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "fuga",
+  "sub": "più reale",
+  "refs": [
+   "109",
+   "111"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "fuga",
+  "sub": "prolissa",
+  "refs": [
+   "134-136"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "fuga",
+  "sub": "reale",
+  "refs": [
+   "109",
+   "111"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "fuga",
+  "sub": "secondo gl’intervalli",
+  "refs": [
+   "109-111"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "fuga",
+  "sub": "secondo il tuono",
+  "refs": [
+   "109"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "fuga",
+  "sub": "vera",
+  "refs": [
+   "78-108",
+   "112-120",
+   "132",
+   "133"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "gagliarda",
+  "sub": null,
+  "refs": [
+   "26"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "galateo musicale",
+  "sub": null,
+  "refs": [
+   "22",
+   "195",
+   "197"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "gargarismi musicali",
+  "sub": null,
+  "refs": [
+   "195"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "gavotta",
+  "sub": null,
+  "refs": [
+   "173"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "genere",
+  "sub": null,
+  "refs": [
+   "26"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "genere",
+  "sub": "cromatico",
+  "refs": [
+   "26"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "genere",
+  "sub": "diatonico",
+  "refs": [
+   "26",
+   "219"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "genere",
+  "sub": "enarmonico",
+  "refs": [
+   "26"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "genere di componimento",
+  "sub": null,
+  "refs": [
+   "57",
+   "60",
+   "108",
+   "176",
+   "177",
+   "194",
+   "201",
+   "214",
+   "225"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "gerarchia armonica",
+  "sub": null,
+  "refs": [
+   "68"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "giga",
+  "sub": null,
+  "refs": [
+   "26"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "gisolfaut",
+  "sub": null,
+  "refs": [
+   "188"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "gisolreut",
+  "sub": null,
+  "refs": [
+   "188"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "giudici musicali",
+  "sub": null,
+  "refs": [
+   "26",
+   "35",
+   "37",
+   "133",
+   "187"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "giusta corrispondenza delle fughe",
+  "sub": null,
+  "refs": [
+   "5",
+   "75"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "gsolreut",
+  "sub": null,
+  "refs": [
+   "4",
+   "16",
+   "24",
+   "51",
+   "164",
+   "166",
+   "188",
+   "197",
+   "206",
+   "207"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "hornepipe",
+  "sub": null,
+  "refs": [
+   "27"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "imitazione (vari tipi)",
+  "sub": null,
+  "refs": [
+   "26",
+   "63",
+   "71",
+   "111",
+   "135",
+   "149",
+   "169",
+   "221"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "impresario",
+  "sub": null,
+  "refs": [
+   "22",
+   "189-193",
+   "198",
+   "199",
+   "215",
+   "220",
+   "226",
+   "229"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "incostanza dei moti contrari",
+  "sub": null,
+  "refs": [
+   "5"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "insegnamenti musicali",
+  "sub": null,
+  "refs": [
+   "2",
+   "9",
+   "22"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "intervalli",
+  "sub": null,
+  "refs": [
+   "29",
+   "43",
+   "49",
+   "51",
+   "58",
+   "109-112",
+   "162",
+   "164",
+   "174",
+   "206",
+   "211",
+   "229"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "intervalli",
+  "sub": "di grado",
+  "refs": [
+   "29"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "intervalli",
+  "sub": "di salto",
+  "refs": [
+   "29"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "introduzione",
+  "sub": null,
+  "refs": [
+   "26",
+   "211",
+   "220"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "invenzione",
+  "sub": null,
+  "refs": [
+   "2",
+   "53",
+   "98",
+   "178",
+   "183",
+   "199",
+   "213"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "legatura",
+  "sub": null,
+  "refs": [
+   "4",
+   "20",
+   "31",
+   "72",
+   "73",
+   "179",
+   "219",
+   "220"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "legatura",
+  "sub": "di dissonanza",
+  "refs": [
+   "57",
+   "72"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "lettura musicale",
+  "sub": null,
+  "refs": [
+   "25"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "licenze musicali",
+  "sub": null,
+  "refs": [
+   "39",
+   "49",
+   "112",
+   "149",
+   "170",
+   "171"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "liuto",
+  "sub": null,
+  "refs": [
+   "21"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "maestro solfeggiatorio",
+  "sub": null,
+  "refs": [
+   "25"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "malecreanza proibita",
+  "sub": null,
+  "refs": [
+   "22"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "massima",
+  "sub": null,
+  "refs": [
+   "15",
+   "52"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "melodia",
+  "sub": null,
+  "refs": [
+   "50",
+   "61",
+   "74",
+   "213"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "minuetto",
+  "sub": null,
+  "refs": [
+   "26",
+   "173",
+   "220"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "metamorfosi o trasmigrazioni musicali",
+  "sub": null,
+  "refs": [
+   "4",
+   "49",
+   "61",
+   "215"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "metamusica",
+  "sub": null,
+  "refs": [
+   "59"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "mezza cadenza",
+  "sub": null,
+  "refs": [
+   "5",
+   "73",
+   "74",
+   "166"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "mezza voce",
+  "sub": null,
+  "refs": [
+   "188",
+   "189",
+   "197",
+   "198"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "mezzo trillo",
+  "sub": null,
+  "refs": [
+   "22"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "mezzosoprano",
+  "sub": null,
+  "refs": [
+   "16"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "mi contro fa",
+  "sub": null,
+  "refs": [
+   "168"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "midolla della musica",
+  "sub": null,
+  "refs": [
+   "78"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "modi greci",
+  "sub": null,
+  "refs": [
+   "206",
+   "207"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "modi gregoriani",
+  "sub": null,
+  "refs": [
+   "207"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "modulazione",
+  "sub": null,
+  "refs": [
+   "19",
+   "29",
+   "38",
+   "41",
+   "50",
+   "60",
+   "62",
+   "67",
+   "74-76",
+   "108",
+   "112",
+   "151",
+   "152",
+   "163",
+   "166-168",
+   "171",
+   "180",
+   "181",
+   "212-214",
+   "219"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "monocordo musico-geometrico",
+  "sub": null,
+  "refs": [
+   "51",
+   "211"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "mordente",
+  "sub": null,
+  "refs": [
+   "22"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "mostra",
+  "sub": null,
+  "refs": [
+   "20"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "moto",
+  "sub": null,
+  "refs": [
+   "153"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "moto",
+  "sub": "cattivo",
+  "refs": [
+   "43"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "moto",
+  "sub": "contrario",
+  "refs": [
+   "5",
+   "39",
+   "45",
+   "68",
+   "71",
+   "72",
+   "136",
+   "153",
+   "168",
+   "171",
+   "172"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "moto",
+  "sub": "contrario semplice",
+  "refs": [
+   "71"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "moto",
+  "sub": "da fuggirsi",
+  "refs": [
+   "39"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "moto",
+  "sub": "del basso",
+  "refs": [
+   "64"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "moto",
+  "sub": "più contrario",
+  "refs": [
+   "5",
+   "39",
+   "45",
+   "71",
+   "72",
+   "168"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "moto",
+  "sub": "proibito",
+  "refs": [
+   "30",
+   "32",
+   "33",
+   "39",
+   "42",
+   "46",
+   "49",
+   "152"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "moto",
+  "sub": "retto",
+  "refs": [
+   "233"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "mottetto",
+  "sub": null,
+  "refs": [
+   "64",
+   "216"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "movimenti",
+  "sub": null,
+  "refs": [
+   "35",
+   "43",
+   "46",
+   "48",
+   "51",
+   "52",
+   "62",
+   "67",
+   "71",
+   "72",
+   "78",
+   "152",
+   "153",
+   "168",
+   "169",
+   "174",
+   "176",
+   "180",
+   "181",
+   "219",
+   "233"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "musica",
+  "sub": null,
+  "refs": [
+   "1-11",
+   "15-18",
+   "21",
+   "23",
+   "26-30",
+   "32-34",
+   "37",
+   "38",
+   "43-46",
+   "48-55",
+   "58",
+   "59",
+   "61",
+   "64-68",
+   "70",
+   "72",
+   "78",
+   "79",
+   "87",
+   "92",
+   "93",
+   "110",
+   "111",
+   "119",
+   "132",
+   "134",
+   "135",
+   "148",
+   "151",
+   "153",
+   "154",
+   "161-163",
+   "165",
+   "167",
+   "169",
+   "171",
+   "173",
+   "174",
+   "176-179",
+   "181",
+   "182",
+   "186-192",
+   "194-",
+   "202",
+   "205-225",
+   "227",
+   "228",
+   "230",
+   "232",
+   "233"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "musica",
+  "sub": "antica",
+  "refs": [
+   "153",
+   "210"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "musica",
+  "sub": "chimerica",
+  "refs": [
+   "132"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "musica",
+  "sub": "da camera",
+  "refs": [
+   "53",
+   "174"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "musica",
+  "sub": "ecclesiastica (da chiesa)",
+  "refs": [
+   "174",
+   "200",
+   "215",
+   "219"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "musica",
+  "sub": "metrica",
+  "refs": [
+   "214"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "musica",
+  "sub": "misurata",
+  "refs": [
+   "165",
+   "215"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "musica",
+  "sub": "moderna",
+  "refs": [
+   "26",
+   "31",
+   "132",
+   "210"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "musica",
+  "sub": "odierna",
+  "refs": [
+   "195",
+   "198",
+   "218"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "musica",
+  "sub": "piana",
+  "refs": [
+   "165"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "musica",
+  "sub": "pratica",
+  "refs": [
+   "213"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "musica",
+  "sub": "ritmica",
+  "refs": [
+   "165",
+   "214"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "musica",
+  "sub": "strumentale",
+  "refs": [
+   "174",
+   "200"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "musica",
+  "sub": "teatrale",
+  "refs": [
+   "174",
+   "200"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "musica",
+  "sub": "teorica",
+  "refs": [
+   "213"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "musica",
+  "sub": "vocale",
+  "refs": [
+   "168",
+   "170",
+   "171"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "musico empirico",
+  "sub": null,
+  "refs": [
+   "25"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "mutazione dei tuoni",
+  "sub": null,
+  "refs": [
+   "4",
+   "32",
+   "34",
+   "37",
+   "41",
+   "44"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "mutazione del valore delle note",
+  "sub": null,
+  "refs": [
+   "19"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "natura",
+  "sub": null,
+  "refs": [
+   "24",
+   "47",
+   "52",
+   "59",
+   "162",
+   "163",
+   "167",
+   "170",
+   "171",
+   "181",
+   "182",
+   "201",
+   "206",
+   "212",
+   "233"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "nomi delle note",
+  "sub": null,
+  "refs": [
+   "24",
+   "25"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "nomi delle note",
+  "sub": "secondo gli antichi",
+  "refs": [
+   "207"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "nomi delle note",
+  "sub": "secondo l’ordine gregoriano",
+  "refs": [
+   "24",
+   "25"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "nomi delle note",
+  "sub": "secondo l’ordine guidoniano",
+  "refs": [
+   "25"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "nomi delle note",
+  "sub": "secondo noi",
+  "refs": [
+   "207"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "nona",
+  "sub": null,
+  "refs": [
+   "22",
+   "29",
+   "32",
+   "33",
+   "35",
+   "37",
+   "38",
+   "41",
+   "43",
+   "47",
+   "48",
+   "50",
+   "62",
+   "63",
+   "111"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": null,
+  "refs": [
+   "17-20",
+   "23",
+   "31",
+   "38",
+   "40",
+   "47-52",
+   "55",
+   "57",
+   "58",
+   "109",
+   "111",
+   "136",
+   "148",
+   "150",
+   "152",
+   "153",
+   "155",
+   "159",
+   "160",
+   "166",
+   "169",
+   "170",
+   "176",
+   "177",
+   "179",
+   "183",
+   "184",
+   "188",
+   "211",
+   "215",
+   "220-222",
+   "225"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "ambigue",
+  "refs": [
+   "178"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "ammassate",
+  "refs": [
+   "107"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "bianche",
+  "refs": [
+   "21",
+   "178"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "buone",
+  "refs": [
+   "65"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "cambiate",
+  "refs": [
+   "5",
+   "31",
+   "65"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "caratteri delle note",
+  "refs": [
+   "11"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "cattive o  false",
+  "refs": [
+   "65"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "diminuite",
+  "refs": [
+   "152"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "dissonanti",
+  "refs": [
+   "55"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "false",
+  "refs": [
+   "65"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "figure delle note",
+  "refs": [
+   "15",
+   "24"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "fondamentali del basso",
+  "refs": [
+   "37"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "in aria",
+  "refs": [
+   "56"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "infilzate",
+  "refs": [
+   "64",
+   "112",
+   "135",
+   "169"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "insignificanti",
+  "refs": [
+   "50",
+   "59"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "leganti",
+  "refs": [
+   "72"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "legate",
+  "refs": [
+   "34"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "nere",
+  "refs": [
+   "164"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "nomi delle note",
+  "refs": [
+   "24",
+   "25"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "passeggere",
+  "refs": [
+   "56"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "perdute",
+  "refs": [
+   "61",
+   "79"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "staccate o battute",
+  "refs": [
+   "20",
+   "179"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "tenute o sia pedale",
+  "refs": [
+   "21",
+   "76",
+   "77"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "valore delle note",
+  "refs": [
+   "4",
+   "15"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "note",
+  "sub": "vere",
+  "refs": [
+   "178"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "nota bene",
+  "sub": null,
+  "refs": [
+   "22"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "notine",
+  "sub": null,
+  "refs": [
+   "73"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "numero/i",
+  "sub": null,
+  "refs": [
+   "2",
+   "30",
+   "51",
+   "52",
+   "59",
+   "171",
+   "206",
+   "213"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "oboè",
+  "sub": null,
+  "refs": [
+   "16",
+   "74",
+   "179",
+   "220"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "opera di burattini",
+  "sub": null,
+  "refs": [
+   "193"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "opere teatrali",
+  "sub": null,
+  "refs": [
+   "21",
+   "183",
+   "223"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "oratori",
+  "sub": null,
+  "refs": [
+   "10",
+   "22",
+   "174"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "orchestra",
+  "sub": null,
+  "refs": [
+   "30",
+   "175-177",
+   "183",
+   "184",
+   "188",
+   "190-192",
+   "196",
+   "198",
+   "220",
+   "226"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ordine",
+  "sub": null,
+  "refs": [
+   "9-11",
+   "21",
+   "24",
+   "25",
+   "29",
+   "30",
+   "38",
+   "68",
+   "74",
+   "75",
+   "87",
+   "162",
+   "215",
+   "216"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ordine",
+  "sub": "anacoretico",
+  "refs": [
+   "87"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ordine",
+  "sub": "buon ordine",
+  "refs": [
+   "67",
+   "75",
+   "76",
+   "108",
+   "150",
+   "151",
+   "168",
+   "170",
+   "171",
+   "180",
+   "181",
+   "213"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ordine",
+  "sub": "buon ordine male osservato",
+  "refs": [
+   "148",
+   "149",
+   "181"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ordine",
+  "sub": "buon ordine nella modulazione",
+  "refs": [
+   "112",
+   "168",
+   "181"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ordine",
+  "sub": "gregoriano",
+  "refs": [
+   "24",
+   "25"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ordine",
+  "sub": "guidoniano",
+  "refs": [
+   "25",
+   "26"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ordine",
+  "sub": "per natura acuto",
+  "refs": [
+   "24"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ordine",
+  "sub": "per natura arcisopracutissimo",
+  "refs": [
+   "24"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ordine",
+  "sub": "per natura grave",
+  "refs": [
+   "24"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ordine",
+  "sub": "per  natura sopracuta e sopracutissima",
+  "refs": [
+   "24"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ordine",
+  "sub": "per natura sottograve",
+  "refs": [
+   "24"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ordine",
+  "sub": "vero di comporre",
+  "refs": [
+   "5",
+   "7",
+   "10",
+   "66",
+   "67",
+   "150",
+   "151"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "organo",
+  "sub": null,
+  "refs": [
+   "16",
+   "19",
+   "21",
+   "22",
+   "52",
+   "60",
+   "64",
+   "76",
+   "77",
+   "161",
+   "166",
+   "177",
+   "179",
+   "194",
+   "200",
+   "208",
+   "215",
+   "216",
+   "227",
+   "228"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ortografia musico-accidentale",
+  "sub": null,
+  "refs": [
+   "3",
+   "19"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ottava",
+  "sub": null,
+  "refs": [
+   "22",
+   "28",
+   "29",
+   "31-38",
+   "40-49",
+   "51",
+   "61",
+   "62",
+   "70",
+   "71",
+   "75",
+   "108",
+   "111",
+   "112",
+   "135",
+   "136",
+   "151-153",
+   "158",
+   "163",
+   "164",
+   "167-169",
+   "171",
+   "187",
+   "194",
+   "219"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ottava",
+  "sub": "diminuita",
+  "refs": [
+   "32",
+   "44",
+   "46",
+   "49"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ottava",
+  "sub": "in tempo di battere",
+  "refs": [
+   "168"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ottava",
+  "sub": "semplice",
+  "refs": [
+   "44",
+   "45"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ottava",
+  "sub": "superflua",
+  "refs": [
+   "32",
+   "44",
+   "46",
+   "47",
+   "49"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ottava",
+  "sub": "viziosa",
+  "refs": [
+   "153"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "paesana",
+  "sub": null,
+  "refs": [
+   "26"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "parte/i",
+  "sub": null,
+  "refs": [
+   "35-37",
+   "39",
+   "60-62",
+   "72",
+   "76",
+   "78",
+   "107",
+   "108",
+   "135",
+   "149",
+   "150",
+   "153",
+   "155",
+   "157",
+   "166",
+   "168-172",
+   "182",
+   "184",
+   "191",
+   "196",
+   "198",
+   "217",
+   "221",
+   "222",
+   "227",
+   "229",
+   "230",
+   "233"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "parte/i",
+  "sub": "cantante",
+  "refs": [
+   "59",
+   "64",
+   "120",
+   "169",
+   "174",
+   "177",
+   "179",
+   "192"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "parte/i",
+  "sub": "degli strumenti",
+  "refs": [
+   "178-180",
+   "189",
+   "198"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "parte/i",
+  "sub": "di mezzo",
+  "refs": [
+   "170"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "parte/i",
+  "sub": "grave e acuta",
+  "refs": [
+   "31"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "parte/i",
+  "sub": "principale",
+  "refs": [
+   "108",
+   "170",
+   "192"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "parte/i",
+  "sub": "reale",
+  "refs": [
+   "148"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "parte/i",
+  "sub": "sonante",
+  "refs": [
+   "168"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "partitura",
+  "sub": null,
+  "refs": [
+   "22"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "passagallo",
+  "sub": null,
+  "refs": [
+   "26"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "pastorale",
+  "sub": null,
+  "refs": [
+   "27"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "pause",
+  "sub": null,
+  "refs": [
+   "4",
+   "16",
+   "21",
+   "23",
+   "24",
+   "46",
+   "135",
+   "150",
+   "152",
+   "155",
+   "157",
+   "177"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "pedale",
+  "sub": null,
+  "refs": [
+   "21",
+   "67",
+   "76",
+   "77"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "pianeti",
+  "sub": null,
+  "refs": [
+   "20"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "portamento di voce o d’arco",
+  "sub": null,
+  "refs": [
+   "20",
+   "179",
+   "182"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "posizione naturale delle note",
+  "sub": null,
+  "refs": [
+   "17",
+   "18"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "pratici moderni",
+  "sub": null,
+  "refs": [
+   "19",
+   "163"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "preamboli delle sospensioni",
+  "sub": null,
+  "refs": [
+   "4"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "precauzioni particolari",
+  "sub": null,
+  "refs": [
+   "18",
+   "107",
+   "120",
+   "175",
+   "180",
+   "186"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "precipizi delle cadenze",
+  "sub": null,
+  "refs": [
+   "5"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "preludio",
+  "sub": null,
+  "refs": [
+   "26"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "preparazione",
+  "sub": null,
+  "refs": [
+   "31",
+   "34",
+   "35",
+   "40",
+   "42",
+   "43",
+   "47",
+   "72"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "primo soggetto",
+  "sub": null,
+  "refs": [
+   "150"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "proporzione",
+  "sub": null,
+  "refs": [
+   "23",
+   "24",
+   "30",
+   "51",
+   "52",
+   "57",
+   "171",
+   "174",
+   "205",
+   "206",
+   "208"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "proporzione",
+  "sub": "maggiore",
+  "refs": [
+   "23",
+   "24"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "proporzione",
+  "sub": "minore",
+  "refs": [
+   "23"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "protettori",
+  "sub": null,
+  "refs": [
+   "22",
+   "34",
+   "35",
+   "190",
+   "193",
+   "195",
+   "199",
+   "221",
+   "222",
+   "227-229"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "quarta",
+  "sub": null,
+  "refs": [
+   "22",
+   "29",
+   "32-34",
+   "36",
+   "27",
+   "29",
+   "41",
+   "43",
+   "47",
+   "48",
+   "50",
+   "51",
+   "56",
+   "61-63",
+   "70",
+   "75",
+   "108-112",
+   "158",
+   "164-",
+   "167",
+   "170"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "quarta",
+  "sub": "diminuita",
+  "refs": [
+   "33-35",
+   "41"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "quarta",
+  "sub": "semplice",
+  "refs": [
+   "33-35",
+   "41",
+   "43"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "quarta",
+  "sub": "superflua",
+  "refs": [
+   "32",
+   "34",
+   "35",
+   "47-49"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "quarto soggetto",
+  "sub": null,
+  "refs": [
+   "149"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "quinta",
+  "sub": null,
+  "refs": [
+   "22",
+   "29",
+   "32",
+   "33",
+   "35",
+   "37-39",
+   "42",
+   "44",
+   "46-48",
+   "60-62",
+   "70",
+   "71",
+   "75",
+   "107-109",
+   "111",
+   "112",
+   "135",
+   "136",
+   "151-153",
+   "158",
+   "163-167",
+   "169-171",
+   "194",
+   "219"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "quinta",
+  "sub": "di grado",
+  "refs": [
+   "38"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "quinta",
+  "sub": "diminuita",
+  "refs": [
+   "34",
+   "35",
+   "39",
+   "40",
+   "41",
+   "47",
+   "49"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "quinta",
+  "sub": "semplice",
+  "refs": [
+   "34",
+   "35",
+   "37-39",
+   "41-43",
+   "39"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "quinta",
+  "sub": "superflua",
+  "refs": [
+   "40",
+   "41"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "rapporti musicali",
+  "sub": null,
+  "refs": [
+   "5",
+   "67",
+   "75",
+   "108",
+   "135",
+   "136",
+   "150",
+   "151",
+   "167"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "recitativo",
+  "sub": null,
+  "refs": [
+   "19",
+   "33",
+   "174",
+   "177",
+   "192",
+   "220"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "regolatore dei tempi",
+  "sub": null,
+  "refs": [
+   "4",
+   "24"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "replica",
+  "sub": null,
+  "refs": [
+   "20",
+   "23",
+   "32",
+   "35",
+   "57",
+   "67",
+   "108",
+   "111",
+   "112",
+   "135",
+   "136",
+   "148",
+   "149",
+   "153"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "replicazione",
+  "sub": null,
+  "refs": [
+   "17",
+   "20",
+   "32",
+   "60",
+   "73",
+   "76",
+   "107",
+   "108",
+   "110-",
+   "112",
+   "136",
+   "137",
+   "155",
+   "157"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "residuo",
+  "sub": null,
+  "refs": [
+   "21",
+   "155",
+   "209"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "retorica",
+  "sub": null,
+  "refs": [
+   "1",
+   "9",
+   "67",
+   "79",
+   "172",
+   "195",
+   "212"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ricciolo",
+  "sub": null,
+  "refs": [
+   "20"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ricercare",
+  "sub": null,
+  "refs": [
+   "5",
+   "26",
+   "62",
+   "67",
+   "68",
+   "87-112"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "rimesse",
+  "sub": null,
+  "refs": [
+   "111"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "risoluzione",
+  "sub": null,
+  "refs": [
+   "4",
+   "34",
+   "42",
+   "43",
+   "47",
+   "62",
+   "67",
+   "157",
+   "167"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "risposta",
+  "sub": null,
+  "refs": [
+   "58-60",
+   "65",
+   "67",
+   "70",
+   "76",
+   "107-112",
+   "134",
+   "135",
+   "148",
+   "149",
+   "173"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "ritornello",
+  "sub": null,
+  "refs": [
+   "23"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "rivolto",
+  "sub": null,
+  "refs": [
+   "68"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "rondò",
+  "sub": null,
+  "refs": [
+   "27"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "rovesci",
+  "sub": null,
+  "refs": [
+   "5",
+   "136"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "rovesci",
+  "sub": "falsi",
+  "refs": [
+   "68",
+   "71"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "rovesci",
+  "sub": "veri",
+  "refs": [
+   "62",
+   "68",
+   "70",
+   "71",
+   "108",
+   "109",
+   "111"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "salti",
+  "sub": null,
+  "refs": [
+   "29",
+   "45",
+   "56",
+   "57",
+   "71",
+   "153",
+   "169",
+   "171"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "sarabanda",
+  "sub": null,
+  "refs": [
+   "26",
+   "224"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "sbarra o stanghetta",
+  "sub": null,
+  "refs": [
+   "19",
+   "23"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "scala ordinaria delle note",
+  "sub": null,
+  "refs": [
+   "29"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "scienza",
+  "sub": null,
+  "refs": [
+   "1",
+   "2",
+   "9",
+   "11",
+   "30",
+   "40",
+   "51",
+   "59",
+   "60",
+   "62",
+   "78",
+   "174",
+   "175",
+   "179",
+   "180",
+   "186",
+   "189",
+   "196",
+   "200",
+   "205",
+   "206",
+   "208",
+   "209",
+   "211-216",
+   "219",
+   "220",
+   "223",
+   "228",
+   "230",
+   "231"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "scienza",
+  "sub": "armonica",
+  "refs": [
+   "78"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "scienza",
+  "sub": "musicale",
+  "refs": [
+   "208",
+   "212",
+   "213",
+   "219",
+   "220",
+   "234"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "scioli",
+  "sub": null,
+  "refs": [
+   "20",
+   "170"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "seconda",
+  "sub": null,
+  "refs": [
+   "22",
+   "29",
+   "31",
+   "32",
+   "41",
+   "43",
+   "47",
+   "50",
+   "71",
+   "75",
+   "111",
+   "136",
+   "158",
+   "167"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "seconda",
+  "sub": "maggiore",
+  "refs": [
+   "31",
+   "32",
+   "35",
+   "49"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "seconda",
+  "sub": "minore",
+  "refs": [
+   "31",
+   "32",
+   "35",
+   "37",
+   "43",
+   "49"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "seconda",
+  "sub": "superflua",
+  "refs": [
+   "31",
+   "32"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "secondo soggetto",
+  "sub": null,
+  "refs": [
+   "148-150"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "segnature o cifre",
+  "sub": null,
+  "refs": [
+   "21",
+   "22"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "segno coronale",
+  "sub": null,
+  "refs": [
+   "21"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "semitono",
+  "sub": null,
+  "refs": [
+   "2",
+   "22",
+   "28",
+   "29",
+   "49",
+   "57",
+   "58",
+   "69",
+   "111",
+   "163",
+   "164",
+   "188",
+   "197",
+   "206"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "semitono",
+  "sub": "maggiore",
+  "refs": [
+   "16-18",
+   "28",
+   "49"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "semitono",
+  "sub": "minore",
+  "refs": [
+   "16-18",
+   "28",
+   "49"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "serenata",
+  "sub": null,
+  "refs": [
+   "22"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "sesta",
+  "sub": null,
+  "refs": [
+   "22",
+   "29",
+   "35",
+   "36",
+   "40-42",
+   "44",
+   "47",
+   "48",
+   "62",
+   "63",
+   "71",
+   "73",
+   "75",
+   "111",
+   "135",
+   "136",
+   "152",
+   "153",
+   "158",
+   "167"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "sesta",
+  "sub": "maggiore",
+  "refs": [
+   "32-35",
+   "37-43",
+   "49",
+   "51"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "sesta",
+  "sub": "minore",
+  "refs": [
+   "32",
+   "34",
+   "35",
+   "37",
+   "39",
+   "41",
+   "47",
+   "49",
+   "51"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "sesta",
+  "sub": "superflua",
+  "refs": [
+   "32",
+   "34",
+   "35",
+   "41",
+   "49"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "settima",
+  "sub": null,
+  "refs": [
+   "22",
+   "29",
+   "33",
+   "38",
+   "42",
+   "47",
+   "48",
+   "50",
+   "62",
+   "63",
+   "71",
+   "73",
+   "75",
+   "111",
+   "136",
+   "158",
+   "167",
+   "211"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "settima",
+  "sub": "diminuita",
+  "refs": [
+   "34",
+   "40",
+   "42",
+   "43",
+   "49"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "settima",
+  "sub": "maggiore",
+  "refs": [
+   "32",
+   "34",
+   "35",
+   "37",
+   "39",
+   "41-43",
+   "40",
+   "51"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "settima",
+  "sub": "minore",
+  "refs": [
+   "32",
+   "35",
+   "37",
+   "40-43",
+   "49",
+   "51"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "siciliana",
+  "sub": null,
+  "refs": [
+   "23"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "significato delle parole",
+  "sub": null,
+  "refs": [
+   "3",
+   "171",
+   "172",
+   "174",
+   "220"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "sillabe lunghe e brevi",
+  "sub": null,
+  "refs": [
+   "165",
+   "214"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "sincope, sincopato",
+  "sub": null,
+  "refs": [
+   "31",
+   "39",
+   "57",
+   "72",
+   "169"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "soggetto",
+  "sub": null,
+  "refs": [
+   "31",
+   "59",
+   "60",
+   "67",
+   "73",
+   "76",
+   "87",
+   "99",
+   "107",
+   "108",
+   "112",
+   "149-151",
+   "157",
+   "170",
+   "199",
+   "220"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "soggetto",
+  "sub": "della fuga",
+  "refs": [
+   "5",
+   "76-80",
+   "108-112",
+   "119",
+   "120",
+   "134",
+   "135",
+   "136",
+   "148",
+   "196"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "soggetto",
+  "sub": "principale",
+  "refs": [
+   "62",
+   "98",
+   "108",
+   "111",
+   "148",
+   "149",
+   "151"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "solfeggio",
+  "sub": null,
+  "refs": [
+   "25",
+   "26",
+   "176",
+   "184"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "sonatore",
+  "sub": null,
+  "refs": [
+   "18",
+   "20",
+   "22",
+   "23",
+   "25",
+   "51",
+   "72",
+   "107",
+   "168",
+   "176-",
+   "179",
+   "182",
+   "183",
+   "189-191",
+   "193",
+   "196-199",
+   "206",
+   "208",
+   "212",
+   "215",
+   "219",
+   "220",
+   "222",
+   "223",
+   "227",
+   "228",
+   "232",
+   "233"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "soprano o canto",
+  "sub": null,
+  "refs": [
+   "16"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "sospensioni delle legature",
+  "sub": null,
+  "refs": [
+   "4"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "sotto voce o a mezza voce",
+  "sub": null,
+  "refs": [
+   "189"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "spartito",
+  "sub": null,
+  "refs": [
+   "171",
+   "173",
+   "177",
+   "178",
+   "220",
+   "224"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "stile",
+  "sub": null,
+  "refs": [
+   "26",
+   "50",
+   "79",
+   "168",
+   "169",
+   "176",
+   "192",
+   "196",
+   "198",
+   "217",
+   "218",
+   "222"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "stile",
+  "sub": "allegro",
+  "refs": [
+   "196"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "stile",
+  "sub": "a cappella",
+  "refs": [
+   "169"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "stile",
+  "sub": "arioso",
+  "refs": [
+   "182"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "stile",
+  "sub": "barbaro",
+  "refs": [
+   "50"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "stile",
+  "sub": "cappuccino",
+  "refs": [
+   "46"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "stile",
+  "sub": "cromatico",
+  "refs": [
+   "168"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "stile",
+  "sub": "da camera",
+  "refs": [
+   "53",
+   "68",
+   "168",
+   "174"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "stile",
+  "sub": "da chiesa",
+  "refs": [
+   "53",
+   "68",
+   "168",
+   "174"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "stile",
+  "sub": "dolce e galante",
+  "refs": [
+   "173"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "stile",
+  "sub": "ecclesiastico",
+  "refs": [
+   "224"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "stile",
+  "sub": "flebile",
+  "refs": [
+   "173"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "stile",
+  "sub": "lombardo",
+  "refs": [
+   "168"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "stile",
+  "sub": "moderno",
+  "refs": [
+   "50"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "stile",
+  "sub": "nobile",
+  "refs": [
+   "169"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "stile",
+  "sub": "nuovo",
+  "refs": [
+   "24"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "stile",
+  "sub": "palestinesco",
+  "refs": [
+   "168"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "stile",
+  "sub": "patetico",
+  "refs": [
+   "96"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "stile",
+  "sub": "puro",
+  "refs": [
+   "182"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "stile",
+  "sub": "rubato",
+  "refs": [
+   "183",
+   "184"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "stile",
+  "sub": "rustico",
+  "refs": [
+   "173"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "stile",
+  "sub": "teatrale",
+  "refs": [
+   "53",
+   "68",
+   "168",
+   "174",
+   "224"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "stretto",
+  "sub": null,
+  "refs": [
+   "76",
+   "135"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "tasto solo",
+  "sub": null,
+  "refs": [
+   "21",
+   "76",
+   "194",
+   "168",
+   "191"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "tempo",
+  "sub": null,
+  "refs": [
+   "19",
+   "21",
+   "23",
+   "33",
+   "34"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "tempo",
+  "sub": "alla breve o a cappella",
+  "refs": [
+   "20",
+   "23",
+   "39",
+   "46",
+   "56",
+   "87",
+   "150",
+   "152",
+   "168"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "tempo",
+  "sub": "ordinario",
+  "refs": [
+   "15",
+   "16",
+   "23-25",
+   "39",
+   "46",
+   "56",
+   "150",
+   "152"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "tenore",
+  "sub": null,
+  "refs": [
+   "16",
+   "59",
+   "120",
+   "170"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "tenuta",
+  "sub": null,
+  "refs": [
+   "21",
+   "76",
+   "77"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "teologia della musica",
+  "sub": null,
+  "refs": [
+   "87"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "terza",
+  "sub": null,
+  "refs": [
+   "22",
+   "29",
+   "32",
+   "33",
+   "36",
+   "44",
+   "63",
+   "69",
+   "71",
+   "75",
+   "107",
+   "111",
+   "135",
+   "152",
+   "158",
+   "165-167",
+   "181",
+   "194"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "terza",
+  "sub": "diminuita",
+  "refs": [
+   "33",
+   "40",
+   "49"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "terza",
+  "sub": "maggiore",
+  "refs": [
+   "49"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "terza",
+  "sub": "minore",
+  "refs": [
+   "49"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "terzo soggetto",
+  "sub": null,
+  "refs": [
+   "149"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "tiorba",
+  "sub": null,
+  "refs": [
+   "21"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "tono o modo",
+  "sub": null,
+  "refs": [
+   "4",
+   "5",
+   "16-19",
+   "28",
+   "29",
+   "34",
+   "35",
+   "42",
+   "43",
+   "49",
+   "51",
+   "57",
+   "58",
+   "60",
+   "61",
+   "67-71",
+   "73-75",
+   "80",
+   "107-",
+   "112",
+   "135",
+   "136",
+   "149",
+   "151",
+   "152",
+   "163-168",
+   "170",
+   "177",
+   "180",
+   "181",
+   "187",
+   "188",
+   "197",
+   "205-207",
+   "210",
+   "213",
+   "220",
+   "223",
+   "232"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "tono o modo",
+  "sub": "autentico",
+  "refs": [
+   "164",
+   "166"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "tono o modo",
+  "sub": "plagale",
+  "refs": [
+   "75",
+   "164",
+   "167"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "toni corali",
+  "sub": null,
+  "refs": [
+   "166"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "trescone",
+  "sub": null,
+  "refs": [
+   "26",
+   "173"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "trillo",
+  "sub": null,
+  "refs": [
+   "20",
+   "22",
+   "182",
+   "227",
+   "233"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "triplicazioni",
+  "sub": null,
+  "refs": [
+   "29"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "tromba",
+  "sub": null,
+  "refs": [
+   "16",
+   "173",
+   "174",
+   "183",
+   "190",
+   "207",
+   "208"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "uditori",
+  "sub": null,
+  "refs": [
+   "25",
+   "29",
+   "31",
+   "32",
+   "40",
+   "41",
+   "59-61",
+   "64",
+   "65",
+   "108",
+   "120",
+   "150",
+   "168",
+   "169",
+   "171",
+   "172",
+   "179",
+   "184",
+   "196",
+   "197",
+   "199",
+   "201",
+   "219",
+   "224",
+   "225"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "unisono",
+  "sub": null,
+  "refs": [
+   "22",
+   "29-31",
+   "37",
+   "42",
+   "46",
+   "49",
+   "62",
+   "108",
+   "111",
+   "112",
+   "153",
+   "158",
+   "161",
+   "168",
+   "169",
+   "171",
+   "172",
+   "182",
+   "190",
+   "220"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "versetti del coro",
+  "sub": null,
+  "refs": [
+   "26",
+   "59",
+   "60",
+   "166",
+   "215",
+   "224"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "violino",
+  "sub": null,
+  "refs": [
+   "16",
+   "25",
+   "64",
+   "107",
+   "148-150",
+   "153",
+   "176-179",
+   "209-211",
+   "217",
+   "220",
+   "227"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "violoncello",
+  "sub": null,
+  "refs": [
+   "25",
+   "248",
+   "177",
+   "179",
+   "220"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "virtuoso",
+  "sub": null,
+  "refs": [
+   "21",
+   "26",
+   "27",
+   "46",
+   "64",
+   "66",
+   "79",
+   "110",
+   "132",
+   "168",
+   "180",
+   "181",
+   "183",
+   "186",
+   "190",
+   "192-200",
+   "210",
+   "221-",
+   "228"
+  ],
+  "italic": false
+ },
+ {
+  "entry": "voce/i",
+  "sub": null,
+  "refs": [
+   "20-23",
+   "25",
+   "26",
+   "28",
+   "37",
+   "39",
+   "46",
+   "48-50",
+   "60",
+   "64",
+   "78",
+   "160-162",
+   "169-176",
+   "179",
+   "182-184",
+   "188",
+   "189",
+   "191",
+   "197",
+   "198",
+   "214",
+   "224",
+   "227",
+   "233"
+  ],
+  "italic": false
+ }
+]

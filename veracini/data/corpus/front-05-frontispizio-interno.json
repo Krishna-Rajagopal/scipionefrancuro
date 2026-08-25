@@ -1,0 +1,120 @@
+{
+ "id": "front-05-frontispizio-interno",
+ "title": "Il Trionfo della Pratica Musicale (frontispizio)",
+ "part": "front",
+ "units": [
+  {
+   "id": "front-05-frontispizio-interno.u001",
+   "type": "heading",
+   "it": "Il Trionfo",
+   "pdf_page": 38,
+   "edition_page": "7"
+  },
+  {
+   "id": "front-05-frontispizio-interno.u002",
+   "type": "heading",
+   "it": "della Pratica Musicale",
+   "pdf_page": 38,
+   "edition_page": "7"
+  },
+  {
+   "id": "front-05-frontispizio-interno.u003",
+   "type": "heading",
+   "it": "o sia",
+   "pdf_page": 38,
+   "edition_page": "7"
+  },
+  {
+   "id": "front-05-frontispizio-interno.u004",
+   "type": "heading",
+   "it": "Il Maestro",
+   "pdf_page": 38,
+   "edition_page": "7"
+  },
+  {
+   "id": "front-05-frontispizio-interno.u005",
+   "type": "heading",
+   "it": "dell’arte scientifica",
+   "pdf_page": 38,
+   "edition_page": "7"
+  },
+  {
+   "id": "front-05-frontispizio-interno.u006",
+   "type": "heading",
+   "it": "dal quale imparasi non solo",
+   "pdf_page": 38,
+   "edition_page": "7"
+  },
+  {
+   "id": "front-05-frontispizio-interno.u007",
+   "type": "heading",
+   "it": "Il Contrappunto",
+   "pdf_page": 38,
+   "edition_page": "7"
+  },
+  {
+   "id": "front-05-frontispizio-interno.u008",
+   "type": "heading",
+   "it": "ma (quel che più importa)",
+   "pdf_page": 38,
+   "edition_page": "7"
+  },
+  {
+   "id": "front-05-frontispizio-interno.u009",
+   "type": "heading",
+   "it": "insegna ancora con nuovo e facile metodo",
+   "pdf_page": 38,
+   "edition_page": "7"
+  },
+  {
+   "id": "front-05-frontispizio-interno.u010",
+   "type": "heading",
+   "it": "l’ordine vero di comporre",
+   "pdf_page": 38,
+   "edition_page": "7"
+  },
+  {
+   "id": "front-05-frontispizio-interno.u011",
+   "type": "heading",
+   "it": "in Musica",
+   "pdf_page": 38,
+   "edition_page": "7"
+  },
+  {
+   "id": "front-05-frontispizio-interno.u012",
+   "type": "heading",
+   "it": "Studio",
+   "pdf_page": 38,
+   "edition_page": "7"
+  },
+  {
+   "id": "front-05-frontispizio-interno.u013",
+   "type": "heading",
+   "it": "di",
+   "pdf_page": 38,
+   "edition_page": "7"
+  },
+  {
+   "id": "front-05-frontispizio-interno.u014",
+   "type": "heading",
+   "it": "Francesco M.aVeracino",
+   "pdf_page": 38,
+   "edition_page": "7"
+  },
+  {
+   "id": "front-05-frontispizio-interno.u015",
+   "type": "heading",
+   "it": "Opera III",
+   "pdf_page": 38,
+   "edition_page": "7"
+  },
+  {
+   "id": "front-05-frontispizio-interno.u016",
+   "type": "heading",
+   "it": "Parte Prima",
+   "pdf_page": 38,
+   "edition_page": "7"
+  }
+ ],
+ "footnotes": []
+}

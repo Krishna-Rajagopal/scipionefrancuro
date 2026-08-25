@@ -1,0 +1,2203 @@
+{
+ "id": "parte2-c11-minerva",
+ "units": {
+  "parte2-c11-minerva.u001": {
+   "en": "MINERVA",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Minerva — Wisdom, not one of Ausonius's nine Muses — presides over Parte Seconda, the satirical Cronichetta (Little Chronicle). Veracini adds her beyond the Parnassian ten (nine Muses plus Apollo) so that judgment itself narrates music's adventures, death, burial, and resurrection."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u002": {
+   "en": "Little Chronicle",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Cronichetta, a diminutive of cronica: not a history textbook but a 'little chronicle' of musical adventures, in the mock-annalistic register that will mix Scripture, fable, and autobiography. The Proem already promised 'a little Musical Chronicle' under Minerva's name."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u003": {
+   "en": "or",
+   "notes": []
+  },
+  "parte2-c11-minerva.u004": {
+   "en": "Musical Memoirs.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u005": {
+   "en": "A most important discourse,",
+   "notes": []
+  },
+  "parte2-c11-minerva.u006": {
+   "en": "the reading of which ought not",
+   "notes": []
+  },
+  "parte2-c11-minerva.u007": {
+   "en": "to be neglected by whoever",
+   "notes": []
+  },
+  "parte2-c11-minerva.u008": {
+   "en": "studies music",
+   "notes": []
+  },
+  "parte2-c11-minerva.u009": {
+   "en": "We have judged it, if not altogether useful, at least pleasant, to give some brief notice of the musical adventures and to relate in what manner so beautiful a science and art, after having lived a long time, was thereafter dead, buried, and put into oblivion, and then, a little before our own days, resurrected, and now is enjoying a life more glorious and more joyful than ever.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Hill notes that the Cronichetta uses Greek and Christian myths to prove points and 'stops short of discussing, directly, \"modern\" music'; the resurrection-plot is the frame for a satirical history, not a systematic chronology.",
+     "source": "Hill, p. 59"
+    }
+   ]
+  },
+  "parte2-c11-minerva.u010": {
+   "en": "It is read that Jubal, attending to the beating of the hammers upon the anvil of Tubal his brother (a smith by trade), began to give the time and the diversity of the tones (modes) to music: for which reason it is no marvel if, the said tones being called sons of iron and of fire, they have afterwards been fathers of discords, of disagreements, and of opinions so diverse among the followers of the art.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Jubal (Genesis 4:21, 'father of all such as handle the harp and organ') times Tubal's hammer-blows: a biblical transposition of the Pythagorean forge-legend. The tones (tuoni), 'sons of iron and of fire', beget discord by pedigree — a chronicle joke that already announces the treatise's anti-speculative moral."
+    },
+    {
+     "type": "musical",
+     "text": "Tuono at first use in this chapter is the mode (and, by the forge-pun, thunder). Later in the Pythagoras paragraph the same word will mean the interval of a whole tone: context decides."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u011": {
+   "en": "The song that from Jubal took its course in the world was so applauded that he merited to be called father of the singers; and so fair a delight continuing the career it had undertaken that, now growing, now maintaining itself, and now at times diminishing, it has at last arrived where we shall understand.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u012": {
+   "en": "Even in the Universal Flood music was respected, since in the ark, by the highest providence ordered and made by Noè, the human race was saved in him and in his family, the species of the beasts, and with them music was preserved in the person of Cam,[^1] who taught Mesraimo his son to sing. The flood having ceased and increase having begun again in the procreation of men, Cam and Mefraimo went about singing little songs through Egypt, in order to propagate the art of song (such as it was) to their descendants.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Music rides out the Flood in Cam (Ham) and is taught to Mesraim (Mizraim, eponym of Egypt): a sacred genealogy that lands the art in the land of Mercury's testudo. The shift Mesraimo / Mefraimo is Veracini's own; both forms are kept."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u013": {
+   "en": "Mercury, who delighted himself among the Egyptians, formed an instrument of four strings whose sounds intoned Do, Re, Mi, Fa and called it testudo, in reverence of the four paws with which, with all wisdom, the tortoises move, little creatures not to be despised, nay most caressable on Friday and Saturday,[^2] loved by Mercury on the occasion of feeding upon them at any time whatsoever. This Mercurial tortoise, having passed from Egypt into the hands of the Greeks (wise cultivators, augmenters and refiners not only of the sciences and of the arts already found, but inventors besides of many more), merited the attention of those magnanimous intellects. The said tortoise having therefore been examined by Pythagoras, he philosophized the reason of the sound, whence he set himself to make a new instrument and named it cithara (cetra). Such an instrument was formed with the capacity of a greater distribution of strings, in order to fill those sounding degrees which, between one string and another, were wanting to the tortoise. The same strings having then been tuned degree by degree by Pythagoras, and the tips of the nails of the hands gently applied to them, he heard (among the other sounds) his ears struck more than ever by the sweet perfection of the diapason and, figuring that she was the portrait in little of the first of the said strings, he added others up to the number of fifteen or sixteen, thinner in degraded proportion. After this, having tuned them according to what the perfection of his hearing dictated to him, he drew from each of them the diapason-above corresponding to the series of the first eight strings, with his very great pleasure and contentment. And much more he knew how to philosophize, since, besides the consonant and the dissonant, he found the true place of the tones and of the semitones, both natural and accidental, and formed in Greek characters the diesis and the b molle, calling the former lemma and the latter mennon. That greatest philosopher, in tuning his cithara, employed the judgment given him by the assessor of music called Messer Orecchio Testa Fresca and, although his school was most studious of all that can fall under the force of the proportions of number, he renounced arithmetical reflections and made use only of so much as was approved to him by the hearing.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The sacred-profane origin myth of the Cronichetta: Mercury's four-string testudo (tortoise-lyre), Guidonian syllables anachronistically sung upon it, Pythagoras expanding it to the fifteen-string cithara — and then, against all Pythagorean fame, tuning by ear. Messer Orecchio Testa Fresca ('Messer Ear Fresh-Head') is the Ear as music's assessor, the unfevered judge; the arch-number-mystic is rewritten as a proto-empiricist who renounces arithmetic, geometry, algebra, and cabala."
+    },
+    {
+     "type": "musical",
+     "text": "Diapason is the octave; the 'portrait in little' of the first string is the octave-replica. Lemma and mennon are Veracini's Greek labels for the diesis (sharp) and the b molle (flat). Tuoni e semituoni here are the intervals of tone and semitone, natural and accidental — not the modes of the Jubal paragraph."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u014": {
+   "en": "It is a fruit of the divine omnipotence to have disposed all things «in mensura numero et pondere»[^3] which, if it were not so, everything would return to chaos, to confusion. Yet it is found that among the knowledges she grants to humankind she has reserved to her eternal mind the inscrutability of a very great number of things, among which it is to our purpose to say that it has never been possible, either to the arithmeticians or to the geometers, either according to nature or according to art, to find the spherical round, the square in the circle, the line equal to the side, the longitude of the sea, nor perpetual motion, etc. And the same impossibility would always have been met with in music if Pythagoras had not renounced the artificial measures inserted in arithmetic, in geometry, in algebra, and in cabala, instead of seeking in the natural sounding measures inserted from the beginning in music «a Patre luminum».[^4]",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Number is granted as God's ordering of creation (Wisdom 11:20) — then immediately demoted: quadrature of the circle, the longitude of the sea, perpetual motion, and musical measure alike are closed to arithmetic. The sounding measures were placed in music 'from the Father of lights' (James 1:17). The same four 'terrestrial mistresses' (arithmetic, geometry, algebra, cabala) were refused by Madama la Musica in the monochord article of Chapter II."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u015": {
+   "en": "And who shall ever be able to doubt that music has descended to us from on high? God says it in the Sacred Scriptures, to Giob: «Quis enarrabit coelorum rationem, et concentum coeli quis dormire faciet?»[^5]",
+   "notes": []
+  },
+  "parte2-c11-minerva.u016": {
+   "en": "Aristoxenus, ancient and wise musician and philosopher, who has written learnedly in music, says that the judgment of the musical intervals belongs to two things: to the hearing and to the intellect. The hearing judges of their magnitude and the intellect contemplates their force. As to the hearing, the judgment that Messer Orecchio furnishes is enough; but to contemplate the force of the intervals it is necessary to make observation of those things which, in a hearing of music, move the senses, which for the most part consist in expression and in taste. These two things are most difficult to be learned by whoever has not a disposition from Mother Nature, small and well-tuned ears, and who does not go seeking extravagances.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Aristoxenus is the empiricist patron of the whole treatise: interval-judgment belongs to ear and intellect together, not to number. 'Messer Orecchio' here is the same Ear-assessor of the Pythagoras tale, now shortened. Expression and taste cannot be taught — the same limit announced in Chapter II."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u017": {
+   "en": "Now in the case in which we here find ourselves, it is seen that nature created secretly the pleasing or displeasing differences between the consonant and the dissonant. It is granted that arithmetic measured what she could not create, but she measured the already created: which computation serves composers and musical players nothing to know, being for them a useless science because very different from harmonico-sonorous practice.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u018": {
+   "en": "There follow the names that Pythagoras gave to the strings of his cithara. We would not wish to transcribe them, first, because the books are full of them, and then for fear of frightening the children, if ever they should hear them pronounced; but to satisfy whoever might have the useless curiosity of hearing their sound in the Greek tongue, we register them to a thread and to a sign:",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "The mock apology — books already full, children might be frightened — is the chronicle's shrug at inherited Greek lore: he will copy the fifteen names 'to a thread and to a sign' (per filo e per segno, to the last particular) as useless curiosity, not as working theory."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u019": {
+   "en": "1. Proslambanomenos. Idest assumpta, addita, acquisita. Alamire.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "The fifteen Greek string-names of the Greater Perfect System, each paired with a Latin or Italian gloss (Veracini's, often folk-etymological) and a Guidonian compound (Alamire = A, Bemi = B, Csolfaut = C, Delasolre = D, Elami = E, Ffaut = F, Gsolreut = G, Befa = B flat). Latin glosses stay in Latin; the Italian ones are translated as he gives them, not corrected."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u020": {
+   "en": "2. Hypate hypaton. Following of the principal ones. Bemi.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u021": {
+   "en": "3. Parhypate hypaton. Following of the principal ones. Csolfaut.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u022": {
+   "en": "4. Licanos hypaton. Disjunct from the principal ones. Delasolre.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u023": {
+   "en": "5. Hypatemeson. Principal of the middle ones. Elami.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u024": {
+   "en": "6. Parhypatemeson, Next to the first of the middle ones. Ffaut.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u025": {
+   "en": "7. Lycanosmeson. Disjunct of the middle ones. Gsolreut.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u026": {
+   "en": "8. Mese. Middle. Alamire.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u027": {
+   "en": "9. Paramese. Next of the middle ones. Befa.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u028": {
+   "en": "10. Tritediezeugmenon. Third of the disjuncts. Csolfaut.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u029": {
+   "en": "11. Paranete diezeugmenon. Beside the last of the disjuncts. Delasolre.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u030": {
+   "en": "12. Netediezeugmenon. Extreme of the disjuncts. Elami.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u031": {
+   "en": "13. Trite hyperboleon. Third of the excellent ones. Ffaut.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u032": {
+   "en": "14. Paranetehyperboleon. Next of the excellent ones. Gsolreut.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u033": {
+   "en": "15. Netehyperboleon. Most acute, or else extreme of the excellent ones. Alamire.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u034": {
+   "en": "With Pythagoras's practice of the cithara, and with the help of geometry, other various instruments were invented, the use of which gave occasion to new opinions concerning the formation of the tones. Many authors wrote upon such thundering matter,[^6] but with the utmost discrepancy, and they agreed in nothing else than in appropriating to the tones the names of the peoples who practised them, solely to distinguish them. Names according to the ancients",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Materia tonitruante: 'thundering matter' — the live pun on tuono as both mode and thunder, already heard as 'the thundering law' in Chapter I. Zanotelli's footnote gives the sonorous sense; the joke is that theorists have been making a noise like thunder over the names of the tones."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u035": {
+   "en": "Names according to us",
+   "notes": []
+  },
+  "parte2-c11-minerva.u036": {
+   "en": "Characters of the aforesaid strings",
+   "notes": []
+  },
+  "parte2-c11-minerva.u037": {
+   "en": "1. Dorian or Doric",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The modal-ethos table of the effetti meravigliosi tradition: fifteen named Greek tones, each given a Guidonian final ('names according to us') and a character ('characters of the strings'). The correspondences are popular-chronicle, not Aristoxenian science; several names repeat (Misolydian / Mixolydian) on different degrees. Ethos epithets are translated as he gives them."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u038": {
+   "en": "Csolfaut",
+   "notes": []
+  },
+  "parte2-c11-minerva.u039": {
+   "en": "Tractable and useful for living well",
+   "notes": []
+  },
+  "parte2-c11-minerva.u040": {
+   "en": "2. Hypodorian or Hypodoric",
+   "notes": []
+  },
+  "parte2-c11-minerva.u041": {
+   "en": "Csolfaut minor third",
+   "notes": []
+  },
+  "parte2-c11-minerva.u042": {
+   "en": "Delicate and affectionate",
+   "notes": []
+  },
+  "parte2-c11-minerva.u043": {
+   "en": "3. Phrygian",
+   "notes": []
+  },
+  "parte2-c11-minerva.u044": {
+   "en": "Delasolre",
+   "notes": []
+  },
+  "parte2-c11-minerva.u045": {
+   "en": "Noble and affable",
+   "notes": []
+  },
+  "parte2-c11-minerva.u046": {
+   "en": "4. Hypophrygian",
+   "notes": []
+  },
+  "parte2-c11-minerva.u047": {
+   "en": "Delasolre major third",
+   "notes": []
+  },
+  "parte2-c11-minerva.u048": {
+   "en": "Encouraging and warlike",
+   "notes": []
+  },
+  "parte2-c11-minerva.u049": {
+   "en": "5. Lydian",
+   "notes": []
+  },
+  "parte2-c11-minerva.u050": {
+   "en": "Elami",
+   "notes": []
+  },
+  "parte2-c11-minerva.u051": {
+   "en": "Modest and flattering",
+   "notes": []
+  },
+  "parte2-c11-minerva.u052": {
+   "en": "6. Hypolydian",
+   "notes": []
+  },
+  "parte2-c11-minerva.u053": {
+   "en": "Elami major third",
+   "notes": []
+  },
+  "parte2-c11-minerva.u054": {
+   "en": "Strong and resentful",
+   "notes": []
+  },
+  "parte2-c11-minerva.u055": {
+   "en": "7. Hypermixolydian",
+   "notes": []
+  },
+  "parte2-c11-minerva.u056": {
+   "en": "Elafa",
+   "notes": []
+  },
+  "parte2-c11-minerva.u057": {
+   "en": "Particular and most pleasing",
+   "notes": []
+  },
+  "parte2-c11-minerva.u058": {
+   "en": "8. Misolydian",
+   "notes": []
+  },
+  "parte2-c11-minerva.u059": {
+   "en": "Ffaut",
+   "notes": []
+  },
+  "parte2-c11-minerva.u060": {
+   "en": "Amorous and pastoral",
+   "notes": []
+  },
+  "parte2-c11-minerva.u061": {
+   "en": "9. Hypomisolydian",
+   "notes": []
+  },
+  "parte2-c11-minerva.u062": {
+   "en": "Ffaut minor third",
+   "notes": []
+  },
+  "parte2-c11-minerva.u063": {
+   "en": "Tender and cordial",
+   "notes": []
+  },
+  "parte2-c11-minerva.u064": {
+   "en": "10. Aeolian",
+   "notes": []
+  },
+  "parte2-c11-minerva.u065": {
+   "en": "Gsolreut",
+   "notes": []
+  },
+  "parte2-c11-minerva.u066": {
+   "en": "Vigorous and woodland",
+   "notes": []
+  },
+  "parte2-c11-minerva.u067": {
+   "en": "11. Hypoaeolian",
+   "notes": []
+  },
+  "parte2-c11-minerva.u068": {
+   "en": "Gsolreut minor third",
+   "notes": []
+  },
+  "parte2-c11-minerva.u069": {
+   "en": "Grave and amorous",
+   "notes": []
+  },
+  "parte2-c11-minerva.u070": {
+   "en": "12. Ionian",
+   "notes": []
+  },
+  "parte2-c11-minerva.u071": {
+   "en": "Alamirè",
+   "notes": []
+  },
+  "parte2-c11-minerva.u072": {
+   "en": "Sweet and compassionate",
+   "notes": []
+  },
+  "parte2-c11-minerva.u073": {
+   "en": "13. Hypoionian",
+   "notes": []
+  },
+  "parte2-c11-minerva.u074": {
+   "en": "Alamirè major third",
+   "notes": []
+  },
+  "parte2-c11-minerva.u075": {
+   "en": "Cheerful and joyous",
+   "notes": []
+  },
+  "parte2-c11-minerva.u076": {
+   "en": "14. Mixolydian",
+   "notes": []
+  },
+  "parte2-c11-minerva.u077": {
+   "en": "Bemi",
+   "notes": []
+  },
+  "parte2-c11-minerva.u078": {
+   "en": "Mournful and acute",
+   "notes": []
+  },
+  "parte2-c11-minerva.u079": {
+   "en": "15. Hypomixolydian",
+   "notes": []
+  },
+  "parte2-c11-minerva.u080": {
+   "en": "Befa",
+   "notes": []
+  },
+  "parte2-c11-minerva.u081": {
+   "en": "Grandiose and awakening",
+   "notes": []
+  },
+  "parte2-c11-minerva.u082": {
+   "en": "Here are registered the effects that music produced by the use of the said tones,",
+   "notes": []
+  },
+  "parte2-c11-minerva.u083": {
+   "en": "according as is gathered from the Sacred Scriptures, from the histories, and from the fables.[^7]",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The catalogue of music's marvelous effects (pp. 207–210) transmits the effetti meravigliosi tradition — Scripture, history, and fable piled as proofs of the tones' power. Zanotelli traces the block almost literally to Steffani; Veracini will puncture it when he concedes that modern music cannot make a spider come out of a hole."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u084": {
+   "en": "The psalmist sings to the sound of his cithara: «Beatus vir qui scit iubilationem»[^8]",
+   "notes": []
+  },
+  "parte2-c11-minerva.u085": {
+   "en": "When Saulle was tormented by the evil spirit, Davidde came with his cithara and Saulle was healed.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u086": {
+   "en": "When the prophet Michea was called by king Acabbo [Achab], who wished to know the issue of the battle he intended to give, the prophet commanded that a musical instrument be played, and at that sound he was occupied by the Spirit of God and prophesied.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u087": {
+   "en": "When Eliseo wished to prepare himself to prophesy, he had a musician called, in order to raise himself by the force of song to receive the celestial orders.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u088": {
+   "en": "Empedocles of Agrigentum, with a song, calmed the mind of a young man who, furious, was running with sword in hand to do violence to a guest believed his enemy.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u089": {
+   "en": "Pythagoras, seeing a young man who, full of wine and of wrath, was running, as if beside himself, to set fire out of jealousy to the house of his beloved, commanded a female player of the trumpet to sound with a measure of spondees, and by such means reduced the young man to an entire soundness of mind.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u090": {
+   "en": "Clinia the Pythagorean philosopher,[^9] a man extremely choleric, when he felt himself suddenly kindled with wrath, tuned the cithara and played. Asked why he did so, he answered: «For medicine of the soul».",
+   "notes": []
+  },
+  "parte2-c11-minerva.u091": {
+   "en": "The Athenians had promulgated a law by which whoever had spoken of the recovery of Salamis was condemned to death. Solon assembled the people and, singing with an elegy, moved by it the minds of his fellow-citizens to remove the law and to seek to retake the island by force of arms.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u092": {
+   "en": "Theodoric, king of the Goths, wrote to Boethius to send him a player of the cithara, to mitigate by the sweetness of the sound the ferocity of the hearts of the gentiles.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u093": {
+   "en": "The ancient Candiots[^10] were incited to battle by the sound of citharas and of other instruments.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u094": {
+   "en": "Terpander, by song, quelled a rising in the city of Sparta.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u095": {
+   "en": "Aristoxenus the philosopher, after having disputed with himself, said that, our souls being perfectly created, they cannot be without the utmost proportion, declaring that the soul is a harmony.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u096": {
+   "en": "So great is the force of good music that the supreme Aristotle teaches whoever is sorrowful to use it to diminish the pain, and whoever is cheerful to use it likewise to increase to himself the cheerfulness.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u097": {
+   "en": "Zenocrate[^11] freed the furious with the organ.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u098": {
+   "en": "Taleta of Candia[^12] freed Sparta from the plague with music.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u099": {
+   "en": "Theophrastus assures us that the hearing of music is a most efficacious remedy for healing from the bites of a certain sort of vipers.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u100": {
+   "en": "Ismenia the Theban[^13] healed sciatica with flutes. Among the Hyperboreans this remedy is experienced as contrary, and because with the blowing of the flutes the flatuses increase in the Lipponesi[^14] and sciatica comes to whoever of them has never had it.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "The Hyperborean-Lapp coda is Veracini's own rude sequel to the Ismenias anecdote: flute-breath begets flato (wind), and the northerners catch sciatica they never had. Lipponesi (Lapps) is his form, explained in Zanotelli's note."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u101": {
+   "en": "It is narrated that Alexander the Great was not incited to make war unless he had first heard the song of Timoteo[^15] or the sound of the trumpet of Pitoclide.[^16] But vice versa, then, how many of his soldiers who, finding themselves facing the enemy, near to making war, will have trembled or will have fled from fear upon hearing the tarantara[^17] of that same trumpet that encouraged to the fight Alexander son of Philip? «At tuba terribili sonitu tarantara dixit».[^18]",
+   "notes": []
+  },
+  "parte2-c11-minerva.u102": {
+   "en": "Did not St. Ambrose perhaps command that music be employed in the churches, to excite by its activity the human mind to religious devotion?",
+   "notes": []
+  },
+  "parte2-c11-minerva.u103": {
+   "en": "Does not St. Augustine perhaps teach, by his just and learned saying, that: «Musica est scientia bene modulandi, bene quidem idest artificiose, aut bene idest honeste».[^19]",
+   "notes": []
+  },
+  "parte2-c11-minerva.u104": {
+   "en": "Did not Amphion perhaps know, by his music, how to draw the stones to himself, and then make them join in such a form that of them the walls of Thebes remained built?",
+   "notes": []
+  },
+  "parte2-c11-minerva.u105": {
+   "en": "Did not Orpheus perhaps know, by the sound of his lyre and by song, how to move Proserpina to compassion, to draw Euridice out of Hell?",
+   "notes": []
+  },
+  "parte2-c11-minerva.u106": {
+   "en": "Did not Mercury perhaps, by the sound of his cannamella [cennamella], know how to make Argo[^20] fall asleep, for all that he had a hundred eyes and one eye?",
+   "notes": []
+  },
+  "parte2-c11-minerva.u107": {
+   "en": "Did not Marsia perhaps know, by the sound of his bagpipe, how to move so the wrath of Apollo that he was flayed by him? If all those who make one rage with music had to be flayed, it would be the fortune of the Anthropophagi.[^21]",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Marsyas flayed for the aulos (here a bagpipe, piva) is the stock emblem of musical hybris; Veracini turns it on every musician who infuriates the listener — a windfall for man-eaters. The rhetorical run of 'Non seppe forse…' (Did not… perhaps know) is kept as the chronicle's mock-litany of proofs."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u108": {
+   "en": "Did not Arion perhaps know, by the sound of his cithara, how to allure the dolphins so that, having cast himself into the sea, he was taken by one of them upon its back and carried to safety upon the shore? — to the beard of the sailors who wished to kill him to make prey of his riches.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u109": {
+   "en": "Did not the betrayed Boccarossa[^22] perhaps know, by the true (verace) sound of his violin, how to harden the air in such a manner that he was by her prodigiously carried alive from the height of forty feet down to the ground, with extreme shame of the plotters against his life?[^23] whence he let them know:",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Boccarossa is Veracini's self-mask for the Dresden window-jump of 13 August 1722. Mattheson reported a delirious fall; Cramer later blamed a humiliation engineered by Pisendel. Veracini recasts the forty-foot descent as survival of a murder-plot, the air itself hardening under the 'true (verace)' sound of his violin — a pun on Verace/Veracini. The manuscript note 'May Dresden instruct' is Zanotelli's [^23].",
+     "source": "Hill, pp. 24–26"
+    }
+   ]
+  },
+  "parte2-c11-minerva.u110": {
+   "en": "That the citaredo is not yet dead,",
+   "notes": []
+  },
+  "parte2-c11-minerva.u111": {
+   "en": "but eats, drinks, and sleeps, and wears clothes.[^24]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Citaredo (citharist) is the mask's professional title. The couplet paraphrases Dante, Inferno XXXIII.140–141 (Branca Doria, who 'eats and drinks and sleeps and wears clothes' though dead), as Zanotelli notes, via Marino; Veracini claims the living body against those who plotted him into a grave."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u112": {
+   "en": "It is found written besides that Alexander the Physician healed lunatics by the sound of the lyre. Another author confirms that lunatics may be healed by sympathy, by the sound of many lyres played together. But we think that he meant to say, by the sound of pounds sterling, or better to say guineas, and that he who is to be cured of the lunatic disease become the proprietor of them. In such a guise we accommodate ourselves almost almost to believe that such a musical miracle might have faculty not only over lunatics, but also over the malady of the destitute, of which disease music abounds, and by mischance it falls most often to play such a part to those who (to their worse) have studied to the point of losing their health and who, in the public's judgment, far surpass the others in knowledge. One of these most celebrated subjects (by reason of others' envy), having remained unjustly deprived of patrons who might gladden him with the sound of the golden lyre-chord,[^25] sang thus:",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "The lyre/lira pun (instrument and gold coin) turns the therapeutic catalogue into a begging-bowl. Hill reads the 'golden-Lyre lament' that follows — the man of knowledge stripped of patrons by envy — as the continuation of the Boccarossa fantasy, shifting 'from ironic humor to almost paranoid' self-portrait.",
+     "source": "Hill, pp. 26–27"
+    }
+   ]
+  },
+  "parte2-c11-minerva.u113": {
+   "en": "All the liberal arts",
+   "notes": []
+  },
+  "parte2-c11-minerva.u114": {
+   "en": "Are arts of my boots",
+   "notes": []
+  },
+  "parte2-c11-minerva.u115": {
+   "en": "The fairest profession",
+   "notes": []
+  },
+  "parte2-c11-minerva.u116": {
+   "en": "Is then that of the sluggard[^26]",
+   "notes": []
+  },
+  "parte2-c11-minerva.u117": {
+   "en": "Wherefore he bade farewell to his Muse and, living tranquilly in full liberty, with the residue of his hard-won gains, put dots and a stroke[^27] through music, to let that brute insensate beast Fortune know that he holds her (as may well be believed) in his bosom, together with those ugly figures, to the malignant designs of which she has so many times consented in damaging those who can boast of having always lived with extreme integrity, in despite of her most perverse knaveries.[^28]",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "The self-cancelling of music ('dots and a stroke', as one strikes an account) and the scorn of Fortune's knaveries continue the Boccarossa page, shifting, as Hill notes, from ironic humor toward the injured philosopher deprived of patrons by envy.",
+     "source": "Hill, pp. 26–27"
+    }
+   ]
+  },
+  "parte2-c11-minerva.u118": {
+   "en": "But, of your courtesy, let us not complain of that (now bald and now ill-combed) accursed witch! since there is not found in the world whoever has yet reached the summit of knowledge so far as Socrates, prince of the philosophers and father of moral virtue! Who, although he had learned from the foundations all the sciences and was judged by the oracle of Apollo the wisest, more than all the others, marvelled within himself and protested publicly that he still knew nothing, saying: «Hoc unum scio me nihil scire».[^29] And yet if we shall consider his lot we shall see that even in the rigours of winter he walked without shoes and without cloak, living in poverty, with a wife whom, although of intolerable spirit, he suffered patiently, considering her a beast, and, finally, we shall see that, through envy of so much virtue of his, he was calumniated wrongly and against the laws condemned to end his life untimely by poison.[^30] He would have a not small vengeance upon his enemies and a great but useless consolation if he saw and heard the most great honours that the world does him, since after he passed to the other life one hears said everywhere Socrates, one reads in all the books Socrates, one sees in every place medals of bronzes, bas-reliefs in the marbles and in the cameos with the effigy of Socrates: seals in topazes, emeralds and other gems, in which is sculpted Socrates, statues and other magnificent honours in which is descried in relief the figure of Socrates. Let him keep account of it now, since it is well right that if living he died of hunger, now dead he live of fame. O go distinguish yourselves![^31] or live honorably and waste yourselves with consumption night and day at the little tables, studying in order to teach others.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Hill reads the Socrates page as evident self-identification: the sage poor, slandered, and poisoned out of jealousy of his virtue — 'Prince of Philosophers, and Father of Moral Virtue' — is the injured self-image of the old Florentine, deprived of patrons by envy and content to die hungry if he may live by fame.",
+     "source": "Hill, p. 27"
+    },
+    {
+     "type": "linguistic",
+     "text": "The fame/fame (hunger/renown) pun — se vivo moriva di fame, ora morto viva di fama — is kept: 'if living he died of hunger, now dead he live of fame.' Intisichitevi: consume yourselves (as with consumption) over the study-tables."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u119": {
+   "en": "Omne bonum, si sola bonis Fortuna faveret.[^32]",
+   "notes": []
+  },
+  "parte2-c11-minerva.u120": {
+   "en": "It will be better to be silent, seeing that all the world sees that ill fortune (by turning unjustly that villainous great wheel) has recompensed more meritorious subjects with the privilege of having toiled in order to grow poor and, vice versa, has known how to lead the terrestrial and maritime gods of both sexes, the Fareni, the Sabines, the Naiads and the Diads [Dryads] to make applause for the Lampascenes of the Hellespont, because, sacrificing with the god of the gardens,[^33] they offered him in victim the fattest and biggest ass that was in Lampasco.[^34]",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Fortune's wheel sends the worthy to poverty and herds gods, nymphs, and invented Fareni to applaud the men of Lampsacus, who sacrifice the fattest ass to Priapus, god of gardens. Applause for the unworthy is a Priapic rite; the ass-victim is the chronicle's emblem of vulgar success."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u121": {
+   "en": "Hellespontiaci servet tutela Priapi.[^35]",
+   "notes": []
+  },
+  "parte2-c11-minerva.u122": {
+   "en": "A sacrifice fitted to so notorious a deity is worthy of the applause of so many titled liars.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u123": {
+   "en": "It might be too long and tedious to the reader, although discreet and patient, to have to read all the vicissitudes and all the prodigies that ancient music operated, since, if we had to believe all true that is said of it, we should be forced to confess, with our very great confusion, that modern music has not so much force as to make a spider come out of a hole, seeing that such a most learned manner of music which made similar prodigious effects is entirely lost.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The puncture of the effetti meravigliosi catalogue: if the ancient wonders were all true, modern practice cannot even draw a spider from a hole. The chronicle has proved the tones' power only to declare the learned manner lost — and to leave practice, not fable, in possession of the field."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u124": {
+   "en": "Music passed from the Greeks to the Latins, in which time flourished Sappho, poetess, authoress of the sapphic verse, so called in regard of her name. She invented the bow with the bristles, or hairs of the horse; then, having fitted to her breast a violin, it is said that she was the first to play it. Blessed who heard her! since if she played the violin with as much sweetness as her lyric poems are excellent, the epigrammatic, the elegies, the iambics, and the singular monads (which she herself sang upon the mixolydian tone (mode)),[^36] one is forced to believe that she produced in the heart of the listeners most marvellous movements, as would be to weep for joy and to splash in cheerfulness. Whoever handles the violin may boast of having for foundress a magnificent heroine, filled with a knowledge without end or bottom, that she submerged herself for amorous despair in the Leucadian waters,[^37] which had for cause the paying of court to musicians, to poets, and to painters, which virtuosi, if they do not suffer furies as she did, do nothing in their art that is worth a zero.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Sappho as inventor of the horsehair bow and first violinist is emblematic chronicle, not organology: the violinist-author claims a heroic foundress, then dunks her in the Leucadian leap. Monade (Zanotelli: probably solo songs, monodies) she sings upon the mixolydian tone (mode). The closing sting — virtuosi who lack her furor produce nothing worth a zero — returns the fable to the satirical present."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u125": {
+   "en": "… saltusque ingressa viriles",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Latin verse (completed in the following unit): '...and having entered upon manly leaps.' Statius on Sappho's Leucadian leap; the English is given here because the editorial footnote that identifies the lines falls on the next unit."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u126": {
+   "en": "Non formidata temeraria Leucade Sappho.[^38]",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Statius, Silvae V.3.154–55 (Zanotelli also cites Thebaid): the close of the Sappho-as-first-violinist fable begun in the preceding lines. Latin left in place; Zanotelli’s footnote supplies the English."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u127": {
+   "en": "Upon her violin the following enigma was appropriated: «Dum equus currit per oves, silva canit»,[^39] the elucidation of which is most easy, figuring by synecdoche the horse for the hairs, the sheep for the strings, and for the wood the timber of which the violin is built.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "A school-enigma of the violin: horsehair bow, gut (sheep) strings, wooden body. The chronicle treats Sappho as inventor of the horsehair bow and first violinist — ornamental erudition, not a historical claim."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u128": {
+   "en": "The SS that are situated laterally to the bridge which rests upon the belly of the violin were praised by quadrupling them, saying that they expressed «sola silet sociata sonat».[^40]",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The violin’s f-holes (period ‘SS’) read as a fourfold Latin device: a single S is silent, paired they sound. Emblematic reading of the instrument, kin to the treatise’s other hieroglyphs (the ouroboros-canon, the one-key organ)."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u129": {
+   "en": "It is common opinion that Pythagoras in 3370[^41] observed the consonances not previously known. Aristoxenus, Euclid and Didymus, Quintiliano, Alypius, Ptolemy, Gerasenus,[^42] Gaudentius, Bacchius Senior, Boethius, etc. wrote learnedly upon music.[^43]",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "The year 3370 is the Anno Mundi dating of Pythagoras’s discovery of the consonances (the hammer-legend already told at the opening of this Cronichetta). Quintiliano here is Aristides Quintilianus, not the rhetorician; Gerasenus is Nicomachus of Gerasa. The list is essentially Meibom’s Antiquae musicae auctores septem (1652), the Greek theorists as Veracini knew them."
+    },
+    {
+     "type": "musical",
+     "text": "Aristoxenus remains the treatise’s empiricist patron: judgment of intervals belongs to ear and intellect, not to number alone."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u130": {
+   "en": "In the years of the Lord 370 St Ambrose, and about 600 St Gregory, the one and the other inventors and restorers of plainchant. [In the time of] Saints Hilary and Ambrose and then Prudentius, composer of the hymns, music was already in great use but, by the invasion made of Italy by the barbarians, it was lost with the other sciences and with the other liberal arts. Then in the years 1020 by the work of Guido Aretino, monk of St Benedict, it rose again. This most worthy person, versed not only in music but also in other sciences, having recovered the Greek system, amplified it with diverse strings. He so decorated music that it was introduced with greater pomp than it had ever been in the churches, to honour God with cantilene fitted to devotion. He gave the six names to the notes Ut re mi fa sol la, taking them from the syllables, marked here below, of the hymn Ut queant laxis resonare fibris, mira gestorum famuli tuorum, solve polluti. Labii reatum. Sancte Ioannes, verses composed by the abbot [Paolo] Diacono in honour of St John the Baptist. The Signor de Lulli, a Florentine, restored in the century of 1600 the French music. From the first two letters of the name Sante Ioannes he added to the seventh note of music the name Si for convenience of sol-fa, whence it is that sol-fa-ing in the French manner one says Ut re mi fa sol la si.[^44]",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Giovanni Battista Lulli (Jean-Baptiste Lully, 1632–1687), Florentine-born superintendent of French court music. Veracini credits him both with restoring French music and (wrongly) with adding the syllable Si from Sancte Ioannes; Zanotelli already flags the misattribution."
+    },
+    {
+     "type": "musical",
+     "text": "Guido of Arezzo’s hexachord syllables from the Baptist hymn are the Guidonian order taught in Chapter I; cantilena here is the sung ecclesiastical melody."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u131": {
+   "en": "The same Guido says, echoed and approved by full votes of the universal college of music, that the name of musico is not a generic name but belongs only to composers, inasmuch as whoever sings ought to be called a singer, whoever plays ought to be called a player, and whoever composes ought to be called musico, because in reality he is the true musico and therefore he alone ought to bear the name of the scientific art. «Musicus quis? (says Bacchius) qui novite ea quae circam modulationem contingunt».[^45] The same Guido, and with him other authors, assert «that there runs so much difference between the musico and the singer or player as from the podestà to the town-crier, or as from the architect to the mason».",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "The Boethian-Guidonian hierarchy: only the composer is musicus; singer and player are to him as crier to magistrate. The title’s ‘scientific art’ is here reserved to the composer alone."
+    },
+    {
+     "type": "linguistic",
+     "text": "Bacchius is quoted with Veracini’s own Latin (‘novite’ for novit, ‘circam’ for circa); the errors are left standing, as the satire of pedants elsewhere requires."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u132": {
+   "en": "After the famous Guido Aretino had found the true musical Indies[^46] and other notable things, which raised music to degrees superior to what she had ever been before the coming of the barbarians into Italy, there began to arise among diverse authors various controversies, of which we wish to narrate a part, in order to give public notice of them in this our Little Chronicle.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u133": {
+   "en": "In so many centuries that music has been music there was never anyone who solved the so much disputed problem whether she be art or science, whence it follows that such a cause remains still under litigation in the arch-great tribunal of useless disputes.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u134": {
+   "en": "Grammatici certant et adhuc sub iudice lis est.[^47]",
+   "notes": []
+  },
+  "parte2-c11-minerva.u135": {
+   "en": "Many authors will have her a science, others declare her an art and, although it little or nothing matters to denominate her in one manner or in another, nevertheless we have wished to know from the dead[^48] to what degree of consideration her merit attains in the world and, according to the reasoning we have observed in their monuments, they all concur in saying that sense is the true origin of every science, and every science being ordained to some end, music likewise enjoys the same privilege and, if in her there appears something similar to what is found in the other sciences and in the other arts, it is neither an impossible nor a new case, inasmuch as (in the saying of Anaxagoras, master of Socrates): «Homoeomery[^49] teaches that the principles of things have in themselves the characters of the parts, since just as whatever thing is made of small particles united together, so the whole great world is made of like parts». Already it is clearly seen that one art lends a hand to another, and so it is of the sciences, whence we shall perceive that music has coherence with cosmography, with geography, with optics, with physics, with arithmetic, with geometry, with painting, with sculpture, with architecture, with poetry, with rhetoric, with politics and finally with war. The whole is divided into parts; the parts do not constitute the whole.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Anaxagoras’s homoeomeries (seeds of like parts in every thing) are enlisted to justify music’s kinship with the whole encyclopaedia of arts and sciences — only so that the next sentences may refuse to let that kinship decide whether she is art or science. The last sentence inverts the usual mereology: the whole is divided into parts; the parts do not make the whole."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u136": {
+   "en": "From all these things, however, it is not decided whether music be art or science, but rather it is declared that she is a science by the knowledge she gives of herself by cause of the hearing, which manifests her qualities, which thing cannot be done by any other way.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u137": {
+   "en": "Scientia est cognitio rei per causam propter quam ita res est, ut non possit aliter se habere.[^50]",
+   "notes": []
+  },
+  "parte2-c11-minerva.u138": {
+   "en": "And since she is founded upon the right reason of methodical, certain and true rules, it cannot be denied that she is art as well.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u139": {
+   "en": "Ars est illa quae tradit certas quasdam regulas,",
+   "notes": []
+  },
+  "parte2-c11-minerva.u140": {
+   "en": "et quaedam praecepta quibus servabis ac non potest.[^51]",
+   "notes": []
+  },
+  "parte2-c11-minerva.u141": {
+   "en": "Seeing then that music consists [consti] of science and of art together, we may with all reason call her the scientific art.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "The title-coinage arte scientifica, announced in the prefatory letter as settling the art-versus-science dispute: music is both, and practice is her master."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u142": {
+   "en": "This with all reason is called the scientific art since, if one treats with the true musical method alone, she governs herself, although separated from every other science or art. She knows how to attain admirably her ends, which are to move, correct, change, and quiet the passions, to ravish with sweet force the mind and to surprise with so suave a pleasure the senses of whoever attentively listens to her execution that she becomes a most potent entelechiatic enchantment.[^52]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Entelechiatro: Veracini’s nonce from Aristotle’s entelechy (soul and its powers, as Zanotelli notes) — music as an actualizing spell, not a mathematical demonstration."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u143": {
+   "en": "The same effect would not be to be hoped for if there were persons so pig-headed as to wish to compose by way of arithmetic rules, denying that the original rules were consigned to Pythagoras (as we said) by the assessor of music Messer Orecchio Testa Fresca, since whatever hearer it might be who listened to such stretched and silly music, laid out by means of simple number, would dispose himself on the instant to the operations that the emetic is wont to perform, and ipecacuanha, manna and cassia,[^53] rather than enchant himself with pleasure; and therefore it is repeated, warning that the true guest of music is sonorous number and not already simple number.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Numero sonoro (sonorous number) versus numero simplice: music contemplates number only as sounding relation, not as bare 1, 2, 3, 4 — the Steffani distinction already argued in the monochord article. Arithmetic composition is here a purge, not an enchantment."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u144": {
+   "en": "The faculties of this scientific art were divided (by who knows) into two parts, one of which was called theoretical music and the other reported the name of practical music.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u145": {
+   "en": "Theoretical music is nothing other than to investigate musical things, forming of them the judgment, not for what regards the sense but in relation to reason, and reducing this to finest gold of 14 carats; the whole speculative of music, all her theory and all her investigations whatsoever serve only to make known whether the compositions, formed with the practical rules, be just (so to speak) in the weight, in the colour and in the sound, that is in their fundamental circumstances, and this cannot be judged by anything other than a most subtle criticism regulated by musical practice, but not already by arithmetic, not by geometry, not by algebra and still less by cabala. This is read more amply in diverse leaves of this work.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "‘Finest gold of 14 carats’: 24-carat is fine gold; the fourteen-carat reduction is the joke — speculation refines theory into something that is not in fact finest. Cabala closes the same quartet of terrestrial mistresses Pythagoras was said to have renounced."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u146": {
+   "en": "Practical music consists in the formation of compositions, distributing in them the consonances and the dissonances, that is placing them in their proper places, to draw from them the true harmonic melody; it consists also in justly regulating the melodic conduct (modulazione) of the tone undertaken and, for the most part, it consists in employing to the purpose the artifices we showed in this work, in the course of which we have taught to flee all those head-compositions, proceeding from other sciences and from the other arts, proposed by the crowd of musical philosophizers to disquiet the students of the scientific art, figuring them necessary preliminaries to musico-practical study.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Modulazione is the conduct of the melody through the degrees of the elected tone (mode), not modern key-change. Tuono is the tone (mode) undertaken, not a key-signature. ‘Head-compositions’ (componimenti di capo) are pieces generated from extra-musical sciences rather than from practice."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u147": {
+   "en": "In sum we conclude that with the consonances and with the dissonances counterpoint is formed, and with the melodic conduct justly regulated according to the tone that is undertaken good order is formed; and these are the poles to be observed and the true hinges upon which all good music rests.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "The treatise’s two cardinals restated: counterpoint (consonance and dissonance in their places) and buon ordine (the due conduct of the elected tone)."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u148": {
+   "en": "It is pretended by diverse inhabitants of the Bridge of Lagoscuro[^54] that, besides the above-said two parts of theoretical and practical music, there is still wanting a third part of music called rhythmic and metric. This that is so called is poetry, which by our ancients was likewise called music, and not without reason, since she too carries with her sound, measure and invention and makes an excellent foundation[^55] for knowing how to delight. Whence, for the intelligence of the kindly reader, we shall say that Plato the divine (understanding ourselves to speak of poetry) teaches perfectly well in the first of the Laws[^56] «That without the universal knowledge of the sciences it is not possible to satisfy what music requires». And other authors likewise ancient assert: «that music is a most perfect art that embraces and is embraced by all the sciences, for which the ancient wise men called her Encyclopaedia», as much as to say the world of the sciences. This means, according to us, that if the poets before poetising shall not be grammarians, rhetoricians, philosophers, politicians, lawyers, intelligent of architecture and of the military etc., and shall not have good ears to flee the harshnesses in versifying, particularly in the compositions to be set to music, they will never do anything that is worth or that stands justly to reason. Let us hear now in such a purpose the sentence of Aristoxenus, excellent musician and philosopher: «I do not speak (says he) I do not speak of that rhythmic and metric music belonging to the fictions of verses, which is poetry, that transports the spirit as much to the speculative as to fury and to madness, but I speak of that music which consists in the melodic conduct of the voices and of the sounds».[^57] From which speaking it is clearly understood that to be an excellent composer of music nothing else is needed than to learn to compose with the good musical rules alone and, knowing how to read enough to distinguish the diction and the long and short syllables, one may compose with eyes shut in the fashion, without emptying one’s head with other fuss.[^58] This we say in verba magistri.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Ponte di Lagoscuro: a nowhere-bridge, Veracini’s type of the insignificant town that still legislates for music. In verba magistri: ‘in the master’s words’ — here Aristoxenus, the empiricist warrant for composing by musical rules alone."
+    },
+    {
+     "type": "musical",
+     "text": "The ‘third part’ rhythmic-and-metric is poetry mistaken for a constituent of composition. Aristoxenus is cited to split musica of verses (which leads to speculative fury) from musica of voices and sounds — the only music the composer need learn."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u149": {
+   "en": "A certain space of time after Guido there began a species of persecution against music, caused by diverse sticklers,[^59] envious men and false zealots, who not content to speak ill to the purpose of every kind of music, were so ill-bred as to make a bundle of all the professional musicians whatsoever and to call them all equally the “virtuous rabble”, as if in the mass of the matter of which the creation of men was ordained there had been a little mountain apart, full of opprobrium, for music alone and vice versa etc. (Tacet). They added to so much contempt that she is nothing other than a useless pastime (we say so too) but a virtuous, noble, estimable, delightful and pleasant pastime, that has rendered herself worthy of being favoured and sought with care not only by the most signal masters of the sciences and of the liberal arts but of being still distinguished and rewarded by lords, by princes and by monarchs, and finally of being chosen by them to recreate themselves from the grave and assiduous cares in which, to procure the common good to the universe, they graciously immerse themselves. Now he did not lie who said: «Musica, velut ludus, animi est, et a curis vexati [est] requies».[^60]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Professori: professional musicians, never professors. Virtuosa canaglia (‘virtuous rabble’) is the zealots’ smear; virtuoso here keeps its period sense of worthy/honourable even inside the insult. Tacet: the chronicle declines to finish the vice-versa."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u150": {
+   "en": "One reads to such a purpose that music was from the beginning instituted together with poetry to sound the glories of God and of men well-deserving of republics by fortitude and by doctrine, and to treat scientific, moral and political things and, so long as she contained herself within these limits, she was commended and exercised by learned and holy men. She has not properly a place of conversing with every sort of living whatsoever and it cannot be denied that she has not her dignity in festivals, as well sacred as profane, and that she does not somewhat avail (used discreetly) to temper and sweeten the nature of man, there being nothing so conjoined with our minds as sound and voices.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u151": {
+   "en": "She is art together and science most befitting the cavalier,[^61] who being obliged to employ his time to render himself fit to serve his prince well, not only in the incumbencies of the public, but also to govern himself and his house, may (if it please him) in the hours that remain to him apply himself for his relief to music,[^62] but little, that is so much as suffices to make him have some tincture of it, to render with his intelligence the just praise to whoever merits it and to make them prove the effects of his generosity, it not being to be ashamed of by whomsoever to honour (at least with praise) the musicians and the poets, inasmuch as never did the musician stand[^63] separate from the poet. Alexander of Macedon when he had Thebes levelled said to the incendiaries: «Do not burn the house of Pindar the musician». Nero, instructed by Seneca in the sciences and having taken delight in music, was a most noble citharist and a singer of the best of his century and of this he made profession and so much did he ambition it, that to have the voice clear he kept bound upon his breast, night and day, a plate of lead, abstained from fruits, used the emetic and manna and cassia and took his pastime of singing and playing upon the highest tower of Rome at the same time that she was ardently on fire, but with extreme blame of the Roman people, since he publicly made festival when the others groaned.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "The cavalier’s ‘tincture’ of music is Castiglione’s cortegiano (Zanotelli already points to Il libro del Cortegiano). Nero the citharode while Rome burns is the cautionary reverse: public profession of music by the great, and festival in the face of groaning."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u152": {
+   "en": "The wise cavalier may likewise (without detriment to his estimation) honour music, imitating the sovereigns of the papacies and of the current centuries by taking delight in her and loving her, but he will have to forbear making profession of her publicly although Rome be not burning, but to avoid the reasonings of the idle.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u153": {
+   "en": "One ought certainly to be silent that in progress of time music was abased by so many abuses, caused by the little skilled and the ill-mannered, whence for diverse centuries she lost not a little of her decorum and the name of music seemed rather a name of blame than of praise. Of so strange a metamorphosis the principal cause was attributed to seeing music exercised little conveniently by the ecclesiastical person, it being commonly believed that it gave him impediment of attending to the other sciences belonging to his degree. In the second place there reduced itself to a ridiculous and not small indecency the sheer profanation of that founder, whose livery he wore upon him, who upon the public singing-galleries was seen to flourish the arms hither and thither, down and up, spinning them like wheels to measure the musical beat by square braccia with a paper cone, employed in such a manner that he seemed a juggler of cups who made hocus-pocus.[^64] For which thing a most strict order was given that, setting aside plain music which is plainchant and falsobordone, as also answering with the organ to the verses of the choir, the care should be left to the seculars of whatever more it be needful to know in order to exercise with due dignity measured music, or figured song. It still appeared an indecency to see the composer-impresario stand at the harpsichord in a habit inconvenient to the theatre, so much the more that the morning after the first representation of an opera gathered by him, the abyss sent up to the surface of the earth a quantity of most horrible earthquakes, which caused ruins in the churches and in the houses. Such phenomena made so much fright in the mind of good living men that, by supreme order, the theatre was at once shut and the opera altogether interdicted and in its stead were substituted sermons, fasts, processions of penance, in imitation of the Minorites, who, hearing the threatening exclamations of Jonah, put themselves in cinere sacco et ieiunio.[^65] God seeing their iniquities changed into good works, they obtained from His mercy their salvation.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "A satirical-historical collage: clerical time-beating with a rolled scartoccio, the handing of figured music to laymen, an opera premiere followed by earthquakes, and the house shut for sermons and sackcloth. The Jonah penitence is biblical (Ninevites); Veracini writes minoriti (Friars Minor), blending Franciscan Ash-Wednesday practice with Nineveh."
+    },
+    {
+     "type": "musical",
+     "text": "Musica piana / canto fermo / falso bordone versus canto figurato (measured, figured music): the old church distinction. Battuta here is the beaten tactus, measured ‘by square braccia’ — the arms as a surveyor’s rod."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u154": {
+   "en": "The above-related imprudences rendered music so opprobrious that, with the addition still of the subsequent mishaps,[^66] there followed her total banishment from the churches. There were in that time diverse composers who gave to sing to the delicate little blond, little-curly and little-insolent sopranini, diverse little motets with carnival little arias (which they already knew by heart) composed with macaronic words, mixed playfully of simpering Latin and of the vulgar together, as for example: «Bella, cara, dulcissima, rosae candidae, coronate me»(which then, singing the above-said words, the said sopranini sweetly turned the gaze about the church upon objects near and far, instead of fixing it upon the notes, whence they were as far from awakening devotion in the hearers with their song (for which object music is instituted in the churches) as they were near to making it flee from whoever had had it.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "The piled diminutives (sopranini biondicci, ricciutini, insolentini; mottettini; ariettine) are the satire: church music reduced to carnival doll-work. The macaronic motto is left as written."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u155": {
+   "en": "Such a prohibition caused that many families of singers and players found themselves unprovided of their employment and, the wretches having seriously considered that the composers had been the principal cause of their misfortune, they united to conspire against the life of the same, who fearing the furious shocks of the starved crowd, stayed prudently withdrawn by day and esteemed it best counsel to go out on the hop like hares only at night to procure themselves victuals, either with a few farthings or on credit, when the conspiring shriekers slept.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u156": {
+   "en": "There arrived at the eleventh heaven the laments of an army of starved people who knew how to do nothing else in this world than sing and play, and being that theatrical dramatic operas or any other business were not yet in use, they had nothing to which they might cling in order to sustain themselves in life. For which thing they threatened bloodily that, if they must die of hunger, they wished to be preceded by whoever had been the cause of it. The prohibitors of music began to fear the desperation of a tumultuating and long-fasting crowd, whence pretext was taken that it was a work of piety to introduce newly the ecclesiastical functions decorated with the usual musical apparatus. Order was still given that the musicians, that is the maestri di cappella, should have exact care never again to produce indecent cantilene but devout ones and that little motets a solo should never again be sung unless they were composed with the words of Holy Scripture, and that the above-said sopranini should bear themselves with modesty on occasion of singing upon the organs and, to assure themselves that this were executed, certain little wooden grilles were placed upon the parapet of the singing-galleries, similar to those of iron that are seen at the windows of the parlours of converted nuns[^67] or of other more robust convents.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u157": {
+   "en": "At such an order to make musics in the churches there leapt forth more composers than there were tiles upon the roofs of the houses. Their quantity caused that they all gained very little, the musics being divided among so many hands and therefore none of them delighted to study, but each affected to play the composer of music, which thing is not the custom at present save now and then.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u158": {
+   "en": "It was observed therefore by certain men of honour and of most fine discernment that the composers of that time were reduced to eight species.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "The eight species (True Composers, Impostors, Paraphrasts, Plagiarists, Cuckoos, Secondanti, Re-fryers, Braggarts) is the Cronichetta’s satirical taxonomy of the profession; plagiarism is almost the central theme of the treatise.",
+     "source": "Hill, p. 60"
+    }
+   ]
+  },
+  "parte2-c11-minerva.u159": {
+   "en": "The first species of the masters of music distinguished itself with the name of Veri Compositori.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u160": {
+   "en": "The Veri Compositori were those who composed with the rules of music alone and who studied and laboured to make always new and good things with their own genius, to do themselves honour rather than for pure interest. They were never seen about the gaming-houses nor about the coffee-houses reading upon other men’s books or sometimes spitting defamatory sentences against Pasquino and Marforio,[^68] but stayed instead at home seeking to make new discoveries, to conduct laudably to an end their works already begun, or else to premeditate others worthy of the fame already acquired by them, with which thing they were more content than if they had gained a world or a Florence.[^69]",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Pasquino and Marforio: Rome’s talking statues, the public notice-boards of pasquinade. ‘A world or a Florence’ plays Florence the city against the florin."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u161": {
+   "en": "Their works still exist and are examples of science and of art, but the architects who fabricate them no longer exist and it is judged that this is for their greater good, inasmuch as today still (as it always was) idleness triumphs over diligence, leisure over the fabric, vice over virtue and arrogance over prowess, in sequel of that perfidious maxim that decorum and requirement «sunt tituli sine re» but gain and little labour «sunt res sine titulo»[^70] and consequently of greater price.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u162": {
+   "en": "Oh! how well to our purpose says St Paul: «Surgunt indocti et rapiunt coelis et nos cum scientia nostra mergimur in infernum».[^71]",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Veracini ascribes to St Paul a sentence that is Augustine’s (Confessiones VIII.19), already identified by Zanotelli; the Latin is left as he quotes it, heavens-for-heaven and a plunge into hell of his own."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u163": {
+   "en": "The second species of composers was that of the Impostori Musicali.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u164": {
+   "en": "The Impostors ingeniated themselves to make the human race believe they knew how to compose and they sustained their imposture by sewing together many little pieces of music of one and of another approved composer and, making with them diverse suits for second Zanni, they let them out for hire Carnival-time in the theatre and the remainder of the year in church and in chamber.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Secondo Zanni: the second servant of the commedia dell’arte, dressed in patched motley — the impostor’s ‘suit’ of stolen scraps, hired out by season."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u165": {
+   "en": "It happened once that a true composer chanced to see upon a harpsichord a composition of his with the name of an impostor. What did the true author do? Having laid hold of a pencil-holder[^72] he drew a gallows and, binding with a little cord the name of the impostor, it remained hanging. This being seen by the inhabitants they asked him why he had drawn such architecture. The true composer answered: «This is my stuff and this fellow having stolen it the pencil-holder has hanged him».",
+   "notes": []
+  },
+  "parte2-c11-minerva.u166": {
+   "en": "The third species was that of the Parafrasisti.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u167": {
+   "en": "The Paraphrasts, paraphrasing other men’s compositions, seemed to compose and whoever was short of sight believed them parts of the author whose name was read above. Such paraphrases were for the most part a bad mosaic of little pieces lacking connection, good taste and expression, without sequel and without issue of their promises. The principal causes of such musicky misdeeds were the diverse species of rheumatisms that fall often enough upon the compositions of those who unskilfully compose, nay steal all that they write.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u168": {
+   "en": "The fourth species was that of the Rubenari[^73] or Plagiari.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u169": {
+   "en": "The Plagiarists, stealing shamelessly the motives and the basses of good taste of valorous and approved composers, contented themselves with copying still the same bass and the other parts adunguem as they stood in the compositions whence they had drawn their Indies,[^74] and then they had had so much courage to write their name above without any scruple whatever. There were seen likewise a number of violinists, of flute-blowers and of regimental oboists (who played the marches almost passably) lose their merit[^75] by pretending to wish to compose without having studied the scientific art, so that in their crippled compositions no connection whatever was heard, but if indeed in them some good paragraph was heard, «furaverunt eum».[^76] One does not speak of the infinite quantity of tails that the above-related blowers stuck on out of purpose where they knew not how to make the true basso continuo.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Rubenari: Veracini’s unregistered coinage for thieves-by-trade. Adunguem is his spelling of ad unguem (‘to the fingernail’, to perfection). The ‘Indies’ are stolen discoveries; the ‘tails’ (code) are botched cadential appendages where a thoroughbass could not be written."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u170": {
+   "en": "The fifth species was called of the Cuculi.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u171": {
+   "en": "The Cuckoos were those musico-false composers who (as the cuckoo does) entered into the nest of the other birds to brood the eggs already made that they found in it and they did this by buying secretly at the weight of gold the works of poor and little-known composers, with pact and condition that they be silent, or else they bought them from the heirs of dead composers, who had possessed great and excellent ability in music, or else they had them come by the carrier from a far country, then conducting them shamelessly with their beat, made at haphazard, whence it may be piously believed that all that poor music went (as one is wont to say) to Babboriveggoli.[^77] After having continued so for very many years they made the figure of the Saints of the Wall,[^78] who just as they have always the same habit upon them, so these appeared always furnished with the same compositions, for never being able to put forth a stuff of music of new, without at least making a new expense to have it come from Peru, together with the balm for wounds to medicate the flayings of the ears, caused by such music not so much as by the ill conduct of its wretched little guide.[^79]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Babboriveggoli: the Tuscan nowhere of the dead ancestors. Saints of the Wall: painted saints who never change their coat. The Peruvian balsam (and the ears it must plaster) is the cost of importing still another stolen score; the ‘wretched little guide’ is the cuckoo beating time."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u172": {
+   "en": "The sixth species was entitled of the Secondanti.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u173": {
+   "en": "The Secondanti were so called because they had for their principle to make a hoard of whatever came to their hands of compositions made by a man of credit, who had met with them the approval of the public. On occasion that they had then had to compose, they seconded so well their principal, taken by them for a norm, that they came to make themselves like so many copies (almost) representing the same model, inasmuch as if previously the style of composers was different and the manners of composing did not resemble one another, it then happened that the style was the same in all, who so as not to entangle themselves with renewing ideas copied outright that first inventor and copied still reciprocally one another among themselves.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u174": {
+   "en": "The seventh species was called of the Rifriggitori.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u175": {
+   "en": "The Re-fryers were so called because on every occasion of having to make new compositions, they always re-fried the same ones, re-fried at other times, beginning from the studies made under the discipline of their master (when they went to school as little youths), taking out often and willingly the good that before was in them and, instead, inserting new additions of music of others already pleasing to the public, re-frying it with the same method with which they had re-fried their eternal most-re-fried-fryings. Then going from country to country with their little Lenten-book[^80] re-fried (so to speak) two hundred thousand times, they made issue of their merchandise, as exactly do those who go through diverse countries to show the new world, or else a tabernacle and on such occasion sell jaspers to stop blood from the nose and a thousand other remedies for teeth, for the eyes and for the ears and, among other things the little flowers of Caravacca,[^81] to cure children of convulsions. Item the star-stone which, placed in infusion in vinegar, cures of worms whoever suffers them; they sell still the nail of the Great Beast[^82] which worn upon the finger cures (with sympathetic virtue) the turnings of the head of whoever labours studying too much and too little rests it.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Rifriggitori: re-fryers of old music, as one re-fries leftovers; the superlative rifriggiturissime is left in the English pile (‘most-re-fried-fryings’). The quadragesimalino is a little Lenten sermon-book taken on tour like a mountebank’s pack; the jaspers, Caravacca flowers, star-stone and bear’s nail are the same stall."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u176": {
+   "en": "The composers of the eighth species were called Sballatori or Musical Charlatans.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u177": {
+   "en": "The musical Braggarts easily dispatched their merchandise from the warehouses of the hay-and-straw market, by boasting (without interposing any problem) that they were the only masters of music capable of keeping at school all the other composers, there not being even one among them who knows anything and instead of confessing themselves ignorant they did as Memio, silly poet,[^83] who was hated by the whole world, because with the detraction of the works of Virgil and of Horace (still living) he believed he made glory for his own writings. The works of those subsist and will subsist until the day of judgment, but the works of Signor Memio the braggart have gone up in smoke like aqua vitae. «Et sic de singulis sballatoribus».[^84] Says St Cyprian: «In proprias laudes odiosa iactatio est».[^85]",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Gaius Memmius, of the poetae novi, is Veracini’s type of the living detractor whose works vanish while Virgil and Horace remain. Hay-and-straw market: the braggart sells stuffing."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u178": {
+   "en": "But heaven be praised, since neither Impostors nor Paraphrasts nor Plagiarists nor Cuckoos nor Secondanti nor Re-fryers nor Braggarts nor similar high-thundering most-minimal composers have place in today’s music, inasmuch as the masters of the current time study to the utmost (and as may be believed) they do of their own, producing every day new things, so that they may be called of the species of the true composers, and to tell the truth we have observed that today a single composer writes more music in one day than two copyists could write of it in times past. «Nec Hercules contra duos».[^86] And still more there is who boasts that his pen goes more swiftly upon the paper composing than a mill-stone turns grinding.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u179": {
+   "en": "Long live Piva",
+   "notes": []
+  },
+  "parte2-c11-minerva.u180": {
+   "en": "who in one night",
+   "notes": []
+  },
+  "parte2-c11-minerva.u181": {
+   "en": "made three barrels",
+   "notes": []
+  },
+  "parte2-c11-minerva.u182": {
+   "en": "while he slept.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Street-rhyme on Piva (the rustic bagpipe, and a toper’s nickname): botte are barrels — bulk produced asleep, the mill-stone composer’s anthem."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u183": {
+   "en": "It having been known in that time by the singers and by the players that the series of true-composers reduced itself to a small number, as distinguished from the quantity of the false, who with fraudulent knowledge lived by impostures but not already by musical compositions, whence whoever had to live subaltern to such subaltern-makers was ashamed. From this it was born that there succeeded a thousand discords and a thousand disorders in the public churches and one heard, instead of decorous and well-regulated musics, doggeries and fearsome bear-pits of the first rank, since each of them wished to make known to the surrounding hearers that he was not the cause that such thieving musics went to Ritrecine.[^87] For which thing they left off singing and playing and, snatching from the hand of the supposed maestro di cappella the beat, they turned to tell him improprieties, villanies and things fit for nails, in such wise that the respect due to the sacred place was defiled.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u184": {
+   "en": "The musical dissensions[^88] arrived at so much discord that poor music was near to giving the last stagger by the indecency with which she was exercised. She was already another time in danger of being driven forever from the churches, if Gio. Pier Luigi Palestrina, who flourished in 1550, had not defended and established her with his golden pen by producing by order of Pope Marcellus II his devout, learned, sublime and most perfect musical ecclesiastical compositions, which being scattered throughout all the world known to us, are studied and sung today still continually at Rome in the pontifical chapel, through Italy, in Germany, in France, in Galicia, in Portugal and in Antigo of America,[^89] where (by whoever knows their merit and their price) they are ever more admired, reporting one day more than another greater approval and applause than can ever be said or imagined, as so it will always be so long as the world shall be world, and we believe for certain that, music having to be made in Paradise, different from that with which the Blessed Spirits praise God, there will never be sung any other music than the works of Palestrina. We shall say in the end that not without reason he is called the Defender, the Restorer, the Prince of Music and the Master of those who scientifically know her, and whoever should ever wish to say otherwise would deserve to be called a clumsy fellow,[^90] ungrateful, thankless, ignorant, an ass and then a hog, not to say something worse.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "The Missa Papae Marcelli legend: Palestrina, ‘who flourished in 1550’, saves church music by order of Marcellus II (1555). Veracini’s dating and the worldwide list (Galicia, Antigo of America) are chronicle-rhetoric, not a concert itinerary. Palestina is his spelling; we render Palestrina, as elsewhere in this edition."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u185": {
+   "en": "We counsel therefore our students to unite with us to take in hand his works (from which the true his followers have profited in the scientific art) observing them always with admiration and terror, before the eyes as models of unreachable perfection, since in them is found the depth of theory authorised by practice. He, of profound judgment in his compositions, as in his fugues as in the melodic conducts and in his motions, makes the most expert in the musical profession suspect themselves[^91] and, on the contrary, causes of himself great marvel in the wise, being that he discerns and dispenses well, interposing the sweet, the suave, the fullness of the fifths and of the octaves, among the bitter of the suspensions and dissonances, scattering almost with honey the sour of those passages that are magistral, intermingling among the darks of the suspensions the light of the better consonances to search and comfort the hearing that has felt and received the displeasure of the multiplied and strong suspensions, sprinkling in a certain manner the diatonic genus, with the grace and sweetness of the suave chromatic hidden and occult, segregated in such a manner that one cannot say he has chromatised the strings but «et latet et lucet».[^92]",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Palestrina as the union of theory authorised by practice: fugues, modulazioni (melodic conducts), and the chiaroscuro of suspensions (legature) against perfect consonances. The hidden chromatic ‘lies hid and shines’ — Martial, not a licence to ‘chromatise the strings’."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u186": {
+   "en": "If before having observed such divine compositions we shall have believed we knew enough, at the sight of the Palestrina columns, not otherwise than at the sight of the Herculean, we shall make in our heart a most-most-maximum [sic] tare of the too great esteem we had previously conceived of our knowledge and we shall confess that truly his works are the non plus ultra of the art and of musical science.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Colonne palestinesche: the Pillars of Palestrina, as the Pillars of Hercules. Massimississima tara (Zanotelli’s [sic]): a weighing-house ‘tare’ — the deduction from our self-esteem — piled into an impossible superlative."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u187": {
+   "en": "But one must not however lose heart, nay it is necessary to take courage and to procure with all effort to imitate him, since as he said:",
+   "notes": []
+  },
+  "parte2-c11-minerva.u188": {
+   "en": "Dii laboribus omnia vendunt.[^93]",
+   "notes": []
+  },
+  "parte2-c11-minerva.u189": {
+   "en": "Music having returned to the saddle by so supreme a restorer, one began to project the manner of making operas in music. The design having been made it was bravely executed by putting on the scene a musical drama that pleased to the extreme, whence little by little from all the other principal countries of Italy was imitated what in the gazettes one read that they did where the operatic fire had first been kindled. The orchestra of the opera was furnished with not a few instruments, that is violins, violette, violoncellos, double basses, bassoons, harpsichords, trumpets, timpani, horns, cornetts, oboes, recorders, transverse flutes, etc. The personages were six or seven and few more were the reciters that might be adaptable for the theatre. There was very great union among them, so that they multiplied very soon for the true reason that says: «Concordia res parvae crescunt».[^94]",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Violette: the small viola (violetta). Flauti a becco: recorders, distinguished from flauti traversi. The gazette-spread of opera from the first ‘operatic fire’ is the Cronichetta’s origin-myth of the theatres."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u190": {
+   "en": "It was not the custom to elect a composer for the theatre, because the singers male and female, in accord with the poet, placed in the opera the arias they already knew, not already for having studied them but for having heard them sung and, in such manner having learned them by heart, believing it not necessary to sing to the rigour of time, seeing that they saw themselves governed by the violins, which played the arias in unison and, when need was, erred with them.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u191": {
+   "en": "Here is the system that was employed to make the score. The opera began with an overture (scraped together through the musical world by copyists) in which, from its first notes unto the last, one heard the same din, the same uproar and the same terrible fracas that ought to be made on occasion of a fiery combat of soldiers or else for introduction of a hunt of bulls, bears and of lions, instead of a delightful sinfonia preliminary to a jovial, pleasant and galant feast, as is the opera in music, so much the more that the first scene was recited by Queen Guinevere seated in a cabinet with Lancelot knight-errant, who promised her new jousts for love of her, but meanwhile they filled by turns the air with tender sighs and with tender viscerosities, being they most enamoured. In such wise that instead of that horrid overture one would have introduced more properly with a gentle minuet that scene, consisting of two cicisbei, who (according to the use of the opera) reciprocally billed and cooed with the usual poetical jests.[^95]",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "The noisy French overture before a cabinet love-scene is the same abuse Marcello mocks (sinfonia of prestissimo semiquavers, then a minuet). Cicisbei: the cavalier-serventes of the galant stage; ganzavano is their billing and cooing."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u192": {
+   "en": "The recitatives were given to be made to some simple organist who, not understanding the signification of the words and not knowing how to make the necessary construction, sowed the periods when it returned convenient to the music he had in mind, without observing either the concatenations of the verses or the exclamations or the declamations or the full stops or half-stops or admiratives or interrogatives or commas or accented words, making other similar silly errors.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u193": {
+   "en": "It being recognised by the intelligent men of good taste that to make operas there was needed a true composer and not a simple consonance-man and, as the number of the theatres and the singers male and female had multiplied, the Signori Impresari were forced to take the most able maestri di cappella of that time. Among these shone above every other Alessandro Stradella, pupil of Ercole Bernardi. Of this man we shall be silent the due praises for his being superior in merit to however many whatsoever panegyrists might wish to attribute to him and, discoursing of our Stradella we shall say that he already touched the twenty-seventh year of his age, born of a good family, of civil and courteous bearing, with the addition of being not only a player of the hand upon the harpsichord without equal, as also an excellent composer and the most esteemed of however many other composers went through the theatrical world to compose. His compositions, even in despite of time, do not grow old, nay after having been for many years at the bottom of a chest, drawing them forth and making use of them, they are always admired as parts of rare talent, which if they were not so scientific would be said productions of the good modern composers. They bear the boast of coupling to a tasteful idea a profound knowing and, with all this of not being in any account dry, inasmuch as so much virtuous science, employed by whoever knows little how to discern the occasion for which it is employed, is wont always to be vicious mother of an extreme tedium. The proof of what we say of Stradella is that, after his funerals, there lacked not composers of repute who called themselves fortunate and content, whenever the compositions of the same came to their hands, not only to observe them, as also to draw from them either paraphrases or imitations, nay they imitated them so to the life, that someone mirroring himself in the originals of our Stradella and confronting the shadows with the mirror, would have been able to say (without fear of being accused of speaking for some second end) that such imitations are or were like the crow of Aesop, with the difference however that instead of having reclothed herself with the feathers of so many birds, she had covered her nakedness with the feathers of a single swan.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Alessandro Stradella (1643–1682), here pupil of Ercole Bernardi (commonly identified as Ercole Bernabei). The encomium — science without dryness, the chest of unageing scores, the Aesop-crow dressed in one swan’s feathers — prepares the plagiarism-scene and the dagger-legend that follow."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u194": {
+   "en": "Here is Stradella who arrives and finds in the hand of Signor Trinche Waine,[^96] master of music, his compositions transplanted into other sheets and sewn with other words with the name of Signor Oloferne Francatrippe.[^97] And what will Stradella ever say? At first sight he will marvel, but then he will say to him: «My galantuomo, all this is not herb of your garden». After which, taking up his notes one by one, the stolen bits[^98] of Signor Francatrippe will be seen stripped altogether of the music and dressed (be it permitted to say so) in purest vacuum. One might certainly excuse Sig.a Francatrippe by saying: «Signor Alessandro I have stolen to do you honour and to make you know that I understand the good». And to say truly the compositions and the composer were so good that everyone would have wished to have him to compose in his theatre.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Trinke Wein and Oloferne Francatrippe are invented plagiarists (a German soak; a commedia Francatrippa crossed with Holofernes). ‘Not herb of your garden’: none of this grew in your plot. The MS writes Sig.a (feminine) for the male Francatrippe; we keep the slip."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u195": {
+   "en": "He began quite young to make operas at Rome and at Venice with supreme applause for diverse years. He was then called into another climate to compose but he encountered for his misfortune one who wished to sing by way of natural miracles without knowing music. It seemed to a virtuosa that the arias prepared for her were too difficult, whence (at the hint of her protector) Stradella (who possessed supreme facility in composing) condescended willingly to change them even unto three times, making them always good and more than ever easy. But as that blessed virtuosa had the gift of knowing how to sew, embroider, unwind and wind upon the spool[^99] but not to sing nor being able however to learn the part, she covered herself by saying to the protector that Stradella made on purpose the arias for her so difficult, because he was most enamoured of the prima donna of the opera. Such an imposture, not having been examined by the protector, was cause that, Stradella promenading one day through the city, he was sacrificed with a dagger by the hand of a sicario, who (not to take a mistake) passed through him with them cruelly the heart.[^100] Similar barbarity is not heard in these our days nor is there found any longer in the world whoever is so little a friend of rendering justice to reason and of giving place to truth. The greater part of the men of that time let themselves most-precipitousissime-voluminously be transported by the most feeble weaknesses of whoever wears the skirt or by the crooked ideas of someone who, having made perpetual renunciation of the beard, had together renounced the rectitude of honest living.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "The Stradella murder-legend (Genoa, 1682): a singer’s protector, a hired dagger, the heart. Veracini’s ‘whoever wears the skirt’ and ‘perpetual renunciation of the beard’ are the female patron and the castrato as crooked counsellors. Precipitevolissimevolmente is the Malmantile superlative, kept in pile."
+    },
+    {
+     "type": "linguistic",
+     "text": "Incannare: to wind the unwound skein upon the spool — the virtuosa’s household arts, set against her inability to learn a part."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u196": {
+   "en": "O let us consider a little what would have been merited, by whoever after him had ventured to make on purpose bad arias to oppress whoever sings. We have likewise seen in Siface, among singers the first of that time,[^101] who made the whole world remain astonished with his song and who enjoyed the high honour of the protection of almost all the princes of Europe, that he (notwithstanding this) was made to pass under a salvo of musket-shots.[^102]",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Giovanni Francesco Grossi, detto Siface (1653–1697), castrato murdered on the road near Ferrara in 1697 despite princely protection — the chronicle’s second exemplary killing, after Stradella."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u197": {
+   "en": "The exemplary document of this case is that the protection of sovereigns ought to serve, whoever is raised to such honour, to put a bridle to the tongue, not to boast of what makes shame to others, to treat everyone with all the humanity possible and to employ oneself in rendering service (when the conjuncture brings it) to friends for friendship and also to enemies (at least for generosity) instead of persecuting the ones and the others having always the heart full of supreme envy and of execrable jealousy.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u198": {
+   "en": "What shall we say of the long imprisonment suffered for more years by the first light of the violinists Carlo Ambrogio Lainati, called Lonati Milanese?[^103] Called by the world by antonomasia the Hunchback of the Queen of Sweden, because he was virtuoso of her majesty in the time of her sojourn in Rome. It cannot be put in doubt that the works of this most signal person have served as a norm to the most famous composers of sonatas a solo, a tre and a quattro, there being perceived in other men’s compositions entire facades either taken note for note or paraphrased shamelessly by certain boasters of the name of composers, who have then put them forth and even printed them as theirs and signed with their own name and, what makes marvel (such false authors) blamed with all this the originals of Carlo Ambrogio and despised them in the face of the professional musicians and of the amateurs and dilettanti of music, calling them with the name of ordinary music and rancid stuff of old style to cover their thefts with the patches.[^104]",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Carlo Ambrogio Lonati (Lainati), ‘the Queen of Sweden’s Hunchback’, violinist at Christina’s Roman court. Veracini’s charge that boasters printed his sonatas as their own and then called the originals rancid is aimed, in this treatise, especially at Geminiani.",
+     "source": "Hill, p. 60"
+    }
+   ]
+  },
+  "parte2-c11-minerva.u199": {
+   "en": "The Greek statues, the Roman fabrics, the paintings of the past men of worth are all ancient things, and in our belief (following the universal opinion) better than the modern, nor is there painter nor architect nor sculptor who has not enriched his study with the models and drawings of them and if they appropriate to their works the modillion[^105] of some door, of some ancient window or the attitude of some figure (sometimes stolen entire from the ground-plan), whether painted or in relief, of an author of past centuries, at least they do not blame the original with which they have embellished themselves.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u200": {
+   "en": "Different is the false of the above-said paintings, sculptures and architectures from that of the compositions of our Lainati because, by his own stubbornness, he never wished that they be printed, so that he said: «I do not want my music to go under the eyes of whoever never knows what o’clock it is».",
+   "notes": []
+  },
+  "parte2-c11-minerva.u201": {
+   "en": "The works of the ancients belonging to the sentiment of seeing subsist and (saving the power of God) will subsist for eternal models, but the works of our Carl’Ambrogio, belonging to the sentiment of hearing, have perished and in what manner?: one part made maliciously to disappear, another part re-fried and another paraphrased. This one decked with the name of its paraphrast and that crowned by the cunning of its re-fryer, having had them printed in copper with many errors, children of the re-frying without understanding the design, they are scattered from bottom to top.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u202": {
+   "en": "But how will it ever be possible to believe that so great a man was held so long in an unworthy prison in company of the mice and of the spiders? And why ever? Perhaps for matter of state? for some enormous treason? No! but for the sole reason of having prayed a pupil of his (to whom he taught gratis to sing) not to wish to be a tyrant to him, so that her authoritative protector had him put in prison and he was detained there until, if the vicissitudes of the world had not changed face, he would have left his hide [cuoia] there. O power of the world! If it had been considered in that time by certain sublime protectors, that our musical republic had its arsenal unfurnished of that anchor which is called prudence, there would never have been found anyone who had run so easily to meet blame, using manners so severe and atrocious against the masters, against the singers and against the most valiant players, with having had them imprisoned, flogged, cudgelled, slashed, wounded, poisoned and complimented with salvos of musket-shots or in other fierce guise knocked on the head. «Ad quid perditio haec?».[^106]",
+   "notes": []
+  },
+  "parte2-c11-minerva.u203": {
+   "en": "We shall say upon such a particular (speaking by experience) that we too have lived in the bosom of music and, although we were born of a civil family and have treated honestly with all (as to us was convenient), notwithstanding this we have run our risks, having many times innocently found ourselves between Scilli [Scilla] and Charybdis, and we believe that if we have come out of them to safety without making shipwreck it has been by miracle of the divine omnipotence and by charity of good living men. But as it was permitted to St Augustine to confess himself publicly, we too will confess, with all the sincerity possible, to have sometimes merited to enter a very little into the Martyrology of martyred musicians, by a most great abundance of that drug which is called little judgment: for which thing, if we have erred as young, we retract ourselves as old, exhorting our musical posterity to wish to learn at others’ expense by not letting themselves be seduced by false counsels and by the deceiving flatteries of the sirens of the harmonic and sonorous sea, which are capable not only of overturning the ship of Prudence, but of upsetting still (be it even permitted to say so) of upsetting the universe from its ancient situation.[^107]",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "The treatise’s open self-accusation, modelled on Augustine’s Confessions: Veracini’s own risks (the Dresden window-fall recast as a plot survived; the 1745 Channel shipwreck in which a treatise already licensed went down) are here ‘Scylla and Charybdis’ and a shipwreck escaped by miracle. The ‘Martyrology of martyred musicians’ and the drug ‘little judgment’ are the old man’s moral to the young.",
+     "source": "Hill, pp. 25, 49"
+    }
+   ]
+  },
+  "parte2-c11-minerva.u204": {
+   "en": "Be it understood however in the right sense that by sirens of the harmonic and sonorous sea we do not already think of wishing to say either Aphrodisia or Thetis or Galatea or Phryne nor of the modern female singers, who (to say truly) live so full of virtuous modesty, that they may pretend to be compared to Pallas, to Diana, to the Pleiades or to Trevia vestal virgin, who having been accused of incest, carried a sieve of water from the Tiber unto the Colosseum, without spilling even a drop, whence with such a prodigy she proved her innocence and convicted of lying her accusers.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Ironic praeteritio: the catalogue of beauties (Aphrodisia, Thetis, Galatea, Phryne) and the Vestal Trevia (Tuccia, who carried water in a sieve) are named only to be disclaimed. The modern virtuose are ‘so modest’ they may stand with Pallas and Diana — the praise that damns."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u205": {
+   "en": "Still less by universe-upsetting sirens do we figure to ourselves to wish to speak of the Adonises, of the Ganymedes, of the Alcibiadeses, of the Parises and not even of the virtuoso singers or players, who are today of so proper a bearing, that in comparison of them politeness itself blushes. And let it be believed indeed that the exercisers male and female of the scientific art are adorned with so many and so many virtues and with so many laudable customs, that it has been perforce to obey the great zeal that has commanded us to exalt them, by making above of them the due (though small) praise in comparison of their most ample merits.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u206": {
+   "en": "But let us explain the enigma showing which are the flattering sirens, that continually sang to the firstling youths of music, persuading them to have science and merit greater than what they had not yet sufficiently, either to acquire themselves credit and to make a great figure wherever music was treated. All this reduced itself to an infinite troop of most fine adulators, who, with feigned benevolence and with false praises, instigated the musical youth of the one and of the other sex (not yet practised in the living of the world) to pride themselves with the following or similar other formulas: «You are the enchantment of the world. And how will you have it that without you a good opera in music can henceforth be made? It will indeed be needful that everyone hold his peace, worn out, and count it a courtesy[^108] to be able to have you to sing or to play or to compose if he shall wish to make fair his feast» and, continuing to speak upon the same tone, they multiplied and refined those famous catarrhs wont to be born upon the Doremifasolla, which finally ascended to take shelter under the little vault of the pious mother[^109] of those little puppies, who knew not the manner of retaining them lest they should go rambling[^110] through the world, in which case they were wont to carry with them in heritage the extreme blame and the merited contempt of the warehouse from which they came. And there is still worse, that those famous catarrhs reducing themselves to an extreme evaporation, mixed themselves with the air and condensed themselves so that in wishing to return to earth, they split with admirable antiperistasis[^111] the clouds and let go, most times, a shock of woodland juice[^112] upon those who had not known how to keep closed enough the dikes of the dura mater and of the cranium [cranio]. But meanwhile however the confidential suborners remained unhurt by the doleful rain and perhaps even laughed at that much which had happened to those youths seduced by them.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "The ‘catarrhs born upon Doremifasolla’ are swellings of vanity hatched on the gamut; they lodge under the pia mater (‘pious mother’) of unguarded little puppies, evaporate, and by antiperistasis (the Aristotelian rebound of contraries, already used for thunder in Chapter II) come down as sugo di bosco — spit — on those whose cranial dikes were left open. The suborners stay dry."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u207": {
+   "en": "By these and by other deceiving flatteries, by these flattering sirens and by these disharmonic vapours was clouded the mind of the young professional musicians in the first times of the theatrical operas. They were seen strongly mired in presumption without merit, in the contempt of others, in neglect of study, in slander, in idleness, in gaming, in gluttony and in sleep, whence Petrarch exclaims:",
+   "notes": []
+  },
+  "parte2-c11-minerva.u208": {
+   "en": "Gluttony and sleep, and the idle plumage",
+   "notes": []
+  },
+  "parte2-c11-minerva.u209": {
+   "en": "have banished every virtue from the world.[^113]",
+   "notes": []
+  },
+  "parte2-c11-minerva.u210": {
+   "en": "There was another sort of venomous siren that drowned all those virtuosi when they began to operate in public and this was the ambition of reporting a supreme applause and, to obtain the intent, they employed certain friends (who among other fine things understood music nothing at all) praying them to situate themselves together with other their partisans in the middle of the pit of the theatre, to bang[^114] desperately the hands and howl evviva, evviva, evviva, to give sign to whoever was of the same academy of not-understanding, to make a noisy applause to their song or to their playing or to their compositions. Which things, not meriting so much uproar, were then cause that those applauders, who many times howled evviva out of time and alone, were esteemed as so many laurels, that burning crackled.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "The planted pit-claque — friends who understand no music, stationed mid-theatre to force an evviva — is the applause-machinery of the same opera-house culture in which Veracini elsewhere describes a Master of Music who plants partisans to hiss a rival down.",
+     "source": "Hill, p. 40"
+    }
+   ]
+  },
+  "parte2-c11-minerva.u211": {
+   "en": "How well Tibullus pays all!:",
+   "notes": []
+  },
+  "parte2-c11-minerva.u212": {
+   "en": "At laurus bona signa dedit: gaudete coloni.[^115]",
+   "notes": []
+  },
+  "parte2-c11-minerva.u213": {
+   "en": "Already it is clearly perceived that it is a sign of not meriting the applauses by whoever has need of recommendation to collect them, for which thing those busy-bodies[^116] perceiving themselves to have remained on an island to bang the hands and to shriek evviva, were ashamed and finally left off making any more that useless noise and from their unwonted silence it was known that the primitive applause had been false and forced.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u214": {
+   "en": "Et iacet extincto laurus adusta foco.[^117]",
+   "notes": []
+  },
+  "parte2-c11-minerva.u215": {
+   "en": "But if then the subject truly merited the applause that was naturally made to him and that, instead of being grateful for it, he lived puffed and scornful with all, there suited to so much serpentine pride that saying of Lucan:",
+   "notes": []
+  },
+  "parte2-c11-minerva.u216": {
+   "en": "Et gravis in geminum vergens caput Amphisiboena.[^118] and it was still deserved that the world should say: «This virtuoso sings, plays and composes well but he is so proud so impertinent and so ill-bred that he returns the salute to no one, to such a pitch that he is in hatred to all». It would therefore have been charity to have made known to this fellow:",
+   "notes": []
+  },
+  "parte2-c11-minerva.u217": {
+   "en": "Death is a lesser evil / than universal hatred.[^119]",
+   "notes": []
+  },
+  "parte2-c11-minerva.u218": {
+   "en": "To the description of the system with which the scores of the opera were made, the bitter cases narrated having interposed themselves, we terminate what we promised by saying, that the choruses that were sung in the theatre mixed themselves with the ecclesiastical style and, vice versa, to the verses a voce sola that were sung in church the theatrical style was mixed, whence there was sung sometimes upon the ciaccona the Miserere.[^120] The last chorus of the whole composition was so pleasant that, at two or three measures of it the curtain was lowered and so, to crown the opera, a most gentle rudeness was made to the long-suffering hearers. At present the whole chorus is sung with unspeakable applause and the little lights are not extinguished if first the theatre is not empty so as not to incense the people with the smoke of the wicks. Leaving off figuring how the scores ab Urbe condita of the operas were made, we say that the multiplicity of the theatres in little time in Italy made that there was admitted into music, with horrid mixture of so many lineages, stocks, progenies, stumps, strains and genealogies, that it reduced the exercisers of so fair a profession to having among them more confusion than there would be in a field of earth in which had been sown wheat, panic-grass, millet, vetch, oats, beans, peas, barley, sorghum, broad beans and other grains and legumes, without parting one seed from another before it was born. Which thing gave a poor composer more to do than if he had been shut in a sack of fleas. It happened that a singer liked better the arias of the other and the other did not like those made for him, whence it was needful that the composer silently observed the difference from the weak to the mediocre and, with all policy, reduced the merit of his opera to two arias and a duet and had it sung by those two who seemed to him the least worst, absolving himself from not making for the others save the best they could execute. All the rest of the opera (not meriting to be heard) excited the idle hearers to make a perpetual chatter, in such a manner that the theatre seemed a fly-swarm[^121] or a pack of barking dogs.[^122] Whoever went once to the opera or rarely, was no more tempted to return there, inasmuch as having understood nothing of what he had heard, he said within himself: «Beast gone and beast returned».",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Church and theatre styles crossing: a Miserere upon the ciaccona (Salvator Rosa’s satire, as Zanotelli notes). The dropped curtain two bars into the last chorus is the ‘most gentle rudeness’; today’s house waits to empty before snuffing the wicks. Ab Urbe condita: from the founding of the operatic city."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u219": {
+   "en": "Cantagallina[^123] narrated, a sober musician and despiser of lies, that (in times past) certain virtuosi of every kind of music had close, or at least correlative, kinship with the petty officers and executors of the orders of the magistrates, others practised with the secret trumpeters[^124] and with the students of sophia[^125] belonging to the criminal court. Others, considering that music was not assignment enough for them to live, took to combing wigs, dressing heads and shaving the accidental hair from off the face etc. Others, for the same reason, brokered upon the businesses not only of the Low Countries in Flanders, but still held correspondence with the merchants of Dafina in Africa[^126] (a country little distant from Adiumento) to inform them of the prices of the merchandises, as also they wrote letters to the merchants of Peru, of Cuzco and of Cacapoia and of Potosí in America,[^127] at the instance and expense of the merchants of Europe, from whom they received a tacit recompense for informing them secretly of the nature of the businesses of Europe.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Cantagallina (‘Hen-singer’): invented witness-narrator of the bad old musical mores, ‘sober and a despiser of lies’. The unemployed virtuosi moonlight as catchpoles, barbers, wigmakers, and commercial spies as far as Dafina, Adiumento, Cuzco, Cacapoia and Potosí — a mock-geography of need."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u220": {
+   "en": "Others delighted to wear upon them (almost not wishing it) a habit adorned with a quantity of galloons of various colours. These virtuosi were entitled Knights of the Rainbow,[^128] the greater part of whom, although they had little practice of singing in time (an error almost universal in music) always hesitating whether the notes ought to have their intonation in the line or in the space, notwithstanding this had the honour of reciting and of playing at Peretola and Petriolo and at Quaracchi.[^129] The aforesaid rainbowists (besides the musical ignorance) were furnished with most refined pride, because they did not consider that the professional musicians well born would not have tolerated to let them draw near to sing or play beside them with so little ability and less breeding, had it not been for the obsequious respect, due to that iridescent livery with which their arrogant villainy was covered, and the bright ray[^130] that in coming to the light they brought with themselves and with living conserved. Their history will have it that after the circuit of a very few theatres they were made to rest and who, having nothing else to do in music, returned to live at Legnaia[^131] their country and, so as not to die of idleness, set themselves to do their first trade of cultivating excellently the ground belonging to them. Other virtuosi, of greater merit and of more noble nature, attached upon their habits a cross of knight of the Order of Need, conjoined in such a manner as to be able, at their talent and according to the occurrence, to make with it now-you-see-me and now-you-do-not. Such virtuosi, wind-crossed, travelling to go to recite in the theatres of Thebes, of Corinth or of Athens,[^132] promoted their brother to the degree of their valet, with order of having always to be called by him Signor Cavaliere and upon the walls of the inns where they stopped morning and evening the feigned valet had to write the name of his putative master entitling him Signor Cavaliere Arsenio Zolfanarello da Castro, or else the Cavaliere Barone Sbragliantino dall’Orsaia with his valet. When the false cross was visibile the Signor Cavaliere Arsenio exceeded in generosity by giving tips and good-goings to postilions and vetturini, to masters of the stable and to the innkeepers’ waiters, but when the cross was invisible he litigated with all for a baiocco and for every minutia, then putting his hands upon the pistols he made himself respected, although diverse times with the pistols in hand and the sabre at the side he has endured the kicks in the Imperfect Easter[^133] and, drawing the account forward, without any resentment whatever, as if nothing had been, said: «Who has had has had, cursed be who has lost», seeming to him to have gained something in having received gratis the kicks in the virtuoso perfume-box.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Cavalieri dell’Arcobaleno: touring singers in rainbow galloons; Peretola, Petriolo, Quaracchi are Florentine suburbs, not opera-capitals, and Legnaia is the kitchen-garden mile outside the walls. The Ordine del Bisogno (Order of Need) is a detachable false cross. Arsenio Zolfanarello da Castro and Barone Sbragliantino dall’Orsaia are speaking titles (match-from-the-arsenal; swaggerer-from-the-bear-pit). Pasqua imperfetto: the backside; the ‘virtuoso perfume-box’ the same."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u221": {
+   "en": "By such singers of the Cross of Walls[^134] there were often committed diverse little extravagances and little stubbornnesses,[^135] because they figured in their idea that they were truly the dictator or the king or the count or the marquis or the baron that they represented in the opera, forgetting themselves without thinking any more that, first by the poet and then by the impresario, it had been committed to them to represent that personage. Much stronger still was their imagination made by being preceded by a numerous troop of soldiers, of lictors, of banners and of trophies, for vanguard, as also by seeing themselves rearguarded by trumpets, by timpani, by horns and by other pompous decorations, which were considered by their sick and weak fantasy as true and pure testimonies of their little greatness. The operas then being finished their spirit remained troubled[^136] by the same ideas and, although they were pitied in the city more than they had been admired in the theatre, there lacked not however whoever laughing diverted himself by cause of seeing nest in souls so low so vain an ambition and so ridiculous a pride. Hear the Aquinate:",
+   "notes": []
+  },
+  "parte2-c11-minerva.u222": {
+   "en": "Cum omnia vitia fugiant a Deo, sola superbia se Deo opponit.[^137]",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The tag is from Aquinas, Summa theologiae II-II q.162 (pride opposes itself to God, while all other vices flee Him). Zanotelli’s footnote labels it Augustine; the slip is the edition’s."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u223": {
+   "en": "Margherita Salicola,[^138] famous actress, sang excellently in the theatre an aria of action to Astyages last king of the Medes,[^139] who perceiving the first evening that that aria alone would have greater applause than all the arias of the opera together could have of it, moved by spite, Signor Astyages determined with himself not to make scene with the mute actions to Margherita on occasion that she sang that aria. So he did, and was cause that that same aria, which the first evening went to the stars, the second evening no longer made the same show, although Margherita sang it and recited it as became her. What did Margherita do then? she taught secretly the mute actions to one of those who make appearance of soldier in the opera and promised him to stuff him well[^140] if he did well those pantomimes taught him by her. Came the third evening of the opera and the most great little Margherita began to sing the aria to Signor Astyages, who gave her no heed neither little nor at all, nay stood at the back of the theatre looking hither and thither as if it were not said to him. For which thing (without losing other time) she took the soldier by the hand and, having thrown away his halberd, (without fear of any crimen laesae)[^141] led him near to the little lights and, having the ritornello begun again from the head by the orchestra, sang the aria to that virtuoso of six baiocchi a night, who did the mute actions so well and had so much and such applause that by live voice of the whole audience Signor Astyages was excluded all the other evenings from making scene in that aria to Signora Margherita. The curiosity of the fact filled every evening the theatre, to the lost beard of Signor Astyages, against whom the impresario kept kindled the greater fire (to his own profit), in order that the pantomimic applause of the raised extra under the conduct of the celebrated Margherita Salicola should stay alive.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Margherita Salicola (c. 1660–1717), Venetian and Dresden prima donna. Astyages, last king of the Medes, is a stock opera seria personage; the ‘mute actions’ are the stage-partner’s dumb-show without which a scene-aria dies. Crimen laesae: lese-majesty against the stage-king, not the real one."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u224": {
+   "en": "There was sung by a virtuoso and by a virtuosa (of force and of valour equal) a duo in the theatre, at the last cadence of which they made unitedly, with universal applause, a most long trill (so to speak) to burst.[^142] The duration of the virtuosa’s trill surpassed by a great deal, one evening, the breath of the virtuoso, whence the subsequent evening the term of making the trill being arrived, the good virtuoso planted the virtuosa on the scene and went off into the musicians’ box to hear her make the usual trill but a voce sola, at the end of which, having drawn himself much forth of the said box, he set himself to beat furiously the hands and to cry to the utmost: Evviva, evviva, evviva.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u225": {
+   "en": "We leave all the liberty to the reader to imagine how those two virtuosi of the one and of the other sex treated themselves and with what musical epithets they regaled themselves when that scene was terminated.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u226": {
+   "en": "Some wore at the side a pandour sabre,[^143] believing to make themselves feared by the players, their equals, in pretending from them the first place in the orchestra (for the rest) not due to them. But all seeing [that] (instead of iron) the blade was of wood, which thing was discovered by the familiars in having found him without licence of that weapon, that smokily hung from his flank equal in weakness to his glimmer-bow with which he played the violin.[^144]",
+   "notes": []
+  },
+  "parte2-c11-minerva.u227": {
+   "en": "Others marched through the city without sword for fear of not being challenged, by means of their manner of not thinking well and of maltreating with galantuomini, but chance would have it that to one of them there fell to earth a stiletto and from this was confirmed his cowardice, joined to his most iniquitous nature, wont to damage the neighbour in diverse manners.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u228": {
+   "en": "Others having made themselves sworn friends of sordid saving in order to incense that money they had accumulated, were wont to wear upon their body the shirt from one Sunday to the other but with the sleeves so short that the coat did not let the beginning of it be seen.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u229": {
+   "en": "The cravat,[^145] using in that time very great and dangling upon the breast, was wont to be embroidered with tobacco fallen from the nose in singing the sudicerat.[^146]",
+   "notes": []
+  },
+  "parte2-c11-minerva.u230": {
+   "en": "Whoever wore the collar was wont to leave unbuttoned the last four or six buttons from the foot of the jerkin, as was the current usage of that time and it was esteemed a gala quite showy.[^147] But for the course of an ottavario, in which that shirt had constantly courted day and night the body of its bearer, it became so black that one would have believed that under the opening of the jerkin he had an apron of St Crispin protector of the cobblers or shoemakers.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u231": {
+   "en": "Without any blush whatever the singers pleased themselves to appear upon the organs at public functions with diverse clothes upon them badly patched, to such a sign that holding the part in hand to sing, it was quite convenient to the bystanders to be able to admire those neat little patches placed to make a show upon the elbows, little or nothing importing if they had been sometimes of a colour somewhat various from the coat secundum Bergamum.[^148]",
+   "notes": []
+  },
+  "parte2-c11-minerva.u232": {
+   "en": "Others dressing in black with the collar in the Roman fashion[^149] with a summer habit of old satin it was said that they were dressed in Brazilian ebony.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u233": {
+   "en": "The wigs it sufficed that they were of loose curl, or made in the river style or in broom-beards, but if indeed they were frizzed they were worn so tangled (because they were combed so rarely) that a flax-comb[^150] would not have undone them, without first tearing them.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u234": {
+   "en": "Whoever wore his own hair showed himself in winter with thirty little caps and in summer with thirty-one hairs on the head. How the remainder of the person was then economically covered exact notice cannot be given, because the parapet of the organ prevented seeing the apparatus.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u235": {
+   "en": "Walking through the streets of the city one saw shoes with the soles built up and with the little masks at the tips of the same adorned with purest mud.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u236": {
+   "en": "It was seen still that the ignorant musicians (although they were poor) did not fail to be proud and, little or nothing esteeming the veteran accredited and modest professional musicians, who had professed to do always actions of men of honour all the time they had lived, and to use such a contempt they were all agreed or at least the greater part of them.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u237": {
+   "en": "Sic asinos videas costas coniungere costis.[^151]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "‘Thus you may see asses join ribs to ribs’ — Giovanni Lami’s Menippeae, as Zanotelli notes: the ignorant in a pack, side by side."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u238": {
+   "en": "It was seen that the rich musicians (although they were ignorant) despised their benefactors, doing exactly as oxen, horses, asses and (speaking with reverence) mules, which, when they are filled to satiety, grow insolent and deal kicks at the manger.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u239": {
+   "en": "It was seen likewise that the rich musicians and excellent in song, in playing or in composing despised the poor musicians, although they were virtuosi equal to them and sometimes of superior merit, as if for having been favoured by fortune they alone had stolen the ape dedicated (according to the ancient poets) to Minerva, goddess of Wisdom and their salaried mistress.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Minerva’s ape: the ignorant fortunate who steal Wisdom’s companion (and her salary). The ape as mock-Minerva is emblematic — the chapter’s own Muse seeing her attribute carried off by the rich."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u240": {
+   "en": "The Latin orator says: «Sapientiam esse rerum divinarum et humanarum scientiarum cognitionemque, quae causa cuiusque rei sit».[^152] It is asked now whether, after having heard such a Ciceronian definition, we shall be so foolish as to believe ourselves wise, all we who deal in zolfa [solfa] and know not any other thing that may be in the world?",
+   "notes": []
+  },
+  "parte2-c11-minerva.u241": {
+   "en": "It was seen that so many diverse classes of virtuosi, of the one and of the other sex, were all concordant in knowing how mannerly to oblige their most keen protectors, to such a sign that, if any of their protégés had ever lamented of having suffered outrage from the Most Illustrious Signora So-and-so, or from the Most Illustrious Signor Such-a-one, it was a most certain thing that, without examining whether the accusation were true or no, the said protector ran in a fury to make his protégé prove the fruits of his plenipotent protection by avenging him disproportionately with words not convenient to whoever heard them nor to whoever pronounced them, whence there followed most mortal engagements.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u242": {
+   "en": "It was seen that the composers, the singers, or the players little more than beginners, betaking themselves into countries not very distant from theirs to exercise their ability, carried with them a trunk of letters of recommendation. The recitals then being begun in the theatre where they operated they filled the post-valises with a flood of letters that they wrote to the country, in which it was read that the opera was going to the stars, with other baubles in their own praise. Such news spreading through the city it happened that curiosity moved ladies and cavaliers to make a journey to participate in that arch-most-sung representation, in the hearing of which they found that it was one of those operas that teach how to visit the dead and bury the sick.[^153]",
+   "notes": []
+  },
+  "parte2-c11-minerva.u243": {
+   "en": "Who would ever wish to give himself the pain of recounting of an evening the writings or contracts of usurers that the masters of music made for teaching the little schoolgirls? We therefore will give a model of it copied from a writing made in the year 1628,[^154] rather to satisfy the curious than by our election.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "The mock singing-contract of 1628 (speaking names: Don Gelasio Suggeri, Petronilla Squatracchi) is Veracini’s invention, as Zanotelli notes; the following units begin the private writing, line by line as in the manuscript."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u244": {
+   "en": "Be it declared by the present private writing to be valid and held as if it were a public sworn and",
+   "notes": []
+  },
+  "parte2-c11-minerva.u245": {
+   "en": "guaranteed instrument drawn by the hand of a public notary, that being requested the Signor Abate Don",
+   "notes": []
+  },
+  "parte2-c11-minerva.u246": {
+   "en": "Gelasio di Pancrazio Suggeri of Borgo a Buggiano to teach music to Signora Petronilla of the",
+   "notes": []
+  },
+  "parte2-c11-minerva.u247": {
+   "en": "q[uon]dam Pasquale Squatracchi of Budrio, beginning from the foundations of the art of song and continu-",
+   "notes": []
+  },
+  "parte2-c11-minerva.u248": {
+   "en": "ing until she know enough to be able to recite in the theatre either well or passably. For which",
+   "notes": []
+  },
+  "parte2-c11-minerva.u249": {
+   "en": "request made by Signora Petronilla Squatracchi the aforesaid Signor Don Gelasio Suggeri assumes engagement",
+   "notes": []
+  },
+  "parte2-c11-minerva.u250": {
+   "en": "to teach the Signora from A even unto Zeta everything that regards musical song, without receiving from",
+   "notes": []
+  },
+  "parte2-c11-minerva.u251": {
+   "en": "her any sum of money, contenting himself solely (for now) with being her table-companion all the",
+   "notes": []
+  },
+  "parte2-c11-minerva.u252": {
+   "en": "time that she shall study under him, it being so by covenant.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u253": {
+   "en": "When then the time shall have come that Signora Petronilla Squatracchi must mount the stage, it shall be",
+   "notes": []
+  },
+  "parte2-c11-minerva.u254": {
+   "en": "incumbent upon Signor Don Gelasio Suggeri to go after the same Signora Petronilla wherever she",
+   "notes": []
+  },
+  "parte2-c11-minerva.u255": {
+   "en": "may go (free of expense for travel) to assist her in learning the part by heart, without however the same",
+   "notes": []
+  },
+  "parte2-c11-minerva.u256": {
+   "en": "Signor Don Gelasio losing the ius of dwelling with her as usual. And further he shall on that occasion be",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Ius (Latin, 'right') is kept as a notarial tag. Convivere is board-and-lodging as a table-companion, with a plain hint of cohabitation: the master's 'right' to live with his pupil is written into the covenant."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u257": {
+   "en": "lodged by the same Signora Petronilla in a suitable apartment, furnished, with bed,",
+   "notes": []
+  },
+  "parte2-c11-minerva.u258": {
+   "en": "stools, a little table, a hat-stand, a wash-stand, etc., not only for the time of the first four performances to",
+   "notes": []
+  },
+  "parte2-c11-minerva.u259": {
+   "en": "be given wherever she may be called to perform in other countries, but also in the intervals of",
+   "notes": []
+  },
+  "parte2-c11-minerva.u260": {
+   "en": "time that shall pass between one performance and another of the aforesaid several four performances, in case they be",
+   "notes": []
+  },
+  "parte2-c11-minerva.u261": {
+   "en": "either in the same or in a different country, and this because so by covenant etc.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u262": {
+   "en": "On the other side Signora Petronilla Squatracchi, by way of a gratuitous payment (sine qua non)",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Sine qua non, 'without which not': the 'gratuitous' payment is the one condition without which the whole bargain fails. The legal tag makes the gift compulsory."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u263": {
+   "en": "for the musical provisions that Signor Don Gelasio Suggeri shall make and shall have made to the aforesaid Signora",
+   "notes": []
+  },
+  "parte2-c11-minerva.u264": {
+   "en": "Petronilla, contented herself and contents herself, promised and promises to cause to pass (by her own order) from the",
+   "notes": []
+  },
+  "parte2-c11-minerva.u265": {
+   "en": "hands of the Signor Impresario pro tempore into those of Signor Don Gelasio Suggeri all the money that for the",
+   "notes": []
+  },
+  "parte2-c11-minerva.u266": {
+   "en": "first performance shall have been agreed for the supreme ability of Signora Petronilla Squatracchi, and this because",
+   "notes": []
+  },
+  "parte2-c11-minerva.u267": {
+   "en": "so by covenant etc.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u268": {
+   "en": "The second time that the above-said Signora Petronilla Squatracchi shall go to perform, she bound herself and",
+   "notes": []
+  },
+  "parte2-c11-minerva.u269": {
+   "en": "binds herself to pay with her own hand to Signor Don Gelasio Suggeri the half of the sum of the whole",
+   "notes": []
+  },
+  "parte2-c11-minerva.u270": {
+   "en": "performance. The third time the third part. The fourth time the fourth part, and this because so by covenant etc.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u271": {
+   "en": "And when the aforesaid four performances shall have been consumed, and the money paid in shares by",
+   "notes": []
+  },
+  "parte2-c11-minerva.u272": {
+   "en": "Signora Petronilla Squatracchi to Signor Don Gelasio Suggeri shall not have completed the sum of two thousand scudi",
+   "notes": []
+  },
+  "parte2-c11-minerva.u273": {
+   "en": "at ten paoli and one grosso of Roman money, Signora Petronilla Squatracchi bound herself and binds herself to",
+   "notes": []
+  },
+  "parte2-c11-minerva.u274": {
+   "en": "continue to afford Signor Don Gelasio Suggeri the usual convenience of her table, until such time as be",
+   "notes": []
+  },
+  "parte2-c11-minerva.u275": {
+   "en": "extinguished the aforesaid debt of two thousand scudi, of which Signora Petronilla",
+   "notes": []
+  },
+  "parte2-c11-minerva.u276": {
+   "en": "Squatracchi bound herself and binds herself to pay to Signor Don Gelasio Suggeri, declaring herself from now until that time his debtor, and",
+   "notes": []
+  },
+  "parte2-c11-minerva.u277": {
+   "en": "this because so by covenant etc.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u278": {
+   "en": "The present writing (being made by common consent) declares, for the observance of all that in",
+   "notes": []
+  },
+  "parte2-c11-minerva.u279": {
+   "en": "it is contained, that both parties bind their persons, effects, goods present and future, and their",
+   "notes": []
+  },
+  "parte2-c11-minerva.u280": {
+   "en": "heirs etc. quem etc. quam etc. pro quibus obligaverunt etc. spatia imaginaria etc. promiserunt de",
+   "notes": []
+  },
+  "parte2-c11-minerva.u281": {
+   "en": "rathosalia de nihilo etc. iuraverunt tactis[^155] etc.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "The closing formulas are mock-notarial Latin left exactly as garbled: quem/quam ('whom' masculine/feminine), pro quibus obligaverunt ('for whom they bound'), spatia imaginaria ('imaginary spaces'), rathosalia de nihilo (a mash of ratihabitio, ratification, with 'of nothing'). Iuraverunt tactis, 'they swore, having touched' the Scriptures, is a genuine oath-clause; Zanotelli supplies the rest."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u282": {
+   "en": "Separate and secret article",
+   "notes": []
+  },
+  "parte2-c11-minerva.u283": {
+   "en": "In the event then that, by some chance occurrence, it should not be permitted to Signora Petronilla",
+   "notes": []
+  },
+  "parte2-c11-minerva.u284": {
+   "en": "Squatracchi to keep close the obligations she promised and promises, Signor Brogioccolo bound himself and binds himself",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Brogioccolo Cammelloni, illiterate guarantor of the mock 1628 singing-contract: a speaking name (Cammelloni, 'great camels') in the same comic onomastics as Petronilla Squatracchi ('penniless') and Don Gelasio Suggeri."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u285": {
+   "en": "son of the quondam Teodoretto Cammelloni of Asinalunga,[^156] protector of Signora Petronilla Squattracchi, to",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Asinalunga is Veracini's comic deformation of Sinalunga (near Siena): asino + lunga, a long-eared ass. Quondam ('the late') is the notarial expansion of qdam, kept in Latin."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u286": {
+   "en": "disburse for her, of his own money, whatever should be wanting to fill the whole empty arrears in the",
+   "notes": []
+  },
+  "parte2-c11-minerva.u287": {
+   "en": "payment of two thousand scudi, which the aforesaid Signora promised and promises to pay to Signor Don Gelasio",
+   "notes": []
+  },
+  "parte2-c11-minerva.u288": {
+   "en": "Suggeri in recompense of his honourable labours. Otherwise doing, Signor Brogioccolo Cammelloni",
+   "notes": []
+  },
+  "parte2-c11-minerva.u289": {
+   "en": "must succumb to the law quid libet quodlibet Paragraph Retro tibi Codice ad Legem Iuliam De",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Pastiche of civilian citations: quid libet quodlibet ('whatever you like, whatsoever'), a fake paragraph Retro tibi, the Codex ad Legem Iuliam, and (next unit) the Digest de fundo dotali, 'on dotal land', with et lege in infinitum, 'and by the law unto infinity'. The illiterate guarantor is bound by infinite law he cannot read."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u290": {
+   "en": "ad ulteriis, et lege in infinitum, Digestis de fundo dotali etc., it being possible to proceed against the",
+   "notes": []
+  },
+  "parte2-c11-minerva.u291": {
+   "en": "same in any tribunal whatever, as principal debtor of Signor Don Gelasio Suggeri, and this because",
+   "notes": []
+  },
+  "parte2-c11-minerva.u292": {
+   "en": "so by covenant etc. the same Signor Brogioccolo Cammelloni binding not only his own",
+   "notes": []
+  },
+  "parte2-c11-minerva.u293": {
+   "en": "person, but also his goods present and future and his heirs etc. In quorum quarum fide there subscribe themselves",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "In quorum quarum fide: 'in faith of which (masculine) of which (feminine)' — a doubled notarial clause covering both sexes of the contracting parties."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u294": {
+   "en": "all three of the aforesaid parties in their own hand in the presence of the underwritten witnesses.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u295": {
+   "en": "I, Donno Gelasio, son of the quondam Pancrazio Suggeri of Borgo a Buggiano, affirm the above",
+   "notes": []
+  },
+  "parte2-c11-minerva.u296": {
+   "en": "m[anu] prop[ria].",
+   "notes": []
+  },
+  "parte2-c11-minerva.u297": {
+   "en": "I, Petronilla, daughter of the quondam Pasquale Squatracchi of Budrio, affirm the above in my own hand etc.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u298": {
+   "en": "I, Brogioccolo, son of the quondam Teodoretto Cammelloni of Asinalunga, Auditor of the accounts of the",
+   "notes": []
+  },
+  "parte2-c11-minerva.u299": {
+   "en": "Powder along the Walls, affirm the above, and because he said he did not know how to write he prayed me, Tonfano",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Polvere di lungo le Mura, 'Powder along the Walls': a mock office of the gunpowder magazine on the city walls. Tonfano, son of Ruttino Cascappezzi ('little-belch Drop-pieces') of Cornedo, who 'knew less than he', signs for the illiterate guarantor."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u300": {
+   "en": "son of Ruttino Cascappezzi of Cornedo (who knew less than he) to make in his name the present signature, and",
+   "notes": []
+  },
+  "parte2-c11-minerva.u301": {
+   "en": "in faith man. propr. etc.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u302": {
+   "en": "I, Zopiro Trappatrà, master of language and locksmith[^157] of Mercatale, was present and witness to",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Zopiro Trappatrà: a speaking name among the contract's witnesses. The double trade — language-master and itinerant tinker — is the joke, as with Sgrisio Barilupi the dancing-master and ropemaker."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u303": {
+   "en": "what is contained above, and in faith man. prop.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u304": {
+   "en": "I, Sgrisio Barilupi of Meleto, dancing-master and ropemaker[^158], was present and witness to what",
+   "notes": []
+  },
+  "parte2-c11-minerva.u305": {
+   "en": "is contained above, and in faith man. prop.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u306": {
+   "en": "Other covenants and barbarous writings were made between masters and girl-pupils and boy-pupils of music, but because we do not believe it worth the labour to make a longer narrative of them, we shall say only that a great many other daughters who studied singing made neither covenants nor writings with the masters of music, but, paying them so much a month, the obligation on either side was finished (without further disputes).",
+   "notes": []
+  },
+  "parte2-c11-minerva.u307": {
+   "en": "Various other little girl-students paid the master in so much chatter and peradventure learned more quickly than those who paid him quanti plurimi.[^159] Once they had arrived at performing, they promoted father, mother, brothers, sisters and the master, raising them all to the dignity of their servants, with the pact however of being waited upon in every particular; and various fathers have been seen, so tender of their virtuoso daughters, that when these were carried in a sedan-chair from home to the theatre and from the theatre home (in the time of the opera rehearsals), they marched by day through the city beside the chair-men in the rank of a servant, with the paper roll in hand of the part to be performed by his daughter, solely for the vanity of making people marvel at seeing how great a quantity of stuff that good girl was capable of stuffing into her head and then singing by heart.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "The father as day-servant of his own singing daughter, clutching the scartoccio (the paper roll of her part), is of a piece with the opera-world satire of Benedetto Marcello's Il teatro alla moda (c. 1720), which Zanotelli names as the constant intertext of this Cronichetta (Zanotelli, p. XIV)."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u308": {
+   "en": "But we believe it will be better to respect a little more and to treat with more politeness the austere antiquity, by saying in compendium all the rest of what Cantagallina narrates concerning the musical affairs of past centuries, which tended to nothing else than to make manifest that the musicians of that time lived among themselves like dogs and cats about the bones, like cats and cats about the fish-bones, and like lions and tigers against the flesh exposed to their teeth and their claws. He said that they were always seen immersed in contentions, altercations, impostures, accusations, presumptions without merits, calumnies, contrarieties, usurious writings, double contracts with false prices, feeble lies, boasts, persecutions, strange encounters, fatal outcomes, obstacles, traps that one laid for another, rancours, envies, impertinences, etc., which things (almost all are excused by Horace saying: «Vitiis nemo sine nascitur».[^160]",
+   "notes": []
+  },
+  "parte2-c11-minerva.u309": {
+   "en": "Now as regards the musical affairs from the time of Cantagallina down to the present epoch, it is declared (at least in part) by the following verses:",
+   "notes": []
+  },
+  "parte2-c11-minerva.u310": {
+   "en": "Ladies, knights, arms, loves,",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The opening of Ariosto's Orlando furioso is conscripted as a mock-epic of musical affairs from Cantagallina's 'past centuries' to Veracini's own day: the ladies and knights are the opera world's."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u311": {
+   "en": "courtesies, daring enterprises I sing.[^161]",
+   "notes": []
+  },
+  "parte2-c11-minerva.u312": {
+   "en": "As for the praises that the professional musicians of today deserve, let Article II of Chapter X of this work bear witness, representing to us what is there read. It is quite true that we would pray the courtesy of the Friendly Readers not to think that our silence has for its foundation the not wishing to uncover many things worthy of eternal silence, but we give them to know that the reason which wholly discourages us is the following little story narrated to us by Signor Girologo Cavalcalupo, which he said he had read in the Supplement to the Histories of Chichibio Mondondone.[^162]",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Girologo Cavalcalupo ('Ride-the-wolf') is the invented narrator of the Apollo–Minerva–Venus pen-fable that closes the Cronichetta. Chichibio Mondondone grafts Boccaccio's cook Chichibio (Decameron VI.4, the crane with one leg) onto a burlesque 'Histories' from which the tale is pretended to be drawn."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u313": {
+   "en": "Apollo resolved one day to leave off his long and assiduous sacred pastimes in order to observe what issue",
+   "notes": []
+  },
+  "parte2-c11-minerva.u314": {
+   "en": "the traffic of the sciences and of the arts, by himself (a long time before) so well set on their course,",
+   "notes": []
+  },
+  "parte2-c11-minerva.u315": {
+   "en": "had taken. In doing this he could well easily perceive that, for lack of his assistance, every",
+   "notes": []
+  },
+  "parte2-c11-minerva.u316": {
+   "en": "day more their conditions were deteriorating. For which cause he began to examine how he might",
+   "notes": []
+  },
+  "parte2-c11-minerva.u317": {
+   "en": "free himself from the continual care of such affairs, in order to reside in his pleasurable recreations without detriment",
+   "notes": []
+  },
+  "parte2-c11-minerva.u318": {
+   "en": "to that commerce. In the same instants that he stood suspended and almost speechless, Minerva appeared to him.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u319": {
+   "en": "Apollo, having imagined the complaints that she wished to pour forth, forestalled her, saying to her: 'Do not grieve, O",
+   "notes": []
+  },
+  "parte2-c11-minerva.u320": {
+   "en": "goddess, at my carelessness for the arts and for the sciences. I promise you and swear irrevocably by my",
+   "notes": []
+  },
+  "parte2-c11-minerva.u321": {
+   "en": "arrows and by your dread aegis to repair forthwith so great a disorder.' Then",
+   "notes": []
+  },
+  "parte2-c11-minerva.u322": {
+   "en": "furiously he launched himself upon the right wing of the horse Pegasus, and plucked the first, the second and the third of its",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The three master-feathers of Pegasus, tempered in the fountain of eternity, weighed on Apollo's golden balance and measured by his lyre, are the pens of true composers, charged by Minerva with learning and ranked first, second and third by merit. The closing myth-cycle of the Cronichetta (edition pp. 230–233)."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u323": {
+   "en": "master feathers, and tempered them (as if they had been of steel) in the fountain of eternity, weighed them on his golden",
+   "notes": []
+  },
+  "parte2-c11-minerva.u324": {
+   "en": "balance and measured them by the virtue of his celestial lyre; then offering them to Minerva he said to her: 'Take,",
+   "notes": []
+  },
+  "parte2-c11-minerva.u325": {
+   "en": "wise goddess, you shall impart your studious doctrines to these immortal pens, afterwards you shall return them to",
+   "notes": []
+  },
+  "parte2-c11-minerva.u326": {
+   "en": "me, heavy with all your knowledge. It shall then be my care to give aid with them to your followers and to mine, in",
+   "notes": []
+  },
+  "parte2-c11-minerva.u327": {
+   "en": "such wise that our studies shall never perish.'",
+   "notes": []
+  },
+  "parte2-c11-minerva.u328": {
+   "en": "Minerva, impatient for the issue of so fair a purpose of Apollo's, took them and placed them in her museum,",
+   "notes": []
+  },
+  "parte2-c11-minerva.u329": {
+   "en": "united to the sciences, to the fine arts, to the instruments, to the measures, to the chisels, to the brushes, to the drawings, to the",
+   "notes": []
+  },
+  "parte2-c11-minerva.u330": {
+   "en": "squares, to the thoughts, to the imaginations, to the labours, to the vigils, to the worldly wants, to the necessities and",
+   "notes": []
+  },
+  "parte2-c11-minerva.u331": {
+   "en": "to the fasts unheeded by men of science, caused them by the lack of coins and of",
+   "notes": []
+  },
+  "parte2-c11-minerva.u332": {
+   "en": "rewards, whence says our Petrarch[^163]",
+   "notes": []
+  },
+  "parte2-c11-minerva.u333": {
+   "en": "Poor and naked you go, Philosophy.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u334": {
+   "en": "At Minerva's sign the pens returned into Apollo's hand full of wisdom. They by his",
+   "notes": []
+  },
+  "parte2-c11-minerva.u335": {
+   "en": "command fly into the hands of priests, of orators, of historians and of the followers of the sciences and of the arts (without",
+   "notes": []
+  },
+  "parte2-c11-minerva.u336": {
+   "en": "their even perceiving it), he sending them to them at times by a courteous loan, together with all",
+   "notes": []
+  },
+  "parte2-c11-minerva.u337": {
+   "en": "that they have drawn from Minerva's studies, and making them return to himself when it most pleases him.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u338": {
+   "en": "To those of greater merit he sends the first, to the middling the second, to the lesser the third, whence it is that from",
+   "notes": []
+  },
+  "parte2-c11-minerva.u339": {
+   "en": "them there spring fountains of most admirable science, according to the measure of the more and of the less that the same",
+   "notes": []
+  },
+  "parte2-c11-minerva.u340": {
+   "en": "Messer Apollo has established that he wishes to give.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u341": {
+   "en": "Venus, having seen Minerva's earnestness and the industrious web woven by Apollo for the aid of the",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Venus's counter-plot: she strips her swan of its master feathers, which the Fates temper in her amorous poisons; Ate (Homer's goddess who troubles mortals' minds) carries them to Cupid's arsenal to be rubbed against the whole wardrobe of gallantry, then Father Idleness delivers them to Morpheus for the idle. Counterfeit pens of frivolous writers, set against Apollo's three."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u342": {
+   "en": "studies of their followers, and having grown jealous for fear of losing or diminishing the number of her own,",
+   "notes": []
+  },
+  "parte2-c11-minerva.u343": {
+   "en": "meditated the means of encouraging them to pursue the studies dedicated to her, for which cause, seizing",
+   "notes": []
+  },
+  "parte2-c11-minerva.u344": {
+   "en": "her swan by the neck, she set about stripping it of all the master feathers from the wings and from the tail.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u345": {
+   "en": "These such pens were tempered by the hand of the Fates in the amorous poisons of Venus, then by",
+   "notes": []
+  },
+  "parte2-c11-minerva.u346": {
+   "en": "Ate daughter of Jove, who (according to Homer) disturbs the mind of mortals, they were transported into the arsenal",
+   "notes": []
+  },
+  "parte2-c11-minerva.u347": {
+   "en": "of Cupid, to be rubbed against the bows, the arrows, the snares, the curls, the little curls, the moles, the cosmetics, the",
+   "notes": []
+  },
+  "parte2-c11-minerva.u348": {
+   "en": "perfumes, the muffs,[^164] the charms, the old fashions, the blandishments, the flatteries, the sweet glances and the",
+   "notes": []
+  },
+  "parte2-c11-minerva.u349": {
+   "en": "disdainful, the true sighs and the false, the weepings, the little letters, the sweet billets and also the bitter, the",
+   "notes": []
+  },
+  "parte2-c11-minerva.u350": {
+   "en": "amusements, the pastimes, the pleasures, the joys, the comforts, the games, the merriments, the toys, the jests, the",
+   "notes": []
+  },
+  "parte2-c11-minerva.u351": {
+   "en": "felicities, the sweetnesses, the jealous ardours, the jealousies, the little disdains, the little reconciliations, the dreams, the visions,",
+   "notes": []
+  },
+  "parte2-c11-minerva.u352": {
+   "en": "the delights, the nauseas, the bitternesses, the mirrors and such other most gallant trifles.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u353": {
+   "en": "When the aforesaid pens had been electrified[^165] and elasticized, the Cyprian took them back and placed them in",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Ciprigna, 'the Cyprian', is Venus. Elettrificate ed elasticizzate is a late-scientific joke (electrified, magnetized, made springy) laid upon mythic quills: fashionable physics for fashionable writers."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u354": {
+   "en": "the hand of Father Idleness, in order that he should deliver them by her order to Morpheus,[^166] to the end of communicating them, in",
+   "notes": []
+  },
+  "parte2-c11-minerva.u355": {
+   "en": "sleep, to those who place all their pleasure in wastes of time, as are lovers,",
+   "notes": []
+  },
+  "parte2-c11-minerva.u356": {
+   "en": "gamesters, writers of useless fables and planters of carrots etc., who with much learning attempt to",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Piantatori di carote, 'planters of carrots': a Tuscan idiom for hoaxers, tellers of tall tales. The carrot-planters write because Venus's bewitched pens compel them, not because they have anything true to say."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u357": {
+   "en": "write them, not indeed with the intention of benefiting the readers by the production of things sublime and true, but",
+   "notes": []
+  },
+  "parte2-c11-minerva.u358": {
+   "en": "because, to satisfy the force of those pens bewitched by the Cyprian, they are bound and spurred to consume",
+   "notes": []
+  },
+  "parte2-c11-minerva.u359": {
+   "en": "this sort of ink which by its vanity flees from the pages, as shadows at the vanishing of the bodies",
+   "notes": []
+  },
+  "parte2-c11-minerva.u360": {
+   "en": "that cause them.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u361": {
+   "en": "We therefore, strongly fearing that, in the time of our innocent slumbers, Morpheus has played a trick on us, planting in our hand one of the grossest pens of the swan of Cythera, to give us impulse to describe with it the greatest part of the comic musicasters' adventures, which we forbear to set down in this Cronichetta, think and will for certain that Morpheus take it back, to avoid the occasion of abasing the scientific art, it being the same profession that has given its practitioners a civil and honourable living for several centuries.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Ce l'abbia sonata, 'has played it to us', is a musical pun on the trickster's 'playing': Morpheus as a false maestro. Citeria is Cythera, Venus's island; musicastri are wretched musicasters. The authorial we refuses Venus's quill lest the satirical remainder of the Little Chronicle debase the scientific art."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u362": {
+   "en": "So much have we thought and resolved to make known, in order that the kindly Readers may never believe that the cause of our silence has been an extreme neglect or a willful sloth, so much the more as it seems to us a better choice, instead of narrating so many other idle tales, to remit the young students of music to great Apollo, that, leaving aside his arrows, he may haste to assist them in their studies with his lyre, incomparably delightful and delightfully incomparable.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u363": {
+   "en": "Condito mitis placidusque telo",
+   "notes": []
+  },
+  "parte2-c11-minerva.u364": {
+   "en": "supplices audi pueros, Apollo.[^167]",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Horace, Carmen saeculare 33–34, left in Latin. The Cronichetta closes on the secular-hymn prayer that Apollo, his dart laid aside, hear the suppliant boys — the young students of music just commended to his lyre.",
+     "source": "Horace, Carmen saeculare 33–34"
+    }
+   ]
+  },
+  "parte2-c11-minerva.u365": {
+   "en": "But because we desire not to leave wholly discontented those readers who might have a fancy to see a portrait from the life of the musical catastrophe past, we remit him to read the Batracomiomachia, or the war of the frogs with the mice, and he will find that that prince of the poets of all the ages,[^168] in taking pleasure in making the playful description of the fierce combats that followed between those aquatic singers and players of teeth upon the rinds of cheese, prophesied the furious and long war between the singers and players of the solfa, of whom the most famous and habitual maestro di cappella has always been Signor Sconcerto, and this could not be otherwise, since the tones of music (as at the beginning of this Cronichetta our Unicacifra says) were extracted from the beating of hammers upon the anvil, the business[^169] of which things is furiously to strike one against another with most terrible blows.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The pseudo-Homeric Batrachomyomachia (Battle of Frogs and Mice) is read as a prophecy of the war between singers and players. Signor Sconcerto (Discord) is their standing maestro di cappella. Unicacifra ('single-cipher') is the authorial voice cited for the Jubal-hammer origin of the tones: the tuoni, 'sons of iron and fire', are born to strike one another."
+    },
+    {
+     "type": "musical",
+     "text": "Tuoni here are the tones (modes) of music, not modern keys: their origin at the forge (Jubal timing Tubal's hammer-blows, a biblical transposition of the Pythagorean legend) is the Cronichetta's opening etiological joke, now recalled to explain why musicians still batter one another."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u366": {
+   "en": "End of the Cronichetta",
+   "notes": []
+  },
+  "parte2-c11-minerva.u367": {
+   "en": "Supplement",
+   "notes": []
+  },
+  "parte2-c11-minerva.u368": {
+   "en": "Veracino reflects that the writer of the above-registered Cronichetta has not wished to be condemned for a fable-monger, by narrating the magnificent and supernatural honours conferred upon our heroine by the father of the gods, but (not only by reason of the gifts of nature assigned to her, but also for the perfectly sound prudence that resides in her) she became the glory of the age, and the universal triumpher of hearts and of genius. She is seen to be Platonically loved and with innocent delight applauded by all the world, for which virtuous faculties, added to the quantity of her other decorous and sublime merits, she was by command of Jove guided to Parnassus by percussion and by repercussion, courted by the four parts of the world and finally by direct motion set upon the throne by Hearing and by the same admired, not so much for her most just intonation as for the sweetness of her angelic voice, with which she has never addled the brain nor deafened any of her aural clients, as do the catadupes[^170] of the Nile with the roar of their precipitous falls. A father's tenderness willed that Jove exalt this our wise, sweet and beautiful, as modest, enchantress to equality with all the other deities his daughters, by declaring her Goddess of Trills and Protectress of Crickets, then having crowned her with his own hand in a most immeasurable brilliant reduced to a royal diadem upon the goods of good fortune,[^171] he ordered Aeolus that by his four principal ministers, Levante, Ponente, Mezzogiorno and Tramontano, she be transported to the eighth heaven. There, with supreme splendour, she renders herself visible in the darkest nights in the form of a star of the first magnitude. The space where she appears upon the starry firmament is between the right wing of the Swan and the hind shoulders of the pegasean steed, in view of Aquarius and of the Fishes. Her colour is white. Her motion is a continuous most brilliant trill. Her name is Veronica.[^172] So much did sovereign Jove will, and he willed further that by Mercury a diploma be drawn up, in which he should declare to all the gods who preside over Earth, Water, Air and Fire, that his High-Sounding Majesty commanded and commands, wills and willed that Veronica, goddess of trills and protectress of crickets, be the fifth element most necessary to keep in being the vivacity of their motions, and by the power of her benign influences have deific virtue to confer prosperous health, heroic offspring and perennial happiness upon whoever (not by chance) loves, protects and glorifies the sweet fruits of the vineyard of the true professional musicians her followers, and with fatherly zeal comforts the false composers (that is, the Impostors in music) to study in such a manner as to be able to become themselves too good and true masters, so as not to have occasion to rehash others' compositions with pretension of making them believed their own offspring even to whoever is not short of sight.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Veronica is Veracini's self-anagram (Veracino), deified as Goddess of Trills and Protectress of Crickets (grilli are both crickets and whims). Percussion and repercussion, the four parts of the world (also the four musical parts), and direct motion (moto retto) escort her to Parnassus as personified compositional motions; Hearing sets her on the throne. Catasterism between Cygnus and Pegasus, as a star of the first magnitude in the eighth heaven (the sphere of fixed stars), and proclamation as fifth element parody hermetic quintessence while glorifying the author."
+    },
+    {
+     "type": "historical",
+     "text": "The Supplemento is a panegyric in mythological allegory praising the author, thinly veiled as this deification of Veronica, written in the last Florentine years among the treatise's closing self-vindications.",
+     "source": "Hill, pp. 55–59"
+    }
+   ]
+  },
+  "parte2-c11-minerva.u369": {
+   "en": "The gracious diploma aforementioned was promulgated by the ambassador of the gods[^173] from that part of the heaven whence all the world can see and hear. There was heard also in the Elysian Fields[^174] the glad and auspicious news of the deification of Madama Veronica, for which cause the composers, the singers and the players dwelling there erected (with most solemn feast and universal jubilee) an incomparable academy, whose system was a most resounding interminable music sung by voices and played by hands most excellent, eternized by fame, and the compositions, which are still performed, were written by the three pens granted to true composers by Apollo. The listeners of the Apollonian and Minerval productions were and are the dwellers in that most pleasant garden, whose nourishment is solely the purest harmony proceeding from the deified Veronica.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u370": {
+   "en": "The poets, who by the ancients were likewise called musicians, set themselves to write the apotheosis[^175] of music, and they entitled it",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The ancient identification of poet and musico lets the treatise close by naming itself as the apotheosis of music: the title that follows is both the book's and the poets' hymn to Veronica."
+    }
+   ]
+  },
+  "parte2-c11-minerva.u371": {
+   "en": "The Triumph of Musical Practice",
+   "notes": []
+  },
+  "parte2-c11-minerva.u372": {
+   "en": "which teaches how to render",
+   "notes": []
+  },
+  "parte2-c11-minerva.u373": {
+   "en": "Discord concordant.",
+   "notes": []
+  },
+  "parte2-c11-minerva.u374": {
+   "en": "The End",
+   "notes": []
+  }
+ },
+ "footnotes": {
+  "1": "Cam, one of the three sons of Noè.",
+  "2": "The sense of the phrase is incomprehensible.",
+  "3": "«In measure, number, and weight». Wisdom 11:20.",
+  "4": "James, Epistle I, 17: «From the Father of lights».",
+  "5": "Job 38:37 (Vulgate): «Who can number the clouds with wisdom, and the concert of heaven who shall put to sleep?».",
+  "6": "Sonorous, producing the noise of thunder.",
+  "7": "These observations on the effects of music, described moreover by numerous treatises, are taken almost word for word from A. STEFFANI, op. cit., pp. 16–21.",
+  "8": "Psalm 88:16: «Blessed is the people that knoweth jubilation».",
+  "9": "Clinia of Tarentum (?–447 BC), Greek philosopher of the Pythagorean school, friend of Plato.",
+  "10": "Inhabitants of the island of Candia (Crete).",
+  "11": "Xenocrates, Chalcedonian philosopher (4th century BC), disciple of Plato.",
+  "12": "Taleta (4th century BC), musician and poet born at Gortiana (Crete).",
+  "13": "Ismenia (end of the 5th century–382 BC), Theban statesman.",
+  "14": "Lipponesi, that is, Lapps.",
+  "15": "Timoteo, aulete of Boeotia, 4th century BC.",
+  "16": "Pitoclite of Ceos, aulete and Pythagorean philosopher.",
+  "17": "Onomatopoeia imitating the sound of the trumpet.",
+  "18": "A verse of Ennius, a poet well-deserving among the Latins. [ENNIUS, Annales, 19–21: «The terrible trumpet with horrible sound cried taratantara».]",
+  "19": "AUGUSTINE, De Musica, 2, 2. The phrase is reported by various theorists but in the De Musica it figures only as: «Musica est scientia bene modulandi». «Music is the science that teaches how to modulate well, that is, with art and dignity».",
+  "20": "Argo Panoptes, a giant who, according to some writers, had a single eye or, according to others, four or a hundred.",
+  "21": "Anthropophagi, peoples of Ethiopia who live on human flesh.",
+  "22": "Veracini alludes here to himself.",
+  "23": "Let Dresden inform. [Allusion to the episode that befell him at Dresden of the fall from the window, with the consequent grave permanent injury to one leg. Here he even alludes to death-threats against him from musician rivals of his. Cf. Introduction.]",
+  "24": "Cavalier Marino. [It is a paraphrase of the Dantean verses: Inferno, Canto XXXIII, 140–141: «For Branca Doria did not die yet, / and eats and drinks and sleeps and wears clothes». [Giovan Battista Marino (1569–1625), much-imitated exponent of Mannerism.]",
+  "25": "With the sound of lire, that is, of sounding gold coins.",
+  "26": "Probably verses of Veracini himself.",
+  "27": "Cf. Ch. X, Article II, no. 100.",
+  "28": "Lies, deceits, falsehoods. Here too Veracini perhaps speaks of himself.",
+  "29": "«I know one thing only, that I know nothing».",
+  "30": "Excellens in arte non debet mori. [Latin proverb: «He who excels in an art does not deserve to die».]",
+  "31": "Make yourselves distinguished from the others.",
+  "32": "Architrenius, English poet. [Johannes Hautwill, in Latin Johannes de Alta Villa (13th century). AQUILINO BONAVILLA, Etymological dictionary of all the vocables used in the sciences, arts and trades that take their origin from Greek, vol. I, Milan, From the Tipografia of Giacomo Pirola, 1819, s.v., «ARCHITRENIO, Architrenius, Archithrenius. (Lett.) Name under which Hantwill hid himself, who composed a poem upon the disorders and miseries of this world». The verse stands at the end of book II, ch. 17, verse 493. Published at Cologne, by Johann Koelhoff der Ältere c. 1473. «All would go well if Fortune favored only the good».]",
+  "33": "Priapus.",
+  "34": "Recte: Lampsacus, a polis of Mysia in Asia Minor.",
+  "35": "Virgil in the Georgics. [Georgics, 4, 111: «Let the guardianship of Hellespontine Priapus protect them».]",
+  "36": "He probably means solo songs, monodies.",
+  "37": "Of the Leucadian islands in the Ionian Sea.",
+  "38": "Statius. [Thebaid, Book V, Letter I, or Silvae, Book V, vv. 164–165: «[Stesichorusque ferox] saltusque ingressa viriles / non formidata temeraria Chalcide Sappho». «Bold Sappho of unfeared Leucas entered upon the manly dances».",
+  "39": "«While the horse runs among the sheep, the wood sings».",
+  "40": "«Alone it is silent, together it sounds».",
+  "41": "By approximation according to the Hebrew calendar.",
+  "42": "Nicomachus of Gerasa (second half of the 1st century AD), author of the Manual of Harmony, the most ancient source on Pythagorean music.",
+  "43": "Veracini here lists the principal ancient Greek and Latin theorists: Aristoxenus of Tarentum (4th century BC), Greek peripatetic philosopher and composer. He is author, among other things, of the Harmonic Treatise, Italian trans., L’Armonica, ed. R. De Rios, Rome, 1954. Euclid (4th–3rd century BC), Greek mathematician, author of a treatise on the division of the monochord and the intervals, Κατατομή κανόνος. Bacchius senior (end of the 3rd–beginning of the 4th century), follower of the theories of Aristoxenus and author of the Introduction to the Musical Art. Eisagogè technés musikés, in JOHANN FRIEDRICH BELLERMANN, Anonimi Scriptio de Musica. Bacchii Senioris Introductio artis musicae, Berlin, Albert Foerstner, 1841. Didymus (63 BC–?), grammarian and musical theorist of Alexandria, author among other things of the books called Harmonika. Aristides Quintilianus (c. 200 AD), Greek theorist, author of the treatise De musica. Alypius (second half of the 4th century AD), born perhaps at Alexandria, is author of the Introduction to Music which reports among other things the tables for Greek musical notation. Claudius Ptolemy (c. 100–c. 175), Greek astronomer, geographer and musical theorist, author of the Harmonica elementa. Nicomachus of Gerasa (Gerasenus) (c. 60–c. 120), Greek Neopythagorean mathematician, author of the Manual of Harmony. Gaudentius (4th century AD?), author of the incomplete treatise Armonikè eisagogé. Anicius Manlius Severinus Boethius (c. 480–524), Roman philosopher, author of De institutione musica.",
+  "44": "Inexact attribution. The introduction of Si has been attributed to various theorists later than Guido.",
+  "45": "BACCHIUS SENIOR, Introductio artis musicae, in MARCUS MEIBOM, Antiquae musicae auctores septem, Amstelodami, apud Ludovicum Elzevirium, 1652, vol. II, VI, p. 1: «Who is a musico? He who knows the things that regard modulation». See also ZACCARIA TEVO, Il musico testore, Venice, Antonio Bortoli, 1706, at the end of ch. XIX, p. 24.",
+  "46": "The new musical discoveries.",
+  "47": "Horace. [Ars poetica, 78: «The grammarians dispute and the suit is still before the judge».]",
+  "48": "By the dead is understood the books.",
+  "49": "In the philosophy of Anaxagoras the homoeomeries are the seeds of diverse nature of which every thing is composed.",
+  "50": "Aristotle. [«Science is the knowledge of the thing which comes about through the causes and which cannot manifest itself otherwise».]",
+  "51": "Cicero. [Passage not identified. «Art is such if it teaches sure norms and precepts that cannot be forsworn».]",
+  "52": "Entelechy. A new word of Aristotle’s, which means the soul and its powers.",
+  "53": "All emetic and purgative herbs.",
+  "54": "A small centre in a valley of the province of Genoa. A Pontelagoscuro is found also in the province of Ferrara. The name is here used as an example of a mountain village of little importance.",
+  "55": "Foundation, base.",
+  "56": "PLATO, Laws, 2.",
+  "57": "ARISTOXENUS, Elementa rhythmica.",
+  "58": "Sicumera. Means ceremony, pomp, gala, compliment.",
+  "59": "«Said of a person who stands upon gravity in whatever thing», Dizionario della Crusca, Florence, Domenico Maria Manni, 6 vols., 1726–1738, 4th ed., vol. 4, p. 693.",
+  "60": "MARCUS FABIUS QUINTILIANUS, De institutione oratoria, I, 10: «Quia musica, velut ludus, animi a curam vexati est requies». «Music, as a game, is the rest of the mind, even of that tormented by cares».",
+  "61": "That which befits the cavalier, most suitable, convenient.",
+  "62": "See BALDASSAR CASTIGLIONE, Il libro del Cortegiano, XII, Venice, Nelle case d’Aldo Romano, & Andrea d’Asola suo suocero, 1528 and re-editions.",
+  "63": "In semi-cultivated use the passato remoto of stare.",
+  "64": "Bamboozled.",
+  "65": "Traditional practice of Ash Wednesday of strewing the head with ash, dressing in sackcloth and fasting.",
+  "66": "Plebeian Tuscan word: a mishap, a sinister, painful and sudden event.",
+  "67": "Belonging to the Benedictine order.",
+  "68": "Famous Roman ‘speaking’ statues.",
+  "69": "He intends perhaps a city like Florence or a gold florin.",
+  "70": "«They are titles without wealth. They are wealth without title».",
+  "71": "The passage, which takes up a phrase of St Paul, is found in AUGUSTINE, Confessiones, VIII, 19: «Surgunt indocti et caelum rapiunt, et nos cum doctrinis nostris sine corde, ecce ubi volutamur in carne et sanguine». «Some unlearned rise and snatch heaven, while we with all our heartless learning, behold where we wallow in flesh and blood».",
+  "72": "Pencil-holder, a little rod usually of metal upon which a piece of pencil is fixed.",
+  "73": "Term not registered in the lexica, used for thieves, exploiters.",
+  "74": "Their discoveries.",
+  "75": "In the manuscript: «moro merito».",
+  "76": "«They had stolen it».",
+  "77": "To go to Babboriveggoli. a desolate place between Monte Malo and the Uccellatoio. [That is, to go to the other world to find one’s ancestors.]",
+  "78": "He refers perhaps to the saints painted on the walls of houses or on the capitals.",
+  "79": "Of whoever conducts it.",
+  "80": "Referred to the book of Lenten prayers.",
+  "81": "A sort of amulet coming perhaps from the Spanish town Caravaca de la Cruz.",
+  "82": "So the bear was called, in that epoch very widespread in Europe.",
+  "83": "Gaius Memmius, Latin poet belonging to the school of the poetae novi.",
+  "84": "«And so of the several braggarts».",
+  "85": "THASCIUS CAECILIUS CYPRIANUS, Ad Donatum, 3, 4: «Ostentation in one’s own praises is odious».",
+  "86": "Latin proverb: «Not even Hercules against two».",
+  "87": "To go to Ritrecine. Means to go precipitously to ruin.",
+  "88": "Dissents, disparity of views.",
+  "89": "He refers perhaps to Antigua and Barbuda, now a Caribbean island state, as a most remote place.",
+  "90": "A gawky fellow, ridiculous.",
+  "91": "Induces marvel and makes them doubt their own capacities.",
+  "92": "MARCUS VALERIUS MARTIALIS, Epigrammata, Book IV, 3: «Et latet et lucet». «It lies hid and it shines».",
+  "93": "«The gods sell all things at a dear price».",
+  "94": "GAIUS SALLUSTIUS CRISPUS, Bellum Iugurthinum, 10, 6: «Concordia parvae res crescunt, discordia maxime dilabuntur». «By concord small things grow; by discord the greatest fall away».",
+  "95": "B. MARCELLO, op. cit., To composers of music, p. 21: «The sinfonia shall consist of a French tempo or prestissimo of semiquavers in a tone with the major third, to which shall succeed as usual a piano of the same tone in the minor third, closing finally with a minuet, gavotte or gigue newly in the major third, and fleeing in such form fugues, suspensions, subjects, etc., as ancient things wholly outside modern custom».",
+  "96": "German: “Drinke Wein”, so a drunkard is called.",
+  "97": "Francatrippa, a contemptuous name from the name of the mask of the commedia dell’arte.",
+  "98": "The pilfered musics.",
+  "99": "To unwind the thread from the skein and wind it upon the spool.",
+  "100": "The true motive of his assassination, in reality, was never ascertained and no one was condemned.",
+  "101": "Giovanni Francesco Grossi (1653–1697), famous sopranist, nicknamed Siface from the name of the personage of Francesco Cavalli’s Scipione l’Africano interpreted by him.",
+  "102": "Stradella was assassinated by sicari hired by the relatives of a noblewoman with whom he had had a relation.",
+  "103": "Carlo Ambrogio Lonati (Lainati) (1645–1712?), composer, violinist and singer active at Naples, Rome, Genoa, Mantua and London. Veracini accused Geminiani of having plagiarised and passed off as his own certain compositions of Lonati.",
+  "104": "Patches, pieces.",
+  "105": "A carved bracket that supports projecting architectural elements.",
+  "106": "Matthew 26:8: «At quid perditio est?». «To what purpose this waste?».",
+  "107": "In this paragraph Veracini refers to his professional vicissitudes.",
+  "108": "Delicacy, courtesy.",
+  "109": "The innermost membrane of the meninges.",
+  "110": "To go rambling. Means to stroll hither and thither for things of no account.",
+  "111": "Cf. Ch. II, note 2 and Ch. IX, note 8.",
+  "112": "Spit.",
+  "113": "F. PETRARCH, Canzoniere, Sonnet 7, 1–2.",
+  "114": "To beat with force.",
+  "115": "ALBIUS TIBULLUS, Elegiarum, I, 2, Elegy V, 81: «The laurel has given good signs: rejoice, husbandmen».",
+  "116": "Cafaggiaio. Means a busy-body. A modern word.",
+  "117": "Propertius [Elegiae, II, 28, 35–36: «Consumed by the fire the scorched laurel lies».]",
+  "118": "Amphisbaena. A serpent of the deserts of Libya with two heads. Salius Solinus. [MARCUS ANNAEUS LUCANUS, Pharsalia, Book IX, 719: «Heavy, bending its twin head, goes the Amphisibaena».]",
+  "119": "TOMMASO CRUDELI, Fable The wolf less cruel than the man, in Raccolta di poesie, Naples, n.p., 1746.",
+  "120": "Salvator Rosa. [Satire I: «To sing upon the ciaccona the miserere, / and with styles of farces and of comedy / and gigues and sarabands at length: / and yet for so great an ill there is no remedy».]",
+  "121": "In the text ‘mosaic’.",
+  "122": "A pack of dogs that bark.",
+  "123": "A contemptuous name of fancy.",
+  "124": "Perhaps public officials, criers.",
+  "125": "Sophia. An intelligible metaphor.",
+  "126": "A region of Morocco.",
+  "127": "Cities of Peru and of Bolivia.",
+  "128": "Knights of the Rainbow. A metaphor explained well enough by the habit annotated above.",
+  "129": "Suburbs of Florence and small Tuscan towns, certainly not seats of important theatres.",
+  "130": "The bright ray. See the explanation in the works of Gio. Batta Fagiuoli. [G. B. Fagiuoli (1660–1742), bernesque poet and Florentine playwright. The reference is probably to the following verses: «Last bright ray, whence risen again, / A light ever greater was seen to us», in GIOVANNI BATTISTA FAGIUOLI, Rime piacevoli di Gio. Battista Fagiuoli. Parte prima, vol. 4, ch. XXXVII, Lucca, Per Salvatore e Giandomenico Marescand, 1733.]",
+  "131": "Legnaia. A place a mile outside Florence: where most exquisite pot-herbs are cultivated for the use of the city.",
+  "132": "Cities without opera theatres.",
+  "133": "In the behind.",
+  "134": "An unintelligible allusion.",
+  "135": "Extravagances and stubbornnesses.",
+  "136": "Troubled, afflicted.",
+  "137": "AUGUSTINE, Summa theologiae, II, II, Question 162: «(While all vices flee from God, pride alone opposes itself to God».",
+  "138": "Margherita Salicola (1660–1717), famous opera singer active in the Venetian theatres and of Dresden.",
+  "139": "A personage of many eighteenth-century musical dramas.",
+  "140": "To reward him well.",
+  "141": "Allusion to the juridical «Crimen laesae maiestatis». «Crime of lese-majesty».",
+  "142": "B. MARCELLO, op. cit., To the female singers, p. 36: «Singing duets she will never unite with her companion and particularly she will delay at the cadence priding herself on a long trill, and will say she does not want arias that die on the scene, desiring to receive from the people the usual Eviva or Buon viaggio on going off».",
+  "143": "A soldier of the special infantry units of the Austrian army of the 17th–18th centuries, recruited among Serbian and Romanian peasants.",
+  "144": "Perhaps for a bow of scarce quality.",
+  "145": "The same as cravat.",
+  "146": "A mangling of the Sicut erat.",
+  "147": "Tending to show, to sumptuous elegance and to waste.",
+  "148": "Allusion to the many-coloured costume of Harlequin, a Bergamask mask.",
+  "149": "The Roman collar had to be worn by all the religious admitted to the priesthood.",
+  "150": "An instrument for carding and unwinding flax.",
+  "151": "Doctor [Giovanni] Lami in the Menippeae.",
+  "152": "Cic. 4. Tuscul. quest. [CICERO, Tusculanae disputationes, Book IV, XXVI, 57: «Sapientiam esse rerum divinarum et humanarum scientiam cognitionemque, quae cuiusque rei causa sit». «Wisdom is the science and the understanding of things divine and human and of what the cause of each thing may be».]",
+  "153": "Jests of Fagiuoli in his comedies.",
+  "154": "Invented obviously by Veracini.",
+  "155": "«Iuraverunt, tactis Sacrosancti Scripturis» etc.: all legal formulas.",
+  "156": "Sinalunga in the province of Siena.",
+  "157": "Itinerant tinsmith.",
+  "158": "Ropemaker, manufacturer or seller of ropes.",
+  "159": "Legal term: the maximum of what was agreed.",
+  "160": "HORACE, Saturae, 1, 3, 68: 'No one is born without faults.'",
+  "161": "Ludovico Ariosto. [Orlando furioso, Proem, 1–2.]",
+  "162": "Reference to the character in Boccaccio.",
+  "163": "F. PETRARCA, Canzoniere, La gola e 'l sonno e l'oziose piume, v. 10.",
+  "164": "Articles of clothing, muffs.",
+  "165": "That is, magnetized.",
+  "166": "Morpheus, Greek god of sleep.",
+  "167": "Horace. [Carmen saeculare: 'Gentle and mild now that you have laid aside the dart / hear, Apollo, the suppliant children.']",
+  "168": "Homer.",
+  "169": "In the sense of purpose, function.",
+  "170": "Cataracts or waterfalls. Cf. G. ZARLINO, Le istitutioni harmoniche cit., ch. VI, p. 12 and A. STEFFANI, op. cit., p. 22.",
+  "171": "The sense of the passage is unclear.",
+  "172": "Another anagram of Veracini-Veracino.",
+  "173": "Mercury.",
+  "174": "The Elysian Fields (as we said) were believed by superstitious sensibility to be Paradise.",
+  "175": "Apotheosis. «Apotheosis id est deificatio relatio in numerum deorum». Prudentius in the verses. Tertull[ian] in Apol[ogeticum, 34."
+ }
+}

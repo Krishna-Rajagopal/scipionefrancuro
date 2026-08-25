@@ -1,0 +1,1043 @@
+{
+ "id": "parte1-c10-apollo",
+ "units": {
+  "parte1-c10-apollo.u001": {
+   "en": "APOLLO",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Apollo, seated 'in medio residens complectitur omnia Phaebus' in the Ausonian catalogue quoted in the Proem, is the capstone of Parte Prima: the god as judge of the whole art and of the artist's conduct. This chapter's hundred ricordi are professional ethics, not rudiments."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u002": {
+   "en": "Chapter Ten",
+   "notes": []
+  },
+  "parte1-c10-apollo.u003": {
+   "en": "Article I",
+   "notes": []
+  },
+  "parte1-c10-apollo.u004": {
+   "en": "Some reminders which the author presents to his students",
+   "notes": []
+  },
+  "parte1-c10-apollo.u005": {
+   "en": "Talis amor teneat, nec sit mihi cura mederi. – Virgil, Ecl., VIII.[^1]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Virgil, Eclogue VIII.90: 'Let such a love possess him, nor let me care to heal it.' The line is from the love-spell of Alphesiboeus; Veracini sets it as epigraph to the composer's ethics — a passion for the art that asks no cure."
+    },
+    {
+     "type": "esoteric",
+     "text": "Zanotelli translates the verse in his note; the epigraph remains Latin in the text, as throughout this edition."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u006": {
+   "en": "Seeing that this our musical repertory has been designed for studious youth, it is judged necessary, besides the various notices we have furnished in the preceding instructions, to add still some precautions that must be taken by whoever wishes to exercise with propriety and decorum the profession of composer of music, he being obliged to live as a man of honour as much as any practitioner whatsoever of another noble science or art or (to say it better) as much as every most worthy cosmopolitan patrician who is in all and for all a practitioner of the equity of Astraea.[^2]",
+   "notes": []
+  },
+  "parte1-c10-apollo.u007": {
+   "en": "1. To obtain and preserve for himself the name of a man of integrity and to be truly worthy of it, the good practitioner shall annex to music the thoughts and the studies belonging to persons of decent and manly customs, and he will know how to drive out the thoughts and the studies of the mechanical crowd, guarding himself first of all against the onset of divers fevers, against which thus exclaims the holy doctor Ambrose, Archbishop of Milan: «Febris [enim] nostra avaritia est, febris nostra libido est, febris nostra luxuria est. febris nostra ambitio est, febris nostra iracundia est».[^3]",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The five fevers (avarice, lust, luxury, ambition, wrath) from Ambrose, In Lucam IV, open the composer's ethics: the practitioner of music is bound to the same moral hygiene as any liberal profession. Latin remains in the text; Zanotelli's footnote supplies the English."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u008": {
+   "en": "2. We shall learn to read and write and to deal as a man of honour.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u009": {
+   "en": "3. We shall elect a master of music who knows for himself what he pretends to wish to teach to others.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u010": {
+   "en": "4. We shall learn to discern which are the true rules and which the false, first in order to live well and then in order to compose well in music, employing them morally and harmonically.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u011": {
+   "en": "5. We shall learn to distinguish which are the classic authors and worthy of approval, and observing their practical works we shall imitate them; but before doing so we shall take care not to let ourselves be seduced by the good fame, given through passions or through the party of the ignorant, to certain compositions calculated on the fingertips — that is, produced without any judgement — of which no account nor observation must be made, so as not to lose time.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u012": {
+   "en": "6. In composing we shall study much but without stealing, and we shall continually produce things of our own Mars,[^4] by reason of the good and true rules.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "'Of our own Mars' (di proprio nostro Marte) adapts the Tuscan proverb suo Marte, 'by one's own powers' — invention begotten of the composer, not begged from others. The same formula appears in the Proem ('dal suo proprio Marte conceputi'). Zanotelli glosses 'of our own invention.'"
+    }
+   ]
+  },
+  "parte1-c10-apollo.u013": {
+   "en": "7. We shall not be ashamed to confer often with the virtuosi who are true professional musicians, consulting their friendly criticism upon our own compositions.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u014": {
+   "en": "8. We shall make every effort to content, with our own compositions, the intelligent, the lovers, and the dilettanti (amateurs) of music, without caring for the blame or the praise of envious adulators.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u015": {
+   "en": "9. We shall have compassion on those who compose badly and do not do it on purpose, and we shall refrain from taking a tare upon their accounts, although etc.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u016": {
+   "en": "10. We shall make no account whatever — nay, we shall despise — the passionate criticisms of the conventicles of the malicious, who split their sides with laughter over the necessity composers have of being posted in the musical rules, when they ought instead to weep hot tears if they truly knew themselves to be chained in couple with Ignorance. This jade always encourages them to utter brickmakers' conceits, in order to deride whoever composes by rule. But they have reason to nourish always in their mouths a continual contemptuous cackle,[^5] since Fortune, united to Ignorance, caresses them in order to spite whoever is coupled with Merit, of whom she has always been a most fierce persecutrix.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u017": {
+   "en": "11. We shall laugh at the fooleries said by certain wretched doctors who do not know what music is, and who nevertheless dare to judge out of all proportion concerning the singing, playing, and composing well or ill of this man or that; but they show themselves (in the sight of whoever well understands the musical compass) most feeble judges and, like broken-backed nags, at the first launch stumble and fall in the view of whoever is not asleep.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "The musical compass (bussola musicale) is Veracini's metaphor for the guide that keeps a composer on course — first occurrence in this chapter."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u018": {
+   "en": "12. When the compositions have been made, it will be an excellent rule not to vaunt them as masterpieces and as things come from Paradise before the public has judged of them: since, without speaking of them either well or ill, if in their execution they shall be robust and strong, they will bravely sustain themselves, nor will envy have time or place to prepare the arms of her malignity against them. But if after so many exaltations they shall be weak and not corresponding to the boast that shall have preceded their appearance, they will deserve the honour of the praise of Horace:",
+   "notes": []
+  },
+  "parte1-c10-apollo.u019": {
+   "en": "Parturient montes, nascetur ridiculus mus.[^6]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Horace, Ars poetica 139: 'The mountains will be in labour; a ridiculous mouse will be born.' Zanotelli translates in his note; the verse remains Latin in the text."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u020": {
+   "en": "13. The composer must never stand tête-à-tête, nor speak of counterpoint, with a certain sort of pedants, who are not talkers but bores, because they know nothing but the mere stale remnants of the art — that is, the things not necessary to be known by heart in order to compose. These fellows, to make a show of their pedantry and of their false knowledge, if by chance they find themselves in company with other persons who do not understand music, will ask a composer who happens to be there how many tones an octave contains, or some other similar ice-cold musical riddle. If immediately, without making the due reflections upon the question, the composer answers eight (as naturally it seems at first sight that it must be), the howler has escaped and the pedantic correction falls upon the poor composer's doublet. It is certain that the whole conversation will judge that the pedagogue is the Protoquanquam of Parnassus[^7] and the composer will appear a little ass without rhyme or reason, although sometimes he will be a man worthy of all esteem: because whoever sees no further than his spectacles has already believed that he is a great ignoramus and, what is worse, that he is even in the dark as to the things belonging to his profession — although it matters nothing to be able to make, on the spot, the account of how many tones or degrees the octave contains, or other similar pedantic uselessnesses.[^8] Let composers therefore never entangle themselves in speaking of music with insipid pedants, but rather challenge them to speak of logic.[^9]",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Tuono here is the interval of a whole tone, not the mode. The trap: an octave has eight named degrees but six tones (plus two semitones). The unguarded answer 'eight' hands the pedant his moment."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u021": {
+   "en": "14. Let every composer beware of setting himself to play the judge of others' compositions without being requested by the author, unless it were that for his own study he wished to examine them and afterwards keep to himself the defects they brood. He might also make them known to him without blame, when he should do it in order not to let his own disciples (should he have any) fall into the same errors of that author. This is advised so that we may not accustom ourselves to speaking out of season, as so many musical judges speak who, emulating (but with a different system) Aeacus, Minos, and Rhadamanthus,[^10] most just judges of the Dark House,[^11] pretend likewise to pass sentence in music, repeating out of season, against professional musicians of merit, all those things they have heard the intelligent say against sundry down-at-heel wretches of the profession — in the very same guise precisely of the parrot which, opening its beak, repeats what it has heard said, but speaks without the necessary expertise. Those fools pronounce a thousand infernal sentences against a true and approved professional musician in the presence of some who are not intelligent in music, who believe them as if they were Gospels; nor do those wretched listeners know that the words they hear uttered are impostures and things of poor devils, said only because they are paid (though in so little a bit of money) by some passionate person for one reason or another: but it happens that by the sympathetic virtue of the merit of the song or of the playing or of the composition, wrongly disapproved, the words of those hired to speak ill freeze in the air, and they themselves remain of stone, as precisely the enemies of Perseus remained, every time he presented to their gaze the serpentined head of Medusa.[^12]",
+   "notes": []
+  },
+  "parte1-c10-apollo.u022": {
+   "en": "15. Not a few other charlatans are to be found who, to show the public that they understand music, puff out (like so many little balloons full of wind) here and there such sentences as make it known that they have in their gourd more brains than an ox, but far less judgement than a cricket, saying stuff and nonsense, to make the world believe they are the factotums of Csolfa-Morgante and the forwarding-agents of Gsolre-Margutte.[^13] Let young students know that a pair of deaf ears dries up a hundred imprudent tongues.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Csolfa-Morgante and Gsolre-Margutte fuse gamut names (Csolfaut = C, Gsolreut = G) with Pulci's braggart giants Morgante and Margutte. Zanotelli identifies the Pulci pair; the solmization prefix is Veracini's own joke on musical windbags."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u023": {
+   "en": "16. It often happens that to a young composer called into another country to make an opera or other composition, after the rehearsal has been heard, there comes to meet him someone believed in that fatherland to be a toparch of Parnassus,[^14] who, playing the friend and showing himself feignedly anxious for the honour and reputation of the young man, advises him to change such and such arias, under pretext that they do not meet the taste of the country and of the public, but in reality because for various ends of his own he would not have him carry off applause from his labours. The said young man, therefore, who is still a puppy in the practice of the world and in knowing the knaves and the cheats, lends ear to the warning which he believes sincere, when on the contrary he who gave it had a design to betray him: whence it is that he changes those arias which were good and in their place substitutes others that throw the opera down, when the first ones removed were sufficient to sustain it validly. Therefore we warn our students that, if it seems to them they are sure their compositions are good and plausible, they must not let themselves be led by the nose by whoever in the world it may be with the changing of them: inasmuch as, doing otherwise, others' envy and malice will make ill government of him.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u024": {
+   "en": "17. Our good students will take care to accustom themselves always to speak with the proper terms of the art. For example, wishing to call the notes by their name, one must never again say all in one name Beffabemi, since Befà is one degree and Bemi is another, as every well-instructed beginner knows.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Befà is B-flat (b molle), Bemi B-natural; collapsing them into a single name Beffabemi is the kind of cant Veracini will spend the next memoranda purging. Corda here is the scale-degree (or keyboard key), not a string."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u025": {
+   "en": "18. Instead of black Delasolre[^15] and black Alamire (as is sometimes customarily said) it will be more proper to say Delasolre with the diesis (sharp) and Alamire with the diesis, and this will be the better and true speaking. One shall say Cisolfaut, Gisolreut natural, instead of white Cisolfaut or Gisolreut, the essence of those degrees not consisting in the colour of the harpsichord keys; and if the composition shall be mixed of b molli (flats) and of dieses, one shall say Gisolfaut, Gisolreut with the diesis, Cisolfaut, Gisolreut with b molle, etc.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u026": {
+   "en": "19. Instead of saying a voice below or a voice above, it will be more proper to say a tone below, or a tone above; so likewise, instead of a half-voice below or a half-voice above, it will be more proper (nay, it will be the true speaking) to say a semitone or half-tone below, a semitone or half-tone above.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Tuono here is the interval of a whole tone (and semituono the semitone), not the mode. Veracini is purging singers' cant ('a voice below') in favour of interval names."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u027": {
+   "en": "20. One must never again let a chromatic bass slip from the mouth when one means to say a bass of quavers, since these manners of speaking are a sign of want of musical moisture.[^16]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "'Musical moisture' (umido musicale) glances at the Galenic 'radical moisture' of the Proem: a composition — and a musician's speech — lives by its proper humour. The false friend is crome (quavers) heard as cromatico (chromatic)."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u028": {
+   "en": "21. When one wishes to warn the orchestra to play piano, let one flee from saying adagio, since adagio means a tempo more than slow, and piano signifies not making so much noise as forte.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u029": {
+   "en": "22. It is not permitted to write even in the parts of the instruments sotto voce or a mezza voce instead of piano or più piano, because, speaking of instruments, we shall never again say voice, unless speaking improperly, but rather we shall say sound. The reason is that every voice is sound, but every sound is not voice.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u030": {
+   "en": "23. Nor is it proper to write in the parts of the instruments dolce instead of piano, since one could play sweetly, that is without harshness, and at the same time play forte and with robustness. It seems to us that force ought not to be harsh and sweetness ought not to be languid: for which reason we shall leave to the practitioners of cookery these terms of sweet and strong for composing their sauces, and we other professional musicians shall continue to avail ourselves of the terms piano and forte.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "The standing contrast of this treatise: professori della cucina versus professori di musica — cooks versus professional musicians, never 'professors'. Dolce/forte are kitchen words; piano/forte are the musicians'."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u031": {
+   "en": "24. To that composer already famous for his science, who is necessitated to live by the profession of music, when it should ever happen that the singers maltreat his compositions on purpose, singing them listlessly and, at the worst, for some bad end and design of theirs — if he wishes to act honourably (serving in a commercial theatre) he must not avenge himself by making for them ordinary or bad arias, but will give ear to the teaching of Dante: 'Give no thought to them, but look, and pass on,' continuing nonetheless to compose in the best manner he knows: since if the singers should do him wrong, the public (which most times is not wont to be deceived) would render him justice, saying: 'The music is good but it is badly sung.'",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Dante, Inferno III.51 (the indifferent at the gate of Hell): Non ti curar di lor, ma guarda e passa. The composer is not to stoop to the listless singers, nor to revenge by writing them poorly."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u032": {
+   "en": "25. The composer is obliged (meeting with singers who are not friends to him) to compose nonetheless such arias as shall make their whatsoever ability appear, not only because he is bound to procure, for his own honour and together for justice, to raise up whoever makes the outlay and pays him, but also because he must not basely beat anyone who is already on the ground of himself.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u033": {
+   "en": "26. In a royal theatre, where one does not pay the ticket to enter, if the composer shall do injustice to the singers, writing on purpose for them weak arias in which they have no field to move or raise their wings putting forth their expertise and ability, first he will defraud the prince of the pleasure he would draw from hearing the good singers in their strength; secondly he will be the cause that, the said singer or the said songstress not pleasing, they will be dismissed and will lose their bread. Whoever acts in such a form ought to look well to his shoulders.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u034": {
+   "en": "27. In case then the composer were himself impresario, he ought not in any manner to procure to oppress some singer or some songstress, because whatsoever be the wrong he should do them, it might be the cause that the one or the other should lose other advantageous occasions by means of the discredit come upon them by the given-and-done of Signor Composer Impresario.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u035": {
+   "en": "28. If ever a commission were given to a composer to engage a singer at his election, he must beware of choosing on purpose one who is weak or mediocre, and who therefore can with difficulty find a performance elsewhere, iniquitously contracting to receive from that singer a third part of the honorarium which appears to have been accorded him in the writing made by the composer in the name of whoever pays. Such a payer, or were he impresario, could have had with the same money a brave singer, with whom his interest would have gone better, profiting (by means of that one's ability) at the door of the theatre,[^17] from which it follows (according to the vulgar proverb) that his gain goes behind the little cape.[^18]",
+   "notes": []
+  },
+  "parte1-c10-apollo.u036": {
+   "en": "29. To put one's mouth malignantly, on the occasion of having to elect a singer or a songstress or a player or a composer, disparaging and diminishing through jealousy and envy their merit, when the honorarium demanded was about to be accorded them by whoever was spending, and when, through such speaking, the treaty turned back — would be matter for stilettos[^19] if one lived now as in the ancient usage.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u037": {
+   "en": "30. If the composer of the opera should take on the sly a shameful tip of more or fewer zecchini from the Most Illustrious Signor Golipio Gibuligabuli in order to make the little ability of Signora Tintorierina, a beginner in the theatre, stand out, and, not being able to make vigorous arias for her, should make weak arias for the famous Signora Gioconda, prima donna of the opera, and should moreover agree with the Epopeo[^20] (mangler of others' operas) to bewitch the best scenes that she ought to represent with her usual applause — it would certainly be the cause that the door of the theatre should suffer a terrible deficit, because the high cry of Signora Gioconda could not be answered by the experience, her wings having been clipped. But since women cannot keep any secret close, let us suppose that Signora Tintorierina confided to a faithful suitor of hers[^21] that the said Gibuligabuli, her patron, presented, for such and such an end, the master's hat and the poetaster; then the jealous suitor, taking the trumpet, should tell one by one to his acquaintance the reason of the sordid profit[^22] conferred by the generous hands of Gibuligabuli upon those two wretched snatchers,[^23] whence their fraud would come to light. But (as evil does not always remain where it alights) behold: Signora Gioconda having been lowered from her great height, and Signora Tintorierina not having been able to be raised from her most great inexperience, those two ladies would be rendered unison in weakness, and therefore the opera would be precipitated; and this would be the cause that the impresario should flee by night out of the state in dressing-gown, in slippers and in nightcap, in the Capuchins' coach,[^24] for not being able to pay the virtuosi and not go unjustly to prison. He would have the same privilege if he retired into a church: for in such a manner he would teach the caballers that one must live and let live.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Golipio Gibuligabuli, Tintorierina, and Gioconda are invented theatrical personae (Zanotelli's italic index). The speaking names do the satire: Gibuligabuli the pompous patron, Tintorierina the little dyer's-girl protégée, Gioconda the deserving prima donna whose wings are clipped for a purse of zecchini."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u038": {
+   "en": "31. To have put out of the orchestra, by way of cabalistic chatter, a veteran player, very able, who served diligently, in order to replace in his stead some youth of much inferior ability, receiving from the father and from the patron of the latter an anticipated present, with the secret signature that for that year the composer will receive the honorarium due to the said beginner, on condition that in the coming year the youth be newly employed in the same theatre, notwithstanding that the composer is uncertain of having to have a part there himself — would be injustice and manifest fraud.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u039": {
+   "en": "32. If a singer, a player, a poet, a painter, or other professional capable of employment should pray a composer to be admitted into such and such functions, of which he had the incumbency of being the director, and although the said professionals had other means they might employ to obtain their intent, they had rather trusted in the recommendation of the said composer, having perceived that the master of the theatre, whether prince or impresario, wished to depend in a certain manner upon what he should do; and if, at the same time that he had engagement to speak for them, he should let himself be moved by vile interest and should speak rather for other subjects, even less able than those who had recommended themselves to him, and should give to the same answers of his own invention, and therefore should be the cause that they remained deluded and without employment in those such functions — it would be matter enough (in some countries) to make the composer advised to guard night and day his stomach from the saturnine pills.[^25]",
+   "notes": []
+  },
+  "parte1-c10-apollo.u040": {
+   "en": "33. For a composer or a player, leader of the orchestra, to persecute a youth who studies ardently and makes great profit, in order to take him down, and because he intimidates him avoids with the said youth encounters and comparison — is judged matter of malignant cowardice.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u041": {
+   "en": "34. To employ even the arm of superiors, representing false accusations of excessive boldness against a young student of great expectation, so that by those superiors it be commanded to the masters to instruct him no more, will be matter contra hominem.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Contra hominem: 'against the man' — an attack on the person rather than on the thing, left in Latin as a scholastic tag."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u042": {
+   "en": "35. To take a fee for teaching a youth and, instead of teaching him well, to teach him backwards, for fear of being equalled or surpassed, having recognised in him a talent and an ability greater than one's own, would be a deed of a base man.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u043": {
+   "en": "36. To leave off even giving lessons to one's own son and to send him off, with some begged pretext, into foreign countries from jealousy of the trade, would be matter for a heart black as coal.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u044": {
+   "en": "37. To procure to take from others the standing musics of the churches or other functions, or else to procure that already approved organists be driven out by way of artifices or cabalistic intrigues, offering to furnish at a lesser price and to make great and better musics than those customarily made in such places, and then, groping in a twinkling,[^26] to make musics much inferior, retaining in one's hands the price due to the singers and to the players, and at the year's end to make a lump settlement[^27] of all the other musics, giving them whatever most pleases one, and, as a garnish of what is wanting, to present them all with a most savoury 'I thank you,' ladled generously by the aforesaid lifter of standing musics into the plate of nothing — would be matter for usurpers.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u045": {
+   "en": "38. To make, by one's own ill conduct, a contract bad and disadvantageous to oneself, and then to have spite and envy that others have made a good one and with advantage for themselves, and, for such a displeasure, to let oneself go to speaking ill, wrongly, of their composing or singing or playing, and (what is worse) of those very persons who believed themselves to be seen by him with a good eye, or were his dependents and by himself instructed in the musical profession, and who had always gratefully acknowledged him — would be matter for the envious and for ingrates.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u046": {
+   "en": "39. For a master of music, on the first evening on which the opera of another composer is performed, to plant himself in the middle of the theatre with a gang of his partisans or adulators, and to procure that such an opera go to the ground by force of hisses, laughs, and howls promoted by himself, in order to make a greater show with his own opera which was to go on the stage in the same theatre after that one — would be matter for getting oneself murdered, to say the least.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Hill reads the hissing-claque as aimed at Handel's conduct at the premiere of Veracini's Adriano in Siria (22 November 1735), when Lord Hervey reported Handel sitting 'in great eminence and great pride in the middle of the pit… in silent triumph.' Hill, p. 40."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u047": {
+   "en": "40. To study to put out satires or biting sayings in order to deride the opera of other composers would be matter for making oneself known (ironically speaking) as true good fellows.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Hill takes this as Veracini's answer to squibs such as 'The Tame Hero' (1736) against Adriano, and as implying a rival composer — 'perhaps… Handel, who certainly had a loyal following.' Hill, p. 41."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u048": {
+   "en": "41. To give some little money to the boatmen or to the servants, to whom it is conceded to enter the gallery of the theatre scot-free, in order to have applause made for oneself[^28] or conversely to make howlings or hissings at this one or that, be he singer, player, or composer — would be matter for spending one's own and coming off with a broken head.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u049": {
+   "en": "42. To take engagement with the Signor Impresario to direct an opera of an absent composer and to make every effort that it should fall, distributing the parts malapropos, conducting the arias out of their tempos, or other similar frauds, agreeing sometimes with some little musician or paltry player who had had something to say beforehand and preserved his rancour against the aforesaid distant master — would be a stroke of Scariotto.[^29]",
+   "notes": []
+  },
+  "parte1-c10-apollo.u050": {
+   "en": "43. To agree with the orchestra to bring it down with a double peal of bells upon that singer or that songstress while they are performing, playing and letting the others play forte when whoever was singing had little voice; to take the tempo allegro instead of the andante, or the presto instead of the allegro; in sum, to fire (as one is wont to say) cannon-shots at the singers of either sex in order to avenge a greeting more or less — would be a stroke of household assassins.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u051": {
+   "en": "44. And if a composer of music should make a weak opera, by reason of staying at play and at courting[^30] day and night, and it therefore should not please, and then he should give the blame to the singers, to the orchestra, to the poetry, to the ballets, to the artisans, to the reminder of the combat,[^31] and should go so far as to say, for his paradox, that the supernumeraries are badly dressed and the scenes are painted in such a manner that they appear upon the stage like dressed celery,[^32] it would be matter for getting oneself treated as St Stephen.[^33]",
+   "notes": []
+  },
+  "parte1-c10-apollo.u052": {
+   "en": "45. The composer will take care, in theatrical compositions, in case he be a player of the hand upon the harpsichord,[^34] not to divide the bass otherwise than as it stands written, since such a manner of accompanying confounds the singers and does not leave them the liberty of managing themselves as they would, particularly when they sing by heart: Oh what malice!",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Diminuire il basso: to divide the bass with diminutions (ornamental breaking of longer notes), not to 'diminish' it in the interval sense. The harpsichordist-composer who improvises against the written bass pulls the ground from under singers performing from memory."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u053": {
+   "en": "46. It shall not be lawful to the aforesaid composer (being a player of the hand, a harpsichordist) to beat the singers to the ground from a spirit of rage and of vengeance or from a venting of his own passion and, instead of accompanying them according to the usual method, to set himself to playing at fire and flame when he accompanies, making a continual carillon[^35] upon the harpsichord in order to throw them from the saddle[^36] or not to let the audience hear the delicacies of their song.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u054": {
+   "en": "47. He will avoid, in compositions to be sung upon the stage, making the singing part re-enter unsuspectedly in the middle of a ritornello, after having paused with it some time: because of six times, five the singer without a part in hand does not succeed in entering at the broken beat.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u055": {
+   "en": "48. In case the virtuosi who sing by heart should go astray, the composer must help them and follow them where they are, drawing with him the whole orchestra, and not persist in wishing that they (not having the part in hand) should have to recover themselves with the orchestra — and this from a foolish punctilio that his composition not be believed defective, or in order to set upon the same virtuosi.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u056": {
+   "en": "49. Likewise the composer must not cut short the cadenza customarily made at the singer's caprice at the end of the arias, bringing in the orchestra to impede them the applause that ordinarily is wont to be received from the listeners, in order to make it believed that the merit of the opera's pleasing the public belongs only to his own composition — not to the singers, not to the ballets, not to the other decorations which all together compose the opera and render it estimable.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Cadenza here is the singer's improvised close at the end of an aria (farsi a capriccio), not the harmonic cadence of Chapter IV. Cutting it off to steal the applause is the malice."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u057": {
+   "en": "50. It remains to be known that the composer has not always to pretend that the singers must sing that music which he has already made and prepared for them: since if he has not entered into the genius of their manner of singing, he must renounce self-love and his own offspring and adapt his style of composing to their ability, not drowning them with vigorous arias full of Alleluia passages and giving them time to recover the breath well and often; or conversely not making them weak arias, so that their song languish through the feebleness of the composition: inasmuch as in all things the too-much is as ill as the too-little, the extremes being always tedious; whence the composer must not set his mind upon wishing that his compositions be executed by force by the singers, although good in themselves but not good for them.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u058": {
+   "en": "51. The composer is obliged to change those arias which do not suit those singers who do not sing badly on purpose and have not ability enough to sing those composed and put in readiness by him, too difficult for them and outside their power.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u059": {
+   "en": "52. If then by those who can sing everything and who represent the principal parts of the opera it were pretended that an aria should be changed which promised notable benefit to the theatre, and it were known that this was done from malice, the composer must not contend with them, since it is the most difficult thing in the world to wish to contend with ignorance, and worse when it is malicious. The prudent composer must therefore in this case give notice of it to the impresario or to the master of the opera, and then everyone will be constrained to do his duty, according as it shall please whoever spends, and the composer will find himself out of every engagement and will obtain his intent. The case then being given that the impresario adhered to the singer's plots, let it be the composer's care to tie the master where the ass will have it.[^37]",
+   "notes": []
+  },
+  "parte1-c10-apollo.u060": {
+   "en": "53. It would be a most blameworthy thing if, a writing being made by whatsoever composer with a company of gentlemen united to spend generously, and then, it being learned by one of them that the said gentlemen had taken engagement also with another professional, wont to give him intimidation, and that he then wrote, almost on the eve of the feast, that he could not come to compose and sing for having taken engagement with another prince; and the aforesaid gentlemen therefore not having anyone to turn to in such a straitness of time, that virtuoso might be called the spoilsport, never again to be trusted for his word.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u061": {
+   "en": "54. A composer would have much to fear for his life who, for four zecchini promised him by Signor Quintilio, should repent of having made in the opera a good aria for Signora Rosalba and, to take it from her, should take back from her hands the part (by her almost almost learned by heart) under pretext of having to mend a certain piece of recitative, the words of which had been changed by the poet, and then in returning it to her should say to her: 'I have changed that aria which was in this place, because to say it justly it did not please me. This aria which I have made you now is worth a treasure; Your Lordship trust me and sing it.' But if in effect that aria were not worth a bezzo?[^38] and if then, by means of the aforesaid four zecchini, one should hear sung in the theatre by Signora Cornelia, with a scourge of applause, that aria taken by subterfuge from Signora Rosalba's part? Anyone may imagine that, the fraud being discovered, the clamours of Signora Rosalba would be so strong that they would oblige her patrons to have Signor Maestro, lifter of good arias, slashed in the face; nor would hiding himself, nor being accompanied every evening from house to theatre and from theatre to house by the crowd of his bodyguards, save him from the slashing — in the same manner that the Myrmidons, fierce peoples of Thessaly, accompanied the astute Achilles to the Trojan war.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Quintilio, Rosalba, Cornelia: invented theatrical personae of this capitolo (Zanotelli's italic index). The Myrmidons as bodyguard is ornamental erudition with a sting — Achilles' escort does not save the maestro from the razor."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u062": {
+   "en": "55. Let us suppose that the composer of the theatre had had his new opera heard in confidence by the principal virtuoso singer of it, and that in hearing it the virtuoso had taken a fancy to this and that aria made for the other singers; let us suppose further that the composer condescended to let him take them; and we will suppose besides that all those swapped arias (by misadventure) did not please the public on the occasion of the opera's being performed, and that the composer (to excuse himself) should tell here and there the unjust exchange made with the virtuoso, signifying to all that the arias Signor Martinetto sings cannot please, because they are not cut to his measure. Let us suppose further that the virtuoso came to know the excuses made by the composer to the public and therefore had him well loaded with whip-strokes in crossing the piazza; and let us suppose finally that the composer took as many as were buckled onto him by the whipper. It is judged by the common people and by the particular (without further supposing) that all the stonecutters of Fiesole[^39] would not have the heart to take off even a single one of them, they having been made to his measure. «Risum teneatis amici?»[^40]",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Martinetto is the invented virtuoso of this exemplum (Zanotelli's italic index). 'Cut to his measure' (tagliate a suo dosso) is first the arias, then — after the whipping — the welts themselves, which even Fiesole's stonecutters could not chisel off."
+    },
+    {
+     "type": "linguistic",
+     "text": "Risum teneatis, amici?: 'Can you, friends, restrain your laughter?' Horace, Ars poetica 5 (Zanotelli silently corrects Veracini's 'Terence'). Da vantaggio = further, in addition."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u063": {
+   "en": "56. If a singer or a player, finding himself in an entire assembly, should put a master in derision upon various personal defects, for not having place to be able to deride him in his honourableness nor yet in his compositions, it is certain that he would do ill. But he would do worse if, such impertinence having come to the master's knowledge, and instead of scolding the new Aristophanes for having made a mock of him, he should rather incite him to counterfeit him[^41] in his presence in the same assembly, and if he should spontaneously satisfy him. One asks: what would the honourable and prudent composer be? It is believed that he would laugh with all the others and then would say: O what a madman! Many times that is art which is believed vice, and vice versa etc.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u064": {
+   "en": "57. If a poet had made an opera and well designed the parts for those actors who were to perform them, and it should come into the head of the prima virtuosa to want precisely that part which is outside her character — what ever could the composer, [the] poet, and the impresario do, that virtuosa being assisted by the authority of personages who could beat the theatre to the ground if it were not done her way?",
+   "notes": []
+  },
+  "parte1-c10-apollo.u065": {
+   "en": "58. If to that virtuoso who had supreme applause for his singing, but who in acting always held his arms dangling to make love with his knees or, raising them, always made an expression of the Dominus vobiscum,[^42] it should ever come into the head to wish to perform a part of action, designed for a Cortona, for a Cavalier Niccolino, or then a Senesino,[^43] and if, by means of the blind protection of an authoritative personage, the virtuoso should succeed in obtaining his distorted intent — one asks: What issue would such operas have?",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Senesino (Francesco Bernardi) sang in Veracini's Adriano in Siria (1735) and had been among the Dresden recruits of 1717; his fee dwarfed Veracini's. Hill, p. 38. Zanotelli identifies all three castrati in his note."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u066": {
+   "en": "59. If a prince were currently being served by a virtuoso who, the prince betaking himself for a few days to a villa, there should come to him all at once the will to make an opera of puppets workable from above,[^44] not having ready in that villa a great theatre in which to make a show with the personages — that virtuoso would (for certain) err to send the part of the opera back to the prince, with the message of 'not having come from so distant a country to sing to puppets.'",
+   "notes": []
+  },
+  "parte1-c10-apollo.u067": {
+   "en": "60. If that famous singer should perform the whole Carnival as king or as emperor, it would be necessary for him to forget it in Lent: otherwise many inconveniences would arrive, which might not please whoever should have to taste of them.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u068": {
+   "en": "Article II",
+   "notes": []
+  },
+  "parte1-c10-apollo.u069": {
+   "en": "Praises due to the Signori Virtuosi of music, not for singing, not for playing,",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The second article is ironic panegyric: present-day virtuosi are praised for a conduct Veracini then describes as the reverse of what they actually do. The Accademia dei Concordi and its one-key organ (the next units) are the mock-institution of this praise."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u070": {
+   "en": "not for composing, but for their excellent conduct.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u071": {
+   "en": "To introduce with the greatest verisimilitude possible what we wish to say in the present Article, we produce in compendium the system of the most worthy Accademia dei Concordi.[^45]",
+   "notes": []
+  },
+  "parte1-c10-apollo.u072": {
+   "en": "For symbol of the aforesaid Academy there was instituted an organ with a single key, whose reduction[^46] is made in such a manner that, the bellows being raised and the said key being touched, there must answer from all its pipes together a Delasolre, accompanied by the sweetest consonances of the third, the fifth, and the octave.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The one-key organ (press D, and third, fifth, and octave sound together) is the emblem of concord: many pipes, one touch, one harmony. Delasolre = D. Zanotelli notes that Veracini's academy is not the historical Accademia dei Concordi of Rovigo."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u073": {
+   "en": "He who desires to be received among the Academic Concordi is admitted gratis, but only by means of a ballot[^47] by which he must be carried by full votes and not otherwise. In case of non-observance of the rubric prescribed by the Academy the transgressor is excluded, being considered discrepant.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "'Discrepant' (discrepante) is the technical opposite of concord: the academy of Concordi expels whoever falls out of tune with its rubric. Partito is the ballot, not a political party."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u074": {
+   "en": "Rubric of the customs to be observed by the Academic Concordi",
+   "notes": []
+  },
+  "parte1-c10-apollo.u075": {
+   "en": "Fide Deo, diffide tibi, fac propria, castas",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The Concordi's rule of life is left in Latin; Zanotelli identifies the distichs as Masonic precepts printed by Muratori under the year 1751 (English in n. 48). Veracini pastes them deadpan, as if the universal assembly of musicians lived by them."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u076": {
+   "en": "Funde preces, paucis utere, magna fuge,",
+   "notes": []
+  },
+  "parte1-c10-apollo.u077": {
+   "en": "Multa audi, dic pauca, tace abdita, disce minori",
+   "notes": []
+  },
+  "parte1-c10-apollo.u078": {
+   "en": "Parcere, maiori cedere, farre parem,",
+   "notes": []
+  },
+  "parte1-c10-apollo.u079": {
+   "en": "Tolle moras, minare nihil, contemne superbos,",
+   "notes": []
+  },
+  "parte1-c10-apollo.u080": {
+   "en": "Fer mala, disce Deo vivere, disce mori.[^48]",
+   "notes": []
+  },
+  "parte1-c10-apollo.u081": {
+   "en": "De Deo parum",
+   "notes": []
+  },
+  "parte1-c10-apollo.u082": {
+   "en": "De Principibus nihil.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u083": {
+   "en": "By just such a method there lives today the whole universal assembly of every sex and every kind of music. She renders herself commendable from east to west, from midday to the north. And (to tell the truth) her virtuosi do deeds as clear as all the illustrious men and all the generous heroes who are read of in Cornelius, in Tacitus, in Plutarch, in Pliny Nepos, etc., and they bear impressed upon their souls all the good characters that Theophrastus and other authors describe.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "The ironic encomium of modern virtuosi (items 61–100) is the chapter's second movement: every virtue named is one Veracini has just denied them. 'Pliny Nepos' mashes Pliny with Cornelius Nepos (already named as Cornelius); Theophrastus's Characters supplies the pun on 'buoni caratteri'. Hill reads the treatise as an old man fighting old battles again, with sarcasm and wry humor the vehicle (Hill, p. 59)."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u084": {
+   "en": "And here we too shall describe without tinsel their most excellent character. And if ever there were anyone who had a genius for contradicting all that we shall say of the musicians of our century, it will make no movement in our blood. Have not Thucydides, a most scrupulous, sincere and great writer, and the excellent Herodotus, father of Greek history, had their contradictors? We might fear that the same case would befall these our relations and praises which we wish to write concerning the good customs of whoever nowadays professes music, if ever we wished obstinately to maintain the existence of the Arimaspi, the Griffins, the Cynocephali, the Astromorids, the Hippopodes, the Antipodes, the Trogolodirici, etc.,[^49] of whom one hears it said that they inhabit the unknown and untravelled provinces of the world, or if we asserted that salamanders are living inhabitants of the fire, the Sifillidi of the air, the Ninfillidi of the water and the gnomoni inhabitants of the earth,[^50] or said that the element of music[^51] is inhabited by the Acheron-born Furies, Alecto, Tisiphone and Megaera, which things are eruditely monstrous lies and fabulous lying monstrosities. We therefore have no occasion to fear contradictions, since instead of dreams, spectres and phantasms of imaginary spaces, we set in shining perspective original objects, visible, palpable and famous to the known world, justly worthy of having a living memory of them impressed in books not apocryphal and engraved in the temple of Golden Eternity in letters of old diamonds.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The catalogue of fabulous races (Arimaspi, Cynocephali, Hippopodes, mangled Trogolodirici) and Paracelsian elementals (Sifillidi/sylphs, Ninfillidi/nymphs, gnomoni for gnomes) is praeteritio: he will not tell learned lies, only describe living musicians — who are themselves the monstrosity. The Acheron-born Furies (Alecto, Tisiphone, Megaera) mock-inhabit music's 'element'; how music is numbered among the elements is promised for the Cronichetta."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u085": {
+   "en": "61. We shall begin then by saying that musicians of every kind, but particularly the virtuosi of today, are seen to be unprovided with so great a thirst for little money, for which cause they show that they have a body endowed with a gentle soul; and if (by misfortune) they are not all rich of the same calibre,[^52] they live nevertheless by the maxim that 'poverty does not take away gentility', or else, if they have grown rich by force of their long sweats and musical gargles (gargarismi musicali), they treat themselves splendidly and, if they spend far more than they have by way of appointed income, they enjoy at least that there is verified in them that saying of Lucian, that 'Dis, god of riches, is lame in coming and winged in departing',[^53] and, as Horace will have it:",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "'Musical gargles' (gargarismi musicali) is Veracini's coinage for the vocalises and throat-work by which singers earn: sweat plus gargle. The genteel soul that will not thirst for little money is the first turn of the irony — they will have much, or they will spend more than they have."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u086": {
+   "en": "Non possidentem multa vocaveris recte beatum[^54]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Horace, Odes IV.9.45–46: 'You will not rightly call him blessed who possesses much.' Left in Latin; Zanotelli's English is in n. 54."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u087": {
+   "en": "62. The cause of so much politeness in today's music is the equality of quality in the persons who exercise it. Nothing is seen among musicians but chosen persons, who (by their own account) smell rather of ladies and gentlemen than of any inferior class. From this it arises that, having been brought up with an education equal to the extraction of their lineage, they know how to treat with people in general, just as the rank of noble would require.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u088": {
+   "en": "63. Scarcely born, those creatures destined to practise music as a profession are set to study, to read and write, but not the abacus; and to be informed of the things belonging to religion they are consigned (with excellent choice) to a priest or a friar. The first book that is proposed to them, after the ABC, is the Galateo, or treatise of the customs and manners that must be held to or shunned in common conversation. A work of Messer Giovanni della Casa,[^55] printed in Florence at the Giunti in the year 1758, to which book there succeeds the going through the Donato al Senno,[^56] the Grammar of Bonciano,[^57] prose, the humanities, rhetoric, metaphysics, and particularly logic, in order to know how to argue and decide with justness of opaque matters. Whence with such lights they learn to know how to live egregiously, making known the clarity of the blood of their veins as soon as they produce themselves, wherever the Sun shines and throughout wherever the sì is sounded.[^58]",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "The Giunti Galateo of 1758 is the treatise's terminus post quem: the book whose year of publication in print is given as 1758, so the Trionfo 'must have been completed after that date' (Hill, p. 82). 'Wherever the sì is sounded' is Dante, Inferno XXXIII.80 — Italy."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u089": {
+   "en": "64. Before advancing into music their parents or patrons procure that they make themselves valiant in fencing, in dancing, in vaulting on horseback, in the salto del fiocco,[^59] and in all the other chivalric exercises, so that, having one day or another to perform in a theatre of representation, they may not fail to be virtuosi, not only in genere musicorum but also in genere equalizzantium.[^60]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "In genere musicorum is honest Latin ('in the kind of musicians'); in genere equalizzantium is joke-Latin from equalizzare, to match or sit a horse — 'in the kind of equalisers', i.e. the equestrian arts. The salto del fiocco is a named step in Caroso's Il Ballarino."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u090": {
+   "en": "65. Being finally informed of the name of the aforesaid (we will say) disciplines, they pretend to study music in true earnest and render themselves (by their great spirit) easily masters of it, because one science gives light to another. Arrived meanwhile at such a degree, they are permitted to sing, to play, to compose, without having studied their Cantorate, their Playerate and their Composerate, turning out any composition in less than eighteen months, without omitting one of the diversions that the city, from time to time, offers its inhabitants for the relief of their so many not-vain applications. Further they are permitted (though in so little time) to know how to judge with great ease and not a little foundation which is the good, the better, the best, the middling, the bad, the worst among professional musicians, and they know how to distinguish even in the dark which is the flower and the siftings[^61] of their works.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Cantorato, Sonatorato, Compositorato are mock degree-titles — a Cantorate, a Playerate, a Composerate — as if singing, playing and composing were faculties conferred after a course of eighteen months, without missing the town's diversions."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u091": {
+   "en": "66. They are in all and through all most observant in knowing how to live with decent customs, to such a sign that if all of us should wish to take example from them and imitate the manner, the bearing, the good sesto [gesto] and the civility with which they treat with the world, we should do ourselves the highest honour.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u092": {
+   "en": "67. We say now, in highest praise of the composers of today, that they are not punctilious, and they marvel much when they see that someone of the profession wishes to play the solid man and offends gravity, knowing that music is of itself always joyous and of no consequence whether it be treated in pathetic or in allegro style.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "The anti-galant sting: today's composers take it as a marvel that anyone should play the 'solid man' (uomo solido) or offend gravity, since music is 'always joyous' whether the style be pathetic or allegro. Hill's 'anti-galant attitude in every sense of the term' (Hill, p. 313) is here turned as irony against the fashionable."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u093": {
+   "en": "68. They laugh at whoever discovers that the compositions they produce are another's, although at times they write their name upon them mendaciously. They are not offended likewise, and they forget, nay they do not take it as an injury if anyone says that that bass or that motive or that whole conduct is stolen, and that the accompaniments of the bass and of all the other parts are copied ad unguem from the writings of another author. They are not in the least touchy if anyone whomsoever in the world blames and disapproves their compositions; nor does it seem strange, as at other times it seemed to a composer, to hear himself told that he repeats in an excessive manner the subjects of his fugues, defending himself bravely with a most easy paradox, saying: 'When one wishes to write the life of St Francis one must always speak of St Francis.'[^62]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Ad unguem ('to the fingernail', to the last perfection) is left in Latin. The St Francis paradox — already used of the monstrous fugue in Chapter VI, Article II — is the thief's defence of repeating one subject and nothing else."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u094": {
+   "en": "69. No longer is that monstrous temerity seen in use which all the singers used to employ in changing all the arias (although good and then well liked) when the composer of the theatre had had to go elsewhere to compose another opera before the number of performances of that opera set to music by him, and then put on the stage, had been completed. It is believed therefore that were the injustice which the singers did to the composers of that time ever to be done again, there would result the usual howls and hisses of the just listeners, that they might not hear them.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "The treatise is 'full of references to the abuses of opera managers and the trickery of composers' from the London years (Hill, p. 49); here the old singer's trick of substituting arias once the composer has left town is praised as extinct."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u095": {
+   "en": "70. Never more do they praise themselves of themselves, as their predecessors did, for want of being praised by others, but they contain themselves by the same maxims as those Greek men of letters who, on hearing the noise of the applause that the listeners made in the public Academies where they recited their compositions, blushed, believing themselves to be derided, and therefore asked their friends whether they had said some blunder.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u096": {
+   "en": "71. How much and what edification do not the Signori Maestri who compose nowadays in the theatres ever bring! They are mostly seen to appear in the orchestra in the spring when his opera goes upon the stage, with a coat on their back not entirely new, but only worn by them whenever it pleases them to use it. They wear on their head a gallooned hat with punto di Spagna[^63] of five widths. At the end of all the arias they do not cease to play, but with the left hand they still pound the harpsichord[^64] and with the right they take off the said hat to thank the listeners, who with evvivas, with stampings of feet and of hands, applaud them, and they continue with the same method until the last evening that they are exposed to collect the applauses merited by the music of their drama. Conversely then, how proud, discourteous and ill-bred was a certain Non so chi ever esteemed, who in reality was not a composer, but acted as maestro di cappella. He did not deign to return the salute by hand, but in that stead, looking full in the face, he stood whole and upright so that it seemed he had swallowed a rod or a pole. It is said by tradition that he was as proud as Lucifer and that he did injustice to the singers and to the players in what regarded their interest. With all this notwithstanding, so improper a manner of treating was tolerated by reason of the 'non tibi sed Petro' that Frederick of Swabia gave to Alexander of Siena.[^65] It was judged therefore by those practised in the galateo that that man had studied and learned his manners not in the school of music but in the stable of agriculture. Of another virtuoso of time past, who in matters of music was little more than the aforesaid but in the kind of incivility made the same figure, it is related that he returned the salute to no one, for fear that the nest of goslings he believed he had between his pumpkin and his hat should make their flight more quickly and better than he in returning the salute to whom he ought.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Non so chi ('I-know-not-who'), the Lucifer-proud time-beater who will not return a salute, is the anti-type of today's hat-doffing maestri; the honour paid him is 'not to you but to Peter' — the office, not the man. The pumpkin (zucca) is the empty head; the nest of goslings would take flight if the hat came off. Veracini's own Tuscan note (n. 64) puns cembalo (harpsichord, from Latin cymba, boat) with the peasant tambourine they 'pound'."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u097": {
+   "en": "72. How coarse a thing is it never, to produce oneself in a public theatre to perform, without making any demonstration of esteem for the attention that the audience has in applauding all that pleases or surprises? And yet because the virtuosi or the female virtuosos of today thank with reverences and bows for the applause they receive from the listeners, they have the name of taking too much familiarity and of abasing the decorum of the theatre, defacing, in so doing, the character they represent. Already it is known to everyone that in all the world (civility or incivility being made) one sometimes feigns. And why then shall a civility that the virtuosi make to the spectators in the theatre be ascribed as a title of inconvenience, where the personages, the histories, the countries of the representation are always feigned, and many times the applauses too are feigned? Do we not perhaps see a universal reverence made by preachers to their hearers, although at times the case is given that they preach to little more than the empty benches?",
+   "notes": []
+  },
+  "parte1-c10-apollo.u098": {
+   "en": "73. By now the composers know that it is esteemed the highest weakness always to speak of the art that one exercises, particularly with those ignorant of it. Not to speak of music either with virtuosi or with pedants or with the utterly ignorant will be an excellent choice for many reasons. So do the present virtuosi, and therefore they discourse of everything else, so as not to entangle themselves.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u099": {
+   "en": "74. No composer is heard any longer in these days who judges of the strength or of the weakness of any other his equal; nay if some new Minos starts up, who would play Messer the Judge upon music, or would give (as the saying is) the price to the fish and the usual sentence with the hatchet, they scold him and, instead of agreeing with him in speaking ill (as formerly was the custom), they blunt his judgment as false and passionate and consequently malignant and lying as the lie itself, at least by way of compliment. So do our contemporary composers.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Minos, infernal judge, here reduced to Messer lo Giudice, the busybody who 'sets the price of the fish' and sentences with the hatchet. The composers' defence of one another is 'at least by way of compliment'."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u100": {
+   "en": "75. They are so very and so very much virtuosi, and have so very and so very much studied, that to whoever would maliciously counsel them with the intention of inducing them to change the good arias and constitute bad ones in their stead, it will not be easy to succeed in it, because they know of themselves the worth of what they do.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u101": {
+   "en": "76. They distinguish and divide Bemì from Befà.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Bemì (B mi) is B natural; Befà (B fa) is B flat — the hard and soft B of the gamut. To distinguish them is the ABC of solmization, here listed among the supreme accomplishments of modern composers."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u102": {
+   "en": "77. They no longer say black Alamirè nor black Delasolrè nor Csolfaut nor white Gsolreut, but Alamire or Delasolre with the diesis and Csolfaut and Gsolreut natural, etc.[^66]",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Black and white were the colours of the harpsichord keys (sharps and naturals). The reform — already urged at items 17–18 of this chapter — is to name the accidental (diesis, natural) rather than the colour of the key."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u103": {
+   "en": "78. Apage![^67] that one should any longer hear a chromatic bass said instead of a bass of quavers.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Basso cromatico (chromatic bass) for basso di crome (a bass in quavers): the Marcello joke of Il teatro alla moda, already annotated at item 20. Apage (Greek/Latin 'Away!') is left in Latin."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u104": {
+   "en": "79. Nor is it even any longer heard said a voice below, nor half a voice below, nor yet a voice above, nor half a voice above, but one says a tone below or a semitone below, a tone above or a semitone above.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "Tuono here is the interval of a whole tone, not the mode. The old singers' slang 'a voice above/below' (una voce sotto/sopra) is replaced by the proper interval-names."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u105": {
+   "en": "80. Instead of piano no one ever says adagio any more, nor instead of adagio is piano said, but one speaks as one ought in order to make oneself understood, in the manner we said.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "The false friends of dynamics and tempo: piano (soft) confused with adagio (slow). The 'reform' is simply to use each word for what it means."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u106": {
+   "en": "81. The dolce and forte has been left for the use of peppered bread, and one speaks justly, saying and writing piano and forte.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Pane impepato (peppered bread, made with honey and pepper) is 'sweet and strong' — dolce e forte. Those words are released from music to the bakery; dynamics are written piano and forte."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u107": {
+   "en": "82. There has been banished from the lands of music the saying any longer a mezza voce upon the parts of the instruments, not only to avoid equivocations but also (as we said) because every voice is sound, but not every sound is voice. But if already the composers speak with the true terms of the art, to what end then exclaim further?",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "A mezza voce ('at half voice') on instrumental staves confuses voice with sound: instruments have suono, not voce. The distinction was already drawn in the earlier articles of this chapter."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u108": {
+   "en": "83. If our composers happen upon singers who listlessly sing their compositions, instead of avenging themselves by making weak arias for them, they make (to confound them with courtesies) the best.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u109": {
+   "en": "84. If they compose in the service of royal venal theatres, being themselves impresarios, they procure to make all the ability of their said singers and of the female virtuosos shine, calling upon them so that they may win supreme applause, the reverse of how at other times they procured the oppression of these and of those.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u110": {
+   "en": "85. They settle themselves egregiously and honourably well in the commissions given by them, and they take care not to fall into any of the errors annotated in the preceding Articles, beginning from paragraph 24 through to paragraph 66.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u111": {
+   "en": "86. That unworthy style is no longer seen practised, that a maestro di cappella should take from another professional musician the musics called standing, that is, those accustomed to be done annually in the churches; nay, if such functions were offered, it is believed most certainly that, not looking to interest, the occasion would be refused so as not to do discourtesies to anyone, observing the laws of honour.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Musiche fisse are the standing annual church appointments (a titular feast, a patronal mass) that a predatory maestro might undercut and snatch. Veracini himself held such posts at San Pancrazio and San Gaetano in his last Florentine years (Hill, pp. 53–56)."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u112": {
+   "en": "87. There is never more danger that a singer or player should put a composer in derision, counterfeiting his defects in person, as with perfidious counsel Aristophanes did against the most venerable Socrates. If the composer is young he is respected, if old he is profoundly deferred to; nay if ever any vocal or instrumental citharist should lose the due respect to the composer, particularly in the theatre of a certain country, believing himself to be conducted home in a carriage, he is served in that stead in a fortress[^68] and left there until he has given satisfaction.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Aristophanes' Clouds is the type of public mockery of the philosopher. Veracini invokes Socrates, 'Prince of Philosophers… poor, slandered, and poisoned out of jealousy of his virtue', as a self-identification (Hill, p. 27). Citaredo (citharist) covers singer and player; in fortezza is prison."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u113": {
+   "en": "88. Never more shall there be seen a singer so bold as to tear, at a public rehearsal, the part he ought to perform in the theatre and then, thus torn and lacerated, to hurl it in the face of the composer seated at the harpsichord; and the reason of this would be in the case that the composer, obstinate, would not change an action aria in which the singer had not time to be able to agitate himself at his talent, singing and acting.",
+   "notes": [
+    {
+     "type": "musical",
+     "text": "An aria d'azione is an action-aria, written to be acted as well as sung; the singer who cannot 'agitate himself' (gesticulate and bustle) in it demands a change, and the old remedy was to throw the part in the composer's face."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u114": {
+   "en": "89. The modern composers stand in peace and in concord admirably with the singers, with the female singers, with the orchestra, with the dancers, with the female dancers, with the poets, with the painters of the scenery and with the seventy-two impresarios of the opera, instead of quarrelling eternally with everyone for one thing or another, after the usage of composers past; and even when their opera goes to the ground they no longer give the blame to singers, to ballets, to the poet, to the costumes nor to the scenery, but praise, notwithstanding, whoever works in the drama set to music by him: and all this is the fruit of the prudence they study by night to employ by day.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Politica is prudence or tact, not politics. The seventy-two impresarios are comic inflation; 'goes to the ground' (vada in terra) is a flop. The satirical register is that of Marcello's Il teatro alla moda, the standing intertext of this chapter (Zanotelli, p. XIV)."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u115": {
+   "en": "90. Uniform embraces are seen and resounding kisses are admired at the rehearsals of the opera in the public theatre between the Signori Cantanti and the Signor Maestro, and so great is the contentment that appears in him, because the singers execute of good will his compositions, as the pleasure that the Signori Virtuosi feel, by reason of having to sing such beautiful music of the Signor Maestro, seems to be the highest, with which they would believe themselves to be most certain certain of having to make pomp in the theatre of all their supreme ability. For which cause anyone who wished would say that from the reciprocal pleasure they feel there gushed (almost) from their eyes mutual rivers of tears, joined to the most tender and sweet cordiality of hardest joy. But if then the applause in the theatre does not correspond to what they had imagined at the rehearsals, they are seen to pass over it with all the ease in the world, and it does not matter to them to have thrown to the wind the applauses, the tears and the labour of singing, contenting themselves with the future payment according to their writing with the impresario. Long live today's music and its virtuosi who are so tranquil and forever so well reconciled.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "'Hardest joy' (durissima gioia) is the oxymoron that undoes the rivers of tears: the cordiality is adamant. 'Most certain certain' (certi certissimi) keeps his piled superlative. The writing (scritta) is the engagement-contract with the impresario."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u116": {
+   "en": "91. From this universal peace transfused into music the truth of the axiom 'Virtus unita fortior'[^69] is reinforced, since each is seen to labour willingly and to help one another instead of persecuting one another, as formerly was the custom; and this causes all the personages to please the listeners, the opera seems a good deal better than it is, the till fills with money because the pit, the boxes, the gallery and the pigeon-lofts grow fat with humankind, who curiously flock to see and to hear the rarity, the prodigies and the marvels without equal of the actresses and of the actors, of the players, of the composers and of the ballets; whence, the entrance of the theatre being made easy (particularly when the door is open),[^70] the impresario no longer has occasion to play his virtuosi the ugly trick of fleeing by night in a dressing-gown, in slippers and in a nightcap, for not having made so much money as to be able to pay them, and therefore not to fall into the hands of the husband of Olimpia.[^71]",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Virtus unita fortior ('Virtue united is stronger') is left in Latin. The husband of Olimpia is Bireno in Ariosto, then Oberto who kills him: the impresario flees the avenger-creditor in nightcap and slippers — a Teatro alla moda vignette. Piccionaie are the pigeon-lofts, the highest gallery."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u117": {
+   "en": "92. They are no longer instigated by the virtuosi nor by the female virtuosos to inveigh against anyone nor to machinate some…[^72]",
+   "notes": []
+  },
+  "parte1-c10-apollo.u118": {
+   "en": "93. If the patrons of the virtuosi were pressingly forced by the prayers of their protégés, they nevertheless no longer commit barbarities, the world knowing by now how much it is necessary to operate in order to supply all that is wanting to music in gender, number and case.[^73]",
+   "notes": []
+  },
+  "parte1-c10-apollo.u119": {
+   "en": "94. If ever some disagreement arrives among their virtuosi, the patrons themselves giving [give] the blame (having it) even to their own protégés, and the offended parties are peaceably adjusted with a chocolate drunk together at the hour of tierce at the house of the aforesaid patron or at the Caffè di Pancone.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Ora di terza is the hour of tierce, about nine in the morning. The Caffè di Pancone (pancone, a great bench or plank) is left as a Florentine coffee-house, whether a speaking name or a real sign."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u120": {
+   "en": "95. The singers pride themselves on heroism, and the generosity of their soul easily proves it. The female singers surpass[^74] their sex and therefore may be called with all justness virtuose, not because they sing, but because they are possessors of the moral virtues, for which things they may be called restorers of the ill odour that divers subjects of the former age have left in music, of whom one sees the name, the fame, the persons quite extinguished, not for vengeance but for the lustre of the profession.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Virtuose is the pun: female virtuosos, and women possessed of virtù. They 'surpass their sex' and restore music from the stink of an earlier generation, whose names are extinguished 'not for vengeance but for lustre'."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u121": {
+   "en": "96. The players no longer receive nor wear a cockade in the theatre for the party of one female virtuoso or another, nor do they militate under the standard of this one more than of that, as they used to do, procuring to send awry the arias[^75] of the rivals of their favourites while they were singing. At present they have no favourites but do their duty with all, as men of honour. We other composers do our obligation, by rendering justice to anyone for whom we compose. We produce daily new things, without remaining attached to others' compositions, nor paraphrasing nor filching from them that little of good Mars which every composer ought always to put of his own invention into his labours, and we procure still not to make any more certain such arias in which there were to be descried some formulas, some paragraphs, some little passages, some little motives here and there musically stolen, though they were vulgar and trivial, and then so many and so many thousand times heard under the Sun. And it is a very true thing that we guard ourselves extremely from not working the beautiful, fruit-bearing and vast musical vineyard; nay it is clearly seen that there is no longer found anyone in the whole profession who is not a sworn enemy of the economy of not taking the trouble to study in order to invent of himself, without ever setting eyes on the works of others with the intention of living by a respectable robbery. On the occasions then of having to compose we all exercise our idea in order to content whoever sings, whoever plays and whoever listens, giving each his account down to the fennel.[^76]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "'Good Mars' (buon Marte) is one's own invention, as in the Proemio's 'by his own Mars'. 'Down to the fennel' (sino al finocchio) is to pay the last herb of the reckoning. The double negative 'guard ourselves from not working' and the 'sworn enemy of the economy of not taking trouble' are the irony's knots: they protest they invent, while living by respectable robbery. Onestamente here is 'respectable', not 'honest'."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u122": {
+   "en": "97. Everyone keeps his arms in the scabbard and, instead of continually quarrelling among virtuosi and female virtuosos, masters, patrons and impresarios, one gives the other the honour of courting him as a good friend with most solemn harmony. Hence it is that, homicides standing far off, there follow rather the procreations of a good thousand thousand most gentle condescensions, which oftentimes bring forth new and advantageous pleasures to musical bodies, of the one sex as of the other.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Ganzar is to court or woo (from ganzatore, a gallant). The 'procreations of condescensions' that 'bring forth pleasures to musical bodies' of both sexes is the chapter's unflattened innuendo: peace among virtuosi is not only civic."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u123": {
+   "en": "98. Theatrical music is reduced to the most sublime pitch in order to content whoever idly goes to the opera and stays chattering the whole evening, as loudly as possible, but stays quiet at the ballets to hear their delicacy.[^77]",
+   "notes": []
+  },
+  "parte1-c10-apollo.u124": {
+   "en": "99. Ecclesiastical music is so well regulated, and everything in it so well disposed, that we esteem it as useless to speak further as we hope it has been useful ever to have spoken of it.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u125": {
+   "en": "100. We say for a last praise (much remaining that might be said) that by now there is no longer found a composer who is not ashamed to pass off or palm as his the compositions of others; and further still, whoever is not a composer is ashamed to make an appearance at the organ as a time-beater, because he knows by certain science that he will be called (in such a case) by the whole musical republic cappella di maestro, instead of maestro di cappella.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "The inversion is left in Italian: cappella di maestro, 'a master's chapel', instead of maestro di cappella. Battitore is the pejorative time-beater, the non-composing conductor; Veracini in his last years chose to direct 'by beating time' rather than from the violin, though he still soloed at court (Hill, pp. 56–57)."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u126": {
+   "en": "Now we wish to pray the true followers of the Triumph of musical practice that, if ever they should arrive (as we hope) at the degree of possessing to perfection the true system of the scientific art, they would exercise ex professo a supreme probity, since, having rendered themselves worthy by their labours of being participators of the virtues of Apollo and of Minerva, as also of the studies of the nine daughters of Jove and of Mnemosyne,[^78] they may be admitted still to profit by the conveniences that the great world owes to virtuosi (not so much for the science) but for the clarity of their illustrious customs, which they will be able easily to do if they will only take the norm of the manner of living of the musicians of the present age.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Apollo (this chapter) and Minerva (Part Two) with the nine Muses close the Ausonian scheme announced in the Proem. Ex professo is left in Latin ('as a matter of profession'). The sting is the last clause: take the present age as the norm of illustrious customs."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u127": {
+   "en": "Live healthy, O students, and, if (it please God) saintly. We meanwhile desire from the supreme Giver of every good every most excellent event to your studies, reminding you that he who studies much learns little. Do you believe then that he who studies little learns a great deal? Do not flatter yourselves, because he who studies little learns nothing and presumes to know much. He who studies much knows that he knows little, experiencing that a good deal more remains for him to know. It is very true that to music also there is fitting, and well adapted, that 'poetae nascunt' of Ovid,[^79] inasmuch as whoever has clarity and openness of wit to understand with ease the entrance and the exit of the most intricate labyrinths of the sciences and of the arts, and who in music is stiff of neck, will do better to leave in a corner the wish to play, to sing and to compose, and will content himself rather to employ the ears, listening to what others will do, and will never dare to speak of the least shadow of music, a thing by us greatly inculcated in this work. Conversely then, for him who, speaking, does not connect, and is not capable of driving the flies from the peppered bread,[^80] but who has naturalness, harmonic furor and a good calling-bird[^81] in his head, if he will study music and will employ in composing the rules that the Veracino proposes in this musico-historico-parenetic volume,[^82] he will learn it and will practise it with such excellence that he will deserve to possess (without scruple of conscience) the employment of a true maestro di cappella, in such a manner that no one will have occasion to make an act of faith in order to believe whether that man occupies the post worthily as a true composer, or whether, unworthily, he usurps it as a time-beater out of time of a thousand re-fryings of the works of others.",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Poetae nascunt is clipped mock-Latin for nascuntur ('poets are born'); the tag is left uncorrected. Cantaiolo is the caged decoy-bird whose song draws others to the net — a natural singing gift 'in the head'. Verace maestro puns the author's signature Veracino: the true chapel-master, not a battitore of others' re-fryings (rifriggimenti, the species of Part Two)."
+    },
+    {
+     "type": "esoteric",
+     "text": "The devout close ('Live healthy… and saintly') is sincere, even amid the jokes: the Protesta's orthodoxy, not satire. Parenetico (hortatory) names the volume's third strand after music and history."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u128": {
+   "en": "But tell us a little (dear and well-beloved students): does the course of all these so well ordered instructions, which teach how to compose most excellently in music, perhaps seem to you too long? Do this: read them in passing and even with some sort of contempt, then take good notice only of those that you believe adaptable to your understanding, and do not confound yourselves in making diligence about all the others that remain to be known, since if you will nourish in your idea the mere desire of knowing them, that will suffice for your design. Hear in this purpose Terentianus:",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "He cites 'Terenziano' (Terentianus); the verses that follow are Ovid and Propertius, as Zanotelli identifies. The advice to skim with contempt is mock-counsel to the lazy student, immediately undercut by the ass-encomium."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u129": {
+   "en": "Cum desint vires, tamen est laudanda voluntas.[^83]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Ovid, Ex Ponto III.4.79 (Veracini's Cum for Ut): 'Though strength be wanting, the will is still to be praised.' Left in Latin, joke-memory uncorrected."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u130": {
+   "en": "In rebus magnis et voluisse sat est.[^84] And another more modern author says:",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "Propertius, Elegies II.10.6: 'In great things it is enough to have willed.' Left in Latin."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u131": {
+   "en": "Nihil scire felicissima vita.[^85]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "A variant of the Senecan 'Nihil scire est vita iucundissima': 'To know nothing is the most happy life.' Left in Latin. The three tags excuse the student who will not read; the ass-encomium that follows makes the excuse a panegyric."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u132": {
+   "en": "And if ever some wag, a true friend of deep study (on knowing that your possessions are situated in the centre of musical darkness), should call you asses, do not take offence at it, nay prize yourselves upon it. Since in the observations of the ancient doctors of nature one reads that the ass is most excellent in patience, and they say that he is the symbol of it.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The mock-encomium of the ass (edition pp. 201–202) is one of the treatise's showpieces: patience, the speaking ass of Balaam, the Nativity ox's rival, the Flight into Egypt and the entry into Jerusalem, all enlisted to console whoever the true students of music should name so well-deserving a steed. Bellumore is a wag."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u133": {
+   "en": "He lives on little pasture, contenting himself with every whatsoever thing. He tolerates want, hunger, thirst, watching and saddle-galls,[^86] and is most patient in every persecution. He is of a most simple and poor spirit, to such a sign that when he eats he does not distinguish lettuce from golden thistles.[^87] He is lacking in choler and therefore stands at peace with all the other animals. He willingly bears all the burdens that are placed upon his back, in remuneration of which he has no lice. He is charitable with all the animals of his stock, since, knowing their need, he scratches with his back the itch of the others. And this is why the famous painter Giovanni da San Giovanni[^88] symbolises fraternal charity by painting two asses, one of which scratches the other in turn. Rarely is he ill, and he lives longer than any other animal of the herd. He is enviable for having obtained from nature divers particular instruments, among which the most fine tympana of hearing, furnished with a most excellent porch.[^89] He is the father (as is said) of the mule. He ploughs (need being) the earth. He carries the grain but contents himself with eating the straw; he carries the wine but enjoys drinking the water. He likewise carries every other implement upon his neck, upon his trunk and upon his packsaddle, to transport from country to city and from city to country iron and firewood and embers and coal and stones and sand and flax and wools and fodder and pulse, etc. He carries a load of sacks of lime or of tubs of trodden grapes. He draws a cart full of precious furnishings or of barrels full of the juice for dressing vegetables, that is, of the finest oil of Calci[^90] or of Dutch butter.[^91] And he does all this with such and so much security that he puts to shame every camel and every elephant of a caravan. He draws and carries still astride his own master and, knowing when he is ill guided against people, he makes it known that the ridden has more judgment than the rider, by avoiding them.",
+   "notes": [
+    {
+     "type": "historical",
+     "text": "Giovanni da San Giovanni (Giovanni Mannozzi, 1592–1636) is identified in n. 88; the two asses that scratch one another are the emblem of mutual flattery as well as of fraternal charity. Calci, in the Pisan hills, was (and is) renowned for olive oil. The 'porch' of the tympana is the long ears."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u134": {
+   "en": "One reads as a stupendous prodigy (if we wish to believe the histories) that Ammonius of Alexandria, supreme philosopher of his time, preceptor of Origen and of Porphyry, had among his auditors of wisdom an ass. A most great pity in the world's account that he too could not pass sentence in the kind of music. Among the greatest of all his prerogatives he was declared by nature Knight of the Black Cross,[^92] bearing it continually day and night impressed upon his back. But this is still little: since it was granted him to speak to Balaam with a human voice.[^93] And more still, who else but the little ass has had such fortunate lot as to be rendered worthy of warming with his breath the Saviour of the world, emulating the ox?[^94] who transferred him with the Holy Family into Egypt? and who carried him in the mysterious entry into Jerusalem?",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "The ass's sacred career: Ammonius Saccas's asinine auditor (who, alas, could not judge of music); the dark cross on the croup as a knightly order; Balaam's speaking ass (Numbers 22); the Nativity (rivalling the ox); the Flight into Egypt; Palm Sunday. Patience and humble service are the musician's virtues, as already in the great mock-encomium of Chapter IX."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u135": {
+   "en": "We consider that there remains no more place to be able to narrate greater than these arch-superlatively supreme glories of the May nightingale,[^95] placed here not by way of digression but for the consolation of whoever should deserve to be characterised by the crowd of the true students of music with the name of so well-deserving a steed. It is a certain thing that if we wished to strip [leaf through] the Sacred Pages, the histories and the fables, more ample would be the panegyric due to him; but referring ourselves to what we have said, we make a full stop and a stroke[^96] to his article, leaving the whole entire liberty to whoever wishes to treat of music to choose at his talent that road which he will believe most proper to arrive where he may employ the talents given him by God and with them, in His honour, overcome envy. Already we have thrown wide the principal doors, most apt to give eviction to incapacity, sister of ignorance, and we prove the highest gladness in having only communicated to whoever studies what we know to be good and true, and in having confuted those opinions that unjustly depart from the truth. This comforter of the just, wrongly calumniated, wishes that we register in this place the little elogium directed to her by the great Torquato[^97]",
+   "notes": [
+    {
+     "type": "linguistic",
+     "text": "'Arch-superlatively supreme glories' keeps the arci- coinage (arcisuperlativissime). The May nightingale (usignolo maggiostio) is the ass's bray compared to the nightingale of May. 'Full stop and a stroke' (punto e frego) is a pen-stroke across the article, have done. Zanotelli's [sfogliare] corrects spogliare, 'to strip', to 'to leaf through'."
+    },
+    {
+     "type": "esoteric",
+     "text": "Truth, comforter of the just wrongly calumniated, is the dedicatee of Tasso's heavenly Muse (Gerusalemme liberata I.2), enlisted to close Part One: practice claiming Parnassian dignity against envy."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u136": {
+   "en": "O Muse, you who with perishable laurels",
+   "notes": []
+  },
+  "parte1-c10-apollo.u137": {
+   "en": "do not encircle your brow on Helicon,",
+   "notes": []
+  },
+  "parte1-c10-apollo.u138": {
+   "en": "but up in heaven among the blessed choirs",
+   "notes": []
+  },
+  "parte1-c10-apollo.u139": {
+   "en": "have a golden crown of immortal stars,",
+   "notes": []
+  },
+  "parte1-c10-apollo.u140": {
+   "en": "breathe into my breast celestial ardours,",
+   "notes": []
+  },
+  "parte1-c10-apollo.u141": {
+   "en": "clear my song, and pardon",
+   "notes": []
+  },
+  "parte1-c10-apollo.u142": {
+   "en": "if I weave ornaments upon the truth, if I adorn in part",
+   "notes": []
+  },
+  "parte1-c10-apollo.u143": {
+   "en": "with other delights than yours, these pages.",
+   "notes": []
+  },
+  "parte1-c10-apollo.u144": {
+   "en": "And what well-fortuned pages are these of ours! Since if ever a new Aeschines[^98] should return to wish to accuse them of being false and useless, there shall be seen to arise in them, to his confrontation, a new Demosthenes,[^99] who with his eloquence will defend them, showing them most true, most useful and most capable of knowing how to fecundate well-disposed minds with the principal and sincere rules and with the most essential musico-theoretical observations reduced to practice, as if they had been dictated by the voice of a most expert master. Once our thaumaturgic Demosthenes has again overcome the adversary Aeschines, we shall be able to exult, saying: 'Florentia docet et amplificat, pugnat et vincit, proteget atque superat'.[^100] And if ever that accuser of Argifontes[^101] should pretend to wish to dispute physically and to maintain that fire is not hot, let him throw himself into a furnace of burning fire, like Sidrac, Misac, Abdenago,[^102] and, disputing adagio, adagio with us, let him say what he thinks of it.",
+   "notes": [
+    {
+     "type": "esoteric",
+     "text": "Aeschines and Demosthenes are the type of accusation and defence; Argifontes (Hermes Argifontes, slayer of Argus) is Zanotelli's 'Agrifonte/Argifonte' doublet, perhaps Hesiod's deceitful messenger. Sidrac, Misac, Abdenago keep Veracini's forms (Daniel 1–3): the doubter of the doctrine is invited to dispute inside the furnace. Florentia docet is left in Latin, probably Veracini's own. Adagio, adagio is both 'slowly, slowly' and the musical term."
+    },
+    {
+     "type": "historical",
+     "text": "The Florentine boast — Florence teaches and enlarges, fights and conquers — is the practitioner-author's last word for Part One, before Minerva's Cronichetta. The furnace-challenge matches the treatise's vis polemica against whoever would deny what the ear already knows."
+    }
+   ]
+  },
+  "parte1-c10-apollo.u145": {
+   "en": "End of the First Part",
+   "notes": []
+  }
+ },
+ "footnotes": {
+  "1": "VIRGIL, Eclogae, VIII, 90: 'Let such a love possess him, nor let me care to heal it.'",
+  "2": "Astraea, Greek goddess of justice, daughter of Zeus and Themis.",
+  "3": "AMBROSE, In Lucam, Book IV, ch. IV: 'For our fever is avarice, our fever is lust, our fever is luxury, our fever is ambition, our fever is wrath.'",
+  "4": "Of our own invention.",
+  "5": "A laugh of scorn, contemptuous and mocking; clamour, uproar.",
+  "6": "HORACE, Ars poetica, 139: 'The mountains will be in labour, and a ridiculous mouse will be born.'",
+  "7": "Protoquanquam: a pedantic, know-it-all person; one who does not mind his own business.",
+  "8": "Annotation. Horace called by the name of Plagosus [plagosus Orbilius, that is, full of sores] the Beneventan, a pedant and his master of grammar, by reason of so many of his stingy and useless pedantries.",
+  "9": "Logic. A pure anagram, whose programma is the word caligo; a famous metaphor.",
+  "10": "Aeacus, son of Zeus; Minos, king of Crete; Rhadamanthus, brother of Minos. For their honesty and their merits they were made immortal and charged with judging the souls of the dead.",
+  "11": "It refers to Hades.",
+  "12": "Of Perseus and Medusa see in Ovid, and observe in the Galleria Farnese in Rome. Work of Annibale Carracci. [The work referred to is Perseus Beheading Medusa of 1599 (Palazzo Farnese, Camerino, lunette of the north wall)].",
+  "13": "Morgante and Margutte, braggart pseudo-heroes of Luigi Pulci's Morgante.",
+  "14": "An official at the head of a toparchy, a subdivision of the districts of ancient Egypt; here understood as an authority in the matter of music.",
+  "15": "Black and white referred to the colours of the harpsichord keys.",
+  "16": "B. MARCELLO, op. cit., 'To composers of music', p. 19: 'The bass of quavers will be called, by the modern maestro di cappella, a chromatic bass, inasmuch as the understanding of the term chromatic does not belong to him; he taking care moreover (as has been said above) not to understand Poetry at all, inasmuch as such understanding likewise belonged to the ancient musicians, that is Pindar, Arion, Orpheus, Hesiod, etc., who, according to Pausanias, were most excellent poets no less than musicians, and the modern composer must use every study to distance himself from those, etc.'",
+  "17": "At the theatre box-office.",
+  "18": "Behind the cape or little mantle; lost gain that goes off behind one's back.",
+  "19": "That is, for dagger-thrusts.",
+  "20": "Epopeo means a versifier, not a poet, as in music the contrapuntist cannot be called a composer.",
+  "21": "A suitor, a languishing admirer.",
+  "22": "Profit.",
+  "23": "Worthless men, paltry, trivial, and snatchers.",
+  "24": "The Capuchins' coach. On foot, that is, to travel with one's own feet.",
+  "25": "It refers perhaps to bullets, or to lead-poisoning, with which, in alchemy, Saturn is associated.",
+  "26": "Gropingly and in the twinkling of an eye.",
+  "27": "To make a settlement by means of a cumulative account or a global calculation.",
+  "28": "The claque.",
+  "29": "A betrayal like that of Judas Iscariot.",
+  "30": "To make love, to court.",
+  "31": "A fencing-master who trains for the duel or armed encounter represented on the stage.",
+  "32": "Dressed with oil, cheese, and other ingredients but devoid of colour.",
+  "33": "That is, to be martyred.",
+  "34": "An accompanist at the harpsichord.",
+  "35": "A carillon.",
+  "36": "To make them fall by erring.",
+  "37": "To adapt oneself to the situation.",
+  "38": "A Venetian coin of little value, half a soldo.",
+  "39": "In the neighbourhood of Fiesole there are quarries of pietra serena and sandstone.",
+  "40": "Terence. [In reality HORACE, Ars poetica, 5: 'Can you, O friends, restrain your laughter?'].",
+  "41": "To imitate him in mockery.",
+  "42": "That is, the priest's act of blessing the faithful.",
+  "43": "Three most famous singers and actors. [Sopranists contemporary with Veracini: Domenico Cecchi, called il Cortona (ca. 1650–1717); Nicolò Grimaldi, called Cavalier Nicolino (1673–1732); Francesco Bernardi, called il Senesino (ca. 1680–ca. 1750).]",
+  "44": "Properly marionettes.",
+  "45": "No reference to the Accademia dei Concordi of Rovigo, founded in 1580 and still existing.",
+  "46": "Riduzione or catenacciatura: so called were the linkages that once connected the keys of the organ with the wind-chest (somiere).",
+  "47": "He means perhaps a competition or a trial for admission.",
+  "48": "These are the precepts of Freemasonry. LUDOVICO ANTONIO MURATORI, Annali d'Italia compilati da Lodovico Antonio Muratori dal principio dell'era volgare fino all'anno 1749, e continuati […] fino all'anno 1764, Naples, Giovanni Gravier, 1778, vol. XIV, Year MDCCLI, 14th Indiction, pp. 23–24; there follow the precepts cited by Veracini: 'Trust in God, distrust yourself, go upon the sure, pray honestly, use few things, avoid excess, hear much, speak little, keep secrets, learn to respect the inferior, to yield to whoever is stronger, to use forbearance with your equal, eliminate delays, never threaten, disdain the proud, bear misfortunes, learn to live and to die for God. Little of God, nothing of princes.'",
+  "49": "According to the ancient and medieval geographers, all monstrous inhabitants of fantastic or still unexplored lands.",
+  "50": "The gnomes.",
+  "51": "In what manner music is numbered among the elements is read fabulously at the end of the following Cronichetta.",
+  "52": "Of the same calibre, in the same measure.",
+  "53": "Cited from GIOVANNI MOLINO [?], Il Proprinomio historico, geografico e poetico, delitie de' spiriti curiosi, Venice, Per Stefano Curti, 1694, p. 156, s.v.: 'DITE, god of riches, feigned by Lucian lame in coming, and winged in departing: because riches acquired over a very long time, if you do not spend them prudently, go off in a very brief space of days.'",
+  "54": "HORACE, Odes, Book IV, IX, 45–46: 'You will not rightly call him blessed who possesses much.'",
+  "55": "Giovanni della Casa (1503–1556), churchman and man of letters, known for the famous treatise of good manners, Il Galateo, Venice, Niccolò Bevilacqua, 1558, many times reprinted.",
+  "56": "AELIUS DONATUS, Il Donato al senno, con i versi di Cato volgarizzati, Venice, Sessa, 1505 and subsequent editions, among them Verona, Marco Moroni, 1760.",
+  "57": "He refers, perhaps, to Francesco Moroni (1552–1620), author of the Lezione di monsignore Francesco Bonciani sopra la natura delle novelle e del modo di comporle, Florence, n.d., 1719.",
+  "58": "A Dantean reference, Inferno, XXXIII, 79–80.",
+  "59": "A dance step called the 'salto del fiocco' is described in FABRIZIO CAROSO, Il Ballarino, Venice, Francesco Ziletti, 1581, Rule XXXV, Del Salto del Fiocco.",
+  "60": "Of the chivalric kind.",
+  "61": "Stacciatura, sifting; the flower and the refuse of their works.",
+  "62": "An expression already used in Chapter VI, Article II.",
+  "63": "A coloured embroidery of Moorish derivation.",
+  "64": "The Cembalo is so called in the Tuscan tongue from the resemblance it has to the ship called in Latin cymba. The cembolo or cembalo is then that instrument of parchment and little bells fitted upon a hoop, the noise of which serves as accompaniment to the rispetti that the peasant women sing in the field, as also to the song of the maggiaiole when they come to the city to sing the May.",
+  "65": "The phrase 'Non tibi sed Petro, cui successor es, parem' ('Not to you but to Peter, of whom you are the successor') is said to have been pronounced by Frederick of Swabia in 1177 as he kissed the foot of Pope Alexander III in token of submission, to which the pope replied: 'Et mihi et Petro'. Muratori (Annali, XVII, 82) denies the authenticity of the episode.",
+  "66": "For points 76 and following, cf. points 17 and following.",
+  "67": "Exclamation of the ancient Greeks: 'Come now! Away!'",
+  "68": "In prison.",
+  "69": "Latin locution: 'Virtue united is stronger.'",
+  "70": "That is, when one enters free of charge.",
+  "71": "The husband of Olimpia was Bireno. See Ariosto. [LUDOVICO ARIOSTO, Orlando furioso; Bireno abandons Olimpia on a desert island. He is defeated and killed by Oberto.]",
+  "72": "Thus in the manuscript.",
+  "73": "An ironic reference to the elements of grammar.",
+  "74": "They go beyond the ordinary capacities of their sex. (75) To cause the performance of the arias to fail.",
+  "76": "An expression meaning: Giving them everything that is due to them.",
+  "77": "When the dance music is performed, coarser and noisier.",
+  "78": "The nine Muses.",
+  "79": "'Nascunt poetae fiunt oratores.' 'Poets are born, orators are made.'",
+  "80": "A strong bread made with honey and pepper, etc.",
+  "81": "By cantaiolo is meant that chaffinch or thrush which is kept in a cage to sing, and which serves as a decoy to the birds that pass flying, to draw them to the marsh or to the fowler.",
+  "82": "Parenetic: hortatory or admonitory.",
+  "83": "The phrase is from OVID, Ex Ponto, Book III, 79: 'Ut desint vires, tamen est laudanda voluntas.' 'If the strength is wanting, the will is still to be praised.'",
+  "84": "PROPERTIUS, Elegies, Book II, 10: 'Quod si deficiant vires, audacia certe laus erit: in magnis et voluisse sat est.' 'If strength should fail, the having dared will certainly be a ground of praise: in great things it is enough to have willed.'",
+  "85": "A variant of the Senecan maxim: 'Nihil scire est vita iucundissima.' 'To know nothing promises a happy life.'",
+  "86": "A sore or gall produced on the hide of beasts of burden by the rubbing of the harness.",
+  "87": "Plants similar to the artichoke and the thistle.",
+  "88": "Giovanni Mannozzi, known as Giovanni da San Giovanni (1592–1636), Tuscan painter and frescoist of the early Seicento.",
+  "89": "Perhaps understood as the vestibule of the tympana, that is, the ass's long ears.",
+  "90": "Calci, a town of Tuscany in the province of Pisa, renowned for its excellent olive oil.",
+  "91": "A dairy product made with fatty milk matter.",
+  "92": "He alludes to the black stripes in the form of a cross on the croup of the ass.",
+  "93": "See Chapter IX, note 97.",
+  "94": "The ox.",
+  "95": "He compares the bray of the ass to the song of the nightingale, frequent and melodious in the month of May.",
+  "96": "Equivalent to 'full stop and have done'; frego stands for a stroke of the pen.",
+  "97": "T. TASSO, Gerusalemme liberata, Proem, second ottava.",
+  "98": "Aeschines, Athenian orator; having accused Agrifonte, Demosthenes defended him with such eloquence that he was the superior.",
+  "99": "Demosthenes, supreme orator, was held the first of all the orators of Greece, and Aeschines the second.",
+  "100": "A passage probably by Veracini himself. 'Florence teaches and enlarges, fights and conquers, defends and prevails.'",
+  "101": "He refers perhaps to the deceitful messenger of Zeus, cited by Hesiod in Works and Days.",
+  "102": "The Bible narrates (Daniel, chs. I–III) that the three youths Abednego, Meshach and Shadrach, for not having wished to worship a pagan idol, were thrown alive into a burning furnace but came out of it miraculously unharmed."
+ }
+}

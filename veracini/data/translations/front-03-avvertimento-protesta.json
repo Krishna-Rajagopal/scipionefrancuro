@@ -1,0 +1,36 @@
+{
+ "id": "front-03-avvertimento-protesta",
+ "units": {
+  "front-03-avvertimento-protesta.u001": {
+   "en": "Advertisement",
+   "notes": [
+    {"type": "linguistic", "text": "'Avvertimento' is the conventional printer's notice to the reader — here rendered 'Advertisement' in the 18th-century English sense of an author's advisory notice, not a commercial one."}
+   ]
+  },
+  "front-03-avvertimento-protesta.u002": {
+   "en": "If in reading this book there be met with divers words marked with accents unusual in our vernacular tongue, let not the censors marvel at it, nor ever believe that we have presumed to set up as lawgivers of accents, multiplying them beyond all purpose. We took this orthographical liberty because, music being a universal language, we are entirely certain that this our musical treatise must be read also by those who did not learn the Italian tongue at the nurse's breast; whence we hope, with the help of the accents, to spare the ultramontane reader[^14] the danger of mistaking the sense of what we say, particularly where words bear a double meaning. I believe, too, that we have governed ourselves thus by the experience we had in partibus, ex[empli] gr[atia]:[^15] we have heard read ancôra instead of ancòra; armâti instead of armàti; cantàre was read cantâre; preterîto was read preterìto; tenère was read tenêre; malvagîa was read malvagìa; nettâre was read nettàre; legàti was read legâti — and other words ill read and worse conceived.[^16] So much so that, the accents not having been set down, as we have remarked, such confusion arose in the mind of that reader that, to grasp the true signification, he was obliged to take an interpreter, or else to have recourse to the dictionary — the Calepino of seven languages.[^17]",
+   "notes": [
+    {"type": "linguistic", "text": "The word-pairs are minimal pairs distinguished only by stress (àncora 'anchor' / ancòra 'still, yet'; lègati 'legates' or 'bound' / legàti 'tied'…). Veracini's home-made accent system — normalized away in Zanotelli's edition — was a practical device for foreign readers, and incidentally strong evidence that he aimed at publication abroad."},
+    {"type": "historical", "text": "Veracini's concern for the 'ultramontane reader' reflects a career spent north of the Alps — London, Düsseldorf, Dresden — where he had daily experience of foreigners mangling Italian."}
+   ]
+  },
+  "front-03-avvertimento-protesta.u003": {
+   "en": "Protestation",
+   "notes": []
+  },
+  "front-03-avvertimento-protesta.u004": {
+   "en": "The names of profane deities, the jesting expressions, the fabulous tales, etc., are the usual sports of poetry — sister of painting and of music — and never the true sentiments of the author of this book.[^18]",
+   "notes": [
+    {"type": "esoteric", "text": "A formal protestatio auctoris: the disclaimer that pagan mythology is mere poetic ornament, routinely prefixed to works submitted to ecclesiastical censorship. It licenses the entire Parnassian apparatus that follows — the Muses heading each chapter, Apollo, Minerva — as 'sports of poetry'."},
+    {"type": "linguistic", "text": "'Poetry, sister of painting and of music' invokes the ut pictura poesis commonplace of sister arts, extending Horace's parallel of poetry and painting to music."}
+   ]
+  }
+ },
+ "footnotes": {
+  "14": "The book was evidently intended for foreign readers as well.",
+  "15": "He refers to the experience gained during his sojourns abroad.",
+  "16": "These are the reasons why Veracini placed tonic accents on certain paroxytone and proparoxytone words; in this edition they are omitted and the text normalized to modern usage. Further proof of Veracini's intention to publish the book abroad.",
+  "17": "Ambrogio Calepio, Septem linguarum Calepinus: Hoc est Lexicon latinum, variarum linguarum interpretatione adicata in usum Seminarii patavini (Padua: Typis Seminarii, apud Joannem Manfrè, 1752), one of the many editions of the work. The examples are to be read simply: àncora/ancòra, àrmati/armàti, càntare/cantàre, pretèrito/preterìto, tènere/tenère, malvagìa/malvàgia, nèttare/nettàre, lègati/legàti.",
+  "18": "A declaration of orthodoxy inserted to avoid censure by the ecclesiastical authorities."
+ }
+}

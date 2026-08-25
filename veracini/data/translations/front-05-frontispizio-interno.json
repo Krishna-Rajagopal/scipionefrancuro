@@ -1,0 +1,37 @@
+{
+ "id": "front-05-frontispizio-interno",
+ "units": {
+  "front-05-frontispizio-interno.u001": {"en": "The Triumph", "notes": []},
+  "front-05-frontispizio-interno.u002": {"en": "of Musical Practice", "notes": []},
+  "front-05-frontispizio-interno.u003": {"en": "or", "notes": []},
+  "front-05-frontispizio-interno.u004": {"en": "The Master", "notes": []},
+  "front-05-frontispizio-interno.u005": {"en": "of the scientific art", "notes": []},
+  "front-05-frontispizio-interno.u006": {"en": "from which is learned not only", "notes": []},
+  "front-05-frontispizio-interno.u007": {"en": "Counterpoint", "notes": []},
+  "front-05-frontispizio-interno.u008": {"en": "but (what matters more)", "notes": []},
+  "front-05-frontispizio-interno.u009": {"en": "it teaches besides, by a new and easy method,", "notes": []},
+  "front-05-frontispizio-interno.u010": {
+   "en": "the true order of composing",
+   "notes": [
+    {"type": "musical", "text": "'The true order of composing' (l'ordine vero di comporre) is the treatise's central claim of originality, expounded as the 'buon ordine musicale' in Chapter IV — the doctrine against which Sgranfione's fugue is later measured and found monstrous."}
+   ]
+  },
+  "front-05-frontispizio-interno.u011": {"en": "in Music", "notes": []},
+  "front-05-frontispizio-interno.u012": {"en": "The work", "notes": []},
+  "front-05-frontispizio-interno.u013": {"en": "of", "notes": []},
+  "front-05-frontispizio-interno.u014": {
+   "en": "Francesco M.a Veracino",
+   "notes": [
+    {"type": "linguistic", "text": "The manuscript's title page spells the name 'Veracino'; such oscillation between -i and -o endings of Tuscan surnames was common in the period. 'M.a' abbreviates 'Maria'."}
+   ]
+  },
+  "front-05-frontispizio-interno.u015": {
+   "en": "Opera III",
+   "notes": [
+    {"type": "historical", "text": "By numbering the treatise 'Opera III', Veracini sets it in sequence after his two published collections of violin sonatas (op. 1, Dresden/Amsterdam 1721; the Sonate accademiche op. 2, London/Florence 1744) — a book of words presented as the crowning opus of a violinist-composer's life."}
+   ]
+  },
+  "front-05-frontispizio-interno.u016": {"en": "Part One", "notes": []}
+ },
+ "footnotes": {}
+}

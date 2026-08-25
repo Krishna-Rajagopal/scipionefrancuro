@@ -1,0 +1,109 @@
+{
+ "id": "front-04-indice-laconico",
+ "units": {
+  "front-04-indice-laconico.u001": {
+   "en": "A laconic and allegorical index, to give a general idea of the tools and the works that pertain to composing in music.",
+   "notes": [
+    {"type": "linguistic", "text": "'Laconic' promises Spartan brevity; 'allegorical' announces the game that follows: each dry topic of the treatise is retitled as if it were the tale of a character — the notes of the gamut become persons with lives, wars, and fortunes."}
+   ]
+  },
+  "front-04-indice-laconico.u002": {
+   "en": "An opuscule of the celebrated Marco Serafino Riccanave[^19]",
+   "notes": [
+    {"type": "esoteric", "text": "'Marco Serafino Riccanave' is a near-perfect anagram of 'Francesco Maria Veracini'. By attributing the index to this invented 'celebrated' author, Veracini praises himself through his own mask — a game he repeats throughout the treatise."}
+   ]
+  },
+  "front-04-indice-laconico.u003": {
+   "en": "The titles of the 44 paragraphs contained in the aforesaid index are the following:",
+   "notes": []
+  },
+  "front-04-indice-laconico.u004": {"en": "[Ch. I]", "notes": []},
+  "front-04-indice-laconico.u005": {
+   "en": "Paragraph 1. Of the regulator of the times",
+   "notes": [
+    {"type": "musical", "text": "The 'regulator of the times' is the time signature and the beat (battuta) that governs the meters treated in Chapter I."}
+   ]
+  },
+  "front-04-indice-laconico.u006": {"en": "Par. 2. Of the diversity of the times", "notes": []},
+  "front-04-indice-laconico.u007": {"en": "3. Of the musical figures", "notes": []},
+  "front-04-indice-laconico.u008": {"en": "4. Of the value of the figures of the musical notes according to the variety of the times", "notes": []},
+  "front-04-indice-laconico.u009": {
+   "en": "5. The gay life of Alamire",
+   "notes": [
+    {"type": "musical", "text": "Here begins the allegory of the gamut: Alamire, Bemi, Csolfaut, Delasolre, Elami, Fefaut and Gsolreut are the compound solmization names of the notes A through G in the Guidonian system (letter + the syllables the note bears in the overlapping hexachords). Veracini turns each into a character whose 'life' is the subject of a mock-biography."}
+   ]
+  },
+  "front-04-indice-laconico.u010": {"en": "6. The temerity of Bemi", "notes": []},
+  "front-04-indice-laconico.u011": {"en": "7. The resounding of Csolfaut", "notes": []},
+  "front-04-indice-laconico.u012": {"en": "8. The warlike genius of Delasolre", "notes": []},
+  "front-04-indice-laconico.u013": {"en": "9. The dolorous history of Elami", "notes": []},
+  "front-04-indice-laconico.u014": {"en": "10. The sweet legend of Fafaut [Fefaut]", "notes": []},
+  "front-04-indice-laconico.u015": {"en": "11. The romance of Gsolreut", "notes": []},
+  "front-04-indice-laconico.u016": {"en": "12. The glories of the major third", "notes": []},
+  "front-04-indice-laconico.u017": {"en": "13. The sad annals of the minor third", "notes": []},
+  "front-04-indice-laconico.u018": {
+   "en": "14. The transmigrations of Alafa",
+   "notes": [
+    {"type": "musical", "text": "Alafa, Befa, Csolfa, Delafa, Elafa, Fafa and Gsolfa are the same gamut degrees inflected by fa — i.e. sung with the flat (b molle); their 'transmigrations' and 'metamorphoses' allegorize chromatic alteration."}
+   ]
+  },
+  "front-04-indice-laconico.u019": {"en": "15. The metamorphoses of Befa", "notes": []},
+  "front-04-indice-laconico.u020": {"en": "16. The extravagances of Csolfa", "notes": []},
+  "front-04-indice-laconico.u021": {"en": "17. The dolorous memoirs of Delafa", "notes": []},
+  "front-04-indice-laconico.u022": {"en": "18. The separation of Elafa", "notes": []},
+  "front-04-indice-laconico.u023": {"en": "19. The retirement of Fafa", "notes": []},
+  "front-04-indice-laconico.u024": {"en": "20. The masquerade of Gsolfa", "notes": []},
+  "front-04-indice-laconico.u025": {
+   "en": "21. The crusade of the chromatic sharp",
+   "notes": [
+    {"type": "musical", "text": "Paragraphs 21–25 allegorize the accidentals: the sharp (diesis) 'crusades' upward; the flat (b molle) is in 'perpetual pregnancy' (its rounded belly-shape, and its power to generate new fa's); the square B (b quadro) 'restores' the natural; the enharmonic diesis 'strains' at its microtonal task; the chromatic natural does 'justice'."}
+   ]
+  },
+  "front-04-indice-laconico.u026": {"en": "22. The perpetual pregnancy of the B molle", "notes": []},
+  "front-04-indice-laconico.u027": {"en": "23. The restitution of the natural B quadro", "notes": []},
+  "front-04-indice-laconico.u028": {"en": "24. The strivings of the enharmonic diesis", "notes": []},
+  "front-04-indice-laconico.u029": {"en": "25. The justice of the chromatic B quadro", "notes": []},
+  "front-04-indice-laconico.u030": {
+   "en": "26. The poem in which are described the wars, the peace congresses, and the reconciliations of notes, rests, and clefs.",
+   "notes": []
+  },
+  "front-04-indice-laconico.u031": {"en": "27. The additions of the fixed signs and the accidentals", "notes": []},
+  "front-04-indice-laconico.u032": {"en": "28. The mutations of notes, times, tones, and semitones", "notes": [
+    {"type": "musical", "text": "'Mutation' is the technical term for changing hexachord mid-melody in solmization; the plural sweep here covers changes of note, meter, mode, and semitone."}
+   ]},
+  "front-04-indice-laconico.u033": {"en": "[Ch. II]", "notes": []},
+  "front-04-indice-laconico.u034": {"en": "29. The sweet amity of the consonances", "notes": []},
+  "front-04-indice-laconico.u035": {"en": "30. The harshnesses of the dissonances", "notes": []},
+  "front-04-indice-laconico.u036": {"en": "31. The suspensions of the ties, the preambles of their suspensions, and the departures of their resolutions.", "notes": [
+    {"type": "musical", "text": "The three-stage life of a suspension — preparation ('preamble'), suspension, resolution ('departure') — recast as a little drama."}
+   ]},
+  "front-04-indice-laconico.u037": {"en": "[Ch. III]", "notes": []},
+  "front-04-indice-laconico.u038": {"en": "32. The power of counterpoint", "notes": []},
+  "front-04-indice-laconico.u039": {"en": "33. The genteel assembly of the counterpoints", "notes": []},
+  "front-04-indice-laconico.u040": {"en": "34. The inconstancy of the contrary motions, and the exile of the most contrary motions", "notes": []},
+  "front-04-indice-laconico.u041": {"en": "35. The differences at issue among inversions (rovesci), voice-exchanges (rivolti), and contrary motions", "notes": [
+    {"type": "musical", "text": "A central distinction of the treatise (Ch. IV): rovescio = melodic inversion; rivolto = exchange of voices (invertible counterpoint); moto contrario = mere contrary motion. Confusing them is one of the errors Veracini pillories in others."}
+   ]},
+  "front-04-indice-laconico.u042": {"en": "36. The equivocations of the changed notes (note cambiate)", "notes": []},
+  "front-04-indice-laconico.u043": {"en": "[Ch. IV]", "notes": []},
+  "front-04-indice-laconico.u044": {"en": "37. The precipices of the cadences, and the wonders of the half cadences", "notes": []},
+  "front-04-indice-laconico.u045": {"en": "38. The true order of composing in music", "notes": []},
+  "front-04-indice-laconico.u046": {"en": "[Ch. V]", "notes": []},
+  "front-04-indice-laconico.u047": {"en": "39. The just correspondence of fugues and of their relations", "notes": []},
+  "front-04-indice-laconico.u048": {"en": "[Ch. VI]", "notes": []},
+  "front-04-indice-laconico.u049": {"en": "40. The religious gravity of the ricercars", "notes": []},
+  "front-04-indice-laconico.u050": {"en": "41. The revival of the capriccios, that is, fugues enlivened by foreign counterpoints fitted below or above the subjects of the fugues.", "notes": []},
+  "front-04-indice-laconico.u051": {"en": "[Ch. VII]", "notes": []},
+  "front-04-indice-laconico.u052": {"en": "42. The virtuous obstinacy of the canons", "notes": [
+    {"type": "linguistic", "text": "'Obstinacy' puns on ostinato: the canon's virtue is precisely its unyielding persistence in imitation."}
+   ]},
+  "front-04-indice-laconico.u053": {"en": "[Ch. VIII]", "notes": []},
+  "front-04-indice-laconico.u054": {"en": "43. The departure of the twelve tones of music from the nine tones of plainchant", "notes": [
+    {"type": "musical", "text": "The 'twelve tones' are the modes of polyphonic music (the dodecachordal count), distinguished from the 'nine tones' of plainchant psalmody (the eight psalm tones plus the tonus peregrinus). Chapter VIII treats both."}
+   ]},
+  "front-04-indice-laconico.u055": {"en": "44. Of the true essence of the twelve tones of music, as also of the nine tones of plainchant, and of their use.", "notes": []}
+ },
+ "footnotes": {
+  "19": "As on other occasions in the course of the work, the author here uses the near-perfect anagram of his own name."
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "id": "front-03-avvertimento-protesta",
+ "title": "Avvertimento e Protesta",
+ "part": "front",
+ "units": [
+  {
+   "id": "front-03-avvertimento-protesta.u001",
+   "type": "centered",
+   "it": "Avvertimento",
+   "pdf_page": 34,
+   "edition_page": "3"
+  },
+  {
+   "id": "front-03-avvertimento-protesta.u002",
+   "type": "para",
+   "it": "Se nella lettura di questo libro rincontreranno diverse parole segnate con accenti insoliti a farsi nel volgare nostro idioma non faccia maraviglia ai censori né credano mai che abbiamo preteso di fare i legislatori degli accenti, aumentandoli fuori di proposito. Noi prendemmo questa libertà ortografica perché essendo la musica un linguaggio universale siamo certamente sicuri che questo nostro trattato musicale debba essere letto ancora da chi non ha imparato la lingua italiana dalla balia, onde speriamo coll’aiuto degli accenti di togliere al lettore oltramontano[^14] il pericolo di equivocare nell’intelligenza di quel che diciamo, particolarmente quando le parole hanno doppio significato. Credo pure che ci siamo regolati in tal modo per l’esperienza fatta da noi in partibus ex[empli] gr[atia].[^15] Noi udimmo leggere ancôra invece di ancòra; armâti invece di armàti: cantàre fu letto cantâre: preterîto fu letto preterìto: tenère fu letto tenêre: malvagîa fu letto malvagìa: nettâre fu letto nettàre: legàti fu letto legâti e altre parole lette male e peggio concepite.[^16] Tanto che dal non essere stati posti gli accenti, come accennammo, è derivata confusione tale nella mente di quel lettore, che per intenderne la vera significazione è stato obbligato a pigliare un interprete; o pure ha dovuto ricorrere al dizionario o Calepino a sette lingue.[^17]",
+   "pdf_page": 34,
+   "edition_page": "3"
+  },
+  {
+   "id": "front-03-avvertimento-protesta.u003",
+   "type": "centered",
+   "it": "Protesta",
+   "pdf_page": 34,
+   "edition_page": "3"
+  },
+  {
+   "id": "front-03-avvertimento-protesta.u004",
+   "type": "para",
+   "it": "I nomi delle deità profane, le voci giocose, i racconti favolosi, ecc. sono i soliti scherzi della poesia, sorella della pittura e della musica, non mai però i veri sentimenti dell’autore di questo libro.[^18]",
+   "pdf_page": 34,
+   "edition_page": "3"
+  }
+ ],
+ "footnotes": [
+  {
+   "marker": "14",
+   "text": "Il libro era evidentemente destinato anche a lettori stranieri.",
+   "pdf_page": 34,
+   "edition_page": "3"
+  },
+  {
+   "marker": "15",
+   "text": "Si riferisce all’esperienza fatta durante i suoi soggiorni all’estero.",
+   "pdf_page": 34,
+   "edition_page": "3"
+  },
+  {
+   "marker": "16",
+   "text": "Questi i motivi per i quali Veracini ha collocato gli accenti tonici su alcune parole piane e sdrucciole e che, in questa edizione, vengono omessi, normalizzando il testo secondo l’uso moderno della lingua. Un’ulteriore prova della volontà di Veracini di pubblicare il libro all’estero.",
+   "pdf_page": 34,
+   "edition_page": "3"
+  },
+  {
+   "marker": "17",
+   "text": "AMBROGIO CALEPIO, Septem linguarum Calepinus: Hoc est Lexicon latinum, variarum linguarum interpretatione adicata in usum Seminarii patavini, Padova, Typis Seminarii, apud Joannem Manfrè, 1752, una delle tante edizione dell’opera. Gli esempi vanno letti semplicemente: àncora/ancòra, àrmati/armàti, càntare/cantàre, pretèrito/preterìto, tènere/tenère, malvagìa/malvàgia, nèttare/nettàre, lègati/legàti.",
+   "pdf_page": 34,
+   "edition_page": "3"
+  },
+  {
+   "marker": "18",
+   "text": "Dichiarazione d’ortodossia inserita per non incorrere nella censura da parte delle autorità ecclesiastiche.",
+   "pdf_page": 34,
+   "edition_page": "3"
+  }
+ ]
+}

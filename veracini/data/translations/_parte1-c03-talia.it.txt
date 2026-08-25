@@ -1,0 +1,317 @@
+# parte1-c03-talia  TALIA — Capitolo Terzo  (87 units, 26 fn)
+
+
+=== parte1-c03-talia.u001 [heading] ed.55 pdf.86
+TALIA
+
+=== parte1-c03-talia.u002 [heading] ed.55 pdf.86
+Capitolo Terzo
+
+=== parte1-c03-talia.u003 [centered] ed.55 pdf.86
+Del contrappunto
+
+=== parte1-c03-talia.u004 [para] ed.55 pdf.86
+Il contrappunto (del quale vogliamo ragionare nel presente capitolo) è quella facoltà, quella maniera e quel modo di fare che contiene in sé un’infinita varietà di suono armonico, guidato da distanze proporzionate e da misure di tempo.
+
+=== parte1-c03-talia.u005 [para] ed.55 pdf.86
+Il nome di contrappunto ha la sua etimologia da’ punti che ponevano i compositori di musica uno contro l’altro, prima che dall’eccellente filosofo e mattematico Gio. Maria de Maurice francese[^1] fossero inventate le figure delle note musicali, dimostrate da noi nell’Articolo II del Cap. I.
+
+=== parte1-c03-talia.u006 [para] ed.55 pdf.86
+Doverebbe essere terminato il secolo del contrappunto e dei contrappuntisti, poiché i presenti compositori per esprimere i loro pensieri musicali apollinei adoprano in vece di punti i sopradetti caratteri. E perché dunque in vece di contrappunto e di contrappuntisti non dovrà dirsi contrannota e contrannotisti?[^2]
+
+=== parte1-c03-talia.u007 [para] ed.55 pdf.86
+Ma poiché i nomi e i cognomi sono a beneplacito, lasciamo che ognuno a suo talento dica (per abuso) come vuole e basti a noi il sommo contento che proviamo nell’aver campo d’istruire i nostri studiosi, col produrre avanti agl’occhi loro gl’esempi di tutte quante le specie del contrappunto musicale annesse al modo di saperle adoprare.
+
+=== parte1-c03-talia.u008 [para] ed.55 pdf.86
+Nel presente capitolo si dimostrano gli esempi delle diverse specie de’ contrappunti musicali.
+
+=== parte1-c03-talia.u009 [heading] ed.55 pdf.86
+Articolo I
+
+=== parte1-c03-talia.u010 [centered] ed.55 pdf.86
+Del contrappunto di nota contrannota
+
+=== parte1-c03-talia.u011 [para] ed.55 pdf.86
+A. Il contrappunto di nota contrannota si forma ponendo una contro all’altra di figure d’eguale valore, ma sempre in consonanza.
+
+=== parte1-c03-talia.u012 [heading] ed.55 pdf.86
+Articolo II
+
+=== parte1-c03-talia.u013 [centered] ed.55 pdf.86
+Del contrappunto semplice
+
+=== parte1-c03-talia.u014 [para] ed.55 pdf.86
+B.  Il contrappunto semplice è quello che riceve in sé ogni sorte di figure e ogni sorte di andamenti, ma non gode l’onore d’esser corteggiato dalle dissonanze formali, bensì dalle note dissonanti ne’ tempi in aria che si considerano per note passeggiere. Vedasi al Trattato della quarta all’Articolo III del Cap. II intorno alle Note in aria, cioè in elevazione.
+
+=== parte1-c03-talia.u015 [para] ed.56 pdf.87
+C. Se in detto contrappunto convengono due minime che salgono o scendono di grado, sotto o sopra di una semibreve, la prima debbe essere consonante e la seconda potrà essere dissonante, come qui sopra dicemmo.
+
+=== parte1-c03-talia.u016 [para] ed.56 pdf.87
+D. Ma se la suddetta seconda minima andasse di salto bisogna che tutte due le minime sieno consonanti.
+
+=== parte1-c03-talia.u017 [para] ed.56 pdf.87
+E. Se poi fossero quattro semiminime, sopra o sotto d’una semibreve, la prima e la terza di esse debbono essere consonanti, la seconda e la quarta dissonanti, supposto che vadano di grado.
+
+=== parte1-c03-talia.u018 [para] ed.56 pdf.87
+F. Ma se andassero di salto devono essere tutte consonanti.
+
+=== parte1-c03-talia.u019 [para] ed.56 pdf.87
+Fin qui del tempo ordinario e del tempo alla breve.
+
+=== parte1-c03-talia.u020 [para] ed.57 pdf.88
+G. Se nelle proporzioni di tre tempi convengono tre note d’un terzo l’una che vadino di grado
+
+=== parte1-c03-talia.u021 [para] ed.57 pdf.88
+contro una nota di battuta, la prima e la terza devono essere consonanti, ma la seconda di esse
+
+=== parte1-c03-talia.u022 [para] ed.57 pdf.88
+sarà dissonante ad libitum.
+
+=== parte1-c03-talia.u023 [para] ed.57 pdf.88
+H. Ma se vanno di salto debono essere tutte consonanti.
+
+=== parte1-c03-talia.u024 [heading] ed.57 pdf.88
+Articolo III
+
+=== parte1-c03-talia.u025 [centered] ed.57 pdf.88
+Del contrappunto composto
+
+=== parte1-c03-talia.u026 [para] ed.57 pdf.88
+Il contrappunto composto ammette non solo ogni sorte di figure e ogni sorte di andamenti in consonanza, ma ancora ogni sorte di legature in dissonanza e ogni sorte di sincope. Si può introdurre in ogni genere di componimenti, sieno da chiesa, da camera, da teatro, seri o comici, con strumenti o senza. Di questo contrappunto è pieno il mondo d’esempi.
+
+=== parte1-c03-talia.u027 [heading] ed.57 pdf.88
+Articolo IV
+
+=== parte1-c03-talia.u028 [centered] ed.57 pdf.88
+Del contrappunto regolare
+
+=== parte1-c03-talia.u029 [para] ed.57 pdf.88
+I. Il contrappunto regolare è quello che procede corrispondendo giustamente nelle sue repliche (sì naturali che spostate) tanto colle distanze de’ tuoni, che dei semituoni, senza derogare una jota dall’istesse sue primitive proposizioni.
+
+=== parte1-c03-talia.u030 [heading] ed.58 pdf.89
+Articolo V
+
+=== parte1-c03-talia.u031 [centered] ed.58 pdf.89
+Del contrappunto irregolare
+
+=== parte1-c03-talia.u032 [para] ed.58 pdf.89
+K. Il contrappunto irregolare è quel cattivo arnese che ritrovandosi nei componimenti fa meritare all’artefice pochissima estimazione. Vedesi che egli ammette l’irregolarità, facendo torto colle risposte false alle sue prime proposizioni, tanto nell’alterare gl’intervalli dei tuoni e dei semituoni, quanto nel cangiamento (che non dovrebbe fare) sì del valore, che della situazione da una nota in un’altra. Talmente che crescendo e calando (alle figure anteriormente da lui medesimo proposte) tuono, luogo e valore, vien chiamato con tutta giustizia irregolare o sia sregolato.
+
+=== parte1-c03-talia.u033 [heading] ed.58 pdf.89
+Articolo VI
+
+=== parte1-c03-talia.u034 [centered] ed.58 pdf.89
+Del contrappunto legato
+
+=== parte1-c03-talia.u035 [para] ed.58 pdf.89
+L.  Il contrappunto legato chiamasi quello che si accomoda sopra o sotto a un canto fermo, e debbe partecipare del contrappunto fugato e del regolare. Vedi in mille luoghi il Palestina.[^3]
+
+=== parte1-c03-talia.u036 [heading] ed.59 pdf.90
+Articolo VII
+
+=== parte1-c03-talia.u037 [centered] ed.59 pdf.90
+Del contrappunto sciolto
+
+=== parte1-c03-talia.u038 [para] ed.59 pdf.90
+Il contrappunto sciolto può considerarsi in molti modi, ma stimarsi poco tutti. Il suo esempio è la lettura di questo Articolo.
+
+=== parte1-c03-talia.u039 [para] ed.59 pdf.90
+Chiamasi contrappunto sciolto perché non lega sé stesso né a canti fermi né a soggetti né a canoni né a risposte giuste ecc. ma va errando per le provincie del regno di Cartavuota a riempire i fogli da musica di note insignificanti. Ancora non si accorge della ragione di tanta sua ignoranza, ma serba un odio estremo contro di quei contrappunti, che dagli intelligenti sono approvati giusti e, senza eccezione, credendo assolutamente che la scienza e il buono effetto loro derivi dai dettami dell’arimmetica e dall’altre discipline a lei seguaci, quali con terribile impostura furono già framischiate con la musica, e perché non sa qual differenza sia dal numero arimmetico semplice, al numero musico-sonoro si confonde e, in vece di studiare il modo di creare i contrappunti reali, che la regola della pratica musicale insegnano, ha abbruciati tutti quei libri arimmetici che di musica trattano dicendo di aver gettato via i danari a comprargli e il tempo a leggergli, perché non ha imparato da loro quel che pretenderebbe sapere per esser posto in rango de’ contrappunti buoni. Credesi per tanto da chi ben conosce l’umore del Sig.r Contrappunto Sciolto, che sarebbe un opera di carità verso il prossimo arimmeticale il riserrarlo in una camera e legargli le mani e i piedi in modo tale che non possa sciogliersi né scendere dal letto, avvengaché egli ha giurato e stragiurato per Dioscoride,[^4] che se il Diavolo fa che mai s’imbatta in chiunque calculatore ottocedrontico o duodecadrontico,[^5] vuole squarciargli omni peiori modo[^6] la testa con una certa sua […] ripiena di spropositi contrappunteschi, de’ quali ha sempre la mano e la penna armata. Può chiamarsi parimente contrappunto sciolto quel duetto, terzetto, o quartetto nel quale le parti cantanti armeggiano una in qua e l’altra in là, senza concerto alcuno fra loro, udendosi il soprano che parla ebraico, il contralto siriaco, il tenore caldaico e il basso arabico, a segno tale che per la confusione che ne segue fa credere che ciò sia stato fatto espressamente, accioché non si renda palese agli uditori il segreto del quale trattasi cantando, già progettato nel gabinetto dell’ignoranza, tutta via esistente sul tappeto dell’impostura metamusica.[^7]
+
+=== parte1-c03-talia.u040 [heading] ed.59 pdf.90
+Articolo VIII
+
+=== parte1-c03-talia.u041 [centered] ed.59 pdf.90
+Del contrappunto fugato
+
+=== parte1-c03-talia.u042 [para] ed.59 pdf.90
+M. Il contrappunto fugato ha sembianza di scientifico e per dir vero col suo promettere mari e mondi inganna l’espettativa degl’uditori.
+
+=== parte1-c03-talia.u043 [para] ed.59 pdf.90
+L’uso di adoprarlo è di prendere un salmo, o parole a strofe, come un inno o Te DeumLaudamus, e cominciando con una delle quattro parti a proporre un motivo si risponde a uso di fuga, una per volta, da tutte le altre parti con le medesime parole seguitando con esse tutto il versetto; eccettuato che verso al termine del medesimo si propone da una delle dette quattro parti un contrappunto fugato, che con un nuovo motivo canta le parole del secondo versetto, al quale corrispondendosi dall’altre parti si concatena tutto il salmo coll’istesso artificio del primo versetto, infino alla totale estinzione delle parole, terminandosi per l’ultimo versetto con una conclusione graziosamente ornata di qualche cadenza replicata nel tuono del componimento per ampliarne il fine e sodisfar gli uditori con molto rumore e poca lana.[^8]
+
+=== parte1-c03-talia.u044 [para] ed.60 pdf.91
+N.B. Avvertasi che in tal genere di componimenti debbesi evitare la cacofonia di restare in un medesimo tuono con tutti i versetti, ma sarà ottima scelta il far la corte, versetto per versetto, a una corda del tuono andando di quinta in quinta, proponendo sempre nuovi capifughe[^9]risposti con tutte le parti a uso di fuga per poscia, in fine, terminare (come dicemmo) nel dato tuono. Ciò si fa per dare una gentil varietà modulando fugato e percorrendo con la modulazione per tutte le corde concernenti al tuono eletto.
+
+=== parte1-c03-talia.u045 [para] ed.60 pdf.91
+Di questi componimenti che si sogliono chiamare salmo, Te Deum, Credo breve e fugato facevasene uso grandissimo sugl’organi e sulle cantorie delle chiese, particolarmente quando ivi intervenivano quei famosi cantanti, che non si curavano d’essere uditi cantare a voce sola. Bene è vero che per cantare simili componimentipieni, erano più a proposito cotali cantanti, che quei cantanti brillantati e sublimati più dalla fortuna che dalla scienza, a quali pareva d’essere precipitati dal disonore a cantare (dicevano loro) simili freddure: ma se mai avessero dovuto cantargli per obbligo di contratto, erano sempre infreddati, perché non gli sapevano cantare a tempo, ma dato caso e non concesso, che qualcheduno di loro ne sapesse tanta, gli cantavano con disprezzo tale, che quel povero maestro di cappella si dava alle bertucce,[^10] poiché (se ben sapeva) che i suoi componimenti fossero ottimi, vedeva che gli uditori si turavano gli orecchi per non sentire quelle orribili cagnolaie.[^11]
+
+=== parte1-c03-talia.u046 [para] ed.61 pdf.92
+Corvos poetas, et poetrias picas
+
+=== parte1-c03-talia.u047 [para] ed.61 pdf.92
+Cantare credas pegaseium melos.[^12]
+
+=== parte1-c03-talia.u048 [heading] ed.61 pdf.92
+Articolo IX
+
+=== parte1-c03-talia.u049 [centered] ed.61 pdf.92
+Notizie del contrappunto doppio in genere
+
+=== parte1-c03-talia.u050 [para] ed.61 pdf.92
+Il contrappunto doppio non solo serve a render giuste, perfette ed eleganti le composizioni musicali, ma ancora è di grande aiuto per espurgarle dall’inutile tintinnaglie[^13] e da moltissime falsità che si fanno componendo quando, in vece di porre in uso tal contrappunto, si riempiono le fughe di note perdute, cioè di capecchio e borra[^14] all’uso de’ bassi.
+
+=== parte1-c03-talia.u051 [para] ed.61 pdf.92
+Dovrebbesi sempre far buon uso del contrappunto doppio nelle fughe e se, alle volte, si adattasse ancora in ogni altra sorte di componimento, lo renderebbe più nobile e molto più pregievole e farebbe onore al compositore.
+
+=== parte1-c03-talia.u052 [para] ed.61 pdf.92
+A noi pare che questo prezioso arnese da fuga sia andato in disuso e affatto lasciato in abbandono, a segno tale che nominandolo a certi compositori così fatti si stupiscono, come se si parlasse di un modo incognito, ovvero di una nuova appendice a tutta quanta la musica, da non farne quel conto che richiede il dovere dell’arte.
+
+=== parte1-c03-talia.u053 [para] ed.61 pdf.92
+Molti sono i contrappunti doppi. I tre principali di loro si dimostrano ne’ seguenti Articoli in un tuono determinato, ma si possono trasportare per qualunque altro tuono.
+
+=== parte1-c03-talia.u054 [para] ed.61 pdf.92
+Vedansi i loro esempi e i loro sistemi qui appresso.
+
+=== parte1-c03-talia.u055 [heading] ed.61 pdf.92
+Articolo X
+
+=== parte1-c03-talia.u056 [centered] ed.61 pdf.92
+Del contrappunto all’ottava
+
+=== parte1-c03-talia.u057 [para] ed.61 pdf.92
+L’artifizio scientifico del contrappunto doppio all’ottava permette (osservate le cose da osservarsi) che le due parti che lo compongono si rivoltino doppiamente sottosopra e soprasotto: cioè che il soprano si converta in basso e il basso si trasmuti in soprano con ammirabile effetto; metamorfosi tale chiamasi musicalmente rivolto.
+
+=== parte1-c03-talia.u058 [para] ed.61 pdf.92
+N. Ecco il sistema delle corde che compongono il contrappunto all’ottava.
+
+=== parte1-c03-talia.u059 [para] ed.61 pdf.92
+Tutte le sopradette corde tornano benissimo nel rivolto di questo contrappunto, eccettuata la quinta, poiché (come vedesi nel dato sistema) diventa quarta, onde (perché nel suo rivolto il contrappunto torni bene) bisogna trattare la quinta come trattasi la quarta, cioè prepararla, legarla, e risolverla all’uso delle dissonanze.
+
+=== parte1-c03-talia.u060 [para] ed.62 pdf.93
+La nona ancora potrebbe rivoltarsi, ma avvenendo che nel rivolto diventi seconda di dubbioso effetto, si consiglia gli studiosi a pensar bene quel che poi l’udito ne giudicherebbe.
+
+=== parte1-c03-talia.u061 [para] ed.62 pdf.93
+O. Dimostrasi l’esempio del contrappunto all’ottava.
+
+=== parte1-c03-talia.u062 [para] ed.62 pdf.93
+N.B. Il contrappunto all’unisono porta seco le medesime regole del contrappunto all’ottava con l’eccezione però, che alle volte (per causa de’ movimenti) la quarta e la quinta non mutano stato.
+
+=== parte1-c03-talia.u063 [heading] ed.62 pdf.93
+Articolo XI
+
+=== parte1-c03-talia.u064 [centered] ed.62 pdf.93
+Del contrappunto alla duodecima
+
+=== parte1-c03-talia.u065 [para] ed.62 pdf.93
+Il contrappunto alla duodecima ha nome di doppio anch’egli perché consuona col soggetto principale se la parte grave o l’acuta si eseguisce solamente colla parte in mezzo situata nel seguente esempio Q in questo Articolo posta.
+
+=== parte1-c03-talia.u066 [para] ed.62 pdf.93
+P.  Ecco il sistema delle corde che compongono il contrappunto alla duodecima o sia alla quinta. Tutte le suddette corde tornano a proposito nel rivolto di questo contrappunto eccettuato la sesta perché nel rivolto diventa settima, ma legando la sesta nella parte di sopra, fa poi bene quando si rivolta colla risoluzione della settima sulla sesta nella parte di sotto.
+
+=== parte1-c03-talia.u067 [para] ed.62 pdf.93
+Q. Dimostrasi l’esempio del contrappunto alla duodecima.
+
+=== parte1-c03-talia.u068 [para] ed.62 pdf.93
+Questo apprezzabilissimo contrappunto è stato posto in un canto né trovasi più niuno che lo guardi in viso, anzi è fuggito da tutti come se fosse un assassino di strada, e pure egli ha il pregio di rendere grandissima diversità alla modulazione dei componimenti, senza scompaginargli dal loro primo disegno. Egli è un ottimo segreto per non tornare indietro con la modulazione per la medesima strada, il qual difetto è imperdonabile ne’ componimenti degl’uomini di garbo. Contrappunto tale dee adoprarsi nelle fughe, nei ricercari e ne’ consaputi capricci, non solo per le sopradette ragioni, ma ancora perché gli accresce di merito, d’eleganza, di scienza e, se mai si volesse inserire anche nei componimenti sciolti, apporterebbe lode all’autore.
+
+=== parte1-c03-talia.u069 [heading] ed.63 pdf.94
+Articolo XII
+
+=== parte1-c03-talia.u070 [centered] ed.63 pdf.94
+De contrappunti alla Xa, alla XIIIa, alla VIIa, alla IXae alla XIa
+
+=== parte1-c03-talia.u071 [para] ed.63 pdf.94
+Gli stessi lumi che intorno ai contrappunti principali doppi abbiamo abondantemente detto negli Art. IX, X e XI di questo capitolo sono bastanti a fare intendere il modo di formare ancora questi miseri contrappunti che restano, a chiunque avesse genio di sodisfarsi a fargli per mostrare agl’amatori delle seccaggini un’inutile bravura e correr rischio di sentir dire da chi ha gl’occhi aperti: «Haec est siccago magna».[^15]
+
+=== parte1-c03-talia.u072 [para] ed.63 pdf.94
+Il contrappunto alla decima e alla decimaterza, cioè alla terza e alla sesta, essendo formati sulle corde di mezzo, non meritano grande stima, poiché non possono adoprarsi se non in caso delle fughe d’imitazione, dalle quali il vero compositore dee astenersi perché rendono irregolare il componimento.
+
+=== parte1-c03-talia.u073 [para] ed.63 pdf.94
+R. Esempio del contrappunto alla decima. Per ornato.
+
+=== parte1-c03-talia.u074 [para] ed.63 pdf.94
+De’ contrappunti formati nelle corde forestiere che sono i contrappunti alla settima e alla nona, come pure del contrappunto all’undicesima, cioè alla quarta, che non hanno altro che poche corde convertibili dal grave all’acuto e dall’acuto al grave, non è da intrigarsene, poiché sono tutti contrappunti d’imitazione e figli dell’insufficienza.
+
+=== parte1-c03-talia.u075 [heading] ed.64 pdf.95
+Articolo XIII
+
+=== parte1-c03-talia.u076 [centered] ed.64 pdf.95
+Del contrappunto nuovo
+
+=== parte1-c03-talia.u077 [para] ed.64 pdf.95
+Pare ai buoni professori approvati dalla Crusca Musicale che sia strettissima parentela fra il contrappunto sciolto e il contrappunto nuovo, chiamato volgarmente note infilzate. Noi ancora siamo dell’istesso parere e troviamo che fra questo e quel contrappunto non siavi altro da dividere se non quel che differiscono i componimenti a più voci da componimenti a voce sola. Ne’ buoni componimenti a più voci tutte le parti comandano e ancora servono a regolare gli andamenti intrapresi, ma ne’ componimenti a voce sola volgari e latini (come l’arie teatrali o mottetti) la parte cantata regge sé medesima e da quella (per abuso) si regola tutto quello scioperato componimento. Chiamasi scioperato perché ordinariamente non ha che fare né col ritornello preventivo all’aria né cogli accompagnamenti quando la parte canta. Osservasi che essendo il basso la principale di tutte le parti che accompagnano la voce non desista giammai di battere e ribattere tante e tante crome sulla medesima corda, a segno tale che potrebbesi fare una sola nota al principio della facciata e scrivervi sopra tutte di queste; i violini e la mula (chiamata violetta), nell’accompagnare la parte che sciala, cantano e pestano e ripestano l’acqua nel mortaio, uniformandosi al moto del basso, che è la guida del pestare e ripestare.
+
+=== parte1-c03-talia.u078 [para] ed.64 pdf.95
+Corteggiasi per tanto la parte che canta con un modo di comporre ripieno d’estrema povertà musicale, con tante cose non appartenenti una all’altra e col seguito di tante noteinfilzate che traviano gli uditori dalla desiderata intelligenza delle parole proferite dal cantante. Per la qual cosa giudicasi dai particolari amatori di musica, che prima di dovere udire l’insolente pispillòria[^16] di quelle insignificanti note infilzate, sarebbe meglio arrecarsi a lasciar cantare in teatro la canzone a voce nuda, come cantano i ciechi in Piazza Navona le storie e le canzonette precedute dall’amplo ritornello di un battere di chitarra e dall’introduzione del biobò, d’uno scacciapensieri o piombè,[^17] che poi stando quieti lasciano udir cantare e suonano di nuovo col fine di tutte le strofe, tanto che termini la canzonetta, senza offuscare il canto di quelle voci berrettine.[^18] Lo che è benissimo fatto avvengaché gli orecchisti musicali più godono in udire il solo gargato[^19] del virtuoso cantante e i soli ghengolessi[^20] della virtuosa cantatrice, che quel ronzio di tutti quegli accompagnamenti senz’aria e senza gusto che seccherebbero gli stivali a Nettuno. Con tutto ciò non ostante sono necessari, poiché senza di essi riuscirebbe troppo lunga l’opera e non resterebbe luogo e tempo agl’uditori di fare il solito moscaio parlando quando si canta e di serbare il silenzio per quando si balla.
+
+=== parte1-c03-talia.u079 [para] ed.64 pdf.95
+Non si abbandoni dunque giamai dai compositori recenti il contrappunto nuovo delle note infilzate né il contrappunto sciolto per parecchie ragioni. La prima è perché non dilettandosi eglino di adoprare ne’ loro componimenti i contrappunti studiosi e scientifici (come gli uomini sublimi della prisca età facevano) conservano il loro individuo. La seconda è che assicurano il loro intelletto da tutti quei pregiudiciali oltraggi che porta nell’animo la troppo severa applicazione e in tal modo fuggono il pericolo che in loro si avveri quella sentenza aristotelica: «Nullam esse magnam scientiam absque mixtura dementiae».[^21]La terza ragione è poi quella che gli rende certi di aver sempre da vivere, perché, mancando loro cappelle o teatri o arrivando qualsisia altro casaccio brutto, già sanno che il contrappunto sciolto e le note infilzate hanno grandissimo smercio alle fiere e mercati che si fanno continuamente a Scarica l’Asino,[^22] oltre di che riportano l’onore di far conoscere al mondo che sanno a mente tutti i Gloria Patri.
+
+=== parte1-c03-talia.u080 [heading] ed.65 pdf.96
+Articolo XIV
+
+=== parte1-c03-talia.u081 [centered] ed.65 pdf.96
+Delle note cambiate
+
+=== parte1-c03-talia.u082 [para] ed.65 pdf.96
+S. L’uso delle note cambiate (che si fa nel contrappunteggiare) dà un certo non so che di eleganza ai componimenti che contenta gli uditori, sia perché nel principio del loro cantare fanno una specie d’inganno con la nota falsa, che poi contenta l’animo con la nota buona o sia perché con quella nota falsa (chiamata cattiva), che serve di veicolo alla buona e all’altra susseguente, accomodasi il modo di cantare, riducendolo di crudo in dolce o sia per altre ragioni, a noi poco importa: perché crediamo che la ragione che risolve questo dubbio sia la risposta data da Tiziano[^23]a un pittore ignorante, il quale interrogato in aria di superiorità e di disprezzo, donde venisse il riverbero del lume esistente in un certo suo quadro, ne riportò in risposta: «Io non so donde venga, ma so che fa bene».
+
+=== parte1-c03-talia.u083 [centered] ed.65 pdf.96
+Avvertimento importantissimo
+
+=== parte1-c03-talia.u084 [para] ed.65 pdf.96
+Prima di far più parole vogliamo far comprendere bene che la musica in pratica non è (come si crede) un piccolo rigagnolo da passarsi in un salto a piedi asciutti ma è bensì un mare infinito, che per solcarlo da vero capitano senza naufragare bisogna conoscere il filo dell’acqua, la situazione degli scogli, la progressione dei venti col mezzo della bussola e saper maneggiare con grandissimo giudizio le vele della nave. Da un terribile inganno (per vero dire) restano abbagliati quei giovani studiosi che credono che dalla sola cognizione delle consonanze e delle dissonanze dipenda tutto quel che riguarda all’intendere e sapere adoprare il contrappunto semplice, ma da non piccola cecità ancora sono assassinati coloro che si persuadono che a comporre in musica basti aver veduto superficialmente il sistema del contrappunto d’ogni qualunque genere.
+
+=== parte1-c03-talia.u085 [para] ed.66 pdf.97
+Molti e molti pensando falsamente; in tal modo ingannano sé stessi, perché il contrappunto solo non ha consistenza bastante da poter rendere un compositore compiuto di quanto a professar musica bisogna, ma bensì ha tanto capitale da farlo comparire in faccia di tutta la professione un infelice mostro musicale che troverassi sempre obbligato a vivere di maltessuti latrocinj, di parafrasi riconoscibili e ornatissime di più toppe di quante abbia maggio foglie. Per le quali cose corre sempre rischio di udirsi dire da’ virtuosi letterati in musica: «Non est de sacco tanta farina tuo».[^24]
+
+=== parte1-c03-talia.u086 [para] ed.66 pdf.97
+Ora giaché parliamo amichevolmente, con tutta la confidente segretezza avvertendo, facciamo sapere a chi ha veramente voglia di studiare che, oltre all’intender bene il corso e l’uso delle consonanze e dissonanze e i contrappunti di ogni genere, occorre ancora conoscere l’ordine verodi condurre al loro giusto corso i propri componimenti e scansare il veleno patentemente asperso negl’altrui,l’applauso falso de’ quali ha spesse volte per suo caporione l’ignorante patrocinio di un appassionato e interessato partito pel nome del loro compositore. Osservando questo avvertimento potrà chichesia pretendere di sedere nel Supremo Magistrato de’ veri Compositori, ma sprezzandolo (come potrebb’essere) si contenterà di restare nella folta turba degli scalzacani della professione e di portare in fronte l’antico assioma della scola sincera, che (senza cirimonie) dice: «Purus contrappuntista simplex consonantista: simplex dissonantista purus asinus».[^25]
+
+=== parte1-c03-talia.u087 [para] ed.66 pdf.97
+Il vero compositore dee procurare che ogni suo componimento abbia per guida principale il seguente precetto di Orazio: «Nec facundia deseret hunc, nec lucidus ordo».[^26]
+
+# FOOTNOTES
+
+[1] Johannes de Muris (ca. 1300-1350), matematico, astronomo e teorico musicale, autore dei trattati Musica pra- ctica, Musica speculativa secundum Boethium e altri.
+
+[2] Cfr. G. ZARLINO, op. cit., Parte terza, cap. I, p. 147: «Sarebbe forse stato più ragionevole a chiamarlo contrasuono che contrapunto, percioch’un suono si pone contra l’altro, ma per non partirmi dall’uso comune, l’ho voluto chiamar contrapunto, quasi punto contra punto over nota contro nota».
+
+[3] Qui e altrove Veracini, come altri scrittori di musica del tempo, scrive Palestina invece di Palestrina. Si conserva la forma del manoscritto.
+
+[4] Dioscoride Pedanio, medico, botanico e farmacista greco che esercitò la sua professione a Roma al tempo di Nerone.
+
+[5] Sta per un matematico cervellotico che si occupa dei complessi solidi platonici, l’ottaedro e il dodecaedro.
+
+[6] «Nel peggiore dei modi».
+
+[7] Metamusica in vece di metafisica. I professori della quale scienza disputano ingegnosa[mente] e virtuosamente di quelle cose che non hanno principi certi se sieno o non sieno, come di quelle che non sono in rerum natura e che si sostengono senza corpo e senza matteria, ecc. e finalmente a forza di dialettica e di sofìa fanno parer vero quel che è falso e al contrario quelle arti (al parer nostro) più d’audacia che d’efficacia.
+
+[8] Proverbio: «Molto rumore e poca sostanza».
+
+[9] Ossia nuovi soggetti ai quali si risponde con le altre parti.
+
+[10] Espressione bassa per “disperarsi”.
+
+[11] Guaiti.
+
+[12] Persio. [PERSIO FLACCO, Saturae, Prologus: «Corvos poetas, et poetridas picas, / Cantare credas Pegaseium nectar [melos]». «Crederesti che corvi poeti e gazze poetesse stiano cantando una melodia di Pegaso».]
+
+[13] Tintinnaglie. Prende la sua etimologia da tintinno. Voce usata da Dante che significa il suono dell’arpa, della campana, e dei campanelli. In latino tintinnabulo.
+
+[14] Capecchio: filaccia di canapa o di lino usata per imbottiture; borra: stoppaccio che si inseriva nelle cartucce tra la polvere e la pallottola.
+
+[15] «Questa è una grande seccatura».
+
+[16] Voce onomatopeica: cinguettio di molti uccelli, il pispigliare.
+
+[17] Scacciapensieri, strumento popolare detto in Toscana biobò o grillone. Adriano Banchieri nel Festino nella sera del Giovedì grasso avanti Cena, Venezia, Ricciardo Amadino, 1608, ha una Villanella entro la Lira, & Biobò. Piombè: linguetta metallica (rebater) che pizzicata emette un suono.
+
+[18] Termine di significato incerto: che suona come una zucca berrettina?
+
+[19] Gorguzzolo, trachea, qui sta per l’organo vocale.
+
+[20] Gorgeggi leziosi.
+
+[21] «Non c’è grande ingegno senza una parte di pazzia».
+
+[22] Scarica l’Asino [Scaricalasino]: terra situata fra Firenzuola e Bologna.
+
+[23] Tiziano Vecellio da Cadòr pittore celeberrimo. Morì di peste a Venezia di 99 anni.
+
+[24] Motto latino: «Non è farina del tuo sacco».
+
+[25] «Il puro contrappuntista è un semplice consonantista; il semplice dissonantista è un puro asino».
+
+[26] ORAZIO, Ars poetica,Libro II, 41: «Non mancheranno a costui né eleganza né armonia».

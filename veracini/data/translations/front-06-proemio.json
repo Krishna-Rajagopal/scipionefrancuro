@@ -1,0 +1,201 @@
+{
+ "id": "front-06-proemio",
+ "units": {
+  "front-06-proemio.u001": {"en": "Proem", "notes": []},
+  "front-06-proemio.u002": {
+   "en": "We intend to proceed in the course of these our musical instructions with the briefest and clearest order possible, following what Horace teaches:",
+   "notes": []
+  },
+  "front-06-proemio.u003": {"en": "Quidquid praecipies, esto brevis, ut cito dicta", "notes": []},
+  "front-06-proemio.u004": {
+   "en": "percipiant animi dociles teneantque fideles.[^20]",
+   "notes": [
+    {"type": "linguistic", "text": "Horace, Ars poetica 335–336: 'Whatever precepts you give, be brief, that docile minds may quickly grasp what is said and faithfully retain it.'"}
+   ]
+  },
+  "front-06-proemio.u005": {
+   "en": "The greatest merit these instructions bear upon their brow is truth, unmasked of all duplicity, for the profit of the student; whence we believe ourselves exempt from the hatred that truth is wont to beget. We set truth in these pages at the same point of perspective at which the father of Roman eloquence sets it: «Veritas, per quam immutata ea quae sunt, aut ante fuerunt aut futura sunt dicuntur».[^21]",
+   "notes": [
+    {"type": "linguistic", "text": "'The hatred that truth begets' glances at the proverb veritas odium parit (Terence, Andria 68). The 'father of Roman eloquence' is Cicero, quoted from De inventione: truth as 'that by which things present, past, and future are stated unaltered'."}
+   ]
+  },
+  "front-06-proemio.u006": {
+   "en": "The matter to be treated is exceedingly miscellaneous; notwithstanding which, we promise to demonstrate in this work, in the kind of music, as much as King Solomon is famed to have disputed and concluded, in the kind of botany, in that well-known book of his — which, though lost, the world yet knows began from the hyssop and, describing one by one the faculties of herbs and plants, ended at the cedar of Mount Lebanon. Even so do we begin, by showing to whoever is not informed of them the characters and every other sort of musical implement necessary to know and to name, with the manner of employing them correctly.",
+   "notes": [
+    {"type": "esoteric", "text": "1 Kings 4:33: Solomon 'spoke of trees, from the cedar of Lebanon to the hyssop that springs out of the wall'. The lost botanical book of Solomon was a Renaissance commonplace of encyclopedic completeness — Veracini promises the same from hyssop to cedar, from note-shapes to canon."}
+   ]
+  },
+  "front-06-proemio.u007": {
+   "en": "It might happen that someone should wish to condemn as too feeble a teaching our having numbered among the most essential things of music even the most ordinary, deeming them worthy rather of beginners than of masters. But before he speaks let so feeble a zealot hold his breath; and if he has spoken already, let him unsay it, and hear from us why we have found good the method here adopted.",
+   "notes": []
+  },
+  "front-06-proemio.u008": {
+   "en": "Masters seasoned in the art have no need of instruction, and we already bear due esteem for the merit they possess. This labor of ours was not devised for the masters, but for the use of those who wish to learn what they do not know; and this is why the most ordinary principles had to be annexed to the most magisterial instructions. No one is born a doctor; so that one must either hold one's tongue, or contradict what Aristotle says: «Omnis scientia et cognitio fit ex cognitione principiorum».[^22]",
+   "notes": [
+    {"type": "linguistic", "text": "'No one is born a doctor' (niuno nasce dottore) was proverbial; the Aristotle tag — 'all science and knowledge arises from knowledge of principles' — is the schoolroom summary of Posterior Analytics I.1."}
+   ]
+  },
+  "front-06-proemio.u009": {
+   "en": "We then proceed to instruct, with brief sincerity, from the most ordinary up to the most refined works of counterpoint; nor do we omit to intimate the way of connecting them neatly in forming any musical composition whatsoever. We lay open from top to bottom all the rules of music, joined to the acuteness of our own observations; and for the truthful teachings of a great part of them there wants not the authority of the following writers, theorists as well as practitioners.",
+   "notes": []
+  },
+  "front-06-proemio.u010": {"en": "THEORISTS", "notes": [
+    {"type": "musical", "text": "The double column that follows is Veracini's declared canon of authorities: speculative writers on the left, working composers on the right. Note that he claims a personal lineage among the practitioners — two are marked as his own teachers, one as his friend."}
+   ]},
+  "front-06-proemio.u011": {"en": "PRACTITIONERS", "notes": []},
+  "front-06-proemio.u012": {"en": "St. Augustine", "notes": [
+    {"type": "esoteric", "text": "Augustine's De musica anchors the theological authority of music theory; Veracini cites him repeatedly in the treatise."}
+   ]},
+  "front-06-proemio.u013": {"en": "Asola N. N. [Giovanni Matteo]", "notes": [
+    {"type": "historical", "text": "Giovanni Matteo Asola (c. 1532–1609), prolific Veronese composer of sacred polyphony."}
+   ]},
+  "front-06-proemio.u014": {"en": "Bernabei, Ercole, father of[^23]", "notes": []},
+  "front-06-proemio.u015": {"en": "St. Ambrose", "notes": []},
+  "front-06-proemio.u016": {"en": "Bernabei, Gio. Giuseppe, teacher of the author[^24]", "notes": [
+    {"type": "historical", "text": "If Veracini indeed studied with Giuseppe Antonio Bernabei (1649–1732), maestro di cappella at Munich, the contact would date from his early travels; the claim is otherwise undocumented, which is why Zanotelli hedges."}
+   ]},
+  "front-06-proemio.u017": {"en": "Aristotle", "notes": []},
+  "front-06-proemio.u018": {"en": "Beccatelli, Francesco[^25]", "notes": []},
+  "front-06-proemio.u019": {"en": "Aristoxenus", "notes": [
+    {"type": "esoteric", "text": "Aristoxenus of Tarentum, pupil of Aristotle, championed the judgment of the ear against Pythagorean number — a fitting patron for a treatise that mocks 'speculations of number'."}
+   ]},
+  "front-06-proemio.u020": {"en": "Cifra, Antonio[^26]", "notes": []},
+  "front-06-proemio.u021": {"en": "Apuleius, Lucius", "notes": []},
+  "front-06-proemio.u022": {"en": "Casini, Gio. M.a, teacher of the author[^27]", "notes": [
+    {"type": "historical", "text": "Giovanni Maria Casini, organist of the Florentine cathedral, was among Veracini's first masters; his enharmonic harpsichord experiment (noted by Zanotelli) is a curious counterpoint to his pupil's later jokes about the 'enharmonic chill'."}
+   ]},
+  "front-06-proemio.u023": {"en": "Aretino, Guido — theorist and practitioner; Bacchius senior", "notes": [
+    {"type": "musical", "text": "Guido of Arezzo (c. 991–after 1033), inventor of the solmization system whose gamut names populate the Indice laconico; 'Bacchius senior' is the Greek writer of a catechistic Introduction to the Art of Music (c. 4th century AD)."}
+   ]},
+  "front-06-proemio.u024": {"en": "Frescobaldi, Girolamo", "notes": []},
+  "front-06-proemio.u025": {"en": "Feroci, Franco., teacher of the author[^28]", "notes": []},
+  "front-06-proemio.u026": {"en": "Boethius, Severinus; Cicero", "notes": []},
+  "front-06-proemio.u027": {"en": "Gasparini, Francesco", "notes": [
+    {"type": "historical", "text": "Francesco Gasparini (1661–1727), author of L'armonico pratico al cimbalo (1708), the century's standard manual of accompaniment — a natural authority for a treatise of pratica."}
+   ]},
+  "front-06-proemio.u028": {"en": "Euclid", "notes": []},
+  "front-06-proemio.u029": {"en": "da Gagliano, Marco", "notes": []},
+  "front-06-proemio.u030": {"en": "Morales, Cristofano, teacher of Palestina[^29]", "notes": []},
+  "front-06-proemio.u031": {"en": "Kircher, Athanasius; Martial", "notes": [
+    {"type": "esoteric", "text": "Athanasius Kircher (1602–1680), Jesuit polymath whose Musurgia universalis (1650) is the great baroque summa of speculative, combinatorial and magical music theory. His presence among the 'theorists' shows Veracini's canon embracing the very hermetic tradition his practice-first program teases."}
+   ]},
+  "front-06-proemio.u032": {"en": "Melani, Alessandro", "notes": []},
+  "front-06-proemio.u033": {"en": "Horace", "notes": []},
+  "front-06-proemio.u034": {"en": "Martini, Gio. Batta", "notes": [
+    {"type": "historical", "text": "Giovanni Battista ('Padre') Martini of Bologna (1706–1784), the most learned musician of the age; that Veracini lists a living younger contemporary among his authorities dates the canon late in his life."}
+   ]},
+  "front-06-proemio.u035": {"en": "Nigetti, Franco. — theorist and practitioner[^30]", "notes": []},
+  "front-06-proemio.u036": {"en": "Ovid; Pythagoras", "notes": []},
+  "front-06-proemio.u037": {"en": "Palestina, Gio. Pier Luigi, teacher of […]", "notes": []},
+  "front-06-proemio.u038": {"en": "Stefani [Steffani], Agostino, friend of the author[^31]", "notes": [
+    {"type": "historical", "text": "Agostino Steffani, composer-bishop and diplomat, presided over the musical world of Hanover and Düsseldorf; Veracini could have known him from his 1714–15 Düsseldorf sojourn — the claimed friendship is biographically plausible and proudly displayed."}
+   ]},
+  "front-06-proemio.u039": {"en": "Plato; Solomon", "notes": []},
+  "front-06-proemio.u040": {"en": "Stradella, Alessandro", "notes": []},
+  "front-06-proemio.u041": {"en": "Vittoria, Lodovico[^32]", "notes": []},
+  "front-06-proemio.u042": {"en": "Ptolemy; Virgil", "notes": []},
+  "front-06-proemio.u043": {"en": "Zarlino, Giuseppe — theorist and practitioner", "notes": [
+    {"type": "musical", "text": "Gioseffo Zarlino (1517–1590), whose Istitutioni harmoniche (1558) is the cornerstone of Italian counterpoint theory; Veracini's 'Giuseppe' Italianizes the name. Marking him 'theorist and practitioner' is the treatise's highest compliment."}
+   ]},
+  "front-06-proemio.u044": {"en": "Vitruvius", "notes": []},
+  "front-06-proemio.u045": {
+   "en": "N.B. We pass over a most dense forest of fruit-bearing trees — that is, of authors both theoretical and practical — not because we lack due veneration for them, but solely to avoid the confusion that multitude is wont to breed.",
+   "notes": []
+  },
+  "front-06-proemio.u046": {
+   "en": "We speak likewise of many uncommon experiences met with in our own studies, sunk though they were beneath the sea. Of these experiences (the remembrance having remained with us) we record a good part, joined to all the other musical documents proposed in this work, for the profit of our posterity.",
+   "notes": [
+    {"type": "historical", "text": "'Sunk beneath the sea' is literal: Veracini was shipwrecked in the Channel in 1745 returning from London, losing his possessions — including, he implies here, his study papers. The remark quietly dates the treatise's compilation after that disaster."}
+   ]
+  },
+  "front-06-proemio.u047": {
+   "en": "All that we teach in words we demonstrate also in musical figures or characters, with examples the students may observe, so that they have no occasion to scruple, in composing, whether it be good or ill to conduct themselves in one way or another; and the examples will serve besides to let them know whether the compositions they have already produced stand to reason or not.",
+   "notes": []
+  },
+  "front-06-proemio.u048": {
+   "en": "Among very many other musical matters never before remarked nor ever treated by anyone, we expound with full clarity and without envy[^33] the true order of composing, and we decide an entire chaos of counterpoint disputes and proceedings, a thousand and a thousand times sown, dug, and dug over again, and always left unresolved, without any fruit, upon the fields of musical agriculture, by reason of the diversity of opinions of so many schools of our predecessors. But since truth is one only, it may also be that such a stratagem was sometimes employed by envy, with the sole aim of darkening and weakening the mind of the student, and of promising good success while making those things appear stormy seas, difficult to plough, and arch-precipitous mountains, impossible to climb, which are not in themselves so rough to understand. And if, after all these diligences used by us to sweep away the malicious shadows handed down by the professionally jealous, there should still be any who wished to dispute — and (worse yet) to dispute of useless things — we warn our students to listen neither to cabals nor to calumnies; but before letting themselves be persuaded, let them go before the answering Echo and ask aloud: 'Does Veracino speak the truth?' — and they will straightway hear the answer: 'Truth.'",
+   "notes": [
+    {"type": "esoteric", "text": "The 'answering Echo' stages a favorite baroque conceit, the echo-oracle, whose truncated reply certifies the speaker ('…verità?' — 'Verità'). Veracini turns a pastoral-poetic game into a mock-proof of his own veracity — which his very name ('verace' = truthful) already encodes."},
+    {"type": "linguistic", "text": "'Without envy' (senza invidia) renders the sine invidia of the Wisdom of Solomon 7:13, quoted in full by Zanotelli's note: 'I learned without guile and I share without envy.'"}
+   ]
+  },
+  "front-06-proemio.u049": {
+   "en": "We teach finally, with systematic method, the manner and true design of composing in music (with a good beginning, a better middle, and an excellent end) to whoever employs these unpedantic instructions, conforming himself to our institute; and we assure him (speaking without vanity) that his legitimate compositions — those, that is, not gathered by begged suffrages,[^34] but conceived by his own Mars — will lack neither radical moisture nor natural heat[^35] by virtue of the science infused into them, insomuch that they will have life and hardihood enough to carry the fame of their author «even beyond the confines of our world».[^36]",
+   "notes": [
+    {"type": "linguistic", "text": "'By his own Mars' (dal suo proprio Marte) adapts the proverb suo Marte ('by one's own powers'); 'legitimate compositions' extends the birth metaphor — works begotten honestly, not adopted from others."},
+    {"type": "esoteric", "text": "'Radical moisture' and 'natural heat' (umido radicale, calor naturale) are Galenic terms for the two principles whose balance sustains life; Veracini transfers the physician's vitalism to well-made compositions, which literally live."},
+    {"type": "historical", "text": "The Tasso verse 'oltre i confini ancor del mondo nostro' is quoted, as Veracini's own note says, from the diploma of the Accademia degli Apatisti of Florence, to which he belonged — one of the few direct records of his standing in Florentine learned society."}
+   ]
+  },
+  "front-06-proemio.u050": {
+   "en": "All the matters contained in this work are explained by us in ten chapters under the names of Apollo and the nine Muses, in the very order in which Ausonius disposes them in the following verses:[^37]",
+   "notes": [
+    {"type": "esoteric", "text": "The chapter scheme follows the late-antique poem on the offices of the Muses attributed to Ausonius (Idyll XX): Clio history, Melpomene tragedy, Thalia comedy, Euterpe the pipes, Terpsichore the affects, Erato dance and song, Calliope heroic verse, Urania the heavens, Polyhymnia gesture — with Apollo seated in the midst embracing all. The treatise maps its ten chapters onto this Parnassian order exactly."}
+   ]
+  },
+  "front-06-proemio.u051": {"en": "I", "notes": []},
+  "front-06-proemio.u052": {"en": "Clio gesta canens transactis tempora reddit", "notes": []},
+  "front-06-proemio.u053": {"en": "II", "notes": []},
+  "front-06-proemio.u054": {"en": "Melpomene tragico proclamabat mesta boata", "notes": []},
+  "front-06-proemio.u055": {"en": "III", "notes": []},
+  "front-06-proemio.u056": {"en": "Comica lascivo gaudet sermone Thalia", "notes": []},
+  "front-06-proemio.u057": {"en": "IV", "notes": []},
+  "front-06-proemio.u058": {"en": "Dulci loquis calamos Euterpe flatibus urget", "notes": []},
+  "front-06-proemio.u059": {"en": "V", "notes": []},
+  "front-06-proemio.u060": {"en": "Terpsicore affectus Cytheris movet, imperat, auget", "notes": []},
+  "front-06-proemio.u061": {"en": "VI", "notes": []},
+  "front-06-proemio.u062": {"en": "Plectra gerens Erato saltat pede, carmine vulto", "notes": []},
+  "front-06-proemio.u063": {"en": "VII", "notes": []},
+  "front-06-proemio.u064": {"en": "Carmina Calliope libris heroica mandat", "notes": []},
+  "front-06-proemio.u065": {"en": "VIII Uraniae Caeli motus scrutatur et astra", "notes": []},
+  "front-06-proemio.u066": {"en": "IX", "notes": []},
+  "front-06-proemio.u067": {"en": "Signat cuncta manu, loquitur Polymnia gesta", "notes": []},
+  "front-06-proemio.u068": {"en": "X", "notes": []},
+  "front-06-proemio.u069": {"en": "Mentis Apollinae vis has movet unduque Musys. In medio residens complectitur omnia Phaebus.", "notes": [
+    {"type": "linguistic", "text": "The Latin of the verses is translated in Zanotelli's note 37; the closing couplet: 'The power of Apollo's mind moves these Muses on every side; Phoebus, seated in the midst, embraces all.'"}
+   ]},
+  "front-06-proemio.u070": {"en": "XI", "notes": []},
+  "front-06-proemio.u071": {
+   "en": "Under the name of Minerva there is added a little Musical Chronicle, to give account of what the excellent poet says:",
+   "notes": [
+    {"type": "esoteric", "text": "Minerva — wisdom, not one of the Muses — presides over Part Two, the satirical Cronichetta: an eleventh chapter beyond the Parnassian nine-plus-Apollo, under the goddess of judgment."}
+   ]
+  },
+  "front-06-proemio.u072": {"en": "the excellent poet:", "notes": []},
+  "front-06-proemio.u073": {
+   "en": "Foliis tantum ne carmina manda, / ne turbata volent rapidis ludibria ventis.[^38]",
+   "notes": [
+    {"type": "linguistic", "text": "Virgil, Aeneid III (Helenus' warning about the Sibyl's leaves): 'Only do not entrust your verses to leaves, lest they fly, disordered, the playthings of the rushing winds.' The motto justifies committing the Cronichetta's memories to a durable book."}
+   ]
+  },
+  "front-06-proemio.u074": {"en": "Notice", "notes": []},
+  "front-06-proemio.u075": {
+   "en": "The Elami [notes] printed in musical characters (properly engraved in copper) are explained by the propositions scattered through the chapters of this book.[^39]",
+   "notes": [
+    {"type": "musical", "text": "'The Elami' is gamut-slang for 'the notes' (from the solmization name of E). The remark about copper engraving is one of several signs the musical examples were prepared — or at least intended — for print; whether the plates were ever engraved is unknown."}
+   ]
+  }
+ },
+ "footnotes": {
+  "20": "Horace, Ars poetica 336–338: 'Whatever you teach, remember to be brief, so that docile minds may quickly grasp what is said and faithfully retain it.'",
+  "21": "Cicero, Rhetorica, Book II (De inventione rhetorica), LIII: 'Truth is defined as that by which things present, past, and future are stated unaltered.'",
+  "22": "Aristotle, Posterior Analytics, Books I–II: 'All science and knowledge arises from the knowledge of principles.'",
+  "23": "Ercole Bernabei (1622–1687), composer and organist active in Rome and Munich; author of several drammi per musica and of sacred and secular music. Agostino Steffani was among his pupils.",
+  "24": "He refers perhaps to Giuseppe Antonio Bernabei (1649–1732), son of Ercole, maestro di cappella active in Munich.",
+  "25": "Giovan Francesco Beccatelli (1679–1734), composer, theorist, maestro di cappella and organist of Prato cathedral; author of dissertations on music, some unpublished and others printed in the «Giornale de' letterati d'Italia».",
+  "26": "Antonio Cifra (c. 1584–1629), composer and singer active in Rome and Loreto; published several books of sacred, secular and instrumental music.",
+  "27": "Giovanni Casini (1652–1719), composer and organist at S. Maria del Fiore in Florence. He conceived and had built an enharmonic harpsichord.",
+  "28": "Francesco Feroci (1673–1750), priest, composer and organist. Veracini studied with him between 1702 and 1710.",
+  "29": "Here and throughout the work Veracini uses the form 'Palestina' instead of the correct 'Palestrina'.",
+  "30": "Francesco Nigetti (1603–1681), organist and maestro di cappella, pupil of Marco da Gagliano and Girolamo Frescobaldi, active in Prato and at S. Maria del Fiore in Florence.",
+  "31": "Agostino Steffani (1655–1728), bishop and composer, author of operas, oratorios, and sacred and instrumental music.",
+  "32": "Tomás Luis de Victoria (1548–1611).",
+  "33": "'Sine fictione didici, et sine invidia comunico…' From the Book of Wisdom, ch. VII, verses 13–14: 'I learned it honestly and I share it without envy, and I do not hide its riches. For it is an inexhaustible treasure for men, and those who availed themselves of it became partakers of the friendship of God, commended by the gifts of his teaching.'",
+  "34": "'Begged suffrages' (mendicati suffragi).",
+  "35": "Medical terms applied to our purpose. [They are two of the four fundamental qualities: hot–cold, dry–moist.]",
+  "36": "A verse found in the diploma of the Accademici Apatisti, among whom the author of the present treatise enjoys the honor (however undeserved) of being enrolled. [Torquato Tasso, Gerusalemme liberata XIV, 35. The Accademia degli Apatisti was founded in Florence in 1635 to gather 'in virtuous conversation' a community of refined amateurs and professionals of the liberal arts interested in science, letters and art. Among its founders was the man of letters Agostino Coltellini; it devoted itself to the study and diffusion of the Tuscan language as the language of learning, continuing the work of the Accademia Fiorentina (1540) and the Accademia della Crusca (from 1583). Apatisti included Ferdinando II de' Medici, Nicolas Steno, Francesco Redi, Lorenzo Magalotti and Vincenzo Viviani.]",
+  "37": "Ausonius Decimus Magnus, Idylls XX: 'I. Singing the deeds of those no more, Clio restores past times. II. Melpomene proclaimed calamities with tragic cries. III. With playful speech comic Thalia diverts herself. IV. With sweet-sounding breaths Euterpe urges the pipes. V. Terpsichore with her lyres stirs, commands and spreads the affects. VI. Erato dances, sings and recites with her poems. VII. Calliope commits heroic verses to books. VIII. Urania scans the motions of heaven and the stars. IX. Polyhymnia designates all with her hand, speaking by gesture. X. From every side the power of Apollo's mind directs these Muses; Phoebus, seated in the midst, embraces all.'",
+  "38": "Virgil, Aeneid III, 445–447: 'Only do not entrust your verses to leaves, lest they fly, disordered, playthings of the rushing winds.'",
+  "39": "We do not know whether the examples, as Veracini also states a little further on, were actually engraved in copper."
+ }
+}

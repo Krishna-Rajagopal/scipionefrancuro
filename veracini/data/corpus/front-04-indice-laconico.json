@@ -1,0 +1,400 @@
+{
+ "id": "front-04-indice-laconico",
+ "title": "Indice laconico (Opusculo di Marco Serafino Riccanave)",
+ "part": "front",
+ "units": [
+  {
+   "id": "front-04-indice-laconico.u001",
+   "type": "para",
+   "it": "Indice laconico ed allegorico per dare un’idea generale degl’arnesi e dei lavori che a comporre in musica spettano.",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u002",
+   "type": "centered",
+   "it": "Opusculo del celebre Marco Serafino Riccanave[^19]",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u003",
+   "type": "para",
+   "it": "I titoli de’ 44 paragrafi contenuti nell’indice suddetto sono i seguenti:",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u004",
+   "type": "item",
+   "it": "[Cap. I]",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u005",
+   "type": "item",
+   "it": "Paragrafo 1. Del regolatore de’ tempi",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u006",
+   "type": "item",
+   "it": "Par. 2. Della diversità de’ tempi",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u007",
+   "type": "item",
+   "it": "3. Delle figure musicali",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u008",
+   "type": "item",
+   "it": "4. Del valore delle figure delle note musicali a misura della varietà de’ tempi",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u009",
+   "type": "item",
+   "it": "5. La vita gaia d’Alamire",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u010",
+   "type": "item",
+   "it": "6. La temerità del Bemi",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u011",
+   "type": "item",
+   "it": "7. Il rimbombo di Csolfaut",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u012",
+   "type": "item",
+   "it": "8. Il genio guerriero del Delasolre",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u013",
+   "type": "item",
+   "it": "9. La dolente storia dell’Elami",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u014",
+   "type": "item",
+   "it": "10. La dolce leggenda del Fafaut [Fefaut]",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u015",
+   "type": "item",
+   "it": "11. Il romanzo di Gsolreut",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u016",
+   "type": "item",
+   "it": "12. I fasti della terza maggiore",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u017",
+   "type": "item",
+   "it": "13. I tristi annali della terza minore",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u018",
+   "type": "item",
+   "it": "14. Le trasmigrazioni d’Alafa",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u019",
+   "type": "item",
+   "it": "15. Le metamorfosi del Befa",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u020",
+   "type": "item",
+   "it": "16. Le stravaganze del Csolfa",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u021",
+   "type": "item",
+   "it": "17. Le memorie dolenti del Delafa",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u022",
+   "type": "item",
+   "it": "18. La separazione dell’Elafa",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u023",
+   "type": "item",
+   "it": "19. Il ritiro di Fafa",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u024",
+   "type": "item",
+   "it": "20. La mascherata di Gsolfa",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u025",
+   "type": "item",
+   "it": "21. La crociata del diesis cromatico",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u026",
+   "type": "item",
+   "it": "22. La perpetua gravidanza del Bmolle",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u027",
+   "type": "item",
+   "it": "23. La restituzione del Bquadro naturale",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u028",
+   "type": "item",
+   "it": "24. Gli sforzi del diesis enarmonico",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u029",
+   "type": "item",
+   "it": "25. La giustizia del Biqquadro cromatico",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u030",
+   "type": "item",
+   "it": "26. Il poema nel quale si descrivono le guerre, i congressi di pace, le rappacificazioni di note, di pause e di chiavi.",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u031",
+   "type": "item",
+   "it": "27. Le addizioni de’ segni fissi e degli accidentali",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u032",
+   "type": "item",
+   "it": "28. Le mutazioni delle note, de’ tempi, de’ tuoni e de’ semituoni",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u033",
+   "type": "item",
+   "it": "[Cap. II]",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u034",
+   "type": "item",
+   "it": "29. La dolce amistà delle consonanze",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u035",
+   "type": "item",
+   "it": "30. Le durezze delle dissonanze",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u036",
+   "type": "item",
+   "it": "31. Le sospensioni delle legature, i preamboli delle loro sospensioni e le dipartenze delle loro risoluzioni.",
+   "pdf_page": 35,
+   "edition_page": "4"
+  },
+  {
+   "id": "front-04-indice-laconico.u037",
+   "type": "item",
+   "it": "[Cap. III]",
+   "pdf_page": 36,
+   "edition_page": "5"
+  },
+  {
+   "id": "front-04-indice-laconico.u038",
+   "type": "item",
+   "it": "32. La forza del contrappunto",
+   "pdf_page": 36,
+   "edition_page": "5"
+  },
+  {
+   "id": "front-04-indice-laconico.u039",
+   "type": "item",
+   "it": "33. La gentile assemblea de’ contrappunti",
+   "pdf_page": 36,
+   "edition_page": "5"
+  },
+  {
+   "id": "front-04-indice-laconico.u040",
+   "type": "item",
+   "it": "34. L’incostanza de’ moti contrari e l’esilio de’ moti più contrari",
+   "pdf_page": 36,
+   "edition_page": "5"
+  },
+  {
+   "id": "front-04-indice-laconico.u041",
+   "type": "item",
+   "it": "35. Le differenze che vertono tra’ rovesci, rivolti e moti contrari",
+   "pdf_page": 36,
+   "edition_page": "5"
+  },
+  {
+   "id": "front-04-indice-laconico.u042",
+   "type": "item",
+   "it": "36. Gli equivoci delle note cambiate",
+   "pdf_page": 36,
+   "edition_page": "5"
+  },
+  {
+   "id": "front-04-indice-laconico.u043",
+   "type": "item",
+   "it": "[Cap. IV]",
+   "pdf_page": 36,
+   "edition_page": "5"
+  },
+  {
+   "id": "front-04-indice-laconico.u044",
+   "type": "item",
+   "it": "37. I precipizi delle cadenze e le ammirazioni delle mezze cadenze",
+   "pdf_page": 36,
+   "edition_page": "5"
+  },
+  {
+   "id": "front-04-indice-laconico.u045",
+   "type": "item",
+   "it": "38. Il vero ordine di comporre in musica",
+   "pdf_page": 36,
+   "edition_page": "5"
+  },
+  {
+   "id": "front-04-indice-laconico.u046",
+   "type": "item",
+   "it": "[Cap. V]",
+   "pdf_page": 36,
+   "edition_page": "5"
+  },
+  {
+   "id": "front-04-indice-laconico.u047",
+   "type": "item",
+   "it": "39. La giusta corrispondenza delle fughe e de’ loro rapporti",
+   "pdf_page": 36,
+   "edition_page": "5"
+  },
+  {
+   "id": "front-04-indice-laconico.u048",
+   "type": "item",
+   "it": "[Cap. VI]",
+   "pdf_page": 36,
+   "edition_page": "5"
+  },
+  {
+   "id": "front-04-indice-laconico.u049",
+   "type": "item",
+   "it": "40. La gravità religiosa de’ ricercari",
+   "pdf_page": 36,
+   "edition_page": "5"
+  },
+  {
+   "id": "front-04-indice-laconico.u050",
+   "type": "item",
+   "it": "41. Il ravvivamento dei capricci, o sieno fughe ravvivate dai contrappunti forestieri, adattati sotto o sopra ai soggetti delle fughe.",
+   "pdf_page": 36,
+   "edition_page": "5"
+  },
+  {
+   "id": "front-04-indice-laconico.u051",
+   "type": "item",
+   "it": "[Cap. VII]",
+   "pdf_page": 36,
+   "edition_page": "5"
+  },
+  {
+   "id": "front-04-indice-laconico.u052",
+   "type": "item",
+   "it": "42. La virtuosa ostinazione dei canoni",
+   "pdf_page": 36,
+   "edition_page": "5"
+  },
+  {
+   "id": "front-04-indice-laconico.u053",
+   "type": "item",
+   "it": "[Cap. VIII]",
+   "pdf_page": 36,
+   "edition_page": "5"
+  },
+  {
+   "id": "front-04-indice-laconico.u054",
+   "type": "item",
+   "it": "43. La dipartenza de’ dodici tuoni della musica dai nove tuoni del canto fermo",
+   "pdf_page": 36,
+   "edition_page": "5"
+  },
+  {
+   "id": "front-04-indice-laconico.u055",
+   "type": "item",
+   "it": "44. Della verace essenza dei dodici tuoni della musica, come pure de’ nove tuoni del canto fermo e dell’uso loro.",
+   "pdf_page": 36,
+   "edition_page": "5"
+  }
+ ],
+ "footnotes": [
+  {
+   "marker": "19",
+   "text": "Come in altre occasioni nel corso dell’opera l’autore usa qui l’anagramma quasi perfetto del suo nome.",
+   "pdf_page": 35,
+   "edition_page": "4"
+  }
+ ]
+}

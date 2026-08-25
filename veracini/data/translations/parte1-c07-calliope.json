@@ -1,0 +1,195 @@
+{
+  "id": "parte1-c07-calliope",
+  "units": {
+    "parte1-c07-calliope.u001": {
+      "en": "CALLIOPE",
+      "notes": [
+        {"type": "esoteric", "text": "Calliope, Muse of heroic song (Ausonius: 'Carmina Calliope libris heroica mandat'), presides over canon — the most learned, written genre, which Veracini will call the father of fugue."}
+      ]
+    },
+    "parte1-c07-calliope.u002": {"en": "Chapter Seven", "notes": []},
+    "parte1-c07-calliope.u003": {"en": "On canon", "notes": []},
+    "parte1-c07-calliope.u004": {
+      "en": "The name of canon takes its etymology from the Hebrew and the Greek tongue: the Hebrew says kenonàm, that is, canzona. The Greek says canôn, that is, rule; whence, kenonàm and canôn being pronounced together, it may be explained as saying regulated canzona.[^1] Such in effect is the composition of which we must presently treat.",
+      "notes": [
+        {"type": "linguistic", "text": "The Hebrew etymology is Veracini's own (Zanotelli notes that the lexica do not record it). The Greek kanōn, 'rule' or 'measuring-rod', is the genuine source of the musical term."}
+      ]
+    },
+    "parte1-c07-calliope.u005": {
+      "en": "Canon is the true bound counterpoint, which brings with it divers counterpoints — namely double counterpoint, fugal counterpoint, and regular counterpoint. It may be called the father of fugue, since from fugue's manner of proceeding one perceives her to be its first-born daughter.",
+      "notes": [
+        {"type": "musical", "text": "Bound counterpoint (contrappunto legato) is the syncopated, suspension-bearing species; canon, being perpetual imitation, necessarily carries double, fugal, and regular counterpoint in its train."}
+      ]
+    },
+    "parte1-c07-calliope.u006": {
+      "en": "The difference between the one and the other is that the parts engaged in the canon are obliged to re-enter the whole cantilena intimated by the part that proposes it, even if it were a hundred thousand measures in extent; but the fugue must proceed in the manners we have demonstrated in Chapters V and VI.",
+      "notes": [
+        {"type": "musical", "text": "Cantilena here is the leading melody of the canon, not a lullaby: every following voice must repeat it entire, whereas a fugue is free to answer, invert, and fragment its subject."}
+      ]
+    },
+    "parte1-c07-calliope.u007": {"en": "Article I", "notes": []},
+    "parte1-c07-calliope.u008": {"en": "On the classification of canon", "notes": []},
+    "parte1-c07-calliope.u009": {
+      "en": "Canon is divided into two species, namely finite canon and infinite canon.",
+      "notes": []
+    },
+    "parte1-c07-calliope.u010": {
+      "en": "The finite canon is that which ends with all the parts together, like other compositions, by means of the ripieno given at the close of the proposition which the consequent re-sings.",
+      "notes": [
+        {"type": "musical", "text": "The ripieno here is the filling-out that lets the lagging voice finish while the guide adds extra notes, so that all parts cadence together. Guide (guida) and consequent (conseguente, also 'resolution') are his names for dux and comes."}
+      ]
+    },
+    "parte1-c07-calliope.u011": {
+      "en": "The infinite canon is that which may be repeated without end, and is therefore called infinite. Such a composition may be compared to the symbol of eternity, which has for its hieroglyph a viper with its tail in its mouth, forming a ring.[^2]",
+      "notes": [
+        {"type": "esoteric", "text": "The ouroboros — the serpent that swallows its tail — is enlisted as the emblem of perpetual canon: a learned-alchemical image serving a practical point (the piece returns upon itself)."}
+      ]
+    },
+    "parte1-c07-calliope.u012": {"en": "Article II", "notes": []},
+    "parte1-c07-calliope.u013": {"en": "On the formation of the finite canon", "notes": []},
+    "parte1-c07-calliope.u014": {
+      "en": "Before making a canon, whether finite or infinite, one must know that the part which proposes the cantilena is called the guide, and the other part which answers it is called the consequent, or resolution. With the guide the canon is begun, and it is repeated with the consequent after some rest, in the manner of a fugue. When the guide has finished proposing the whole cantilena that is to form the canon, the corona is placed upon its last note as a counter-sign, and with it the canonic obligation likewise ends — but not the composition; for in the time that the consequent continues to repeat the proposition intimated by the guide, the guide must not therefore be silent, but must rather sing or play a residue of notes in simple or compound counterpoint: not only so as not to leave the composition high and dry, which the consequent is obliged to finish (seconding the guide's obligation for all that time during which it was silent at the beginning), but also so that the parts may end the canon with the same words.",
+      "notes": [
+        {"type": "musical", "text": "The residue (residuo) is the extra counterpoint the guide must supply while the consequent finishes the subject; without it the piece would fall silent before the last voice cadences. The corona (fermata) marks the end of the canonic obligation, not of the piece."}
+      ]
+    },
+    "parte1-c07-calliope.u015": {"en": "A. Example of the finite canon.", "notes": []},
+    "parte1-c07-calliope.u016": {"en": "Article III", "notes": []},
+    "parte1-c07-calliope.u017": {"en": "On the infinite canon", "notes": []},
+    "parte1-c07-calliope.u018": {
+      "en": "We repeat again that before making a canon, whether finite or infinite, one must know that the part which proposes the subject is called the guide, and the other part which answers it is called the consequent, or resolution. With the guide the canon is begun, and it is repeated with the consequent after some rest, in the manner of a fugue.",
+      "notes": []
+    },
+    "parte1-c07-calliope.u019": {
+      "en": "Let it be particularly observed that the close of the subject which the guide proposes be furnished with double counterpoint, so that when the guide begins the canon again it may concatenate with the end of the consequent: after which the consequent will begin again from the top, as it did at the beginning of the canon, and will continue in infinitum as long as it shall please the lungs of those who sing.",
+      "notes": [
+        {"type": "musical", "text": "Invertible writing at the join is what lets a round close upon its own opening: the guide's last notes must fit, as counterpoint, against the consequent's last notes and against the new beginning at once."}
+      ]
+    },
+    "parte1-c07-calliope.u020": {
+      "en": "B. Example of the infinite canon, the last of which may be sung accompanied by horns.",
+      "notes": []
+    },
+    "parte1-c07-calliope.u021": {"en": "Article IV", "notes": []},
+    "parte1-c07-calliope.u022": {"en": "On the diversity of the names of canons", "notes": []},
+    "parte1-c07-calliope.u023": {
+      "en": "The names of the consonances are attributed to canons, whence they are called: Canon ad unisonum, seu symphonizabis",
+      "notes": [
+        {"type": "linguistic", "text": "Canon ad unisonum, seu symphonizabis: 'Canon at the unison, or you shall sound together.' The Latin interval-names that follow are the period labels for canons classified by the answering interval."}
+      ]
+    },
+    "parte1-c07-calliope.u024": {"en": "Canon at the unison", "notes": []},
+    "parte1-c07-calliope.u025": {"en": "Canon ad secundam", "notes": []},
+    "parte1-c07-calliope.u026": {"en": "Canon at the second", "notes": []},
+    "parte1-c07-calliope.u027": {"en": "Canon ad ditonum", "notes": []},
+    "parte1-c07-calliope.u028": {"en": "Canon at the major third", "notes": []},
+    "parte1-c07-calliope.u029": {"en": "Canon ad semiditonum", "notes": []},
+    "parte1-c07-calliope.u030": {"en": "Canon at the minor third", "notes": []},
+    "parte1-c07-calliope.u031": {"en": "Canon ad diatessaron", "notes": []},
+    "parte1-c07-calliope.u032": {"en": "Canon at the fourth", "notes": []},
+    "parte1-c07-calliope.u033": {"en": "Canon ad diapente", "notes": []},
+    "parte1-c07-calliope.u034": {"en": "Canon at the fifth", "notes": []},
+    "parte1-c07-calliope.u035": {"en": "Canon ad hexacordon", "notes": []},
+    "parte1-c07-calliope.u036": {"en": "Canon at the sixth", "notes": []},
+    "parte1-c07-calliope.u037": {"en": "Canon ad heptacordon", "notes": []},
+    "parte1-c07-calliope.u038": {"en": "Canon at the seventh", "notes": []},
+    "parte1-c07-calliope.u039": {"en": "Canon ad diapason", "notes": []},
+    "parte1-c07-calliope.u040": {"en": "Canon at the octave.", "notes": []},
+    "parte1-c07-calliope.u041": {
+      "en": "The names of the aforesaid canons explain their nature. The treatment that belongs to them may be finite or infinite at the composer's pleasure.",
+      "notes": []
+    },
+    "parte1-c07-calliope.u042": {
+      "en": "Canon cancrizans — Crab canon",
+      "notes": [
+        {"type": "musical", "text": "Cancrizans (from cancer, crab) is the period term for retrograde canon: the melody is sung backwards, as a crab is fancied to walk."}
+      ]
+    },
+    "parte1-c07-calliope.u043": {
+      "en": "C. The example of this composition teaches the rule for making it.",
+      "notes": []
+    },
+    "parte1-c07-calliope.u044": {
+      "en": "Its use is that, the whole of its utterance being finished, one must recede like the crab, singing from the last note to the first, and one may continue with the same coming-and-going in infinitum as long as one pleases. It follows the same method as that famous ancient verse: «Roma tibi subito motibus ibit amor».[^3]",
+      "notes": [
+        {"type": "linguistic", "text": "The Latin palindrome — 'Rome, love will come to you with sudden motions' — reads the same forwards and backwards, and so emblematizes crab canon. Zanotelli's note covers the attribution."}
+      ]
+    },
+    "parte1-c07-calliope.u045": {
+      "en": "Canon Communis est via is the title of another sort of canon, the foundation of which is the note placed on the third line.",
+      "notes": [
+        {"type": "musical", "text": "Communis est via ('the way is common'): an enigmatic rubric for a canon whose answering parts share a common path from the middle-line note — a puzzle-canon of the old Netherlandish type, which Veracini will presently dismiss as more secret than useful."}
+      ]
+    },
+    "parte1-c07-calliope.u046": {
+      "en": "D. The present little scale demonstrates the system of the degrees of the canon Communis est via.",
+      "notes": []
+    },
+    "parte1-c07-calliope.u047": {
+      "en": "The institution of the said canon is explained sufficiently by the following example.",
+      "notes": []
+    },
+    "parte1-c07-calliope.u048": {"en": "E", "notes": []},
+    "parte1-c07-calliope.u049": {
+      "en": "The examples of canons we have given serve only to indicate the method of the species of canon that is proposed. Whoever should like to see solid canons at 3, at 4, at 5, at 6 and at 7 voices, let him look in the canons of the masses of Palestrina and (understanding them) he will see things to turn the young grey and to drive the old to despair, since neither these nor those will be able to do better than what is found in them: «Uscite di speranza voi ch'entrate».[^4]",
+      "notes": [
+        {"type": "historical", "text": "Veracini writes 'Palestina' throughout; we render Palestrina. The twisted Dante tag ('Go out from hope, you who enter' for Inferno III, 9's 'Abandon all hope') is his joke on the forbidding learnedness of those canonic masses."}
+      ]
+    },
+    "parte1-c07-calliope.u050": {
+      "en": "Missa virtute magna, Missa ad Coenam Agni providi, Missa inviolata, Missa sine nomine, Missa ad Fugam. Besides the said canons he will see cases of counterpoint resolved by a man without equal. The same is in all the other works of Palestrina.",
+      "notes": []
+    },
+    "parte1-c07-calliope.u051": {
+      "en": "Many canons with divers artifices and secrets are found in music. Whoever should like to find the key to their secrets, let him go seek it where it lies, and hope, with the Apocalypse's leave, to open their seals — though with much labour, only to repent afterwards of the little utility drawn from them. It would be better (in our opinion) that instead of so many secrets one should make canons short, easy, natural and tuneful, which are the most pleasing and to be sung in Gaudeamus with friends, as well-filled great cups of that gentle and powerful liquor, pressed from the clusters of that vine which the son of Jove and Semele carried from India to Thebes, overflow into the oesophagus. Bacchus is an author worthy of praise, not only for the merit of having been the first inventor of the triumph, but also for having introduced into these our parts the use of wine and made it his first minister. He has the power to reinvigorate and gladden the hearts of men. Whoever would be erudite upon so divine a matter, let him read attentively the Bacco in Toscana, dithyramb of Count Francesco Redi, Aretine patrician, most excellent philosopher and charitable physician, and admire that work of his as the offspring of a rare talent. We, meanwhile, are content to have furnished the manner of making canons, according as our charge belongs. Now as to the manner of making trial and good use of the liquors described by so great a man, execution will easily teach it — by gulping them down.",
+      "notes": [
+        {"type": "esoteric", "text": "The Apocalypse's seven seals (Rev. 5–8) figure enigmatic canons as mysteries not worth the opening. Bacchus, 'first inventor of the triumph', wittily underwrites the book's own title (Il trionfo) and licenses the drinking-round as the true use of canon; Redi's Bacco in Toscana (1685) is the great Tuscan dithyramb on wine."},
+        {"type": "historical", "text": "Hill notes that the treatise's own canons are simple rounds on drinking and children's texts, matching this advice to make them 'short, easy, natural and tuneful' rather than full of secrets (Hill, p. 308)."}
+      ]
+    },
+    "parte1-c07-calliope.u052": {"en": "A loving counsel", "notes": []},
+    "parte1-c07-calliope.u053": {
+      "en": "We wish lovingly to counsel that he go pack himself off[^5] who says the Greeks did not sing in consonance, but only at a unison voice. Before dictating such an imposture, that writer ought to have considered that the names appropriated to canons by the Greeks are speaking witnesses that the matter is entirely contrary to what he says.[^6] Canon is not composed for a single voice, but rather at two, three, four and more voices; and this is not the whole reason we assign for being able to maintain that the Greeks sang in consonance, but we wish to produce the sentence of Aristoxenus the Greek, celebrated philosopher no less than most excellent musician, who says that the soul is a harmony.[^7] The word harmony explains union, whence we shall say union of voices and of sounds. The unison is not harmony, but noise. For which reason it seems to us that Aristoxenus would not have pronounced so excellent a sentence without having first disputed with himself and then concluded that harmony is the daughter of the consonances, which are the soul of so high a ministress of heaven. If Aristoxenus had not known the consonances, how would he have treated of them in his musico-philosophical works?",
+      "notes": [
+        {"type": "historical", "text": "The unnamed 'writer' is, as Zanotelli suspects, likely G. B. Martini, whose Storia della musica (vol. 1, 1757) denied that the Greeks sang in true polyphony. Veracini's proof — Greek canon-names plus Aristoxenus's soul-as-harmony — is polemical ammunition, not a historical demonstration."}
+      ]
+    },
+    "parte1-c07-calliope.u054": {
+      "en": "Therefore in that time they still boasted their existence. He flourished in the time of the Greeks. Now why, then, shall the Greeks his contemporaries not likewise have made good use of the consonances? O this is indeed a great key! No, pray, let us not touch it: rather, that it may not sound, let us tear out its string, and, if it were an organ bass, let us even break the pipes of all its registers, so that it may not make the sowers of musical tares blush.",
+      "notes": [
+        {"type": "linguistic", "text": "'A great key' (un gran tasto) puns on the organ-key one had better not touch — a ticklish subject. 'Sowers of musical tares' glances at the Gospel parable of the tares (Matt. 13:24–30)."}
+      ]
+    },
+    "parte1-c07-calliope.u055": {
+      "en": "Polybius the historian, a writer so praised in himself that he has no need of others' commendations, appears to corroborate our proposition, making it seen in Book VI of his Histories that even in the time of the Greeks one sang in consonance: 'It is a clear thing (says he) that the Arcadian[^8] children, from the beginning of their age until the thirtieth year, were trained in the singing of hymns and of songs, with which all were accustomed according to the custom of the country to praise the genii, the heroes and the gods. After this, instructed in the disciplines of Polyxenus and of Timoleus,[^9] they made every year the games with songs and with dances to father Bacchus, the children, who were called childish, and the youths, manly. Finally their whole life was spent in these songs, not only because they delighted to hear the consonances, but as much to exercise themselves by singing together.",
+      "notes": [
+        {"type": "historical", "text": "The Polybius passage is in fact Histories IV (not VI), on Arcadian musical education; Veracini reads 'consonanze' as polyphonic concord, which the Greek does not require. 'Timoleus' is Timotheus of Miletus."}
+      ]
+    },
+    "parte1-c07-calliope.u056": {
+      "en": "O Polyxenus, O Timoleus! why did you teach others what you did not know yourselves!? and you, Aristoxenus and Polybius, what say you of it? Musica a nobis in iis ponitur, quae summam afferunt voluptatem, sive nuda sit, sive coniugatur concentu.[^10] Qui acuta cum gravibus temperans aequabiliter concentus efficit.[^11] Concentus est ordo, qui in voce acuta, et gravi simul contemperabis apparet.[^12] Consonantia est mixtio duorum sonorum, acuti scilicet et gravis.[^13]",
+      "notes": [
+        {"type": "linguistic", "text": "The four Latin sentences — from Aristotle, Cicero, Plato, and Euclid — are kept as Veracini sets them; Zanotelli's footnotes give the identifications and Italian glosses, here translated."}
+      ]
+    },
+    "parte1-c07-calliope.u057": {
+      "en": "Enough, from what has been said thus far, is it seen that the Greeks sang in consonance.",
+      "notes": []
+    }
+  },
+  "footnotes": {
+    "1": "The etymology from the Hebrew is not recorded in the lexica.",
+    "2": "This is the alchemical ouroboros, symbol of eternity and of eternal return, represented by a serpent in the form of a circle biting its own tail.",
+    "3": "'Rome, love will come to you with sudden impetus.' It is a versus recurrens or palindrome attributed to Sidonius Apollinaris and variously interpreted. This and the following are mottos that suggest the manners of resolving the canons.",
+    "4": "Dante. [Divine Comedy, Inferno, canto III, 9: 'Abandon all hope, you who enter.']",
+    "5": "To yield, to give oneself up as beaten.",
+    "6": "A hypothesis maintained by various theorists, among them F. Gaffurio, G. Zarlino, G. B. Doni and Z. Tevo, but to which G. B. Martini was opposed, who in 1757 had published the first volume of his Storia della musica (cf. Chapter V) and to whom Veracini perhaps refers.",
+    "7": "ARISTOXENUS, Elementa harmonica.",
+    "8": "Arcadians. Peoples of Arcadia. 'Arcadia Peloponnesi regio Mediterranea undique Mari remota.' Petrus Berti in Geografia. [POLYBIUS, Historiae, Book IV, ch. LXXVIII.]",
+    "9": "Polyxenus (5th–4th c. B.C.), sophist contemporary of Plato. Timotheus of Miletus (5th–4th c. B.C.), musician and poet, author of choral lyrics.",
+    "10": "Aristotle. [Res publica, Book 8, Ch. 5: 'In our opinion music consists of those things that bring the greatest pleasure, whether it be simple or whether in concert.']",
+    "11": "Cicero. [Somnium Scipionis, 6, 18: '\"Quid hic? – inquam – quis est, qui complet aures meas tantus et tam dulcis sonus?\" \"Hic est – inquit – ille, qui intervallis coniunctus imparibus, sed tamen pro rata parte ratione distinctis, impulsu et motu ipsorum orbium efficitur et acuta cum gravibus temperans varios aequabiliter concentus efficit; nec enim silentio tanti motus incitari possunt, et natura fert, ut extrema ex altera parte graviter, ex altera autem acute sonent.\"' That is: 'He who blends the acute sounds with the grave creates harmony.']",
+    "12": "Plato. ['Harmony is the order that results from the simultaneous combination of an acute sound and a grave sound.']",
+    "13": "Euclid. Aristoxenus, Timotheus, Polyxenus and other witnesses, almost all of them Greek, affirm that one sang in consonance, as a little above we have not denied. ['Consonance is the fusion of two sounds, acute and grave.']"
+  }
+}

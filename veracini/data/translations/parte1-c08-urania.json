@@ -1,0 +1,218 @@
+{
+  "id": "parte1-c08-urania",
+  "units": {
+    "parte1-c08-urania.u001": {
+      "en": "URANIA",
+      "notes": [
+        {"type": "esoteric", "text": "Urania, the heavenly Muse, presides over the tones or modes — the cosmic-order topic of the treatise, running from Aristoxenus and Ptolemy through Guido and Boethius to the church's eight choral tones."}
+      ]
+    },
+    "parte1-c08-urania.u002": {"en": "Chapter Eight", "notes": []},
+    "parte1-c08-urania.u003": {
+      "en": "On the tone, or musical mode",
+      "notes": [
+        {"type": "musical", "text": "Tuono o modo: the church tone / modal frame, not the modern major–minor key. Throughout this chapter 'tone' means mode; 'a tone above/below' in the transposition tables is the interval of a whole tone."}
+      ]
+    },
+    "parte1-c08-urania.u004": {
+      "en": "The tone, or mode, is a sounding system adaptable to all the musical courses that composers undertake.",
+      "notes": []
+    },
+    "parte1-c08-urania.u005": {
+      "en": "It is called mode because it is the father of modulation and the son of the seven degrees enclosed in the octave, by favour of which compositions are modulated; but since each of the aforesaid degrees is of a different species, both for its sound and for the position of the semitones, one would believe at first sight that the tones were seven. Aristoxenus demonstrates thirteen. His followers number fifteen. Euclid and Ptolemy declare seven. Cecchetto da Fiesole[^1] (corroborating the saying of Aristoxenus) produces thirteen upon the scene, adding that by the favourers of the Chancery of the Zolfa [solfa] one might place the diesis beside Ffaut, to make the fifth equal to Bemi and call it a particular tone, as indeed the beautiful and spirited effect declares which the use of it brings to the hearing in compositions. Guido Aretino and Boethius compute eight tones; so many are employed today in plainchant (canto fermo), with the addition of a mixed tone, but for the use of music they were increased to the number of twelve, wrongly discarding the thirteenth tone to save a diesis, as if the proverb were not true which says: 'Where nature is wanting, art provides.'",
+      "notes": [
+        {"type": "musical", "text": "Modulation (modulazione) here is the conduct of the melody through the degrees of the tone, not modern key-change. The 'thirteen tones' of Aristoxenus (and the 'fifteen' of his school) are the Greek transposition-scales; the eight of Guido and Boethius are the church tones; the twelve are Glarean's authentic–plagal pairs on six finals. The discarded thirteenth is the F-sharp mode (diesis beside Ffaut)."},
+        {"type": "linguistic", "text": "'Chancery of the Zolfa' (Cancelleria della Zolfa) is a mock office of solmization-clerks; zolfa = solfa. Ffaut = F; Bemi = B natural."}
+      ]
+    },
+    "parte1-c08-urania.u006": {
+      "en": "Others, more modern, have contented themselves with reducing the twelve tones to two only, one of which by major third and the other by minor third, saying that for well executing this present-day practice of figural music (canto figurato) two tones are almost too many, let alone eight or twelve.",
+      "notes": [
+        {"type": "musical", "text": "The reduction of the twelve modes to two (major and minor) is the modern tonal practice Veracini will not found his discourse upon. Figural music (canto figurato) is measured composed polyphony, opposed to unmeasured plainchant (canto fermo)."}
+      ]
+    },
+    "parte1-c08-urania.u007": {
+      "en": "In so many discrepancies of opinion we do not wish to found our discourse, inasmuch as upon such a matter there has been inculcated to the point of nausea by those who grow fat on bringing confusion to students, maintaining (to the grave scandal of the intelligent) that the affair of the tones reduces itself to nothing; this most fatuous opinion (being against the art and ill thought), has been abolished by full votes of whoever knows it false. We will not let ourselves be deceived; and therefore we follow the institution of the most judicious practitioners of the scientific art, testified by experience in their works, and therefore we belch forth the just sentence of Vitruvius in the face of whoever tramples the good and true rules with imposture, daughter of crass ignorance: 'Art without judgment, or judgment without art, are of little value.'[^2]",
+      "notes": [
+        {"type": "linguistic", "text": "'We belch forth' (eruttiamo) is deliberately coarse: the Vitruvian sentence is spat at the impostors. Dissipitissima (most fatuous) is his intensified superlative of dissipito, 'senseless'."}
+      ]
+    },
+    "parte1-c08-urania.u008": {"en": "Article I", "notes": []},
+    "parte1-c08-urania.u009": {"en": "On the number of the tones and their names and examples", "notes": []},
+    "parte1-c08-urania.u010": {
+      "en": "Already there was constituted and put in use with excellent success by the ancients, and with supreme applause approved and followed by the practitioners of our centuries, the sentence that the tones for the use of music are neither more nor less than twelve.",
+      "notes": []
+    },
+    "parte1-c08-urania.u011": {"en": "Their names are the following:", "notes": []},
+    "parte1-c08-urania.u012": {
+      "en": "A. Delasolre first and second, Elami third and fourth, Ffaut fifth and sixth, Gsolreut seventh and eighth, Alamire ninth and tenth, Csolfaut eleventh and twelfth tone.",
+      "notes": [
+        {"type": "musical", "text": "The twelve tones are named by the gamut-notes of their finals: Delasolre = D (tones I–II), Elami = E (III–IV), Ffaut = F (V–VI), Gsolreut = G (VII–VIII), Alamire = A (IX–X), Csolfaut = C (XI–XII). Odd numbers authentic, even plagal — Glarean's scheme, without a B-final pair."}
+      ]
+    },
+    "parte1-c08-urania.u013": {
+      "en": "The first, the third, the fifth, the seventh, the ninth and the eleventh are called authentic, that is, principal.",
+      "notes": []
+    },
+    "parte1-c08-urania.u014": {
+      "en": "The second, the fourth, the sixth, the eighth, the tenth and the twelfth are called plagal, that is, lateral or oblique.",
+      "notes": []
+    },
+    "parte1-c08-urania.u015": {
+      "en": "B. For the division of the authentic tones from the plagal we are obliged to Plato. He teaches that the authentic tones must be treated with the fundamental degree of the tone that is chosen, but divided by the fifth of the same, and the plagal tones must be divided by the fourth of the given tone.",
+      "notes": [
+        {"type": "musical", "text": "The authentic ambitus is divided at the fifth above the final, the plagal at the fourth — the standard species of fifth-plus-fourth versus fourth-plus-fifth. 'Fundamental degree' (corda fondamentale) is the final."}
+      ]
+    },
+    "parte1-c08-urania.u016": {
+      "en": "C. The following examples of the twelve tones are called natural because they have no musical accidental in the clef.",
+      "notes": []
+    },
+    "parte1-c08-urania.u017": {
+      "en": "The examples of the same little table teach how to distinguish to which of the natural tones the transposed tones are reduced.[^3]",
+      "notes": [
+        {"type": "musical", "text": "Spostati = transposed: the same modal species moved to another pitch by signature, still identified with one of the twelve natural tones."}
+      ]
+    },
+    "parte1-c08-urania.u018": {
+      "en": "N.B. In the transpositions of the tones the forms of the intervals are always the same; only the transposed composition turns out either lower or higher, or easier or more difficult.",
+      "notes": []
+    },
+    "parte1-c08-urania.u019": {
+      "en": "The difference that runs between the natural tones and the transposed is demonstrated by the following little table. The black notes of the examples that follow mark the semitones that occur in the natural tones, which twice say Mifa in the course of an octave. The same follows in the transposed tones, although their notes change situation, tone and sound.",
+      "notes": [
+        {"type": "musical", "text": "Mifa is the solmization of the diatonic semitone (mi–fa) that twice falls within each octave of a mode. Black notes flag those two semitone-places, which transposition preserves even as the letter-names shift."}
+      ]
+    },
+    "parte1-c08-urania.u020": {"en": "Tones D.", "notes": []},
+    "parte1-c08-urania.u021": {"en": "I° and II°", "notes": []},
+    "parte1-c08-urania.u022": {"en": "a a tone below, b at the fourth above, c at the third above", "notes": []},
+    "parte1-c08-urania.u023": {"en": "E.", "notes": []},
+    "parte1-c08-urania.u024": {"en": "III° and IV°", "notes": []},
+    "parte1-c08-urania.u025": {"en": "d a tone above, e at the third below", "notes": []},
+    "parte1-c08-urania.u026": {"en": "F.", "notes": []},
+    "parte1-c08-urania.u027": {"en": "V° and VI°", "notes": []},
+    "parte1-c08-urania.u028": {"en": "f a tone below, g at the fourth above, h at the third below, i at the third above", "notes": []},
+    "parte1-c08-urania.u029": {"en": "G.", "notes": []},
+    "parte1-c08-urania.u030": {"en": "VII° and VIII°", "notes": []},
+    "parte1-c08-urania.u031": {"en": "k a tone above, l a third below", "notes": []},
+    "parte1-c08-urania.u032": {"en": "A.", "notes": []},
+    "parte1-c08-urania.u033": {"en": "IX° and X°", "notes": []},
+    "parte1-c08-urania.u034": {"en": "m at the fifth above, n a tone above, o a tone below, p at the fourth above", "notes": []},
+    "parte1-c08-urania.u035": {"en": "C.", "notes": []},
+    "parte1-c08-urania.u036": {"en": "XI° and XII°", "notes": []},
+    "parte1-c08-urania.u037": {"en": "q at the fourth above, r at the fifth above, s a tone above, t at the third below", "notes": []},
+    "parte1-c08-urania.u038": {"en": "u at the third above, x a tone below, y at the third above", "notes": []},
+    "parte1-c08-urania.u039": {
+      "en": "It is declared that the observations of the aforesaid tones are owed to church compositions, produced by over-sublimest composers of music, whose dogmas ought to have been incontrovertibly received by the whole musico-harmonic race and employed in every other composition whatsoever, instead of having been confuted and declared useless documents.",
+      "notes": [
+        {"type": "linguistic", "text": "'Over-sublimest' (soprasublimissimi) is his piled superlative for the stile antico masters of church polyphony."}
+      ]
+    },
+    "parte1-c08-urania.u040": {
+      "en": "Ignorance and virtue have never peace.",
+      "notes": []
+    },
+    "parte1-c08-urania.u041": {"en": "Article II", "notes": []},
+    "parte1-c08-urania.u042": {"en": "On plainchant (canto fermo)", "notes": []},
+    "parte1-c08-urania.u043": {
+      "en": "Plainchant (canto fermo) is that faculty which is called plain music. Measured music is figural music (canto figurato). Rhythmic music is that harmony which is felt in verse or in prose, by the quantity of the syllables and by the sound of the words, when they are composed together and fittingly.",
+      "notes": [
+        {"type": "musical", "text": "The three-fold division — musica piana (chant), musica misurata (mensural/figural polyphony), musica ritmica (the harmony of verse) — is the inherited medieval classification, still current in Italian pedagogy."}
+      ]
+    },
+    "parte1-c08-urania.u044": {
+      "en": "Although it is not our purpose in this work to speak of plainchant, we nevertheless exhort the students who are obliged to make ecclesiastical compositions to follow on such occasion the modulations of plainchant, because, besides their happy facility and the devotion to which they inspire whoever listens, they are divine and worthy of eternal memory; and this is the reason that spurs us to inform in part whoever wishes to make himself a composer of the principal dogmas of that art, and no further.",
+      "notes": []
+    },
+    "parte1-c08-urania.u045": {
+      "en": "The tones of plainchant are nine: four even, four odd, and one mixed.",
+      "notes": []
+    },
+    "parte1-c08-urania.u046": {
+      "en": "The first, the third, the fifth and the seventh are the odd and are called authentic.",
+      "notes": []
+    },
+    "parte1-c08-urania.u047": {
+      "en": "The second, the fourth, the sixth and the eighth are the even and are called plagal.",
+      "notes": []
+    },
+    "parte1-c08-urania.u048": {
+      "en": "The mixed keeps its name, and it is said to derive from the first and the second. Some others call it son of the fifth and the seventh. But placing it among the twelve musical tones it explains the third and fourth tone. The better opinion declares it of the IX° and of the X° tone at the fifth above. Such propositions have never been decided. Their counter-reply is still at anchor; but we believe that whoever shall know how to give the decision of them will bring a slight gain to the litigants.",
+      "notes": [
+        {"type": "musical", "text": "The 'mixed tone' of chant (often tone peregrinus, or a hybrid of authentic and plagal) is here left undecided among rival identifications with the twelve-tone scheme — a rare moment of Veracini declining to legislate."}
+      ]
+    },
+    "parte1-c08-urania.u049": {"en": "Article III", "notes": []},
+    "parte1-c08-urania.u050": {
+      "en": "How the eight choral tones must be treated by organists",
+      "notes": [
+        {"type": "musical", "text": "Tuoni corali (choral tones): the eight church tones as used by organists for psalmody — versets alternating with the choir, often transposed for the singers' comfort."}
+      ]
+    },
+    "parte1-c08-urania.u051": {
+      "en": "Although the choral tones have for their foundation four notes only, each of them then dividing into two parts, they vary their modulation and diversify their substance so greatly (employing them in plainchant) that they become eight tones different one from another. The organists of churches are many times obliged to transpose divers tones for the convenience of those who sing in choir, and the transpositions are the following:",
+      "notes": []
+    },
+    "parte1-c08-urania.u052": {
+      "en": "The first tone is Delasolre minor third.",
+      "notes": [
+        {"type": "musical", "text": "Organists' working pitch of the psalm-tones, named by gamut-final plus major/minor third (the 'key signature' of the verset, still within the modal frame): first tone on D minor, and so on. 'Minor third' / 'major third' here qualify the third of the tone, not a modern key-name."}
+      ]
+    },
+    "parte1-c08-urania.u053": {
+      "en": "The second tone is Delasolre. It is transposed at the fourth high in Gsolreut minor third, or a tone above in Elami.",
+      "notes": []
+    },
+    "parte1-c08-urania.u054": {
+      "en": "The third tone is Elami. It is transposed at the fourth high in Alamire, or it retains its natural tone.",
+      "notes": []
+    },
+    "parte1-c08-urania.u055": {
+      "en": "The fourth tone is Elami and remains likewise in Elami half cadence.",
+      "notes": [
+        {"type": "musical", "text": "'Half cadence' (mezza cadenza): the fourth psalm-tone's recitation often sits as if on a half-close, without a full authentic cadence on the final."}
+      ]
+    },
+    "parte1-c08-urania.u056": {
+      "en": "The fifth tone is Ffaut. It is transposed at the fourth below in Csolfaut.",
+      "notes": []
+    },
+    "parte1-c08-urania.u057": {
+      "en": "The sixth tone is Ffaut. It remains on the said degree.",
+      "notes": []
+    },
+    "parte1-c08-urania.u058": {
+      "en": "The seventh tone is Gsolreut. It is transposed at the third below in Elami, or at the fourth below in Delasolre major third.",
+      "notes": []
+    },
+    "parte1-c08-urania.u059": {
+      "en": "The eighth tone is Gsolreut minor third. It is transposed in Delasolre major third, or it retains its natural tone.",
+      "notes": []
+    },
+    "parte1-c08-urania.u060": {
+      "en": "The said tones may be begun on the choral organ from the degree of the tone that is treated, or from the third or from the fourth or from the fifth or from a tone below the same, but one must then finish the versets on the degree convenient for making the choir begin. But pray let us thunder no more. Already every country has its usages and, without much study, we have seen that there is scarcely any merely positive rule that cannot be changed by custom. For which reason the shrewd organist will have to take care to climb up to the organ, go into the sacristy, and inform himself what day of the month we are at and whether that day be of twenty-four hours, inasmuch as:",
+      "notes": [
+        {"type": "linguistic", "text": "'Let us thunder no more' (non tuoniamo più) puns on tuono — tone/mode and thunder. The mock-instruction to ask the sacristan the date and whether the day has twenty-four hours is a shrug: local custom overrides any 'positive' rule of the tones."}
+      ]
+    },
+    "parte1-c08-urania.u061": {
+      "en": "Sufficit et bastat asinum portare baulis.[^4]",
+      "notes": [
+        {"type": "linguistic", "text": "Joke-Latin (bastat for the Italian basta, baulis for bauli, trunks): 'It suffices and bastas that the ass carry the trunks' — the organist who has done his local duty need sweat no more theory."}
+      ]
+    },
+    "parte1-c08-urania.u062": {
+      "en": "The organist demonstrates his skill in the Offertory, his taste in the Elevation, his spirit in the Postcommunion.",
+      "notes": [
+        {"type": "musical", "text": "The three organ solos of the Mass: Offertory (the learned display), Elevation (soft, devout taste), Postcommunion (spirited close) — a period commonplace of organists' craft."}
+      ]
+    }
+  },
+  "footnotes": {
+    "1": "Perhaps he refers to Francesco Landini, born at Fiesole around 1335.",
+    "2": "Vitruvius. [Passage not identified.]",
+    "3": "Transposed tones.",
+    "4": "Latin proverb: 'It is sufficient that the ass carry the load' — that is: it is right that he should toil who knows no better."
+  }
+}
