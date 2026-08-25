@@ -1,27 +1,32 @@
 // Data access layer: corpus documents, translations, manifest, glossary.
 const cache = new Map();
-const DATA_V = "4";
+const DATA_V = "5";
+const DATA_DIR = (() => {
+  const s = document.querySelector("script[src*='js/app.js']");
+  return new URL("../data/", s ? s.src : location.href).href;
+})();
 
 async function getJSON(path, optional = false) {
-  if (cache.has(path)) return cache.get(path);
-  const res = await fetch(`${path}?v=${DATA_V}`);
+  const url = `${new URL(path, DATA_DIR).href}?v=${DATA_V}`;
+  if (cache.has(url)) return cache.get(url);
+  const res = await fetch(url);
   if (!res.ok) {
-    if (optional) { cache.set(path, null); return null; }
+    if (optional) { cache.set(url, null); return null; }
     throw new Error(`fetch ${path}: ${res.status}`);
   }
   const data = await res.json();
-  cache.set(path, data);
+  cache.set(url, data);
   return data;
 }
 
-export const getManifest = () => getJSON("../data/manifest.json");
-export const getDoc = (id) => getJSON(`../data/corpus/${id}.json`);
-export const getTranslation = (id) => getJSON(`../data/translations/${id}.json`, true);
-export const getGlossary = () => getJSON("../data/glossary.json", true);
-export const getIndex = (name) => getJSON(`../data/indices/${name}.json`);
-export const getPageMap = () => getJSON("../data/indices/page-map.json");
-export const getContemporaries = () => getJSON("../data/contemporaries.json");
-export const getTimeline = () => getJSON("../data/timeline.json");
+export const getManifest = () => getJSON("manifest.json");
+export const getDoc = (id) => getJSON(`corpus/${id}.json`);
+export const getTranslation = (id) => getJSON(`translations/${id}.json`, true);
+export const getGlossary = () => getJSON("glossary.json", true);
+export const getIndex = (name) => getJSON(`indices/${name}.json`);
+export const getPageMap = () => getJSON("indices/page-map.json");
+export const getContemporaries = () => getJSON("contemporaries.json");
+export const getTimeline = () => getJSON("timeline.json");
 
 export async function getMergedDoc(id) {
   const [doc, tr] = await Promise.all([getDoc(id), getTranslation(id)]);
