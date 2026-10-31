@@ -309,6 +309,11 @@ mark.mine {
   background: color-mix(in srgb, var(--note-historical) 38%, transparent);
   color: inherit; padding: 0 .08em; border-radius: 2px; cursor: pointer;
 }
+mark.mine.draft {
+  background: color-mix(in srgb, var(--note-historical) 20%, transparent);
+  box-shadow: inset 0 -1px 0 color-mix(in srgb, var(--note-historical) 45%, transparent);
+  cursor: text;
+}
 mark.mine.ann-focus { outline: 2px solid var(--note-historical); }
 .unit { position: relative; }
 .ann-nub {

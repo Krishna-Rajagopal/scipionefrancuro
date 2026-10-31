@@ -41,7 +41,7 @@ function textOffset(root, node, offset) {
   return n;
 }
 
-function wrapOffsets(root, start, end, id) {
+function wrapOffsets(root, start, end, id, extraClass) {
   if (end <= start) return false;
   const nodes = textNodes(root);
   let pos = 0;
@@ -60,12 +60,37 @@ function wrapOffsets(root, start, end, id) {
     const mid = node.splitText(from);
     mid.splitText(to - from);
     const mark = document.createElement("mark");
-    mark.className = "mine";
+    mark.className = extraClass ? `mine ${extraClass}` : "mine";
     mark.dataset.ann = id;
     mid.parentNode.replaceChild(mark, mid);
     mark.appendChild(mid);
   }
   return true;
+}
+
+function unwrapMarks(root, selector) {
+  root.querySelectorAll(selector).forEach((m) => {
+    const parent = m.parentNode;
+    if (!parent) return;
+    while (m.firstChild) parent.insertBefore(m.firstChild, m);
+    parent.removeChild(m);
+    parent.normalize();
+  });
+}
+
+function applyDraftHighlight(info) {
+  clearDraftHighlight();
+  const reader = document.querySelector(".reader");
+  if (!reader || info.start == null || info.end == null) return;
+  const unit = reader.querySelector(`.unit[data-unit=${JSON.stringify(info.unit)}]`);
+  const col = unit?.querySelector(info.side === "it" ? ".it" : ".en");
+  if (!col) return;
+  wrapOffsets(col, info.start, info.end, "draft", "draft");
+}
+
+function clearDraftHighlight() {
+  const reader = document.querySelector(".reader");
+  if (reader) unwrapMarks(reader, "mark.mine.draft");
 }
 
 function selectionInColumn() {
@@ -110,14 +135,21 @@ function ensurePop() {
   pop.querySelector(".ann-cancel").addEventListener("click", hidePop);
   pop.querySelector(".ann-save").addEventListener("click", commitPop);
   pop.querySelector(".ann-del").addEventListener("click", deletePop);
+  document.addEventListener("pointerdown", (e) => {
+    if (!pop || pop.hidden) return;
+    if (pop.contains(e.target)) return;
+    hidePop();
+  }, true);
   return pop;
 }
 
 let draft = null;
 function hidePop() {
+  const dropDraft = draft && !draft.id;
   if (pop) pop.hidden = true;
   draft = null;
   window.getSelection()?.removeAllRanges();
+  if (dropDraft) clearDraftHighlight();
 }
 
 function placePop(clientX, clientY) {
@@ -139,6 +171,8 @@ function openPop(info, ev) {
   box.querySelector(".ann-quote").textContent = info.quote || "";
   box.querySelector(".ann-body").value = info.text || "";
   box.querySelector(".ann-del").hidden = !existing;
+  window.getSelection()?.removeAllRanges();
+  if (!existing) applyDraftHighlight(info);
   placePop(ev?.clientX ?? 24, ev?.clientY ?? 80);
   box.querySelector(".ann-body").focus();
 }
@@ -169,10 +203,11 @@ function commitPop() {
       updated: now,
     });
   }
+  const docId = draft.doc;
   saveNotes(notes);
   hidePop();
   const reader = document.querySelector(".reader");
-  if (reader) paintHighlights(reader, draft.doc);
+  if (reader) paintHighlights(reader, docId);
 }
 
 function deletePop() {
@@ -185,12 +220,7 @@ function deletePop() {
 }
 
 function paintHighlights(root, docId) {
-  root.querySelectorAll("mark.mine").forEach((m) => {
-    const parent = m.parentNode;
-    while (m.firstChild) parent.insertBefore(m.firstChild, m);
-    parent.removeChild(m);
-    parent.normalize();
-  });
+  unwrapMarks(root, "mark.mine");
   root.querySelectorAll(".ann-nub").forEach((n) => n.remove());
   const mine = loadNotes().filter((n) => n.doc === docId);
   mine.forEach((n, i) => {
