@@ -3,6 +3,7 @@ import { renderReader } from "./reader.js";
 import { renderSearch } from "./search.js";
 import { renderGlossary, renderAbout, renderProgress } from "./pages.js";
 import { renderIndices, renderContemporaries, renderTimeline } from "./extras.js";
+import { renderNotes } from "./annotate.js";
 
 window.__veraciniBooted = true;
 
@@ -109,6 +110,9 @@ async function route() {
     } else if (page === "timeline") {
       markActive(null);
       await renderTimeline(main, q);
+    } else if (page === "notes") {
+      markActive(null);
+      await renderNotes(main);
     } else {
       markActive(null);
       await renderAbout(main);

@@ -1,4 +1,5 @@
 import { getMergedDoc } from "./store.js";
+import { wireReaderAnnotations } from "./annotate.js";
 
 const NOTE_TYPES = ["linguistic", "musical", "historical", "esoteric"];
 const NOTE_LABELS = {
@@ -121,6 +122,7 @@ export async function renderReader(main, docId, q) {
 
   wireToolbar(main, doc, q);
   wireNotes(main, doc);
+  if (view !== "fac" && mode !== "fac") wireReaderAnnotations(main, doc);
 
   const target = q.get("u");
   if (target) {

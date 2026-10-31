@@ -3,7 +3,9 @@ const cache = new Map();
 const DATA_V = "5";
 const DATA_DIR = (() => {
   const s = document.querySelector("script[src*='js/app.js']");
-  return new URL("../data/", s ? s.src : location.href).href;
+  const base = s ? s.src : location.href;
+  if (base.includes("/app/js/")) return new URL("../../data/", base).href;
+  return new URL("../data/", base).href;
 })();
 
 async function getJSON(path, optional = false) {

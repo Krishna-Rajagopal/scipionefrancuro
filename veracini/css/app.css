@@ -305,6 +305,62 @@ sup.noteref.t-esoteric { color: var(--note-esoteric); }
 .tl-src, .tl-credit { margin: .45rem 0 0; font-family: var(--sans); font-size: .72rem; opacity: .8; }
 .tl-credit { opacity: .6; }
 
+mark.mine {
+  background: color-mix(in srgb, var(--note-historical) 38%, transparent);
+  color: inherit; padding: 0 .08em; border-radius: 2px; cursor: pointer;
+}
+mark.mine.ann-focus { outline: 2px solid var(--note-historical); }
+.unit { position: relative; }
+.ann-nub {
+  position: absolute; top: .45rem; left: 50%; transform: translateX(-50%);
+  z-index: 3; width: 1.15rem; height: 1.15rem; padding: 0;
+  border-radius: 50%; border: 1px solid var(--note-historical);
+  background: var(--bg); color: var(--note-historical);
+  font-family: var(--sans); font-size: .62rem; line-height: 1.1;
+  cursor: pointer;
+}
+.mode-en .ann-nub, .mode-it .ann-nub { left: auto; right: -.15rem; transform: none; }
+.ann-pop {
+  position: fixed; z-index: 40; width: min(22rem, calc(100vw - 16px));
+  background: var(--bg-panel); color: var(--ink);
+  border: 1px solid var(--rule); border-radius: 8px;
+  box-shadow: 0 10px 28px rgba(0,0,0,.18); padding: .75rem .85rem;
+  font-family: var(--serif);
+}
+.ann-pop .ann-where {
+  font-family: var(--sans); font-size: .68rem; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--ink-soft); margin: 0 0 .35rem;
+}
+.ann-pop .ann-quote {
+  margin: 0 0 .55rem; font-size: .82rem; line-height: 1.4; color: var(--it-col);
+  border-left: 2px solid var(--note-historical); padding-left: .5rem;
+}
+.ann-pop textarea {
+  width: 100%; font: inherit; font-size: .92rem; line-height: 1.45;
+  padding: .45rem .5rem; border: 1px solid var(--rule); border-radius: 6px;
+  background: var(--bg); color: var(--ink); resize: vertical;
+}
+.ann-actions { display: flex; gap: .4rem; margin-top: .5rem; }
+.ann-actions button, .ann-toolbar button, .ann-import {
+  font-family: var(--sans); font-size: .78rem; padding: .28rem .7rem;
+  border: 1px solid var(--rule); border-radius: 999px;
+  background: var(--bg); color: var(--ink); cursor: pointer;
+}
+.ann-actions .ann-save { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.ann-actions .ann-del { margin-left: auto; color: var(--accent); }
+.ann-toolbar { display: flex; flex-wrap: wrap; gap: .45rem; align-items: center; margin: 0 0 1.4rem; }
+.ann-import { display: inline-flex; align-items: center; }
+.ann-import input { display: none; }
+.ann-count { font-family: var(--sans); font-size: .75rem; color: var(--ink-soft); }
+.ann-card { margin: 0 0 1.1rem; padding-bottom: 1rem; border-bottom: 1px solid var(--rule); }
+.ann-card .ann-meta { font-family: var(--sans); font-size: .72rem; letter-spacing: .06em;
+  text-transform: uppercase; margin: 0 0 .3rem; }
+.ann-card blockquote {
+  margin: 0 0 .4rem; font-size: .9rem; color: var(--it-col);
+  border-left: 2px solid var(--note-historical); padding-left: .6rem;
+}
+.ann-card .ann-text { margin: 0; line-height: 1.5; }
+
 @media (max-width: 1100px) {
   #app { grid-template-columns: minmax(0, 1fr); height: calc(100dvh - 48px); }
   #nav-open:not(:checked) ~ #app,
